@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T08:06:54Z",
+ "generatedAt": "2026-11-28T17:41:53Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -47,15 +47,15 @@
    "id": "web-madrid-es",
    "name": "DesafIA Madrid – Proyectos piloto de IA",
    "category": "startups",
-   "score": 73,
-   "adjustedScore": 73,
+   "score": 74,
+   "adjustedScore": 74,
    "risk": "medio",
    "officialUrl": "https://www.madrid.es",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
     "nota": true,
-    "verificada": true,
+    "verificada": false,
     "riesgos": true,
     "espana": true,
     "presupuesto": true,
@@ -64,8 +64,9 @@
     "beneficio": false,
     "vigente": true
    },
-   "passed": 8,
+   "passed": 7,
    "failed": [
+    "Verificada por un segundo modelo de IA independiente",
     "Vía clara y legal para ganar dinero"
    ],
    "hasManual": true
@@ -97,34 +98,6 @@
     "Verificada por un segundo modelo de IA independiente"
    ],
    "hasManual": true
-  },
-  {
-   "id": "web-elreferente-es",
-   "name": "Reforma de la Ley de Startups para Scaleups en España",
-   "category": "startups",
-   "score": 51,
-   "adjustedScore": 51,
-   "risk": "medio",
-   "officialUrl": "https://elreferente.es/ecosistema/las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-startups-para-liderar-la-agenda-tecnologica-europea/",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": false
   },
   {
    "id": "web-hisense-es",
@@ -181,6 +154,34 @@
     "Verificada por un segundo modelo de IA independiente"
    ],
    "hasManual": true
+  },
+  {
+   "id": "web-cotec-es",
+   "name": "Inversión en I+D en España 2025",
+   "category": "negocio",
+   "score": 45,
+   "adjustedScore": 45,
+   "risk": "medio",
+   "officialUrl": "https://cotec.es",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": false
   }
  ],
  "manuals": {
@@ -430,65 +431,65 @@
   },
   "web-madrid-es": {
    "segundaOpinion": {
-    "veredicto": "confirmada",
-    "motivo": "No hay costes ni riesgos financieros, la iniciativa es pública y no requiere inversión.",
+    "veredicto": "rechazada",
+    "motivo": "No hay retorno financiero ni inversión requerida, solo participación informativa.",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "El programa no ofrece retorno económico directo; la participación se limita a colaboración y posibles oportunidades de empleo."
+    "explicacion": "El programa no ofrece ningún beneficio económico directo ni retorno de inversión."
    },
-   "resumen": "DesafIA Madrid es un programa municipal que selecciona startups para probar soluciones de IA en servicios públicos, financiado con 500 k€ y sin coste para terceros. La participación es pasiva y no genera ingresos.",
+   "resumen": "DesafIA Madrid es un programa de pilotos de IA financiado por el Ayuntamiento de Madrid, sin inversión directa requerida. Su objetivo es mejorar servicios públicos y crear métricas operativas.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Verificar que la iniciativa sigue activa en la web oficial del Ayuntamiento de Madrid",
-    "Confirmar que no se requiere ningún tipo de inversión o compromiso financiero",
-    "Revisar la disponibilidad de los proyectos piloto y la posibilidad de contacto con las startups"
+    "Confirmar que el programa sigue activo en la web oficial del Ayuntamiento.",
+    "Verificar que no haya costes ocultos o requisitos de inversión.",
+    "Revisar que la participación sea realmente gratuita y no requiera contratación de servicios."
    ],
    "pasos": [
     {
      "titulo": "Seguir comunicados",
-     "detalle": "Consultar la sección de Innovación y Emprendimiento del Ayuntamiento para novedades",
+     "detalle": "Suscribirse a las noticias del Ayuntamiento de Madrid y leer los comunicados sobre DesafIA.",
      "tiempo": "30 min/mes"
     },
     {
      "titulo": "Contactar startups",
-     "detalle": "Enviar correo a los contactos indicados en los comunicados para explorar colaboración o empleo",
-     "tiempo": "1 h/mes"
+     "detalle": "Enviar correo a las startups seleccionadas para explorar posibles colaboraciones o empleo.",
+     "tiempo": "1 h"
     },
     {
-     "titulo": "Evaluar oportunidades",
-     "detalle": "Analizar si la colaboración ofrece beneficios laborales o de visibilidad",
-     "tiempo": "30 min/mes"
+     "titulo": "Participar en eventos",
+     "detalle": "Asistir a reuniones o webinars organizados por el programa.",
+     "tiempo": "1-2 h"
     }
    ],
-   "planDeSalida": "No aplica, ya que no hay inversión ni salida financiera.",
+   "planDeSalida": "No aplica salida financiera; basta con dejar de participar en cualquier momento.",
    "senalesDeAlarma": [
-    "Se solicita algún tipo de inversión o pago",
-    "La iniciativa se cancela o cambia su modelo"
+    "Aparecen costes inesperados o requisitos de inversión",
+    "El programa se cierra o cambia de objetivo"
    ],
    "erroresTipicos": [
-    "Confundir la participación con una inversión financiera",
-    "Creer que se obtendrá retorno económico directo"
+    "Esperar retorno financiero",
+    "Invertir tiempo sin comprobar la existencia real del programa"
    ],
-   "fiscalidad": "Como no hay ingresos, no hay obligación fiscal. Si se recibe empleo, se declara como ingresos laborales. Se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "poco tiempo, unos 1‑2 h al mes",
+   "fiscalidad": "No hay ingresos ni gastos sujetos a IRPF. Se recomienda confirmar con un asesor fiscal si se generan ingresos indirectos.",
+   "tiempoNecesario": "1-2 h/mes",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-11-27T12:49:42Z",
-   "fichaScore": 73
+   "generadoEn": "2026-11-28T17:41:56Z",
+   "fichaScore": 74
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-11-28T08:06:54Z",
-  "status": 503,
-  "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "reason": []
+  "at": "2026-11-28T17:41:56Z",
+  "status": 200
  }
 }

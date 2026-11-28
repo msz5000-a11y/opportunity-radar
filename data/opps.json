@@ -1,5 +1,365 @@
 [
  {
+  "name": "DesafIA Madrid – Proyectos piloto de IA",
+  "category": "startups",
+  "subcategory": "ia_publica",
+  "kind": "pasiva",
+  "description": "Ocho startups seleccionadas por el Ayuntamiento de Madrid prueban soluciones de IA en entornos reales, con financiación pública de cerca de 500.000 €. El programa busca mejorar servicios públicos y crear métricas operativas novedosas.",
+  "officialUrl": "https://www.madrid.es",
+  "participateUrl": "https://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Innovacion-y-Emprendimiento/",
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Los pilotos se ejecutan en la capital y están financiados por el Ayuntamiento de Madrid.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se requiere inversión directa por parte de terceros.",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No aplica salida financiera ya que no hay inversión directa.",
+  "horizon": "corto‑medio plazo (1‑2 años)",
+  "deadline": null,
+  "potential": "alto potencial de adopción en el sector público y posible escalado a otras ciudades.",
+  "difficulty": "media",
+  "timeNeeded": "poco tiempo; seguimiento de comunicados y contactos con las startups.",
+  "subscores": {
+   "novedad": {
+    "v": 8.0,
+    "why": "Primer programa municipal de IA con ocho startups distintas · Verificador: Programa consolidado en su segunda edición con casos de uso reales en la administración.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Soluciones aplicadas a servicios críticos (movilidad, mantenimiento, avisos ciudadanos) · Verificador: Alta aplicabilidad de las soluciones de IA en entornos urbanos y corporativos.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Mercado público español de IA en administración local en expansión · Verificador: Mercado de GovTech en crecimiento, aunque sujeto a ciclos de contratación pública.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.5,
+    "why": "Startups con experiencia previa (Wise Build, Komorebi AI, etc.) · Verificador: Startups seleccionadas con trayectoria técnica validada por IBM y el Ayuntamiento.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.0,
+    "why": "Financiación pública de ~500.000 € + casi 1 M€ en total · Verificador: Financiación pública confirmada de 500.000€ para esta edición.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Enfocado a entidades públicas; comunidad de usuarios limitada · Verificador: Enfoque B2G (Business to Government), comunidad cerrada a los participantes.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "Pilotos en marcha, adopción futura dependerá de resultados · Verificador: Pilotos finalizados; la adopción a gran escala depende de la licitación posterior.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Otras ciudades pueden lanzar iniciativas similares · Verificador: Otras ciudades (Barcelona, Valencia) tienen programas similares de innovación.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 7.0,
+    "why": "Tecnología IA ya probada en entornos controlados · Verificador: Tecnología IA madura, aunque la integración con sistemas legados públicos es compleja.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 9.5,
+    "why": "No hay inversión económica directa para el usuario · Verificador: No existe riesgo de pérdida de capital al no ser una inversión.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.5,
+    "why": "Programa localizado en Madrid, abierto a empresas españolas · Verificador: Programa 100% localizado en Madrid, España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 9.5,
+    "why": "No hay activo financiero que vender; salida no aplicable · Verificador: No aplica, no es un activo financiero.",
+    "evidence": true
+   }
+  },
+  "redFlags": [],
+  "distrust": [],
+  "whyInteresting": [
+   "Innovación IA aplicada a servicios públicos",
+   "Posible escalado a otras administraciones"
+  ],
+  "howToParticipate": [
+   "Seguir los comunicados del Ayuntamiento de Madrid",
+   "Contactar directamente a las startups para explorar colaboraciones o empleo"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [
+   "Publicación de resultados de los pilotos",
+   "Acuerdos de expansión con otras ciudades"
+  ],
+  "signals": {
+   "métrica": 0
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser un programa de colaboración público-privada para innovación, no está bajo supervisión de la CNMV ni requiere registro MiCA.",
+   "sources": [
+    "https://www.madrid.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/ecosistema/la-ii-edicion-de-desafia-madrid-pone-en-marcha-ocho-proyectos-piloto-para-fomentar-la-innovacion-en-la-capital/"
+   },
+   {
+    "title": "Ayuntamiento de Madrid - Innovación y Emprendimiento",
+    "url": "https://www.madrid.es"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La iniciativa DesafIA Madrid es un programa institucional real del Ayuntamiento de Madrid. La información sobre la segunda edición y las startups participantes coincide con los registros públicos y la fuente citada. No es una oportunidad de inversión financiera, sino un programa de innovación pública.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-11-28",
+  "id": "web-madrid-es",
+  "isNew": false,
+  "score": 74,
+  "rawScore": 74.4,
+  "tier": "investigar",
+  "tierLabel": "Interesante, necesita investigación",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "medio",
+  "flags": [],
+  "evidenced": 12,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Primer programa municipal de IA con ocho startups distintas · Verificador: Programa consolidado en su segunda edición con casos de uso reales en la administración.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Soluciones aplicadas a servicios críticos (movilidad, mantenimiento, avisos ciudadanos) · Verificador: Alta aplicabilidad de las soluciones de IA en entornos urbanos y corporativos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Mercado público español de IA en administración local en expansión · Verificador: Mercado de GovTech en crecimiento, aunque sujeto a ciclos de contratación pública.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.5,
+    "points": 7.5,
+    "why": "Startups con experiencia previa (Wise Build, Komorebi AI, etc.) · Verificador: Startups seleccionadas con trayectoria técnica validada por IBM y el Ayuntamiento.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "Financiación pública de ~500.000 € + casi 1 M€ en total · Verificador: Financiación pública confirmada de 500.000€ para esta edición.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 5.0,
+    "points": 3.5,
+    "why": "Enfocado a entidades públicas; comunidad de usuarios limitada · Verificador: Enfoque B2G (Business to Government), comunidad cerrada a los participantes.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.0,
+    "points": 5.4,
+    "why": "Pilotos en marcha, adopción futura dependerá de resultados · Verificador: Pilotos finalizados; la adopción a gran escala depende de la licitación posterior.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.0,
+    "points": 2.5,
+    "why": "Otras ciudades pueden lanzar iniciativas similares · Verificador: Otras ciudades (Barcelona, Valencia) tienen programas similares de innovación.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Tecnología IA ya probada en entornos controlados · Verificador: Tecnología IA madura, aunque la integración con sistemas legados públicos es compleja.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 9.5,
+    "points": 9.5,
+    "why": "No hay inversión económica directa para el usuario · Verificador: No existe riesgo de pérdida de capital al no ser una inversión.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "Programa localizado en Madrid, abierto a empresas españolas · Verificador: Programa 100% localizado en Madrid, España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "No hay activo financiero que vender; salida no aplicable · Verificador: No aplica, no es un activo financiero.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {},
+   "label": "Estable",
+   "since": "2026-11-27T12:47:05Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-11-27T12:47:05Z",
+    "métrica": 0.0
+   },
+   {
+    "t": "2026-11-28T17:39:35Z",
+    "métrica": 0.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: DesafIA Madrid – Proyectos piloto de IA\nCATEGORÍA: startups · ia_publica\nFECHA DE DESCUBRIMIENTO: 2026-11-28\nWEB OFICIAL: https://www.madrid.es\nENLACE DE PARTICIPACIÓN: https://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Innovacion-y-Emprendimiento/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de adopción en el sector público y posible escalado a otras ciudades.\nPUNTUACIÓN: 74/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto‑medio plazo (1‑2 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Innovación IA aplicada a servicios públicos; Posible escalado a otras administraciones\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: Seguir los comunicados del Ayuntamiento de Madrid; Contactar directamente a las startups para explorar colaboraciones o empleo\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/ecosistema/la-ii-edicion-de-desafia-madrid-pone-en-marcha-ocho-proyectos-piloto-para-fomentar-la-innovacion-en-la-capital/ | https://www.madrid.es",
+  "firstSeenAt": "2026-11-27T12:47:05Z",
+  "lastSeenAt": "2026-11-28T17:39:35Z",
+  "runId": "run-20261128-1739",
+  "aliases": [
+   "news-elreferente-es-ecosistema-la-ii-edicion-de-desafia-madrid-pone-en-marcha-ocho-proyect"
+  ]
+ },
+ {
   "name": "FIT 2026 – Foro de Inversión y Territorio",
   "category": "negocio",
   "subcategory": "evento_inversor",
@@ -367,361 +727,6 @@
   ],
   "actionable": false,
   "profitPath": ""
- },
- {
-  "name": "DesafIA Madrid – Proyectos piloto de IA",
-  "category": "startups",
-  "subcategory": "ia_publica",
-  "kind": "pasiva",
-  "description": "Ocho startups han sido seleccionadas por el Ayuntamiento de Madrid para probar soluciones de IA en entornos reales. El programa, financiado con cerca de 500.000 €, busca mejorar servicios públicos y crear métricas operativas novedosas.",
-  "officialUrl": "https://www.madrid.es",
-  "participateUrl": "https://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Innovacion-y-Emprendimiento/",
-  "country": "España",
-  "spainAvailability": "si",
-  "spainNotes": "Los pilotos se ejecutan en la capital y están financiados por el Ayuntamiento de Madrid.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "No se requiere inversión directa por parte de terceros.",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": false,
-  "liquidity": "nula",
-  "exitNotes": "No aplica salida financiera ya que no hay inversión directa.",
-  "horizon": "corto‑medio plazo (1‑2 años)",
-  "deadline": null,
-  "potential": "alto potencial de adopción en el sector público y posible escalado a otras ciudades.",
-  "difficulty": "media",
-  "timeNeeded": "poco tiempo; seguimiento de comunicados y contactos con las startups.",
-  "subscores": {
-   "novedad": {
-    "v": 8.0,
-    "why": "Primer programa municipal de IA con ocho startups distintas · Verificador: Es la segunda edición de un programa municipal consolidado de innovación abierta.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 7.0,
-    "why": "Soluciones aplicadas a servicios críticos (movilidad, mantenimiento, avisos ciudadanos) · Verificador: Alta aplicabilidad en entornos urbanos y servicios públicos.",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 6.0,
-    "why": "Mercado público español de IA en administración local en expansión · Verificador: Mercado de GovTech en crecimiento en España.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 7.0,
-    "why": "Startups con experiencia previa (Wise Build, Komorebi AI, etc.) · Verificador: Startups seleccionadas con trayectoria técnica validada.",
-    "evidence": true
-   },
-   "financiacion": {
-    "v": 8.0,
-    "why": "Financiación pública de ~500.000 € + casi 1 M€ en total · Verificador: Financiación pública confirmada de ~500.000€ por edición.",
-    "evidence": true
-   },
-   "comunidad": {
-    "v": 5.0,
-    "why": "Enfocado a entidades públicas; comunidad de usuarios limitada · Verificador: Enfocado a ecosistema B2B y B2G, no a inversores minoristas.",
-    "evidence": true
-   },
-   "adopcion": {
-    "v": 6.0,
-    "why": "Pilotos en marcha, adopción futura dependerá de resultados · Verificador: Pilotos en fase de resultados; la adopción masiva depende de la escalabilidad.",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5.0,
-    "why": "Otras ciudades pueden lanzar iniciativas similares · Verificador: Otras ciudades (Barcelona, Valencia) tienen programas similares.",
-    "evidence": true
-   },
-   "riesgo_tecnico": {
-    "v": 7.0,
-    "why": "Tecnología IA ya probada en entornos controlados · Verificador: Tecnología IA aplicada a casos de uso específicos y controlados.",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 9.0,
-    "why": "No hay inversión económica directa para el usuario · Verificador: No existe riesgo de pérdida de capital al no ser una inversión.",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 9.0,
-    "why": "Programa localizado en Madrid, abierto a empresas españolas · Verificador: Programa 100% localizado en Madrid, España.",
-    "evidence": true
-   },
-   "salida": {
-    "v": 9.0,
-    "why": "No hay activo financiero que vender; salida no aplicable · Verificador: No aplica, no es un activo financiero.",
-    "evidence": true
-   }
-  },
-  "redFlags": [],
-  "distrust": [],
-  "whyInteresting": [
-   "Innovación IA aplicada a servicios públicos",
-   "Posible escalado a otras administraciones"
-  ],
-  "howToParticipate": [
-   "Seguir los comunicados del Ayuntamiento de Madrid",
-   "Contactar directamente a las startups para explorar colaboraciones o empleo"
-  ],
-  "actionable": false,
-  "profitPath": "",
-  "lossCauses": [],
-  "earlySignals": [
-   "Publicación de resultados de los pilotos",
-   "Acuerdos de expansión con otras ciudades"
-  ],
-  "signals": {
-   "métrica": 0
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "Al ser un programa de contratación pública y colaboración institucional, no está sujeto a regulación de mercados financieros (CNMV/MiCA).",
-   "sources": [
-    "https://www.madrid.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "El Referente",
-    "url": "https://elreferente.es/ecosistema/la-ii-edicion-de-desafia-madrid-pone-en-marcha-ocho-proyectos-piloto-para-fomentar-la-innovacion-en-la-capital/"
-   },
-   {
-    "title": "Ayuntamiento de Madrid - Innovación y Emprendimiento",
-    "url": "https://www.madrid.es"
-   }
-  ],
-  "discoveredVia": "El Referente",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "confirmada",
-   "reason": "La iniciativa DesafIA Madrid es un programa público real impulsado por el Ayuntamiento de Madrid. La información coincide con los registros de prensa oficial y la actividad del Área Delegada de Innovación y Emprendimiento. No es una oportunidad de inversión financiera, sino un programa de innovación abierta y colaboración público-privada.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-11-27",
-  "id": "web-madrid-es",
-  "isNew": true,
-  "score": 73,
-  "rawScore": 72.6,
-  "tier": "investigar",
-  "tierLabel": "Interesante, necesita investigación",
-  "humanReview": false,
-  "caps": [],
-  "critical": false,
-  "risk": "medio",
-  "flags": [],
-  "evidenced": 12,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 8.0,
-    "points": 6.4,
-    "why": "Primer programa municipal de IA con ocho startups distintas · Verificador: Es la segunda edición de un programa municipal consolidado de innovación abierta.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 7.0,
-    "points": 8.4,
-    "why": "Soluciones aplicadas a servicios críticos (movilidad, mantenimiento, avisos ciudadanos) · Verificador: Alta aplicabilidad en entornos urbanos y servicios públicos.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 6.0,
-    "points": 4.8,
-    "why": "Mercado público español de IA en administración local en expansión · Verificador: Mercado de GovTech en crecimiento en España.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 7.0,
-    "points": 7.0,
-    "why": "Startups con experiencia previa (Wise Build, Komorebi AI, etc.) · Verificador: Startups seleccionadas con trayectoria técnica validada.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 8.0,
-    "points": 5.6,
-    "why": "Financiación pública de ~500.000 € + casi 1 M€ en total · Verificador: Financiación pública confirmada de ~500.000€ por edición.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 5.0,
-    "points": 3.5,
-    "why": "Enfocado a entidades públicas; comunidad de usuarios limitada · Verificador: Enfocado a ecosistema B2B y B2G, no a inversores minoristas.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 6.0,
-    "points": 5.4,
-    "why": "Pilotos en marcha, adopción futura dependerá de resultados · Verificador: Pilotos en fase de resultados; la adopción masiva depende de la escalabilidad.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 5.0,
-    "points": 2.5,
-    "why": "Otras ciudades pueden lanzar iniciativas similares · Verificador: Otras ciudades (Barcelona, Valencia) tienen programas similares.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Tecnología IA ya probada en entornos controlados · Verificador: Tecnología IA aplicada a casos de uso específicos y controlados.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 9.0,
-    "points": 9.0,
-    "why": "No hay inversión económica directa para el usuario · Verificador: No existe riesgo de pérdida de capital al no ser una inversión.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 9.0,
-    "points": 7.2,
-    "why": "Programa localizado en Madrid, abierto a empresas españolas · Verificador: Programa 100% localizado en Madrid, España.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 9.0,
-    "points": 7.2,
-    "why": "No hay activo financiero que vender; salida no aplicable · Verificador: No aplica, no es un activo financiero.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-27T12:47:05Z",
-    "métrica": 0.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: DesafIA Madrid – Proyectos piloto de IA\nCATEGORÍA: startups · ia_publica\nFECHA DE DESCUBRIMIENTO: 2026-11-27\nWEB OFICIAL: https://www.madrid.es\nENLACE DE PARTICIPACIÓN: https://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Innovacion-y-Emprendimiento/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de adopción en el sector público y posible escalado a otras ciudades.\nPUNTUACIÓN: 73/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto‑medio plazo (1‑2 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Innovación IA aplicada a servicios públicos; Posible escalado a otras administraciones\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: Seguir los comunicados del Ayuntamiento de Madrid; Contactar directamente a las startups para explorar colaboraciones o empleo\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/ecosistema/la-ii-edicion-de-desafia-madrid-pone-en-marcha-ocho-proyectos-piloto-para-fomentar-la-innovacion-en-la-capital/ | https://www.madrid.es",
-  "firstSeenAt": "2026-11-27T12:47:05Z",
-  "lastSeenAt": "2026-11-27T12:47:05Z",
-  "runId": "run-20261127-1247",
-  "aliases": [
-   "news-elreferente-es-ecosistema-la-ii-edicion-de-desafia-madrid-pone-en-marcha-ocho-proyect"
-  ]
  },
  {
   "name": "BF Sport Incubadora 2027",
@@ -2627,6 +2632,383 @@
   ]
  },
  {
+  "name": "Reforma de la Ley de Startups para Scaleups en España",
+  "category": "startups",
+  "subcategory": "politica_y_regulacion",
+  "kind": "pasiva",
+  "description": "Iniciativa liderada por Adigital y EsTech que solicita una reforma de la Ley de Startups para crear un marco normativo específico para scaleups, extendiendo incentivos fiscales y facilidades más allá de los cinco años. Busca mejorar el entorno regulatorio y de financiación para empresas tecnológicas en crecimiento en España.",
+  "officialUrl": "https://elreferente.es/ecosistema/las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-startups-para-liderar-la-agenda-tecnologica-europea/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "La propuesta afecta a scaleups con sede en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No requiere inversión financiera directa",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "No aplica, no es una inversión directa.",
+  "horizon": "mediano a largo plazo (años) para ver cambios legislativos",
+  "deadline": null,
+  "potential": "Alcance de crear un entorno más favorable para scaleups, lo que podría traducirse en mayor acceso a financiación y crecimiento para empresas del ecosistema.",
+  "difficulty": "media",
+  "timeNeeded": "implicación a medio plazo, seguimiento de procesos legislativos.",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Propuesta de una ley específica para scaleups, aún inexistente en España · Verificador: La propuesta de una ley específica para scaleups es una demanda activa del sector, diferenciada de la Ley de Startups de 2022.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 8.0,
+    "why": "Mejora del entorno regulatorio puede impulsar crecimiento del sector · Verificador: Un marco regulatorio favorable podría mejorar la competitividad de las scaleups españolas.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.0,
+    "why": "658 scaleups y 10.298 empresas tech en España según el artículo · Verificador: El ecosistema cuenta con 658 scaleups identificadas por el mapa de Adigital/EsTech.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 6.2,
+    "why": "Liderado por Adigital y EsTech, con figuras como Alister Moreno (CEO de Clikalia) · Verificador: Adigital y EsTech son asociaciones sectoriales reconocidas en España. Alister Moreno (CEO de Clikalia) es el presidente de EsTech.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 5.2,
+    "why": "Se habla de necesidad de financiación a largo plazo y fondos como Sovereign Tech Equity Fund · Verificador: La propuesta busca atraer financiación, pero no ofrece instrumentos financieros directos.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 8.0,
+    "why": "Apoyo de fundadores, inversores, instituciones y eventos como Scalability Day · Verificador: El Scalability Day es un evento consolidado que reúne a los principales actores del ecosistema.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 4.8,
+    "why": "Depende de la aprobación legislativa y certificación propuesta · Verificador: La adopción depende totalmente de la voluntad política y el proceso legislativo, que es incierto.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.5,
+    "why": "Competencia regulatoria con otras iniciativas europeas (EU Inc., Chips Act 2.0) · Verificador: Existe competencia regulatoria con otros países europeos y marcos como EU Inc.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 9.5,
+    "why": "No implica riesgo técnico directo, es una cuestión normativa · Verificador: No aplica riesgo técnico al ser una iniciativa de política pública.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 9.5,
+    "why": "No hay inversión financiera directa asociada, por lo que no hay riesgo de pérdida de capital · Verificador: No hay inversión financiera, por lo que no hay riesgo de pérdida de capital.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 9.5,
+    "why": "La reforma se plantea exclusivamente para el contexto español · Verificador: La propuesta está diseñada específicamente para el marco legal español.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 1.0,
+    "why": "No existe mecanismo de salida financiero · Verificador: No existe mecanismo de salida financiero al no ser una inversión.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "media",
+    "detail": "La reforma depende de la voluntad del Gobierno y del Parlamento, sin garantías de aprobación en el corto plazo"
+   },
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "media",
+    "detail": "La reforma depende de procesos legislativos inciertos y tiempos políticos ajenos al sector privado."
+   },
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "media",
+    "detail": "La reforma depende de procesos legislativos y voluntad política, sin garantías de aprobación."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Posible mejora del entorno para scaleups, lo que beneficia indirectamente a inversores en startups españolas"
+  ],
+  "howToParticipate": [
+   "1. Suscribirse a newsletters de asociaciones como EsTech y Adigital",
+   "2. Seguir la evolución legislativa en el Boletín Oficial del Estado",
+   "3. Participar en eventos de networking y lobbying relacionados con la Ley de Startups",
+   "4. Evaluar oportunidades de inversión en scaleups españolas una vez la normativa mejore"
+  ],
+  "lossCauses": [],
+  "earlySignals": [
+   "Publicaciones de avances legislativos sobre la Ley de Startups",
+   "Aprobación de una certificación para scaleups"
+  ],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "No es un servicio financiero ni de inversión; es una iniciativa de lobby y política pública.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/ecosistema/las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-startups-para-liderar-la-agenda-tecnologica-europea/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La iniciativa es una propuesta de política pública y lobby sectorial liderada por Adigital y EsTech. No es un producto financiero ni una oportunidad de inversión directa, sino un proceso de incidencia política para modificar la Ley de Startups vigente en España.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-11-28",
+  "id": "web-elreferente-es",
+  "isNew": false,
+  "score": 54,
+  "rawScore": 53.9,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "media",
+    "detail": "La reforma depende de la voluntad del Gobierno y del Parlamento, sin garantías de aprobación en el corto plazo"
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Propuesta de una ley específica para scaleups, aún inexistente en España · Verificador: La propuesta de una ley específica para scaleups es una demanda activa del sector, diferenciada de la Ley de Startups de 2022.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 8.0,
+    "points": 9.6,
+    "why": "Mejora del entorno regulatorio puede impulsar crecimiento del sector · Verificador: Un marco regulatorio favorable podría mejorar la competitividad de las scaleups españolas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "658 scaleups y 10.298 empresas tech en España según el artículo · Verificador: El ecosistema cuenta con 658 scaleups identificadas por el mapa de Adigital/EsTech.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Liderado por Adigital y EsTech, con figuras como Alister Moreno (CEO de Clikalia) · Verificador: Adigital y EsTech son asociaciones sectoriales reconocidas en España. Alister Moreno (CEO de Clikalia) es el presidente de EsTech.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 5.2,
+    "points": 3.6,
+    "why": "Se habla de necesidad de financiación a largo plazo y fondos como Sovereign Tech Equity Fund · Verificador: La propuesta busca atraer financiación, pero no ofrece instrumentos financieros directos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "Apoyo de fundadores, inversores, instituciones y eventos como Scalability Day · Verificador: El Scalability Day es un evento consolidado que reúne a los principales actores del ecosistema.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 4.8,
+    "points": 4.3,
+    "why": "Depende de la aprobación legislativa y certificación propuesta · Verificador: La adopción depende totalmente de la voluntad política y el proceso legislativo, que es incierto.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.5,
+    "points": 2.8,
+    "why": "Competencia regulatoria con otras iniciativas europeas (EU Inc., Chips Act 2.0) · Verificador: Existe competencia regulatoria con otros países europeos y marcos como EU Inc.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No implica riesgo técnico directo, es una cuestión normativa · Verificador: No aplica riesgo técnico al ser una iniciativa de política pública.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No hay inversión financiera directa asociada, por lo que no hay riesgo de pérdida de capital · Verificador: No hay inversión financiera, por lo que no hay riesgo de pérdida de capital.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "La reforma se plantea exclusivamente para el contexto español · Verificador: La propuesta está diseñada específicamente para el marco legal español.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "No existe mecanismo de salida financiero · Verificador: No existe mecanismo de salida financiero al no ser una inversión.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {},
+   "label": "Estable",
+   "since": "2026-11-23T13:15:25Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-11-23T13:15:25Z",
+    "premio": 1.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Reforma de la Ley de Startups para Scaleups en España\nCATEGORÍA: startups · politica_y_regulacion\nFECHA DE DESCUBRIMIENTO: 2026-11-28\nWEB OFICIAL: https://elreferente.es/ecosistema/las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-startups-para-liderar-la-agenda-tecnologica-europea/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alcance de crear un entorno más favorable para scaleups, lo que podría traducirse en mayor acceso a financiación y crecimiento para empresas del ecosistema.\nPUNTUACIÓN: 54/100 · Especulativa\nRIESGO: medio\nPLAZO: mediano a largo plazo (años) para ver cambios legislativos\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posible mejora del entorno para scaleups, lo que beneficia indirectamente a inversores en startups españolas\nMOTIVOS PARA DESCONFIAR: La reforma depende de la voluntad del Gobierno y del Parlamento, sin garantías de aprobación en el corto plazo\nCÓMO PARTICIPAR: 1. Suscribirse a newsletters de asociaciones como EsTech y Adigital; 2. Seguir la evolución legislativa en el Boletín Oficial del Estado; 3. Participar en eventos de networking y lobbying relacionados con la Ley de Startups; 4. Evaluar oportunidades de inversión en scaleups españolas una vez la normativa mejore\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/ecosistema/las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-startups-para-liderar-la-agenda-tecnologica-europea/",
+  "firstSeenAt": "2026-11-21T02:32:23Z",
+  "lastSeenAt": "2026-11-28T17:39:35Z",
+  "runId": "run-20261128-1739",
+  "aliases": [
+   "news-elreferente-es-actualidad-el-gobierno-aprueba-un-real-decreto-ley-para-reforzar-la-so",
+   "news-elreferente-es-actualidad-talent-tech-y-trust-los-tres-ejes-del-innovation-day-de-28d",
+   "news-elreferente-es-ecosistema-las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-star",
+   "news-elreferente-es-startups-biodex-gana-la-32a-edicion-de-techstars-startup-weekend-sevil",
+   "news-elreferente-es-startups-orbita-premia-a-las-startups-collimate-space-chatpol-biotasma"
+  ],
+  "actionable": false,
+  "profitPath": ""
+ },
+ {
   "name": "Relai Stacks",
   "category": "cripto",
   "subcategory": "Fintech / Custodia propia",
@@ -3006,382 +3388,6 @@
   "aliases": [
    "web-bitcoinmagazine-com"
   ]
- },
- {
-  "name": "Reforma de la Ley de Startups para Scaleups en España",
-  "category": "startups",
-  "subcategory": "politica_y_regulacion",
-  "kind": "pasiva",
-  "description": "Iniciativa de las scaleups españolas para acelerar la reforma de la Ley de Startups y crear un marco normativo propio que extienda incentivos a empresas en fase de crecimiento.",
-  "officialUrl": "https://elreferente.es/ecosistema/las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-startups-para-liderar-la-agenda-tecnologica-europea/",
-  "participateUrl": null,
-  "country": "España",
-  "spainAvailability": "si",
-  "spainNotes": "La propuesta afecta a scaleups con sede en España.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "No requiere inversión financiera directa",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": false,
-  "liquidity": "no aplica",
-  "exitNotes": "No aplica, no es una inversión directa.",
-  "horizon": "mediano a largo plazo (años) para ver cambios legislativos",
-  "deadline": null,
-  "potential": "Alcance de crear un entorno más favorable para scaleups, lo que podría traducirse en mayor acceso a financiación y crecimiento para empresas del ecosistema.",
-  "difficulty": "media",
-  "timeNeeded": "implicación a medio plazo, seguimiento de procesos legislativos.",
-  "subscores": {
-   "novedad": {
-    "v": 7.0,
-    "why": "Propuesta de una ley específica para scaleups, aún inexistente en España · Verificador: La propuesta de una ley específica para scaleups es un debate activo en el ecosistema español.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 8.0,
-    "why": "Mejora del entorno regulatorio puede impulsar crecimiento del sector · Verificador: Una mejora regulatoria facilitaría la retención de talento y capital en España.",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 7.0,
-    "why": "658 scaleups y 10.298 empresas tech en España según el artículo · Verificador: Basado en datos de Adigital/EsTech sobre el ecosistema tecnológico.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 5.5,
-    "why": "No se menciona un equipo concreto detrás de la iniciativa · Verificador: Liderado por Adigital y EsTech, con figuras como Alister Moreno (CEO de Clikalia).",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 5.5,
-    "why": "Se habla de necesidad de financiación a largo plazo y fondos como Sovereign Tech Equity Fund · Verificador: La propuesta busca mejorar el acceso a financiación, no es una fuente de financiación en sí.",
-    "evidence": true
-   },
-   "comunidad": {
-    "v": 8.0,
-    "why": "Apoyo de fundadores, inversores, instituciones y eventos como Scalability Day · Verificador: Apoyo institucional y de fundadores en eventos como Scalability Day.",
-    "evidence": true
-   },
-   "adopcion": {
-    "v": 5.5,
-    "why": "Depende de la aprobación legislativa y certificación propuesta · Verificador: Depende totalmente de la voluntad política y legislativa.",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5.0,
-    "why": "Competencia regulatoria con otras iniciativas europeas (EU Inc., Chips Act 2.0) · Verificador: Existe competencia regulatoria con otras iniciativas europeas (EU Inc).",
-    "evidence": true
-   },
-   "riesgo_tecnico": {
-    "v": 1.5,
-    "why": "No implica riesgo técnico directo, es una cuestión normativa · Verificador: No aplica, es una iniciativa de política pública.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 1.5,
-    "why": "No hay inversión financiera directa asociada · Verificador: No hay inversión directa, por lo que no hay riesgo de pérdida de capital.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 9.0,
-    "why": "La reforma se plantea exclusivamente para el contexto español · Verificador: La propuesta es específica para el marco legal español.",
-    "evidence": true
-   },
-   "salida": {
-    "v": 1.0,
-    "why": "No existe mecanismo de salida financiero · Verificador: No es una inversión, no hay mecanismo de salida.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "La reforma depende de la voluntad del Gobierno y del Parlamento, sin garantías de aprobación en el corto plazo"
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "La reforma depende de procesos legislativos inciertos y tiempos políticos ajenos al sector privado."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Posible mejora del entorno para scaleups, lo que beneficia indirectamente a inversores en startups españolas"
-  ],
-  "howToParticipate": [
-   "1. Suscribirse a newsletters de asociaciones como EsTech y Adigital;",
-   "2. Seguir la evolución legislativa en el Boletín Oficial del Estado;",
-   "3. Participar en eventos de networking y lobbying relacionados con la Ley de Startups;",
-   "4. Evaluar oportunidades de inversión en scaleups españolas una vez la normativa mejore"
-  ],
-  "lossCauses": [],
-  "earlySignals": [
-   "Publicaciones de avances legislativos sobre la Ley de Startups;",
-   "Aprobación de una certificación para scaleups"
-  ],
-  "signals": {},
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "No es un servicio financiero ni de inversión, por lo que no requiere autorización de la CNMV ni registro MiCA.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "El Referente",
-    "url": "https://elreferente.es/ecosistema/las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-startups-para-liderar-la-agenda-tecnologica-europea/"
-   },
-   {
-    "title": "Adigital - Plan Nacional de Escalabilidad",
-    "url": "https://www.adigital.org"
-   }
-  ],
-  "discoveredVia": "El Referente",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "confirmada",
-   "reason": "La iniciativa es una propuesta de política pública y lobby sectorial liderada por Adigital y EsTech, no un producto financiero. La información es coherente con el ecosistema tecnológico español y la Ley de Startups vigente.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-11-27",
-  "id": "web-elreferente-es",
-  "isNew": false,
-  "score": 51,
-  "rawScore": 51.4,
-  "tier": "especulativa",
-  "tierLabel": "Especulativa",
-  "humanReview": false,
-  "caps": [],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "La reforma depende de la voluntad del Gobierno y del Parlamento, sin garantías de aprobación en el corto plazo"
-   }
-  ],
-  "evidenced": 8,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Propuesta de una ley específica para scaleups, aún inexistente en España · Verificador: La propuesta de una ley específica para scaleups es un debate activo en el ecosistema español.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 8.0,
-    "points": 9.6,
-    "why": "Mejora del entorno regulatorio puede impulsar crecimiento del sector · Verificador: Una mejora regulatoria facilitaría la retención de talento y capital en España.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "658 scaleups y 10.298 empresas tech en España según el artículo · Verificador: Basado en datos de Adigital/EsTech sobre el ecosistema tecnológico.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "No se menciona un equipo concreto detrás de la iniciativa · Verificador: Liderado por Adigital y EsTech, con figuras como Alister Moreno (CEO de Clikalia).",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 5.5,
-    "points": 3.9,
-    "why": "Se habla de necesidad de financiación a largo plazo y fondos como Sovereign Tech Equity Fund · Verificador: La propuesta busca mejorar el acceso a financiación, no es una fuente de financiación en sí.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 8.0,
-    "points": 5.6,
-    "why": "Apoyo de fundadores, inversores, instituciones y eventos como Scalability Day · Verificador: Apoyo institucional y de fundadores en eventos como Scalability Day.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 5.5,
-    "points": 5.0,
-    "why": "Depende de la aprobación legislativa y certificación propuesta · Verificador: Depende totalmente de la voluntad política y legislativa.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 5.0,
-    "points": 2.5,
-    "why": "Competencia regulatoria con otras iniciativas europeas (EU Inc., Chips Act 2.0) · Verificador: Existe competencia regulatoria con otras iniciativas europeas (EU Inc).",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 1.5,
-    "points": 1.2,
-    "why": "No implica riesgo técnico directo, es una cuestión normativa · Verificador: No aplica, es una iniciativa de política pública.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 1.5,
-    "points": 1.5,
-    "why": "No hay inversión financiera directa asociada · Verificador: No hay inversión directa, por lo que no hay riesgo de pérdida de capital.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 9.0,
-    "points": 7.2,
-    "why": "La reforma se plantea exclusivamente para el contexto español · Verificador: La propuesta es específica para el marco legal español.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 1.0,
-    "points": 0.8,
-    "why": "No existe mecanismo de salida financiero · Verificador: No es una inversión, no hay mecanismo de salida.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {},
-   "label": "Estable",
-   "since": "2026-11-23T13:15:25Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-23T13:15:25Z",
-    "premio": 1.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Reforma de la Ley de Startups para Scaleups en España\nCATEGORÍA: startups · politica_y_regulacion\nFECHA DE DESCUBRIMIENTO: 2026-11-27\nWEB OFICIAL: https://elreferente.es/ecosistema/las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-startups-para-liderar-la-agenda-tecnologica-europea/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alcance de crear un entorno más favorable para scaleups, lo que podría traducirse en mayor acceso a financiación y crecimiento para empresas del ecosistema.\nPUNTUACIÓN: 51/100 · Especulativa\nRIESGO: medio\nPLAZO: mediano a largo plazo (años) para ver cambios legislativos\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posible mejora del entorno para scaleups, lo que beneficia indirectamente a inversores en startups españolas\nMOTIVOS PARA DESCONFIAR: La reforma depende de la voluntad del Gobierno y del Parlamento, sin garantías de aprobación en el corto plazo\nCÓMO PARTICIPAR: 1. Suscribirse a newsletters de asociaciones como EsTech y Adigital;; 2. Seguir la evolución legislativa en el Boletín Oficial del Estado;; 3. Participar en eventos de networking y lobbying relacionados con la Ley de Startups;; 4. Evaluar oportunidades de inversión en scaleups españolas una vez la normativa mejore\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/ecosistema/las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-startups-para-liderar-la-agenda-tecnologica-europea/ | https://www.adigital.org",
-  "firstSeenAt": "2026-11-21T02:32:23Z",
-  "lastSeenAt": "2026-11-27T12:47:05Z",
-  "runId": "run-20261127-1247",
-  "aliases": [
-   "news-elreferente-es-actualidad-el-gobierno-aprueba-un-real-decreto-ley-para-reforzar-la-so",
-   "news-elreferente-es-actualidad-talent-tech-y-trust-los-tres-ejes-del-innovation-day-de-28d",
-   "news-elreferente-es-ecosistema-las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-star",
-   "news-elreferente-es-startups-biodex-gana-la-32a-edicion-de-techstars-startup-weekend-sevil",
-   "news-elreferente-es-startups-orbita-premia-a-las-startups-collimate-space-chatpol-biotasma"
-  ],
-  "actionable": false,
-  "profitPath": ""
  },
  {
   "name": "PhoneBox",
@@ -7680,16 +7686,16 @@
   ]
  },
  {
-  "name": "SpainNAB Impact Investment Market – Oportunidad en vivienda de impacto",
+  "name": "Mercado de inversión de impacto en España – enfoque vivienda social",
   "category": "negocio",
   "subcategory": "inversión de impacto",
   "kind": "pasiva",
-  "description": "El informe de SpainNAB e IE University revela 1.560 M€ de capital de impacto pendiente de invertir en España, con la vivienda como uno de los principales destinos. La creciente demanda de alquiler social y la aparición de SOCIMI de impacto ofrecen una vía de inversión pasiva a través del mercado de valores.",
+  "description": "El informe de SpainNAB e IE University muestra 1.560 M€ de capital de impacto pendiente de invertir en España, con la vivienda social como uno de los principales destinos. El mercado está creciendo rápidamente, pero no existe un producto único accesible para inversores minoristas con 2.000 €. La inversión pasiva se puede realizar a través de SOCIMI de impacto o fondos de inversión de impacto inmobiliario.",
   "officialUrl": "https://spainnab.org/",
   "participateUrl": null,
   "country": "España",
-  "spainAvailability": "no",
-  "spainNotes": "El estudio indica una reserva de 1.560 M€ pendiente de despliegue en proyectos españoles, especialmente vivienda social.",
+  "spainAvailability": "no_aplicable_como_producto",
+  "spainNotes": "El estudio indica una reserva de 1.560 M€ pendiente, pero no hay un vehículo de inversión directo abierto a pequeños inversores con 2.000 €. Se requiere acceder a SOCIMI o fondos de impacto a través de una cuenta de valores.",
   "costs": {
    "minEntry": null,
    "extra": 0,
@@ -7699,71 +7705,71 @@
   },
   "canLoseAll": false,
   "liquidity": "media",
-  "exitNotes": "Venta de acciones SOCIMI en mercado secundario o redención de participaciones de fondos de impacto",
+  "exitNotes": "Venta de participaciones en SOCIMI de impacto o rescate de participaciones de fondos de impacto en el mercado secundario, sujeto a disponibilidad y condiciones del vehículo.",
   "horizon": "medio plazo (3-5 años)",
   "deadline": null,
-  "potential": "Alto potencial de crecimiento del mercado de impacto en España, impulsado por aumentos de capital comprometido y foco en vivienda asequible",
+  "potential": "Alto potencial de crecimiento del mercado de impacto, impulsado por el aumento del capital comprometido y el foco en vivienda asequible.",
   "difficulty": "media",
-  "timeNeeded": "Abrir cuenta de valores, identificar SOCIMI o fondos de impacto, comprar participaciones y monitorizar despliegue de proyectos",
+  "timeNeeded": "Abrir cuenta de valores, identificar SOCIMI o fondo de impacto inmobiliario, invertir y monitorizar la evolución de los proyectos y dividendos",
   "subscores": {
    "novedad": {
-    "v": 2.5,
-    "why": "El informe es una actualización anual, no una innovación disruptiva · Verificador: El informe es un análisis estadístico anual, no una oportunidad de inversión nueva.",
+    "v": 2.0,
+    "why": "El informe es una actualización anual, no una innovación disruptiva · Verificador: El informe es una actualización anual de mercado, no una innovación financiera.",
     "evidence": true
    },
    "potencial": {
-    "v": 5.0,
-    "why": "Crecimiento del capital invertido 47 % y del capital pendiente 33,9 % entre 2024‑2025 · Verificador: El potencial es para el sector, no necesariamente para el inversor minorista con 2.000 €. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
-    "evidence": false
+    "v": 6.0,
+    "why": "Crecimiento del capital invertido 47 % y del capital pendiente 33,9 % entre 2024‑2025 · Verificador: El sector de impacto crece, pero el acceso minorista sigue siendo limitado.",
+    "evidence": true
    },
    "mercado": {
     "v": 7.0,
-    "why": "1.560 M€ pendientes, 75 % del capital gestionado por gestoras · Verificador: Datos de mercado sólidos basados en el informe de SpainNAB.",
+    "why": "1.560 M€ pendientes; 75 % del capital gestionado por gestoras según el informe · Verificador: Datos sólidos de SpainNAB sobre capital comprometido (1.560 M€).",
     "evidence": true
    },
    "equipo": {
     "v": 5.0,
-    "why": "Se citan entidades como SpainNAB, IE University y varios fondos, sin detalle de un equipo concreto · Verificador: SpainNAB e IE University son entidades reconocidas y verificables. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
-    "evidence": false
+    "why": "Entidades como SpainNAB, IE University y varios fondos aparecen, sin detalle de un equipo concreto · Verificador: SpainNAB es una asociación, no una gestora de fondos.",
+    "evidence": true
    },
    "financiacion": {
     "v": 8.0,
-    "why": "Participación de gestoras, fundaciones, bancos y fondos como Suma Capital, COFIDES · Verificador: El capital mencionado proviene de instituciones financieras y fondos de impacto reales.",
+    "why": "Participación de gestoras, fundaciones, bancos y fondos como Suma Capital y COFIDES · Verificador: Respaldado por grandes entidades financieras y fundaciones.",
     "evidence": true
    },
    "comunidad": {
-    "v": 6.5,
-    "why": "Involucra a gestoras, fundaciones, banca y organismos públicos · Verificador: Ecosistema consolidado de inversión de impacto en España.",
+    "v": 6.0,
+    "why": "Ecosistema consolidado con gestoras, fundaciones, banca y organismos públicos · Verificador: Ecosistema institucional consolidado.",
     "evidence": true
    },
    "adopcion": {
-    "v": 4.5,
-    "why": "44,1 % de entidades señalan escasez de proyectos de alto impacto · Verificador: El informe admite escasez de proyectos preparados para recibir inversión.",
+    "v": 4.0,
+    "why": "44,1 % de entidades señalan escasez de proyectos de alto impacto · Verificador: Alta escasez de proyectos de impacto listos para inversión.",
     "evidence": true
    },
    "competencia": {
-    "v": 4.5,
-    "why": "Sector de impacto aún emergente con pocos actores especializados · Verificador: Mercado en desarrollo con barreras de entrada para minoristas.",
+    "v": 4.0,
+    "why": "Sector emergente con pocos actores especializados en vivienda de impacto · Verificador: Poca oferta de vehículos accesibles para minoristas.",
     "evidence": true
    },
    "riesgo_tecnico": {
-    "v": 5.5,
-    "why": "Riesgos inherentes a proyectos inmobiliarios y regulaciones de vivienda social · Verificador: Riesgo de ejecución en proyectos inmobiliarios de impacto.",
+    "v": 5.0,
+    "why": "Riesgos inherentes a proyectos inmobiliarios y a la regulación de vivienda social · Verificador: Riesgo inherente a la ejecución de proyectos inmobiliarios.",
     "evidence": true
    },
    "riesgo_financiero": {
-    "v": 5.5,
-    "why": "Dependencia del despliegue de capital pendiente y posibles retrasos de desembolso · Verificador: La liquidez en fondos de impacto suele ser baja y los plazos largos.",
+    "v": 5.0,
+    "why": "Dependencia del despliegue de capital pendiente y liquidez limitada de fondos de impacto · Verificador: Depende de la liquidez de los fondos o SOCIMIs elegidos.",
     "evidence": true
    },
    "entrada_espana": {
-    "v": 3.0,
-    "why": "Mercado español de impacto bien definido y con apoyo institucional · Verificador: No existe una plataforma única para acceder a este capital; requiere acceso a fondos privados o mercados bursátiles específicos. · Discrepancia entre modelos (8 vs 3): se toma el valor bajo.",
-    "evidence": false
+    "v": 2.5,
+    "why": "No existe una plataforma única para inversores minoristas; se requiere acceso a fondos privados o SOCIMI cotizadas · Verificador: No existe plataforma directa; requiere cuenta de valores y selección propia.",
+    "evidence": true
    },
    "salida": {
     "v": 5.0,
-    "why": "Liquidez media a través de la cotización de SOCIMI de impacto · Verificador: La salida en fondos de impacto es compleja y poco líquida para pequeños inversores.",
+    "why": "Liquidez media a través de la cotización de SOCIMI de impacto, pero salida compleja para pequeños inversores · Verificador: Depende de la liquidez del mercado secundario (SOCIMI) o política del fondo.",
     "evidence": true
    }
   },
@@ -7776,17 +7782,37 @@
    {
     "code": "confusio_producto_informe",
     "severity": "alta",
-    "detail": "La ficha presenta un informe de mercado como una oportunidad de inversión ejecutable, lo cual es engañoso."
+    "detail": "El informe de mercado se presenta como una oportunidad de inversión ejecutable, lo cual es engañoso"
    },
    {
     "code": "falta_acceso_minorista",
     "severity": "alta",
-    "detail": "La mayoría de los vehículos de inversión de impacto mencionados (fondos de capital riesgo) no están abiertos a inversores minoristas con 2.000 €."
+    "detail": "Los vehículos de inversión de impacto mencionados no están abiertos a inversores minoristas con 2.000 €"
    },
    {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha confunde un informe sectorial de mercado con una oportunidad de inversión directa. No existe un producto financiero único llamado 'SpainNAB Impact Investment Market'. La inversión en impacto se realiza a través de fondos de capital riesgo, SOCIMIs o vehículos específicos, no mediante una plataforma centralizada. La ficha induce a error al sugerir que el capital pendiente de invertir es una oportunidad accesible directamente para un inversor minorista con 2.000 €."
+    "detail": "La ficha confunde un informe sectorial con una oportunidad de inversión directa; no existe un producto financiero único llamado \"SpainNAB Impact Investment Market\""
+   },
+   {
+    "code": "confusio_producto_informe",
+    "severity": "alta",
+    "detail": "El informe de mercado se presenta erróneamente como una oportunidad de inversión directa."
+   },
+   {
+    "code": "falta_acceso_minorista",
+    "severity": "alta",
+    "detail": "No hay un producto financiero único para minoristas con 2.000 € derivado de este informe."
+   },
+   {
+    "code": "escasez_proyectos_alto_impacto",
+    "severity": "media",
+    "detail": "El 44,1% de las entidades reporta falta de proyectos viables."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La ficha original confunde un informe sectorial de mercado (SpainNAB) con un producto de inversión ejecutable. No existe un vehículo de inversión minorista directo vinculado a este informe. La inversión en impacto requiere seleccionar fondos o SOCIMIs específicos a través de intermediarios financieros, no es una oportunidad de inversión en sí misma."
    }
   ],
   "distrust": [],
@@ -7797,11 +7823,11 @@
   "howToParticipate": [
    "1. Abrir una cuenta de valores o brokerage",
    "2. Buscar SOCIMI de impacto (p.ej. Primero H) o fondos de inversión de impacto inmobiliario",
-   "3. Comprar participaciones con hasta 2.000 €",
+   "3. Invertir hasta 2.000 € en participaciones",
    "4. Monitorizar la evolución del proyecto y los dividendos"
   ],
-  "actionable": true,
-  "profitPath": "Obtención de dividendos y posible revalorización de acciones de SOCIMI de impacto social",
+  "actionable": false,
+  "profitPath": "",
   "lossCauses": [
    "Retrasos en construcción o entrega de viviendas",
    "Baja ocupación o rentabilidad de alquileres",
@@ -7817,7 +7843,7 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "SpainNAB es una asociación, no una entidad financiera. No ofrece productos de inversión. Cualquier inversión en fondos de impacto debe realizarse a través de entidades registradas en la CNMV.",
+   "notes": "SpainNAB es una asociación sin ánimo de lucro. Cualquier inversión en fondos de impacto debe ser verificada individualmente en el registro de la CNMV.",
    "sources": [
     "https://www.cnmv.es/portal/Consultas/ListadoEntidades.aspx"
    ]
@@ -7828,7 +7854,7 @@
     "url": "https://elreferente.es/actualidad/spainnab-e-ie-university-identifican-1-560-millones-de-euros-de-inversion-de-impacto-comprometidos-y-pendientes-de-invertir/"
    },
    {
-    "title": "SpainNAB - Informe de la oferta de capital de impacto",
+    "title": "SpainNAB - Informe oferta de capital de impacto 2026",
     "url": "https://spainnab.org/"
    }
   ],
@@ -7840,15 +7866,15 @@
   },
   "verification": {
    "verdict": "dudosa",
-   "reason": "La ficha confunde un informe sectorial de mercado con una oportunidad de inversión directa. No existe un producto financiero único llamado 'SpainNAB Impact Investment Market'. La inversión en impacto se realiza a través de fondos de capital riesgo, SOCIMIs o vehículos específicos, no mediante una plataforma centralizada. La ficha induce a error al sugerir que el capital pendiente de invertir es una oportunidad accesible directamente para un inversor minorista con 2.000 €.",
+   "reason": "La ficha original confunde un informe sectorial de mercado (SpainNAB) con un producto de inversión ejecutable. No existe un vehículo de inversión minorista directo vinculado a este informe. La inversión en impacto requiere seleccionar fondos o SOCIMIs específicos a través de intermediarios financieros, no es una oportunidad de inversión en sí misma.",
    "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 75
+   "agreementPct": 100
   },
-  "discoveredAt": "2026-11-27",
+  "discoveredAt": "2026-11-28",
   "id": "web-spainnab-org",
-  "isNew": true,
-  "score": 32,
-  "rawScore": 46.9,
+  "isNew": false,
+  "score": 35,
+  "rawScore": 49.8,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
@@ -7866,28 +7892,28 @@
    {
     "code": "confusio_producto_informe",
     "severity": "alta",
-    "detail": "La ficha presenta un informe de mercado como una oportunidad de inversión ejecutable, lo cual es engañoso."
+    "detail": "El informe de mercado se presenta como una oportunidad de inversión ejecutable, lo cual es engañoso"
    },
    {
     "code": "falta_acceso_minorista",
     "severity": "alta",
-    "detail": "La mayoría de los vehículos de inversión de impacto mencionados (fondos de capital riesgo) no están abiertos a inversores minoristas con 2.000 €."
+    "detail": "Los vehículos de inversión de impacto mencionados no están abiertos a inversores minoristas con 2.000 €"
    },
    {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha confunde un informe sectorial de mercado con una oportunidad de inversión directa. No existe un producto financiero único llamado 'SpainNAB Impact Investment Market'. La inversión en impacto se realiza a través de fondos de capital riesgo, SOCIMIs o vehículos específicos, no mediante una plataforma centralizada. La ficha induce a error al sugerir que el capital pendiente de invertir es una oportunidad accesible directamente para un inversor minorista con 2.000 €."
+    "detail": "La ficha confunde un informe sectorial con una oportunidad de inversión directa; no existe un producto financiero único llamado \"SpainNAB Impact Investment Market\""
    }
   ],
-  "evidenced": 9,
+  "evidenced": 12,
   "breakdown": [
    {
     "key": "novedad",
     "label": "Novedad",
     "weight": 8,
-    "value": 2.5,
-    "points": 2.0,
-    "why": "El informe es una actualización anual, no una innovación disruptiva · Verificador: El informe es un análisis estadístico anual, no una oportunidad de inversión nueva.",
+    "value": 2.0,
+    "points": 1.6,
+    "why": "El informe es una actualización anual, no una innovación disruptiva · Verificador: El informe es una actualización anual de mercado, no una innovación financiera.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -7895,11 +7921,11 @@
     "key": "potencial",
     "label": "Potencial de crecimiento",
     "weight": 12,
-    "value": 3.0,
-    "points": 3.6,
-    "why": "Crecimiento del capital invertido 47 % y del capital pendiente 33,9 % entre 2024‑2025 · Verificador: El potencial es para el sector, no necesariamente para el inversor minorista con 2.000 €. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
+    "value": 6.0,
+    "points": 7.2,
+    "why": "Crecimiento del capital invertido 47 % y del capital pendiente 33,9 % entre 2024‑2025 · Verificador: El sector de impacto crece, pero el acceso minorista sigue siendo limitado.",
+    "evidence": true,
+    "cappedForNoEvidence": false
    },
    {
     "key": "mercado",
@@ -7907,7 +7933,7 @@
     "weight": 8,
     "value": 7.0,
     "points": 5.6,
-    "why": "1.560 M€ pendientes, 75 % del capital gestionado por gestoras · Verificador: Datos de mercado sólidos basados en el informe de SpainNAB.",
+    "why": "1.560 M€ pendientes; 75 % del capital gestionado por gestoras según el informe · Verificador: Datos sólidos de SpainNAB sobre capital comprometido (1.560 M€).",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -7915,11 +7941,11 @@
     "key": "equipo",
     "label": "Calidad del equipo",
     "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Se citan entidades como SpainNAB, IE University y varios fondos, sin detalle de un equipo concreto · Verificador: SpainNAB e IE University son entidades reconocidas y verificables. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
+    "value": 5.0,
+    "points": 5.0,
+    "why": "Entidades como SpainNAB, IE University y varios fondos aparecen, sin detalle de un equipo concreto · Verificador: SpainNAB es una asociación, no una gestora de fondos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
    },
    {
     "key": "financiacion",
@@ -7927,7 +7953,7 @@
     "weight": 7,
     "value": 8.0,
     "points": 5.6,
-    "why": "Participación de gestoras, fundaciones, bancos y fondos como Suma Capital, COFIDES · Verificador: El capital mencionado proviene de instituciones financieras y fondos de impacto reales.",
+    "why": "Participación de gestoras, fundaciones, bancos y fondos como Suma Capital y COFIDES · Verificador: Respaldado por grandes entidades financieras y fundaciones.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -7935,9 +7961,9 @@
     "key": "comunidad",
     "label": "Comunidad",
     "weight": 7,
-    "value": 6.5,
-    "points": 4.5,
-    "why": "Involucra a gestoras, fundaciones, banca y organismos públicos · Verificador: Ecosistema consolidado de inversión de impacto en España.",
+    "value": 6.0,
+    "points": 4.2,
+    "why": "Ecosistema consolidado con gestoras, fundaciones, banca y organismos públicos · Verificador: Ecosistema institucional consolidado.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -7945,9 +7971,9 @@
     "key": "adopcion",
     "label": "Adopción",
     "weight": 9,
-    "value": 4.5,
-    "points": 4.0,
-    "why": "44,1 % de entidades señalan escasez de proyectos de alto impacto · Verificador: El informe admite escasez de proyectos preparados para recibir inversión.",
+    "value": 4.0,
+    "points": 3.6,
+    "why": "44,1 % de entidades señalan escasez de proyectos de alto impacto · Verificador: Alta escasez de proyectos de impacto listos para inversión.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -7955,9 +7981,9 @@
     "key": "competencia",
     "label": "Competencia (10 = poca)",
     "weight": 5,
-    "value": 4.5,
-    "points": 2.2,
-    "why": "Sector de impacto aún emergente con pocos actores especializados · Verificador: Mercado en desarrollo con barreras de entrada para minoristas.",
+    "value": 4.0,
+    "points": 2.0,
+    "why": "Sector emergente con pocos actores especializados en vivienda de impacto · Verificador: Poca oferta de vehículos accesibles para minoristas.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -7965,9 +7991,9 @@
     "key": "riesgo_tecnico",
     "label": "Riesgo técnico (10 = bajo)",
     "weight": 8,
-    "value": 5.5,
-    "points": 4.4,
-    "why": "Riesgos inherentes a proyectos inmobiliarios y regulaciones de vivienda social · Verificador: Riesgo de ejecución en proyectos inmobiliarios de impacto.",
+    "value": 5.0,
+    "points": 4.0,
+    "why": "Riesgos inherentes a proyectos inmobiliarios y a la regulación de vivienda social · Verificador: Riesgo inherente a la ejecución de proyectos inmobiliarios.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -7975,9 +8001,9 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 5.5,
-    "points": 5.5,
-    "why": "Dependencia del despliegue de capital pendiente y posibles retrasos de desembolso · Verificador: La liquidez en fondos de impacto suele ser baja y los plazos largos.",
+    "value": 5.0,
+    "points": 5.0,
+    "why": "Dependencia del despliegue de capital pendiente y liquidez limitada de fondos de impacto · Verificador: Depende de la liquidez de los fondos o SOCIMIs elegidos.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -7985,10 +8011,10 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Mercado español de impacto bien definido y con apoyo institucional · Verificador: No existe una plataforma única para acceder a este capital; requiere acceso a fondos privados o mercados bursátiles específicos. · Discrepancia entre modelos (8 vs 3): se toma el valor bajo.",
-    "evidence": false,
+    "value": 2.5,
+    "points": 2.0,
+    "why": "No existe una plataforma única para inversores minoristas; se requiere acceso a fondos privados o SOCIMI cotizadas · Verificador: No existe plataforma directa; requiere cuenta de valores y selección propia.",
+    "evidence": true,
     "cappedForNoEvidence": false
    },
    {
@@ -7997,7 +8023,7 @@
     "weight": 8,
     "value": 5.0,
     "points": 4.0,
-    "why": "Liquidez media a través de la cotización de SOCIMI de impacto · Verificador: La salida en fondos de impacto es compleja y poco líquida para pequeños inversores.",
+    "why": "Liquidez media a través de la cotización de SOCIMI de impacto, pero salida compleja para pequeños inversores · Verificador: Depende de la liquidez del mercado secundario (SOCIMI) o política del fondo.",
     "evidence": true,
     "cappedForNoEvidence": false
    }
@@ -8061,13 +8087,20 @@
    "basis": "capital"
   },
   "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
+   "available": true,
+   "changes": {
+    "capitalPendienteM€": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-11-27T12:47:05Z"
   },
   "metrics": [
    {
     "t": "2026-11-27T12:47:05Z",
+    "capitalPendienteM€": 1560.0
+   },
+   {
+    "t": "2026-11-28T17:39:35Z",
     "capitalPendienteM€": 1560.0
    }
   ],
@@ -8076,10 +8109,10 @@
    "reason": ""
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: SpainNAB Impact Investment Market – Oportunidad en vivienda de impacto\nCATEGORÍA: negocio · inversión de impacto\nFECHA DE DESCUBRIMIENTO: 2026-11-27\nWEB OFICIAL: https://spainnab.org/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Alto potencial de crecimiento del mercado de impacto en España, impulsado por aumentos de capital comprometido y foco en vivienda asequible\nPUNTUACIÓN: 32/100 · Descartar\nRIESGO: medio\nPLAZO: medio plazo (3-5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Creciente demanda de vivienda asequible y social en España; Gran reserva de capital pendiente que puede traducirse en nuevos fondos o SOCIMI\nMOTIVOS PARA DESCONFIAR: 44,1 % de entidades de inversión directa perciben falta de proyectos de alto impacto; La ficha presenta un informe de mercado como una oportunidad de inversión ejecutable, lo cual es engañoso.; La mayoría de los vehículos de inversión de impacto mencionados (fondos de capital riesgo) no están abiertos a inversores minoristas con 2.000 €.; El verificador tiene dudas: La ficha confunde un informe sectorial de mercado con una oportunidad de inversión directa. No existe un producto financiero único llamado 'SpainNAB Impact Investment Market'. La inversión en impacto se realiza a través de fondos de capital riesgo, SOCIMIs o vehículos específicos, no mediante una plataforma centralizada. La ficha induce a error al sugerir que el capital pendiente de invertir es una oportunidad accesible directamente para un inversor minorista con 2.000 €.\nCÓMO PARTICIPAR: 1. Abrir una cuenta de valores o brokerage; 2. Buscar SOCIMI de impacto (p.ej. Primero H) o fondos de inversión de impacto inmobiliario; 3. Comprar participaciones con hasta 2.000 €; 4. Monitorizar la evolución del proyecto y los dividendos\nQUÉ PODRÍA HACERME PERDER EL DINERO: Retrasos en construcción o entrega de viviendas; Baja ocupación o rentabilidad de alquileres; Cambios regulatorios que afecten a SOCIMI de impacto\nFUENTES: https://elreferente.es/actualidad/spainnab-e-ie-university-identifican-1-560-millones-de-euros-de-inversion-de-impacto-comprometidos-y-pendientes-de-invertir/ | https://spainnab.org/",
+  "alertText": "NOMBRE: Mercado de inversión de impacto en España – enfoque vivienda social\nCATEGORÍA: negocio · inversión de impacto\nFECHA DE DESCUBRIMIENTO: 2026-11-28\nWEB OFICIAL: https://spainnab.org/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no_aplicable_como_producto\nCOSTE DE ENTRADA: desconocido (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Alto potencial de crecimiento del mercado de impacto, impulsado por el aumento del capital comprometido y el foco en vivienda asequible.\nPUNTUACIÓN: 35/100 · Descartar\nRIESGO: medio\nPLAZO: medio plazo (3-5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Creciente demanda de vivienda asequible y social en España; Gran reserva de capital pendiente que puede traducirse en nuevos fondos o SOCIMI\nMOTIVOS PARA DESCONFIAR: 44,1 % de entidades de inversión directa perciben falta de proyectos de alto impacto; El informe de mercado se presenta como una oportunidad de inversión ejecutable, lo cual es engañoso; Los vehículos de inversión de impacto mencionados no están abiertos a inversores minoristas con 2.000 €; La ficha confunde un informe sectorial con una oportunidad de inversión directa; no existe un producto financiero único llamado \"SpainNAB Impact Investment Market\"\nCÓMO PARTICIPAR: 1. Abrir una cuenta de valores o brokerage; 2. Buscar SOCIMI de impacto (p.ej. Primero H) o fondos de inversión de impacto inmobiliario; 3. Invertir hasta 2.000 € en participaciones; 4. Monitorizar la evolución del proyecto y los dividendos\nQUÉ PODRÍA HACERME PERDER EL DINERO: Retrasos en construcción o entrega de viviendas; Baja ocupación o rentabilidad de alquileres; Cambios regulatorios que afecten a SOCIMI de impacto\nFUENTES: https://elreferente.es/actualidad/spainnab-e-ie-university-identifican-1-560-millones-de-euros-de-inversion-de-impacto-comprometidos-y-pendientes-de-invertir/ | https://spainnab.org/",
   "firstSeenAt": "2026-11-27T12:47:05Z",
-  "lastSeenAt": "2026-11-27T12:47:05Z",
-  "runId": "run-20261127-1247",
+  "lastSeenAt": "2026-11-28T17:39:35Z",
+  "runId": "run-20261128-1739",
   "aliases": [
    "news-elreferente-es-actualidad-spainnab-e-ie-university-identifican-1-560-millones-de-euro"
   ]
@@ -12950,70 +12983,70 @@
   "canLoseAll": false,
   "liquidity": "nula",
   "exitNotes": "No existe mercado secundario para la participación; la salida depende de la eventual ronda de financiación de la startup seleccionada.",
-  "horizon": "mediano plazo (2‑5 años, según el ciclo de financiación de startups)",
+  "horizon": "mediano plazo (2‑5 años)",
   "deadline": "2026-12-04",
-  "potential": "alto potencial de networking y acceso a oportunidades de inversión en startups balears, pero limitado por el ticket mínimo.",
+  "potential": "Alto potencial de networking y acceso a oportunidades de inversión en startups balears, pero limitado por el ticket mínimo de 20.000 € que supera el presupuesto del usuario.",
   "difficulty": "alta",
-  "timeNeeded": "requerido: preparación de pitch o revisión de startups, registro previo y asistencia al evento (varios días).",
+  "timeNeeded": "Registro previo, preparación de documentación y capital necesario, asistencia al evento (varios días).",
   "subscores": {
    "novedad": {
     "v": 7.0,
-    "why": "Segunda edición del foro, nuevo punto de encuentro en el Mediterráneo · Verificador: Segunda edición del foro, consolidándose en el ecosistema balear.",
+    "why": "Segunda edición del foro, consolidándose en el ecosistema balear.",
     "evidence": true
    },
    "potencial": {
-    "v": 7.5,
-    "why": "Conexión directa con inversores cualificados y posible acceso a rondas de seed · Verificador: Acceso a startups en fase seed/pre-seed, aunque el retorno es incierto.",
+    "v": 6.8,
+    "why": "Conexión directa con inversores cualificados y posible acceso a rondas de seed. · Verificador: Acceso a networking de alto nivel, pero limitado por el ticket de entrada.",
     "evidence": true
    },
    "mercado": {
     "v": 6.0,
-    "why": "Ecosistema balear en crecimiento, pero mercado limitado a startups locales · Verificador: Ecosistema regional en crecimiento con apoyo institucional.",
+    "why": "Ecosistema balear en crecimiento, pero mercado limitado a startups locales. · Verificador: Ecosistema balear en crecimiento, mercado específico de startups locales.",
     "evidence": true
    },
    "equipo": {
-    "v": 6.0,
-    "why": "Organiza el Govern balear y Keiretsu Forum, sin detalle de equipo interno · Verificador: Organizado por el Govern de les Illes Balears y Keiretsu Forum (red de inversores reconocida).",
+    "v": 7.0,
+    "why": "Organizado por el Govern de les Illes Balears y Keiretsu Forum, sin detalle de equipo interno. · Verificador: Organizado por el Govern de les Illes Balears y Keiretsu Forum, entidad reconocida en el sector.",
     "evidence": true
    },
    "financiacion": {
-    "v": 6.5,
-    "why": "Objetivo de captar 9,5 M€ en la primera edición; se busca inversión seed · Verificador: El evento facilita la captación de capital, no es una entidad financiera en sí misma.",
+    "v": 5.8,
+    "why": "Objetivo de captar 9,5 M€ en la primera edición; se busca inversión seed. · Verificador: El evento facilita la captación de capital, no es una entidad financiera en sí misma.",
     "evidence": true
    },
    "comunidad": {
     "v": 6.0,
-    "why": "Participación de más de 40 inversores y startups locales · Verificador: Red de inversores y emprendedores locales y nacionales.",
+    "why": "Participación de más de 40 inversores y startups locales. · Verificador: Red de inversores y emprendedores del ecosistema balear.",
     "evidence": true
    },
    "adopcion": {
     "v": 5.0,
-    "why": "En fase seed/pre‑seed, adopción temprana pero aún no probada a gran escala · Verificador: Fase temprana de las startups presentadas.",
+    "why": "Startups en fase seed/pre‑seed, adopción temprana sin pruebas a gran escala. · Verificador: Fase seed/pre-seed, adopción temprana.",
     "evidence": true
    },
    "competencia": {
-    "v": 4.5,
-    "why": "Otros eventos de inversión en España compiten por el mismo pool de inversores · Verificador: Alta competencia en el sector de foros de inversión en España.",
+    "v": 4.8,
+    "why": "Otros eventos de inversión en España compiten por el mismo pool de inversores. · Verificador: Existen múltiples foros de inversión similares en España.",
     "evidence": true
    },
    "riesgo_tecnico": {
     "v": 5.0,
-    "why": "Startups en fase temprana presentan alta incertidumbre tecnológica · Verificador: Inversión en startups conlleva riesgo inherente de fracaso tecnológico.",
+    "why": "Startups en fase temprana presentan alta incertidumbre tecnológica. · Verificador: Incertidumbre inherente a startups en fase temprana.",
     "evidence": true
    },
    "riesgo_financiero": {
-    "v": 2.5,
-    "why": "Ticket mínimo de 20 000 €, mucho mayor que el presupuesto del usuario; alto riesgo de pérdida de capital · Verificador: Ticket mínimo de 20.000 € supera el presupuesto del usuario y la liquidez es nula.",
+    "v": 2.2,
+    "why": "Ticket mínimo de 20 000 €, mucho mayor que el presupuesto del usuario; alto riesgo de pérdida de capital. · Verificador: Ticket mínimo de 20.000 € excede el presupuesto del usuario y la inversión en startups es de alto riesgo.",
     "evidence": true
    },
    "entrada_espana": {
-    "v": 9.0,
-    "why": "Evento localizado en España, abierto a inversores locales · Verificador: Evento presencial en Palma de Mallorca, España.",
+    "v": 9.5,
+    "why": "Evento localizado en España, abierto a inversores locales. · Verificador: Evento presencial en Palma de Mallorca, España.",
     "evidence": true
    },
    "salida": {
     "v": 2.0,
-    "why": "No hay mecanismo de salida definido; depende de futuras rondas de financiación · Verificador: Depende totalmente de rondas futuras o eventos de liquidez de la startup.",
+    "why": "No hay mecanismo de salida definido; depende de futuras rondas de financiación. · Verificador: No existe mercado secundario ni liquidez inmediata.",
     "evidence": true
    }
   },
@@ -13029,9 +13062,14 @@
     "detail": "No existe liquidez ni mercado secundario para la participación."
    },
    {
+    "code": "baja_liquidez",
+    "severity": "alta",
+    "detail": "La inversión en startups es ilíquida y a largo plazo."
+   },
+   {
     "code": "ticket_minimo_alto",
     "severity": "critica",
-    "detail": "El ticket mínimo de 20.000 € supera el presupuesto máximo de 2.000 € del usuario."
+    "detail": "El ticket mínimo de 20.000 € supera el presupuesto de 2.000 € del usuario."
    },
    {
     "code": "baja_liquidez",
@@ -13055,13 +13093,17 @@
   ],
   "actionable": false,
   "profitPath": "",
-  "lossCauses": [],
+  "lossCauses": [
+   "ticket mínimo inalcanzable",
+   "falta de liquidez",
+   "alto riesgo de pérdida de capital"
+  ],
   "earlySignals": [],
   "signals": {},
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "El evento es un foro de networking y presentación de proyectos. No es una plataforma de financiación participativa (crowdfunding) regulada por la CNMV, aunque Keiretsu Forum opera bajo estándares de inversión privada.",
+   "notes": "El evento es un foro de networking y presentación. No es una plataforma de financiación participativa (crowdfunding) sujeta a registro CNMV, aunque Keiretsu Forum actúa como red de inversores privados.",
    "sources": [
     "https://www.cnmv.es"
    ]
@@ -13070,10 +13112,6 @@
    {
     "title": "El Referente",
     "url": "https://elreferente.es/actualidad/el-govern-celebrara-la-segunda-edicion-del-foro-de-inversion-palma-tech/"
-   },
-   {
-    "title": "Govern de les Illes Balears - ParcBIT",
-    "url": "https://www.caib.es"
    }
   ],
   "discoveredVia": "El Referente",
@@ -13084,15 +13122,15 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "El evento está confirmado por fuentes oficiales y prensa especializada. No obstante, es un foro de inversión privada con un ticket mínimo de 20.000 €, lo cual excede el presupuesto del usuario y lo hace inviable como oportunidad de inversión directa para este perfil.",
+   "reason": "El evento es un foro de inversión presencial organizado por el Govern de les Illes Balears y Keiretsu Forum. La información es coherente con la fuente proporcionada. Se confirma que no es una plataforma de inversión regulada, sino un punto de encuentro para networking y presentación de proyectos.",
    "model": "gemini:gemini-3.1-flash-lite",
    "agreementPct": 100
   },
-  "discoveredAt": "2026-11-27",
+  "discoveredAt": "2026-11-28",
   "id": "web-caib-es",
-  "isNew": true,
+  "isNew": false,
   "score": 20,
-  "rawScore": 56.2,
+  "rawScore": 56.1,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
@@ -13127,7 +13165,7 @@
     "weight": 8,
     "value": 7.0,
     "points": 5.6,
-    "why": "Segunda edición del foro, nuevo punto de encuentro en el Mediterráneo · Verificador: Segunda edición del foro, consolidándose en el ecosistema balear.",
+    "why": "Segunda edición del foro, consolidándose en el ecosistema balear.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13135,9 +13173,9 @@
     "key": "potencial",
     "label": "Potencial de crecimiento",
     "weight": 12,
-    "value": 7.5,
-    "points": 9.0,
-    "why": "Conexión directa con inversores cualificados y posible acceso a rondas de seed · Verificador: Acceso a startups en fase seed/pre-seed, aunque el retorno es incierto.",
+    "value": 6.8,
+    "points": 8.2,
+    "why": "Conexión directa con inversores cualificados y posible acceso a rondas de seed. · Verificador: Acceso a networking de alto nivel, pero limitado por el ticket de entrada.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13147,7 +13185,7 @@
     "weight": 8,
     "value": 6.0,
     "points": 4.8,
-    "why": "Ecosistema balear en crecimiento, pero mercado limitado a startups locales · Verificador: Ecosistema regional en crecimiento con apoyo institucional.",
+    "why": "Ecosistema balear en crecimiento, pero mercado limitado a startups locales. · Verificador: Ecosistema balear en crecimiento, mercado específico de startups locales.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13155,9 +13193,9 @@
     "key": "equipo",
     "label": "Calidad del equipo",
     "weight": 10,
-    "value": 6.0,
-    "points": 6.0,
-    "why": "Organiza el Govern balear y Keiretsu Forum, sin detalle de equipo interno · Verificador: Organizado por el Govern de les Illes Balears y Keiretsu Forum (red de inversores reconocida).",
+    "value": 7.0,
+    "points": 7.0,
+    "why": "Organizado por el Govern de les Illes Balears y Keiretsu Forum, sin detalle de equipo interno. · Verificador: Organizado por el Govern de les Illes Balears y Keiretsu Forum, entidad reconocida en el sector.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13165,9 +13203,9 @@
     "key": "financiacion",
     "label": "Financiación",
     "weight": 7,
-    "value": 6.5,
-    "points": 4.5,
-    "why": "Objetivo de captar 9,5 M€ en la primera edición; se busca inversión seed · Verificador: El evento facilita la captación de capital, no es una entidad financiera en sí misma.",
+    "value": 5.8,
+    "points": 4.1,
+    "why": "Objetivo de captar 9,5 M€ en la primera edición; se busca inversión seed. · Verificador: El evento facilita la captación de capital, no es una entidad financiera en sí misma.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13177,7 +13215,7 @@
     "weight": 7,
     "value": 6.0,
     "points": 4.2,
-    "why": "Participación de más de 40 inversores y startups locales · Verificador: Red de inversores y emprendedores locales y nacionales.",
+    "why": "Participación de más de 40 inversores y startups locales. · Verificador: Red de inversores y emprendedores del ecosistema balear.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13187,7 +13225,7 @@
     "weight": 9,
     "value": 5.0,
     "points": 4.5,
-    "why": "En fase seed/pre‑seed, adopción temprana pero aún no probada a gran escala · Verificador: Fase temprana de las startups presentadas.",
+    "why": "Startups en fase seed/pre‑seed, adopción temprana sin pruebas a gran escala. · Verificador: Fase seed/pre-seed, adopción temprana.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13195,9 +13233,9 @@
     "key": "competencia",
     "label": "Competencia (10 = poca)",
     "weight": 5,
-    "value": 4.5,
-    "points": 2.2,
-    "why": "Otros eventos de inversión en España compiten por el mismo pool de inversores · Verificador: Alta competencia en el sector de foros de inversión en España.",
+    "value": 4.8,
+    "points": 2.4,
+    "why": "Otros eventos de inversión en España compiten por el mismo pool de inversores. · Verificador: Existen múltiples foros de inversión similares en España.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13207,7 +13245,7 @@
     "weight": 8,
     "value": 5.0,
     "points": 4.0,
-    "why": "Startups en fase temprana presentan alta incertidumbre tecnológica · Verificador: Inversión en startups conlleva riesgo inherente de fracaso tecnológico.",
+    "why": "Startups en fase temprana presentan alta incertidumbre tecnológica. · Verificador: Incertidumbre inherente a startups en fase temprana.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13215,9 +13253,9 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 2.5,
-    "points": 2.5,
-    "why": "Ticket mínimo de 20 000 €, mucho mayor que el presupuesto del usuario; alto riesgo de pérdida de capital · Verificador: Ticket mínimo de 20.000 € supera el presupuesto del usuario y la liquidez es nula.",
+    "value": 2.2,
+    "points": 2.2,
+    "why": "Ticket mínimo de 20 000 €, mucho mayor que el presupuesto del usuario; alto riesgo de pérdida de capital. · Verificador: Ticket mínimo de 20.000 € excede el presupuesto del usuario y la inversión en startups es de alto riesgo.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13225,9 +13263,9 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 9.0,
-    "points": 7.2,
-    "why": "Evento localizado en España, abierto a inversores locales · Verificador: Evento presencial en Palma de Mallorca, España.",
+    "value": 9.5,
+    "points": 7.6,
+    "why": "Evento localizado en España, abierto a inversores locales. · Verificador: Evento presencial en Palma de Mallorca, España.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13237,7 +13275,7 @@
     "weight": 8,
     "value": 2.0,
     "points": 1.6,
-    "why": "No hay mecanismo de salida definido; depende de futuras rondas de financiación · Verificador: Depende totalmente de rondas futuras o eventos de liquidez de la startup.",
+    "why": "No hay mecanismo de salida definido; depende de futuras rondas de financiación. · Verificador: No existe mercado secundario ni liquidez inmediata.",
     "evidence": true,
     "cappedForNoEvidence": false
    }
@@ -13310,11 +13348,11 @@
    "level": "ninguna",
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
-  "hoursLeft": 155.2,
-  "alertText": "NOMBRE: Foro de inversión Palma Tech II\nCATEGORÍA: startups · evento_inversion\nFECHA DE DESCUBRIMIENTO: 2026-11-27\nWEB OFICIAL: https://www.caib.es\nENLACE DE PARTICIPACIÓN: https://www.caib.es\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 20.000,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: alto potencial de networking y acceso a oportunidades de inversión en startups balears, pero limitado por el ticket mínimo.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano plazo (2‑5 años, según el ciclo de financiación de startups)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: oportunidad de networking con inversores y startups del Mediterráneo; acceso a potenciales rondas de financiación seed\nMOTIVOS PARA DESCONFIAR: El ticket mínimo de inversión es de 20.000 €, superior al presupuesto disponible de 2.000 €.; No existe liquidez ni mercado secundario para la participación.; La inversión en startups es ilíquida y a largo plazo.; alto ticket para inversor con presupuesto limitado; falta de información sobre startups específicas que se presentarán\nCÓMO PARTICIPAR: Revisar los requisitos de participación en la web oficial del evento; Registrarse como inversor o startup según corresponda; Preparar documentación y capital necesario (mínimo 20.000 €); Asistir al foro el 4 de diciembre de 2026 en el ParcBIT\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/el-govern-celebrara-la-segunda-edicion-del-foro-de-inversion-palma-tech/ | https://www.caib.es",
+  "hoursLeft": 126.3,
+  "alertText": "NOMBRE: Foro de inversión Palma Tech II\nCATEGORÍA: startups · evento_inversion\nFECHA DE DESCUBRIMIENTO: 2026-11-28\nWEB OFICIAL: https://www.caib.es\nENLACE DE PARTICIPACIÓN: https://www.caib.es\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 20.000,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Alto potencial de networking y acceso a oportunidades de inversión en startups balears, pero limitado por el ticket mínimo de 20.000 € que supera el presupuesto del usuario.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano plazo (2‑5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: oportunidad de networking con inversores y startups del Mediterráneo; acceso a potenciales rondas de financiación seed\nMOTIVOS PARA DESCONFIAR: El ticket mínimo de inversión es de 20.000 €, superior al presupuesto disponible de 2.000 €.; No existe liquidez ni mercado secundario para la participación.; La inversión en startups es ilíquida y a largo plazo.; alto ticket para inversor con presupuesto limitado; falta de información sobre startups específicas que se presentarán\nCÓMO PARTICIPAR: Revisar los requisitos de participación en la web oficial del evento; Registrarse como inversor o startup según corresponda; Preparar documentación y capital necesario (mínimo 20.000 €); Asistir al foro el 4 de diciembre de 2026 en el ParcBIT\nQUÉ PODRÍA HACERME PERDER EL DINERO: ticket mínimo inalcanzable; falta de liquidez; alto riesgo de pérdida de capital\nFUENTES: https://elreferente.es/actualidad/el-govern-celebrara-la-segunda-edicion-del-foro-de-inversion-palma-tech/",
   "firstSeenAt": "2026-11-27T12:47:05Z",
-  "lastSeenAt": "2026-11-27T12:47:05Z",
-  "runId": "run-20261127-1247",
+  "lastSeenAt": "2026-11-28T17:39:35Z",
+  "runId": "run-20261128-1739",
   "aliases": [
    "news-elreferente-es-actualidad-el-govern-celebrara-la-segunda-edicion-del-foro-de-inversio"
   ]
