@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T07:43:22Z",
+ "generatedAt": "2026-11-29T18:06:17Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,22 +40,49 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 51,
+ "studied": 53,
  "selected": [],
  "nearMisses": [
   {
    "id": "web-madrid-es",
    "name": "DesafIA Madrid – Proyectos piloto de IA",
    "category": "startups",
-   "score": 74,
-   "adjustedScore": 74,
+   "score": 75,
+   "adjustedScore": 75,
    "risk": "medio",
    "officialUrl": "https://www.madrid.es",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
     "nota": true,
-    "verificada": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 8,
+   "failed": [
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": true
+  },
+  {
+   "id": "web-bfhc-es",
+   "name": "Business Factory Health&Care Incubation Program",
+   "category": "startups",
+   "score": 61,
+   "adjustedScore": 61,
+   "risk": "medio",
+   "officialUrl": "https://bfhc.es/",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
     "riesgos": true,
     "espana": true,
     "presupuesto": true,
@@ -66,7 +93,7 @@
    },
    "passed": 7,
    "failed": [
-    "Verificada por un segundo modelo de IA independiente",
+    "Nota del radar de 70/100 o más",
     "Vía clara y legal para ganar dinero"
    ],
    "hasManual": true
@@ -154,155 +181,137 @@
     "Verificada por un segundo modelo de IA independiente"
    ],
    "hasManual": true
-  },
-  {
-   "id": "web-cotec-es",
-   "name": "Inversión en I+D en España 2025",
-   "category": "negocio",
-   "score": 45,
-   "adjustedScore": 45,
-   "risk": "medio",
-   "officialUrl": "https://cotec.es",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": false
   }
  ],
  "manuals": {
   "web-bfsport-gal": {
    "segundaOpinion": {
     "veredicto": "dudosa",
-    "motivo": "El programa es gratuito pero solo para Galicia y con plazas limitadas, lo que reduce la probabilidad de aceptación y no ofrece financiación directa.",
-    "contradicciones": []
+    "motivo": "El programa es gratuito pero solo acepta proyectos de Galicia y hay solo 12 plazas, lo que reduce la probabilidad de ser aceptado.",
+    "contradicciones": [
+     "El red flag \"plazas_limitadas\" aparece dos veces en la ficha"
+    ]
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "No hay retorno financiero directo; el beneficio es de tipo no monetario (red, mentoría, sandbox)."
+    "explicacion": "No hay retorno financiero directo; la participación solo ofrece mentoría y acceso a la red del ecosistema."
    },
-   "resumen": "BF Sport es un programa de incubación gratuito de 8 semanas para startups de deporte y bienestar en Galicia. Ofrece mentoría, red de contactos y sandbox para validar ideas, pero no financiamiento directo.",
-   "cuantoPoner": "0 €",
+   "resumen": "Programa de incubación gratuito de 8 semanas para startups de deporte en Galicia, con mentoría y acceso a la red del ecosistema.",
+   "cuantoPoner": 0,
    "antesDeEmpezar": [
-    "Confirmar que la empresa está ubicada en Galicia y que el proyecto está en fase de idea.",
-    "Verificar que el proyecto cumple con los requisitos de la fase Pre‑seed.",
-    "Revisar la fecha límite de presentación (22/12/2026).",
-    "Preparar la documentación necesaria (descripción del proyecto, objetivo y estado actual).",
-    "Asegurarse de que no existen costes ocultos (por ejemplo, viajes)."
+    "Confirmar que el proyecto está basado en Galicia, ya que el programa está dirigido a emprendedores y empresas de Galicia.",
+    "Revisar la fecha límite de la convocatoria (22‑12‑2026) y los requisitos de la candidatura en la web oficial.",
+    "Verificar que no haya costes ocultos o requisitos de inversión previa.",
+    "Leer las Bases Legales del programa para entender los compromisos y la duración del itinerario."
    ],
    "pasos": [
     {
-     "titulo": "Revisar elegibilidad",
-     "detalle": "Comprueba que tu empresa está en Galicia y que tu proyecto está en fase de idea.",
-     "tiempo": "1‑2 h"
-    },
-    {
-     "titulo": "Preparar candidatura",
-     "detalle": "Completa el formulario en el portal oficial y adjunta la descripción del proyecto.",
-     "tiempo": "3‑4 h"
-    },
-    {
-     "titulo": "Enviar solicitud",
-     "detalle": "Sube la candidatura antes del 22 dic 2026.",
+     "titulo": "Acceder al portal",
+     "detalle": "Visitar https://bfsport.gal/ y localizar la sección de convocatoria Pre‑Seed 2027.",
      "tiempo": "30 min"
     },
     {
-     "titulo": "Participar en la incubación",
-     "detalle": "Asiste a las sesiones híbridas de 25 ene‑25 mar 2027 y aprovecha el sandbox.",
-     "tiempo": "8 semanas"
+     "titulo": "Completar formulario",
+     "detalle": "Rellenar el formulario de candidatura con descripción clara del proyecto, objetivo y estado actual.",
+     "tiempo": "1‑2 h"
     },
     {
-     "titulo": "Aprovechar la red",
-     "detalle": "Conecta con mentores, empresas tractoras y participa en eventos de networking.",
-     "tiempo": "Durante la incubación"
+     "titulo": "Adjuntar documentación",
+     "detalle": "Incluir cualquier material adicional solicitado (plan de negocio, prototipo, etc.).",
+     "tiempo": "30 min"
+    },
+    {
+     "titulo": "Esperar decisión",
+     "detalle": "El Consejo Ejecutivo de BF Sport revisará las candidaturas y notificará la selección.",
+     "tiempo": "varía (hasta la fecha límite)"
+    },
+    {
+     "titulo": "Participar en itinerario",
+     "detalle": "Si seleccionado, asistir al itinerario híbrido de 8 semanas (25 ene‑25 mar 2027) y aprovechar mentoría y eventos.",
+     "tiempo": "8 semanas (≈8 h/semana)"
     }
    ],
-   "planDeSalida": "Si no eres seleccionado, no hay coste y puedes continuar con tu proyecto. Si lo eres, al finalizar las 8 semanas evalúa el progreso; si no hay tracción, considera pivotar o buscar financiación externa; si sí, utiliza la red para buscar inversores o clientes.",
+   "planDeSalida": "Al finalizar el itinerario, el equipo puede buscar financiación externa o continuar su negocio; no hay retorno financiero directo para los participantes.",
    "senalesDeAlarma": [
     "No ser seleccionado tras la convocatoria.",
-    "Falta de compromiso o asistencia a las sesiones.",
-    "Mentores o contactos que no aportan valor.",
-    "Proyecto que no avanza después de 4 semanas de incubación."
+    "No conseguir financiación externa después del programa.",
+    "No aprovechar la mentoría o los eventos del ecosistema."
    ],
    "erroresTipicos": [
-    "Aplicar sin cumplir los requisitos de ubicación o fase.",
-    "Invertir tiempo en la candidatura sin preparar una propuesta clara.",
-    "No aprovechar el sandbox para validar la idea.",
-    "No seguir el plan de acción tras la incubación."
+    "No preparar la candidatura con suficiente detalle.",
+    "No cumplir con los requisitos de elegibilidad (ubicación en Galicia).",
+    "No buscar activamente financiación tras la incubación."
    ],
-   "fiscalidad": "Los gastos de participación (si los hubiera) pueden deducirse como gastos de actividad. No hay ingresos que declarar. Se recomienda confirmar con un asesor fiscal sobre la deducción de gastos y la posible obligación de IVA si se generan ingresos posteriores.",
-   "tiempoNecesario": "8 semanas + 10 h",
+   "fiscalidad": "Como la participación es gratuita y no genera ingresos, no hay obligación fiscal directa. Cualquier ingreso futuro derivado del proyecto debe declararse en el IRPF; se recomienda confirmar con un asesor fiscal.",
+   "tiempoNecesario": "Preparar candidatura (1‑2 h) + 8 semanas de participación (≈8 h/semana) = ~24 h total",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": true,
-   "generadoEn": "2026-11-22T08:57:46Z",
+   "generadoEn": "2026-11-29T18:06:24Z",
    "fichaScore": 63
   },
   "web-bfhc-es": {
    "segundaOpinion": {
-    "veredicto": "dudosa",
-    "motivo": "El programa ofrece recursos sin coste, pero la viabilidad comercial y regulatoria es incierta.",
+    "veredicto": "confirmada",
+    "motivo": "El programa no impone costes y ofrece recursos valiosos, aunque con riesgos regulatorios y de financiación post‑incubación.",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "No hay pagos ni recompensas; el beneficio es el acceso a mentorización y recursos."
+    "explicacion": "El programa no genera ingresos directos; su beneficio es el apoyo y la validación clínica."
    },
-   "resumen": "Programa de incubación de 12 meses para startups de salud en Galicia, con mentorización y validación clínica.",
+   "resumen": "Programa de incubación de 12 meses para startups de salud en Galicia, con mentorización y recursos sin coste.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Verificar requisitos de sector sanitario",
-    "Confirmar ausencia de costes ocultos en la web oficial",
-    "Contactar al programa para confirmar disponibilidad y proceso"
+    "Verificar que tu proyecto sea una startup de salud con sede en España.",
+    "Revisar los requisitos de elegibilidad en la web oficial (aunque no se pudo acceder, se indica que es abierto a startups españolas).",
+    "Preparar un dossier de negocio y un plan de validación clínica.",
+    "Consultar con un asesor legal sobre la necesidad de certificaciones CE/FDA."
    ],
    "pasos": [
     {
-     "titulo": "Visitar la web oficial",
-     "detalle": "Acceder a https://bfhc.es/ y revisar la sección de incubación",
-     "tiempo": "5 min"
+     "titulo": "Visitar la web",
+     "detalle": "Acceder a https://bfhc.es/ y leer la sección de requisitos.",
+     "tiempo": "5 min"
     },
     {
-     "titulo": "Contactar al programa",
-     "detalle": "Enviar correo o rellenar formulario de contacto",
-     "tiempo": "10 min"
+     "titulo": "Preparar candidatura",
+     "detalle": "Reunir documentación de la startup, plan de negocio y propuesta de valor.",
+     "tiempo": "2 h"
     },
     {
-     "titulo": "Presentar candidatura",
-     "detalle": "Completar el formulario de solicitud y adjuntar documentación requerida",
-     "tiempo": "30 min"
+     "titulo": "Enviar solicitud",
+     "detalle": "Completar el formulario o enviar correo según indicaciones del sitio.",
+     "tiempo": "30 min"
+    },
+    {
+     "titulo": "Esperar respuesta",
+     "detalle": "El proceso de selección suele tardar unas semanas.",
+     "tiempo": "varios días"
+    },
+    {
+     "titulo": "Participar",
+     "detalle": "Si se acepta, comprometerse a tiempo completo durante 12 meses.",
+     "tiempo": "12 meses"
     }
    ],
-   "planDeSalida": "Graduación tras 12 meses y búsqueda de inversión externa; no hay salida automática de capital.",
+   "planDeSalida": "Al finalizar el programa, la salida se produce mediante la graduación y la búsqueda de financiación externa o la comercialización del producto.",
    "senalesDeAlarma": [
     "No conseguir financiación tras la incubación",
     "Falta de validación clínica",
-    "No cumplir requisitos regulatorios"
+    "Incumplimiento de requisitos regulatorios"
    ],
    "erroresTipicos": [
-    "No preparar plan de negocio sólido",
-    "Ignorar requisitos de certificación CE/FDA",
-    "Subestimar tiempo de validación clínica"
+    "No preparar un plan de negocio sólido",
+    "Ignorar requisitos regulatorios",
+    "No buscar financiación externa tras la incubación"
    ],
-   "fiscalidad": "Los ingresos de salida se tributarán como rendimientos empresariales en el IRPF; se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "Compromiso de tiempo completo durante la incubación (12 meses).",
+   "fiscalidad": "Los gastos de incubación pueden deducirse como gastos de actividad en el IRPF, pero se recomienda confirmar con un asesor fiscal.",
+   "tiempoNecesario": "Compromiso de tiempo completo durante 12 meses",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-11-22T08:58:02Z",
+   "generadoEn": "2026-11-29T18:06:40Z",
    "fichaScore": 61
   },
   "web-spiko-com": {
@@ -431,63 +440,65 @@
   },
   "web-madrid-es": {
    "segundaOpinion": {
-    "veredicto": "rechazada",
-    "motivo": "No hay retorno financiero ni inversión requerida, solo participación informativa.",
+    "veredicto": "confirmada",
+    "motivo": "No requiere inversión y no implica riesgo financiero",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "El programa no ofrece ningún beneficio económico directo ni retorno de inversión."
+    "explicacion": "El programa no ofrece retorno económico directo, solo colaboración y posibles oportunidades de empleo"
    },
-   "resumen": "DesafIA Madrid es un programa de pilotos de IA financiado por el Ayuntamiento de Madrid, sin inversión directa requerida. Su objetivo es mejorar servicios públicos y crear métricas operativas.",
+   "resumen": "DesafIA Madrid es un programa público que financia ocho proyectos piloto de IA en la ciudad, sin requerir inversión de terceros. Su objetivo es mejorar servicios públicos y crear métricas operativas, con posibilidad de escalado a otras ciudades.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Confirmar que el programa sigue activo en la web oficial del Ayuntamiento.",
-    "Verificar que no haya costes ocultos o requisitos de inversión.",
-    "Revisar que la participación sea realmente gratuita y no requiera contratación de servicios."
+    "Verificar que el programa sigue activo en la web del Ayuntamiento",
+    "Confirmar que las startups están abiertas a colaboraciones o empleo",
+    "Revisar que no haya requisitos de inversión o costes ocultos"
    ],
    "pasos": [
     {
      "titulo": "Seguir comunicados",
-     "detalle": "Suscribirse a las noticias del Ayuntamiento de Madrid y leer los comunicados sobre DesafIA.",
+     "detalle": "Suscribirse a boletines y seguir las redes sociales del Ayuntamiento de Madrid para recibir actualizaciones sobre el programa",
      "tiempo": "30 min/mes"
     },
     {
      "titulo": "Contactar startups",
-     "detalle": "Enviar correo a las startups seleccionadas para explorar posibles colaboraciones o empleo.",
-     "tiempo": "1 h"
+     "detalle": "Enviar un correo electrónico a las startups seleccionadas presentando tu perfil y proponiendo colaboración o empleo",
+     "tiempo": "1-2 h"
     },
     {
-     "titulo": "Participar en eventos",
-     "detalle": "Asistir a reuniones o webinars organizados por el programa.",
+     "titulo": "Explorar oportunidades",
+     "detalle": "Participar en reuniones o eventos organizados por el Ayuntamiento para conocer las necesidades de las startups",
      "tiempo": "1-2 h"
     }
    ],
-   "planDeSalida": "No aplica salida financiera; basta con dejar de participar en cualquier momento.",
+   "planDeSalida": "No hay salida financiera; puedes dejar de participar en cualquier momento sin coste",
    "senalesDeAlarma": [
-    "Aparecen costes inesperados o requisitos de inversión",
-    "El programa se cierra o cambia de objetivo"
+    "Esperar retorno económico sin inversión",
+    "Creer que el programa es una oportunidad de inversión"
    ],
    "erroresTipicos": [
-    "Esperar retorno financiero",
-    "Invertir tiempo sin comprobar la existencia real del programa"
+    "Interpretar la colaboración como inversión",
+    "No comprobar la vigencia del programa"
    ],
-   "fiscalidad": "No hay ingresos ni gastos sujetos a IRPF. Se recomienda confirmar con un asesor fiscal si se generan ingresos indirectos.",
-   "tiempoNecesario": "1-2 h/mes",
+   "fiscalidad": "No se generan ingresos, por lo que no hay retención en IRPF. Si obtienes empleo, se aplican las normativas habituales de IRPF y Seguridad Social. Consulta con un asesor fiscal para confirmar.",
+   "tiempoNecesario": "Poco tiempo; estimado 1-2 h al mes",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-11-28T17:41:56Z",
-   "fichaScore": 74
+   "generadoEn": "2026-11-29T18:06:20Z",
+   "fichaScore": 75
   }
  },
  "ai": {
-  "used": 0,
+  "used": 3,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 3
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-11-29T07:43:22Z",
+  "at": "2026-11-29T18:06:40Z",
   "status": 200
  }
 }
