@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-11-30T08:19:26Z",
- "checkedAt": "2026-11-30T08:19:26Z",
- "attemptedAt": "2026-11-30T08:19:26Z",
+ "generatedAt": "2026-11-30T10:36:25Z",
+ "checkedAt": "2026-11-30T10:36:25Z",
+ "attemptedAt": "2026-11-30T10:36:25Z",
  "spend": {
   "date": "2026-11-30",
   "usd": 0.0
@@ -286,36 +286,93 @@
     "extra": 20
    },
    "casa": {
-    "generatedAt": "2026-11-30T08:19:26Z",
-    "checkedAt": "2026-11-30T08:19:26Z",
+    "generatedAt": "2026-11-30T10:36:25Z",
+    "checkedAt": "2026-11-30T10:36:25Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 1,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He buscado modelos de negocio desde casa adaptados a tus 5 áreas de interés, descartando ideas de alta inversión o que requerían un local físico.",
+    "nota": "He descartado ideas de trading y multinivel por tu perfil de riesgo bajo y he priorizado servicios creativos que puedes escalar desde casa usando tus habilidades en diseño e inmobiliaria.",
     "oportunidades_locales": [
      {
-      "titulo": "Incubadora de Apoyo al Emprendimiento Femenino en Valencia",
-      "que_es": "Programa que ofrece asesoría gratuita, formación y recursos para emprendedoras que inician proyectos desde casa.",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZGo0MmJ0aTg4WnpOWjJBWDlyLWdqdWJPVXQzZC1jdGhmZmhKZlVneFJpSHkyS3lfTTVPYm8zeWViaGlEUU9peWFaV2hqeXV1V1V5dXl0X1hBOF96TmtKRXhvZWZiQ1pNWXczVTJwLXAxUllOdnFEUDBaQ3ZfRm1OZlRkMFlGaHdydG5JLWlMbVhaTzBGcjMyTDZqMXBWbFQ1b08zanB3Z2s1OGVtdzU0a1VlVFpxXzJrWWpHaXg2QTJBT1hnTUUyVWF0N0dJQWxzY2hmN1FLSHk4Skh6YTZtbTdCQkJvQUFWa3F6Sm1DTnZseEx1Wm9aS2hEQTLSAYICQVVfeXFMUEVUTUNSX0hiX29CU25ERV9ibE5WcW9PQ1V5WDhzcU5VcUZuRWZnX3RGMmZKNHRXbFg0NS16Tl9iSmczb2ctVWRmQjBoSXR3LV84XzJmcHRHdGZXbFNrN0t4SWZCYVFTWVFQZEVKWnNDTU80dUpmcHBPODFfVEJXa2lmVHRJVGd4ZzhkLUh2bHRIYU44S3Q0eGVMMEsyR3F3Vm14MC02YjUwcmI1Qzh2NGplSEZsczZDNldIRGtJTWRFbU85ZzJRcEY0RmZuREdGOW56aEJlRktxd0pEWHpQb25FUGtIaWFuVUdjVk1QUkNPMm8tQmQ0aUVhLVRsTTJ1TDVR?oc=5"
+      "titulo": "CEEI Valencia - Plataforma Relevo",
+      "que_es": "Plataforma para dar continuidad a negocios locales, ideal para buscar alianzas o traspasos.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
+     },
+     {
+      "titulo": "Ayudas para autónomos en la Comunitat Valenciana",
+      "que_es": "Información sobre subvenciones y ayudas vigentes para emprendedores en la región.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "c53d21284",
+      "fecha": "2026-11-30T10:36:25Z",
+      "nueva": true,
+      "titulo": "Gestión de 'Social Media' para Pequeños Negocios Locales",
+      "gancho": "Ayuda a negocios de tu zona a brillar en redes sociales con contenido visual y creativo.",
+      "que_es": "Gestionas la presencia digital de comercios locales (peluquerías, tiendas, restaurantes) creando contenido visual (fotos/vídeos) y programando sus publicaciones.",
+      "casos": [
+       {
+        "quien": "Redak",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 28.614 $ en 30 días",
+        "url": "https://trustmrr.com/startup/redak"
+       }
+      ],
+      "por_que_tu": "Tu ojo artístico y experiencia en diseño te permiten crear contenido visual superior al de un gestor de redes promedio.",
+      "como_empezar": [
+       "Semana 1: Crea un portafolio con ejemplos de posts para 3 negocios ficticios.",
+       "Semana 2: Identifica 10 negocios en Riba-roja con redes sociales descuidadas.",
+       "Semana 3: Visítalos personalmente o contacta por DM ofreciendo una auditoría gratuita.",
+       "Semana 4: Cierra tu primer contrato de gestión mensual."
+      ],
+      "coste_inicial": "50 € (herramientas de diseño y programación).",
+      "herramientas": [
+       "Canva",
+       "CapCut (para vídeos)",
+       "Meta Business Suite"
+      ],
+      "precio": "150-300 € al mes por cliente, según volumen de publicaciones.",
+      "primeras_clientas": [
+       "Comercios locales en Riba-roja",
+       "Negocios de hostelería y servicios"
+      ],
+      "ingresos_posibles": "Estimación de 600-1200 €/mes con 4-6 clientes, basado en tarifas de mercado.",
+      "horas_semana": "15",
+      "tramites": [
+       "Alta en autónomos",
+       "Contrato de prestación de servicios"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Dificultad para demostrar retorno de inversión",
+       "Clientes que no valoran el trabajo creativo",
+       "Gestión de expectativas"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "diseño",
+       "arte",
+       "otros"
+      ]
+     },
+     {
       "id": "c5ed3314e",
       "fecha": "2026-11-30T08:19:26Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Redacción Persuasiva (Copywriting Inmobiliario) y Optimización de Anuncios",
       "gancho": "Transforma descripciones aburridas de pisos en textos seductores que multiplican las visitas en Idealista, Fotocasa y Airbnb.",
       "que_es": "Ofrece servicios de redacción publicitaria especializada para agencias e particulares del sector inmobiliario. Creas títulos llamativos, textos enfocados al comprador ideal y guías de la zona para acelerar la venta o alquiler de viviendas.",
@@ -366,7 +423,7 @@
      {
       "id": "cf51ab0b5",
       "fecha": "2026-11-30T08:19:26Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Diseño y Venta de Paneles de Rutinas Ilustradas y Organizadores Visuales Infantiles",
       "gancho": "Diseña y vende láminas y tablas de rutinas ilustradas descargables e imprimibles para facilitar la autonomía de los niños.",
       "que_es": "Consiste en crear kits digitales e imprimibles con pictogramas e ilustraciones atractivas (rutinas de mañana/noche, tareas de casa, gestión de emociones) orientados a familias con niños pequeños. Se venden online a través de Etsy, Pinterest y redes sociales.",
@@ -2357,57 +2414,6 @@
        "diseño",
        "niños"
       ]
-     },
-     {
-      "id": "c1260b0c4",
-      "fecha": "2026-11-25T02:54:48Z",
-      "nueva": false,
-      "titulo": "Diseño de Códigos QR Artísticos y Señalética Creativa para Negocios e Inmobiliarias",
-      "gancho": "Crea códigos QR personalizados e integrados artísticamente en carteles decorativos para escaparates, fichas inmobiliarias y eventos.",
-      "que_es": "Transformas un código QR aburrido en una pieza gráfica o de arte digital corporativo (con el logo, colores de marca o estilo visual de la propiedad) lista para imprimir en escaparates, letreros de 'En Venta/Alquiler' o cartas de restaurantes. Vendes el diseño digital o el producto terminado (placa acrílica/madera decorativa).",
-      "casos": [
-       {
-        "quien": "QR Code AI",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 15.694 $ en 30 días",
-        "url": "https://trustmrr.com/startup/qr-code-ai"
-       }
-      ],
-      "por_que_tu": "Combina perfectamente tu ojo para el diseño gráfico con tu conocimiento del sector inmobiliario y comercial.",
-      "como_empezar": [
-       "Semana 1: Domina herramientas de IA generativa gráfica (Midjourney, Stable Diffusion o generadores de QR estilizados) para crear plantillas limpias y escaneables.",
-       "Semana 2: Crea un porfolio de 8 muestras: 3 para agencias inmobiliarias (carteles de viviendas), 3 para comercios locales y 2 para eventos.",
-       "Semana 3: Ofrece un paquete de prueba gratuito o a bajo coste a 3 agencias inmobiliarias amigas de la comarca.",
-       "Semana 4: Presenta tus servicios a restaurantes, tiendas locales de Riba-roja y agencias de la provincia de Valencia."
-      ],
-      "coste_inicial": "40 € - 80 € (suscripción a herramientas de IA gráfica y material impreso de muestra).",
-      "herramientas": [
-       "Generadores de QR visuales (QR Code AI, Canva, Midjourney)",
-       "Adobe Illustrator o Canva Pro",
-       "Proveedor local o en línea de impresión de metacrilato/madera"
-      ],
-      "precio": "25 € - 45 € solo archivo digital optimizado; 65 € - 110 € por placa decorativa lista para instalar.",
-      "primeras_clientas": [
-       "Visita agencias inmobiliarias locales ofreciendo modernizar sus carteles de escaparate y lonas de venta con QR interactivos visuales.",
-       "Contacta con comercios y restaurantes que celebren eventos o quieran captar reseñas de Google de forma elegante."
-      ],
-      "ingresos_posibles": "Estimación prudente: 350 € a 800 €/mes vendiendo de 10 a 20 diseños/placas mensuales a comercios e inmobiliarias locales.",
-      "horas_semana": "6 - 10 horas de trabajo 100% online y desde casa.",
-      "tramites": [
-       "Alta en el IAE como diseñadora gráfica / servicios publicitarios.",
-       "Facturación con IVA (21%) y retención de IRPF si emites factura a empresas."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Asegurarse siempre de verificar que el código QR escanee perfectamente a diferentes distancias antes de imprimir.",
-       "Baja barrera de entrada si no aportas un toque artístico o soporte físico diferencial."
-      ],
-      "confianza": "media",
-      "temas": [
-       "diseño",
-       "inmobiliaria",
-       "arte"
-      ]
      }
     ]
    },
@@ -2551,64 +2557,6 @@
   }
  },
  "sources": {
-  "startupxplore": {
-   "ok": true,
-   "n": 3,
-   "err": null
-  },
-  "capitalcell": {
-   "ok": true,
-   "n": 2,
-   "err": null
-  },
-  "dozen": {
-   "ok": true,
-   "n": 1,
-   "err": null
-  },
-  "ideas": {
-   "ok": true,
-   "n": 14,
-   "err": null
-  },
-  "trustmrr": {
-   "ok": true,
-   "n": 20,
-   "err": null
-  },
-  "ycombinator": {
-   "ok": true,
-   "n": 25,
-   "err": null
-  },
-  "producthunt": {
-   "ok": true,
-   "n": 10,
-   "err": null
-  },
-  "acciones": {
-   "ok": true,
-   "n": 12,
-   "err": null
-  },
-  "pulso": {
-   "ok": true,
-   "n": 20,
-   "err": null
-  },
-  "ayudas_es": {
-   "ok": true,
-   "n": 0,
-   "err": null,
-   "filtro": {
-    "encontradas": 67,
-    "sin_relacion": 35,
-    "directa": 8,
-    "no_para_ti": 11,
-    "cerradas": 13,
-    "abiertas": 0
-   }
-  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2624,14 +2572,8 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 15,
+   "n": 22,
    "err": null
-  },
-  "ayudas_eg": {
-   "ok": true,
-   "n": 0,
-   "err": null,
-   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
