@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-11-30T10:36:25Z",
- "checkedAt": "2026-11-30T10:36:25Z",
- "attemptedAt": "2026-11-30T10:36:25Z",
+ "checkedAt": "2026-11-30T14:05:03Z",
+ "attemptedAt": "2026-11-30T14:05:03Z",
  "spend": {
   "date": "2026-11-30",
   "usd": 0.0
@@ -287,22 +287,22 @@
    },
    "casa": {
     "generatedAt": "2026-11-30T10:36:25Z",
-    "checkedAt": "2026-11-30T10:36:25Z",
+    "checkedAt": "2026-11-30T14:05:03Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
-    "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 1,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 1,
      "vacia": 0
     },
-    "nota": "He descartado ideas de trading y multinivel por tu perfil de riesgo bajo y he priorizado servicios creativos que puedes escalar desde casa usando tus habilidades en diseño e inmobiliaria.",
+    "nota": "",
     "oportunidades_locales": [
      {
       "titulo": "CEEI Valencia - Plataforma Relevo",
@@ -320,7 +320,7 @@
      {
       "id": "c53d21284",
       "fecha": "2026-11-30T10:36:25Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Gestión de 'Social Media' para Pequeños Negocios Locales",
       "gancho": "Ayuda a negocios de tu zona a brillar en redes sociales con contenido visual y creativo.",
       "que_es": "Gestionas la presencia digital de comercios locales (peluquerías, tiendas, restaurantes) creando contenido visual (fotos/vídeos) y programando sus publicaciones.",
@@ -2572,7 +2572,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 22,
+   "n": 18,
    "err": null
   }
  },
