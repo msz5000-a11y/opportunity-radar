@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-11-30T10:36:25Z",
- "checkedAt": "2026-11-30T14:05:03Z",
- "attemptedAt": "2026-11-30T14:05:03Z",
+ "generatedAt": "2026-11-30T19:42:45Z",
+ "checkedAt": "2026-11-30T19:42:45Z",
+ "attemptedAt": "2026-11-30T19:42:45Z",
  "spend": {
   "date": "2026-11-30",
   "usd": 0.0
@@ -286,37 +286,84 @@
     "extra": 20
    },
    "casa": {
-    "generatedAt": "2026-11-30T10:36:25Z",
-    "checkedAt": "2026-11-30T14:05:03Z",
+    "generatedAt": "2026-11-30T19:42:45Z",
+    "checkedAt": "2026-11-30T19:42:45Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
-    "provider": "groq",
-    "model": "openai/gpt-oss-120b",
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 0,
-    "descartadas": 1,
+    "nuevas": 1,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "",
+    "nota": "He buscado modelos de negocio validados internacionalmente de bajo coste en los sectores de propiedad, cocina artesanal por encargo y servicios de diseño/marca personal digital, descartando ideas que requerían gran volumen de stock o inversión superior a 300 € para la validación inicial.",
     "oportunidades_locales": [
      {
-      "titulo": "CEEI Valencia - Plataforma Relevo",
-      "que_es": "Plataforma para dar continuidad a negocios locales, ideal para buscar alianzas o traspasos.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
-     },
-     {
-      "titulo": "Ayudas para autónomos en la Comunitat Valenciana",
-      "que_es": "Información sobre subvenciones y ayudas vigentes para emprendedores en la región.",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
+      "titulo": "Mercados Locales y de la Huerta en Valencia",
+      "que_es": "Espacios comunitarios de venta directa donde pequeños productores y elaboradores pueden dar a conocer sus productos artesanales sin intermediarios.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFdWX2FaRzZhWkhSaTlVQWxlM1ZhRUZLUVpwMUdTZnVQUmdSUXJLdkJSWm95d3E3R1F4VkUxNWFFSVV6Zld5bHVOOHh5TkpxOWhLN05CSTFDa2U5SVlNcmF6Tm1GWWM5YXRvNzlFNnp6VTF6dVpJME9MYmFraEtZd29CNEN6c0JHMklxaGp3eW5WXzVXYjBvTFZGUkdqUQ?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
+     {
+      "id": "c4899b398",
+      "fecha": "2026-11-30T19:42:45Z",
+      "nueva": true,
+      "titulo": "Servicio de Diseño y Redacción de Contenidos Visuales para Perfiles de LinkedIn (LinkedIn Visual Branding)",
+      "gancho": "Diseña carruseles visuales y redacta publicaciones atractivas para profesionales e inmobiliarias que quieren destacar en LinkedIn.",
+      "que_es": "Agencia personal de contenidos desde casa donde ayudas a profesionales, agentes inmobiliarios y pymes a mejorar su presencia en LinkedIn. Creas plantillas personalizadas, diseñas carruseles gráficos y redactas textos corporativos entregados en paquetes mensuales.",
+      "casos": [
+       {
+        "quien": "Redak",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 29.892 $ en 30 días",
+        "url": "https://trustmrr.com/startup/redak"
+       }
+      ],
+      "por_que_tu": "Tus conocimientos de diseño visual combinados con tu trasfondo profesional en el sector inmobiliario te dan el ojo crítico perfecto para crear marcas personales creíbles y atractivas.",
+      "como_empezar": [
+       "Semana 1: Diseña 3 carruseles de muestra en Canva sobre tendencias del sector inmobiliario o diseño de espacios.",
+       "Semana 2: Crea tu propio perfil en LinkedIn optimizado mostrando tus plantillas y servicios.",
+       "Semana 3: Ofrece un rediseño de perfil y 1 carrusel gratuito a 2 profesionales para conseguir testimonios y portafolio.",
+       "Semana 4: Envía propuestas personalizadas por mensaje privado a consultores y agentes inmobiliarios en activo."
+      ],
+      "coste_inicial": "15 € (Suscripción mensual a Canva Pro)",
+      "herramientas": [
+       "Canva Pro",
+       "ChatGPT / Claude para asistencia de redacción",
+       "LinkedIn",
+       "Notion para organización"
+      ],
+      "precio": "Packs desde 250 €/mes por 4 carruseles diseñados y 4 posts redactados hasta 490 €/mes por gestión completa semanal.",
+      "primeras_clientas": [
+       "Prospección directa en LinkedIn contactando a directores de agencias inmobiliarias y asesores independientes.",
+       "Ofrecer el servicio a profesionales de tu red de contactos en la Comunitat Valenciana."
+      ],
+      "ingresos_posibles": "Estimación prudente: 750 € a 1.500 €/mes atendiendo de 3 a 5 clientes recurrentes.",
+      "horas_semana": "15 - 20 horas",
+      "tramites": [
+       "Alta en el IAE y régimen de Autónomos (Tarifa Plana/Cuota Cero según requisitos autonómicos).",
+       "Emisión de facturas con el 21% de IVA.",
+       "Cumplimiento de la Ley de Propiedad Intelectual garantizando la originalidad de los diseños."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Falta de constancia en la prospección de clientes empresariales.",
+       "Necesidad de adaptación continua a los cambios de algoritmo de las redes sociales.",
+       "Demoras en las revisiones o aprobación de textos por parte de los clientes."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "diseño"
+      ]
+     },
      {
       "id": "c53d21284",
       "fecha": "2026-11-30T10:36:25Z",
@@ -2361,59 +2408,6 @@
        "inmobiliaria",
        "diseño"
       ]
-     },
-     {
-      "id": "cc6eec075",
-      "fecha": "2026-11-25T02:54:48Z",
-      "nueva": false,
-      "titulo": "Catering Artesanal de Mesas Saladas y Aperitivos (Grazing Tables) para Cumpleaños y Celebraciones",
-      "gancho": "Crea y entrega cajas y mesas de picoteo artesanal salado y dulce para fiestas familiares y pequeñas reuniones en Valencia.",
-      "que_es": "Ofrece un servicio de preparación de tablas y cajas gastronómicas personalizadas (empanadillas saladas, aperitivos hojaldrados, brochetas frescas y repostería artesana) listas para servir. Te encargas del diseño de la presentación, selección de ingredientes locales y entrega a domicilio para eventos de 10 a 50 personas.",
-      "casos": [
-       {
-        "quien": "Pequenas Empresas & Grandes Negócios",
-        "pais": "",
-        "resultado": "Após falência, casal investe R$ 500 e cria empresa de salgados que fatura R$ 5 milhões",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWDVJS0tuWFFONGx4WlQzSnhqN0lVWXJ3ZF82S0xhVVNtOGl5ejdTU0lQX3ROVDlHOHhWZFNlV29hREdJY2RHQ1dIbl9SaTVaUWhSU0V2ZUYxSFcwQWxtNGlIckJaLUxqVE41Q2ZyT09pTGVIWHZRLTMxZGRtVVhva2s4SHdnNVRxVlpsSkJoLU5XN0FhMkVlMTNSYUF1V1ZpRHJ1X0sxNDJxc3ltWF9pMTNsTndDNXJWOXlaLWUzNm9yMEhwcUhTa2FJTU5aSUdLNmRvMUtsYzFmRHdGTTV4ZUpRNlNQeWhZZHfSAfgBQVVfeXFMTmNybGtndmhKdFY1aGdhbnc0c3FGb2JGM2ZWS0FiUEY0SUVVMXg4aENCRjJoV2RoZ2xXdjhSLWI1TS1JbTVRaWoyVDdKem5ieVZjWU1TTzNjVXp6TGJObE1HZ2YtbHdqRlp3MXEwVTRXbnlqdXN4RXNfYnhhclR1aDdZVmVhVFNtcjNvRjZNWmNoa3FXYV85SDRSTHRQMGlsaTN2MlppODY5ZFFMUHB6N0QwaU4zT3g4WXNUeDljUGZjcWZiSVpVUXlSWmVGWl9sbDJkNER0SWhBSkxqTlF1ZEFyWlM4OUR6QWZmZ3BWQm8xY0w3RkpKUHU?oc=5",
-        "resultado_es": "Tras la quiebra, pareja invierte R$500 y crea empresa de salgados que factura R$5 millones"
-       }
-      ],
-      "por_que_tu": "Combina tu pasión por la cocina y el diseño visual creando presentaciones gastronómicas espectaculares que las familias compran por los ojos.",
-      "como_empezar": [
-       "Semana 1: Define 3 menús tipo (infantil, brunch adulto y mesa gourmet) y calcula costes por persona.",
-       "Semana 2: Diseña 2 cajas de muestra en casa, saca fotos atractivas con luz natural y crea tu catálogo en PDF e Instagram.",
-       "Semana 3: Ofrece degustaciones o precios reducidos a amigos de Riba-roja a cambio de fotos y reseñas reales.",
-       "Semana 4: Reparte folletos visuales en parques infantiles, ludotecas y comercios locales del Camp de Túria."
-      ],
-      "coste_inicial": "120 € - 180 € (ingredientes para muestras, menaje reutilizable de presentación, empaques ecológicos y tarjetas).",
-      "herramientas": [
-       "Instagram / WhatsApp Business para pedidos",
-       "Canva para el catálogo digital",
-       "Menaje y tablas de madera decorativas"
-      ],
-      "precio": "25 € - 45 € por caja individual/pareja; 12 € - 18 € por persona para mesas de eventos (pedido mínimo 120 €).",
-      "primeras_clientas": [
-       "Publica en grupos de Facebook de madres/padres de Riba-roja de Túria y Manises ofreciendo picnics y fiestas infantiles sin complicaciones.",
-       "Contacta con organizadoras de eventos y locales de cumpleaños infantiles de la zona para ser su proveedora externa."
-      ],
-      "ingresos_posibles": "Estimación prudente: 400 € a 900 €/mes atendiendo de 3 a 5 pequeños eventos los fines de semana, basado en márgenes del 50-60% sobre ingredientes.",
-      "horas_semana": "10 - 15 horas (concentradas sobre todo en viernes y fines de semana).",
-      "tramites": [
-       "Carné de Manipulador de Alimentos en línea.",
-       "Alta en Autónomos (Tarifa Plana de 80 €/mes el primer año) y modelo 036/037 en Hacienda.",
-       "Uso de cocina homologada u obrador compartido en alquiler por horas si la producción supera el ámbito doméstico ocasional."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Desperdicio de perecederos si no se trabaja estrictamente bajo pedido previo con señal del 50%.",
-       "Picos de trabajo concentrados en fines de semana."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "cocina",
-       "diseño",
-       "niños"
-      ]
      }
     ]
    },
@@ -2562,17 +2556,17 @@
    "n": 0,
    "err": null,
    "filtro": {
-    "encontradas": 67,
-    "sin_relacion": 35,
-    "directa": 8,
+    "encontradas": 66,
+    "sin_relacion": 36,
+    "directa": 7,
     "no_para_ti": 11,
-    "cerradas": 13,
+    "cerradas": 12,
     "abiertas": 0
    }
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 18,
+   "n": 20,
    "err": null
   }
  },
