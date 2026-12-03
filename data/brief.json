@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-03T08:11:44Z",
- "checkedAt": "2026-12-03T08:11:44Z",
- "attemptedAt": "2026-12-03T08:11:44Z",
+ "checkedAt": "2026-12-03T12:43:33Z",
+ "attemptedAt": "2026-12-03T12:43:33Z",
  "spend": {
   "date": "2026-12-03",
   "usd": 0.0
@@ -284,7 +284,7 @@
    },
    "casa": {
     "generatedAt": "2026-12-03T08:11:44Z",
-    "checkedAt": "2026-12-03T08:11:44Z",
+    "checkedAt": "2026-12-03T12:43:33Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -292,14 +292,14 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He descartado ideas de reventa de productos físicos con stock grande por el riesgo de capital y me he centrado en servicios de alto valor y productos artesanales de bajo coste.",
+    "nota": "He buscado ideas que aprovechen tu experiencia inmobiliaria y creativa, descartando servicios de gestión de redes sociales por estar ya muy saturados y centrándome en servicios de alto valor añadido local.",
     "oportunidades_locales": [
      {
       "titulo": "CEEI Valencia - Plataforma Relevo",
@@ -317,7 +317,7 @@
      {
       "id": "c68b132d1",
       "fecha": "2026-12-03T08:11:44Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Diseño de 'Kits de Actividades' Educativas para Niños",
       "gancho": "Crea cajas temáticas de manualidades y aprendizaje que los padres compran para entretener a sus hijos sin pantallas.",
       "que_es": "Diseño y ensamblaje de kits físicos (arte, ciencia, motricidad) que envías por correo o entregas en mano. Incluyes todo el material necesario y una guía paso a paso.",
@@ -372,7 +372,7 @@
      {
       "id": "cdcf6eaf3",
       "fecha": "2026-12-03T08:11:44Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Consultoría de 'Home Staging' Virtual y Estilismo Inmobiliario",
       "gancho": "Ayuda a propietarios e inmobiliarias a vender sus casas más rápido mediante el rediseño digital de sus espacios.",
       "que_es": "Utilizas fotos de casas vacías o desordenadas y, mediante herramientas digitales, creas imágenes de cómo se verían amuebladas y decoradas profesionalmente para atraer compradores.",
@@ -2564,64 +2564,6 @@
   }
  },
  "sources": {
-  "startupxplore": {
-   "ok": true,
-   "n": 4,
-   "err": null
-  },
-  "capitalcell": {
-   "ok": true,
-   "n": 2,
-   "err": null
-  },
-  "dozen": {
-   "ok": true,
-   "n": 1,
-   "err": null
-  },
-  "ideas": {
-   "ok": true,
-   "n": 14,
-   "err": null
-  },
-  "trustmrr": {
-   "ok": true,
-   "n": 20,
-   "err": null
-  },
-  "ycombinator": {
-   "ok": true,
-   "n": 25,
-   "err": null
-  },
-  "producthunt": {
-   "ok": true,
-   "n": 10,
-   "err": null
-  },
-  "acciones": {
-   "ok": true,
-   "n": 12,
-   "err": null
-  },
-  "pulso": {
-   "ok": true,
-   "n": 20,
-   "err": null
-  },
-  "ayudas_es": {
-   "ok": true,
-   "n": 0,
-   "err": null,
-   "filtro": {
-    "encontradas": 63,
-    "sin_relacion": 33,
-    "directa": 7,
-    "no_para_ti": 11,
-    "cerradas": 12,
-    "abiertas": 0
-   }
-  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2637,14 +2579,8 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 20,
+   "n": 7,
    "err": null
-  },
-  "ayudas_eg": {
-   "ok": true,
-   "n": 0,
-   "err": null,
-   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
