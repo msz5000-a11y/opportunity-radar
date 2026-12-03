@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-03T08:11:44Z",
- "checkedAt": "2026-12-03T12:43:33Z",
- "attemptedAt": "2026-12-03T12:43:33Z",
+ "checkedAt": "2026-12-03T17:16:32Z",
+ "attemptedAt": "2026-12-03T17:16:32Z",
  "spend": {
   "date": "2026-12-03",
   "usd": 0.0
@@ -284,22 +284,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-03T08:11:44Z",
-    "checkedAt": "2026-12-03T12:43:33Z",
+    "checkedAt": "2026-12-03T17:16:32Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
-    "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
     "nuevas": 0,
-    "descartadas": 3,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 3,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He buscado ideas que aprovechen tu experiencia inmobiliaria y creativa, descartando servicios de gestión de redes sociales por estar ya muy saturados y centrándome en servicios de alto valor añadido local.",
+    "nota": "",
     "oportunidades_locales": [
      {
       "titulo": "CEEI Valencia - Plataforma Relevo",
@@ -2569,9 +2569,9 @@
    "n": 0,
    "err": null,
    "filtro": {
-    "encontradas": 63,
-    "sin_relacion": 33,
-    "directa": 7,
+    "encontradas": 66,
+    "sin_relacion": 35,
+    "directa": 8,
     "no_para_ti": 11,
     "cerradas": 12,
     "abiertas": 0
@@ -2579,7 +2579,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 7,
+   "n": 22,
    "err": null
   }
  },
