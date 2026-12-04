@@ -12637,6 +12637,371 @@
   ]
  },
  {
+  "name": "Inveready Indra Innvierte Defence & Security Fund",
+  "category": "startups",
+  "subcategory": "defensa_y_seguridad",
+  "kind": "pasiva",
+  "description": "Fondo de capital riesgo gestionado por Inveready e Indra con un objetivo de hasta 300 M €, ya con 200 M € comprometidos, destinado a impulsar startups, pymes y spinoffs españolas del sector defensa y seguridad. Apunta a invertir entre 5‑10 M € en fases tempranas y hasta 30 M € en empresas industriales en expansión. No está abierto a inversores particulares.",
+  "officialUrl": "https://www.inveready.com/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no",
+  "spainNotes": "Fondo dirigido a inversores institucionales y venture capital; no accesible a público retail.",
+  "costs": {
+   "minEntry": null,
+   "extra": 0,
+   "extraNotes": "No hay costos adicionales conocidos para inversores institucionales",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "Salida depende de venta de participaciones en rondas futuras o IPO, sin mercado secundario para inversores minoristas",
+  "horizon": "largo plazo",
+  "deadline": null,
+  "potential": "alto",
+  "difficulty": "alta",
+  "timeNeeded": "meses a años",
+  "subscores": {
+   "novedad": {
+    "v": 8.0,
+    "why": "Fondo nuevo de 300 M € enfocado en defensa y seguridad · Verificador: Fondo especializado en defensa y seguridad con 300M€ objetivo.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Sector defensa con crecimiento esperado y apoyo institucional · Verificador: Sector estratégico con fuerte respaldo institucional y soberanía tecnológica.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Mercado de defensa y seguridad en España y Europa, pero competido · Verificador: Mercado de defensa en expansión, pero con barreras de entrada altas.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.5,
+    "why": "Equipo liderado por José Antonio López y ejecutivos de Indra e Inveready · Verificador: Liderado por José Antonio López con respaldo de Indra e Inveready.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.5,
+    "why": "Ya cuenta con 200 M € comprometidos, respaldo de CDTI · Verificador: 200M€ ya comprometidos con participación de CDTI.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Enfocado a startups españolas, pero ecosistema fragmentado · Verificador: Ecosistema de defensa español en consolidación.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 6.5,
+    "why": "Tecnologías duales con potencial de adopción en defensa y sector civil · Verificador: Tecnologías duales con alta demanda en defensa y OTAN.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Alta competencia en deep‑tech y defensa · Verificador: Alta competencia en deep-tech y defensa a nivel europeo.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 6.0,
+    "why": "Tecnologías emergentes con incertidumbre técnica · Verificador: Inversión en tecnologías emergentes (IA, cuántica) con incertidumbre.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "Inversión de capital riesgo con alta volatilidad · Verificador: Capital riesgo con horizonte a largo plazo y baja liquidez.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 2.0,
+    "why": "Fondo no abierto a inversores particulares en España · Verificador: No disponible para inversores minoristas (retail).",
+    "evidence": true
+   },
+   "salida": {
+    "v": 4.0,
+    "why": "Salida depende de venta de participaciones en rondas futuras o IPO, poca liquidez · Verificador: Depende de eventos de liquidez corporativa o IPOs.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "acceso_restringido",
+    "severity": "alta",
+    "detail": "Fondo no disponible para inversores particulares; requiere ser inversor acreditado o institucional"
+   },
+   {
+    "code": "acceso_restringido",
+    "severity": "critica",
+    "detail": "Vehículo de inversión cerrado a inversores institucionales y profesionales; no apto para particulares."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Fondo de 300 M € para startups de defensa y seguridad, sector con alta demanda y apoyo institucional"
+  ],
+  "howToParticipate": [
+   "No disponible para inversores particulares; requiere ser inversor acreditado o institucional y contactar directamente a Inveready o Indra"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Falta de acceso al vehículo de inversión"
+  ],
+  "earlySignals": [],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "autorizada",
+   "notes": "Fondo de Capital Riesgo inscrito en el registro de la CNMV. Gestionado por entidad autorizada.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/venture-capital/indra-group-e-inveready-lanzan-un-fondo-de-hasta-300-millones/"
+   },
+   {
+    "title": "CNMV - Registro de Entidades de Capital Riesgo",
+    "url": "https://www.cnmv.es"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "El fondo 'Inveready Indra Innvierte Defence & Security' existe, está registrado en la CNMV y cuenta con el respaldo de CDTI (programa Innvierte). La información es coherente con el anuncio oficial de la alianza entre Indra e Inveready.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-04",
+  "id": "web-inveready-com",
+  "isNew": true,
+  "score": 39,
+  "rawScore": 59.5,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)",
+   "Tope 39: no disponible en tu región"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "acceso_restringido",
+    "severity": "alta",
+    "detail": "Fondo no disponible para inversores particulares; requiere ser inversor acreditado o institucional"
+   }
+  ],
+  "evidenced": 12,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Fondo nuevo de 300 M € enfocado en defensa y seguridad · Verificador: Fondo especializado en defensa y seguridad con 300M€ objetivo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Sector defensa con crecimiento esperado y apoyo institucional · Verificador: Sector estratégico con fuerte respaldo institucional y soberanía tecnológica.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Mercado de defensa y seguridad en España y Europa, pero competido · Verificador: Mercado de defensa en expansión, pero con barreras de entrada altas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.5,
+    "points": 7.5,
+    "why": "Equipo liderado por José Antonio López y ejecutivos de Indra e Inveready · Verificador: Liderado por José Antonio López con respaldo de Indra e Inveready.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 8.5,
+    "points": 6.0,
+    "why": "Ya cuenta con 200 M € comprometidos, respaldo de CDTI · Verificador: 200M€ ya comprometidos con participación de CDTI.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 5.0,
+    "points": 3.5,
+    "why": "Enfocado a startups españolas, pero ecosistema fragmentado · Verificador: Ecosistema de defensa español en consolidación.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.5,
+    "points": 5.8,
+    "why": "Tecnologías duales con potencial de adopción en defensa y sector civil · Verificador: Tecnologías duales con alta demanda en defensa y OTAN.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.0,
+    "points": 2.5,
+    "why": "Alta competencia en deep‑tech y defensa · Verificador: Alta competencia en deep-tech y defensa a nivel europeo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Tecnologías emergentes con incertidumbre técnica · Verificador: Inversión en tecnologías emergentes (IA, cuántica) con incertidumbre.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 5.0,
+    "points": 5.0,
+    "why": "Inversión de capital riesgo con alta volatilidad · Verificador: Capital riesgo con horizonte a largo plazo y baja liquidez.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Fondo no abierto a inversores particulares en España · Verificador: No disponible para inversores minoristas (retail).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 4.0,
+    "points": 3.2,
+    "why": "Salida depende de venta de participaciones en rondas futuras o IPO, poca liquidez · Verificador: Depende de eventos de liquidez corporativa o IPOs.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Inveready Indra Innvierte Defence & Security Fund\nCATEGORÍA: startups · defensa_y_seguridad\nFECHA DE DESCUBRIMIENTO: 2026-12-04\nWEB OFICIAL: https://www.inveready.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 39/100 · Descartar\nRIESGO: medio\nPLAZO: largo plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Fondo de 300 M € para startups de defensa y seguridad, sector con alta demanda y apoyo institucional\nMOTIVOS PARA DESCONFIAR: Fondo no disponible para inversores particulares; requiere ser inversor acreditado o institucional\nCÓMO PARTICIPAR: No disponible para inversores particulares; requiere ser inversor acreditado o institucional y contactar directamente a Inveready o Indra\nQUÉ PODRÍA HACERME PERDER EL DINERO: Falta de acceso al vehículo de inversión\nFUENTES: https://elreferente.es/venture-capital/indra-group-e-inveready-lanzan-un-fondo-de-hasta-300-millones/ | https://www.cnmv.es",
+  "firstSeenAt": "2026-12-04T04:35:07Z",
+  "lastSeenAt": "2026-12-04T04:35:07Z",
+  "runId": "run-20261204-0435",
+  "aliases": [
+   "news-elreferente-es-venture-capital-indra-group-e-inveready-lanzan-un-fondo-de-hasta-300-m"
+  ]
+ },
+ {
   "name": "Swan DAO",
   "category": "lanzamientos",
   "subcategory": "DeFi CDP",
@@ -13423,140 +13788,145 @@
   ]
  },
  {
-  "name": "Becas de Internacionalización Empresarial 52ª Promoción",
+  "name": "Ayudas para incentivar la contratación de servicios (Región de Murcia)",
   "category": "startups",
-  "subcategory": "internacionalizacion",
+  "subcategory": "subvenciones",
   "kind": "activa",
-  "description": "Convocatoria anual de ICEX España Exportación e Inversiones que otorga becas para financiar proyectos de internacionalización de empresas españolas. No requiere aporte económico y está dirigida a cualquier empresa que cumpla los requisitos de la ayuda.",
-  "officialUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945346",
-  "participateUrl": "https://www.icex.es",
+  "description": "Convocatoria plurianual de la Región de Murcia para financiar la contratación de servicios por parte de empresas locales. No se especifica aporte económico del solicitante.",
+  "officialUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946590",
+  "participateUrl": "https://www.institutofomentomurcia.es/",
   "country": "España",
   "spainAvailability": "si",
-  "spainNotes": "Convocatoria gestionada por ICEX, organismo español, dirigida a empresas con sede en España",
+  "spainNotes": "Gestión a cargo del Instituto de Fomento de la Región de Murcia",
   "costs": {
    "minEntry": 0,
    "extra": 0,
-   "extraNotes": "No se requiere aporte económico por parte del solicitante",
+   "extraNotes": "Desconocido si requiere cofinanciación del solicitante",
    "recommended": 0,
    "max": 0
   },
   "canLoseAll": false,
   "liquidity": "no aplica",
-  "exitNotes": "No hay salida financiera; el beneficio es la obtención de la beca que cubre gastos de internacionalización",
+  "exitNotes": "Obtención de la ayuda económica para cubrir parte de los costes de contratación de servicios",
   "horizon": "corto-medio plazo",
-  "deadline": null,
-  "potential": "alto potencial de financiación pública para proyectos de internacionalización",
+  "deadline": "Consultar bases en sede electrónica del INFO",
+  "potential": "Financiación pública parcial para proyectos de contratación de servicios",
   "difficulty": "media",
-  "timeNeeded": "varias semanas a meses para preparar y presentar la solicitud",
+  "timeNeeded": "varios meses para preparar y presentar la solicitud",
   "subscores": {
    "novedad": {
-    "v": 7.0,
-    "why": "Es una convocatoria anual de becas de internacionalización · Verificador: Convocatoria anual de la 52ª promoción, un programa consolidado.",
+    "v": 6.0,
+    "why": "Convocatoria reciente (2026) en la Región de Murcia · Verificador: Convocatoria publicada el 03/12/2026, extremadamente reciente. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
     "evidence": false
    },
    "potencial": {
-    "v": 7.5,
-    "why": "Financiación pública que puede cubrir gastos de internacionalización · Verificador: Alta proyección profesional para los becarios, no es financiación directa a empresas.",
+    "v": 6.0,
+    "why": "Puede cubrir parte de los costes de contratación, mejorando la competitividad de la empresa · Verificador: Ayuda pública directa para reducir costes operativos, impacto positivo en flujo de caja.",
     "evidence": false
    },
    "mercado": {
-    "v": 5.5,
-    "why": "Apoya a empresas que buscan expandirse internacionalmente · Verificador: Alta demanda en el sector de comercio exterior.",
+    "v": 5.0,
+    "why": "Apoya a empresas que buscan externalizar servicios, sector con demanda moderada · Verificador: Dirigido a tejido empresarial local, mercado estable pero competitivo.",
     "evidence": false
    },
    "equipo": {
-    "v": 5.0,
-    "why": "No se especifican requisitos de equipo en la convocatoria · Verificador: Depende de la formación académica del solicitante.",
+    "v": 4.0,
+    "why": "No se especifican requisitos de equipo más allá de la empresa solicitante · Verificador: No requiere equipo específico, solo solvencia empresarial.",
     "evidence": false
    },
    "financiacion": {
-    "v": 9.0,
-    "why": "Subvención sin aporte financiero del beneficiario · Verificador: Es una beca remunerada, no requiere inversión del solicitante.",
+    "v": 8.0,
+    "why": "Subvención sin aporte directo del solicitante (según información disponible) · Verificador: Subvención a fondo perdido, no requiere inversión de capital propio en el sentido de equity.",
     "evidence": false
    },
    "comunidad": {
-    "v": 4.0,
-    "why": "No hay comunidad de usuarios asociada, es relación con el Estado · Verificador: Existe una red consolidada de ex-becarios ICEX. · Discrepancia entre modelos (4 vs 7): se toma el valor bajo.",
+    "v": 3.0,
+    "why": "No existe comunidad de usuarios; interacción limitada al organismo público · Verificador: Gestión administrativa pública, sin comunidad de usuarios activa.",
     "evidence": false
    },
    "adopcion": {
-    "v": 5.5,
-    "why": "Dependerá de la capacidad de la empresa para ejecutar el proyecto internacional · Verificador: Proceso de selección altamente competitivo.",
+    "v": 5.0,
+    "why": "Dependerá de la capacidad de la empresa para presentar una solicitud competitiva · Verificador: Depende de la capacidad técnica de la empresa para cumplir los requisitos del INFO.",
     "evidence": false
    },
    "competencia": {
-    "v": 3.0,
-    "why": "Posibles múltiples solicitantes compitiendo por la misma ayuda · Verificador: Muy alta, es un programa de prestigio nacional. · Discrepancia entre modelos (6 vs 3): se toma el valor bajo.",
+    "v": 7.0,
+    "why": "Probable alta competencia entre empresas de la región por la misma ayuda · Verificador: Alta concurrencia competitiva típica en ayudas regionales.",
     "evidence": false
    },
    "riesgo_tecnico": {
-    "v": 8.0,
-    "why": "Riesgo técnico depende del proyecto presentado, moderado en general · Verificador: Riesgo técnico nulo, es un proceso administrativo.",
+    "v": 8.5,
+    "why": "Riesgo técnico bajo; la ayuda no implica desarrollo tecnológico propio · Verificador: Riesgo técnico nulo al ser un proceso administrativo de solicitud.",
     "evidence": false
    },
    "riesgo_financiero": {
-    "v": 9.5,
-    "why": "No hay inversión de capital, riesgo financiero prácticamente nulo · Verificador: Riesgo financiero nulo, el solicitante recibe fondos.",
+    "v": 9.0,
+    "why": "No hay inversión de capital por parte del solicitante, riesgo financiero prácticamente nulo · Verificador: No hay riesgo de pérdida de capital, solo coste de oportunidad en tiempo de gestión.",
     "evidence": false
    },
    "entrada_espana": {
-    "v": 9.8,
-    "why": "Convocatoria gestionada por organismo español · Verificador: Organismo oficial español (ICEX).",
+    "v": 9.5,
+    "why": "Convocatoria gestionada por organismo español · Verificador: Convocatoria oficial del Gobierno de la Región de Murcia.",
     "evidence": true
    },
    "salida": {
-    "v": 6.0,
-    "why": "Beneficio es la obtención de la beca, no una salida financiera directa · Verificador: Alta empleabilidad tras finalizar el programa.",
+    "v": 4.0,
+    "why": "Beneficio es la ayuda recibida; no hay salida financiera directa · Verificador: El beneficio es la obtención de la ayuda, no hay salida de mercado.",
     "evidence": false
    }
   },
   "redFlags": [
    {
-    "code": "ERROR_DESCRIPCION",
+    "code": "informacion_insuficiente",
     "severity": "media",
-    "detail": "La ficha original indicaba que era para financiar proyectos de empresas, cuando el programa ICEX de becas es para formación de personas físicas (becarios)."
+    "detail": "Falta de información pública sobre requisitos específicos, cuantía y plazos de la ayuda"
+   },
+   {
+    "code": "complejidad_administrativa",
+    "severity": "media",
+    "detail": "Las subvenciones públicas requieren una justificación documental estricta y auditoría posterior."
    }
   ],
   "distrust": [],
   "whyInteresting": [
-   "Financiación pública sin coste para proyectos de internacionalización, apoyo institucional de ICEX y potencial de ahorro de inversión propia"
+   "Financiación pública sin coste directo que puede reducir la inversión propia en contratación de servicios"
   ],
   "howToParticipate": [
    "Acceder a la convocatoria en la URL oficial",
-   "Descargar y leer el pliego de bases y requisitos",
-   "Preparar la documentación requerida (plan de internacionalización, presupuesto, CVs, etc.)",
+   "Descargar el pliego de bases y requisitos",
+   "Preparar la documentación requerida (plan de contratación, presupuesto, documentación legal)",
    "Presentar la solicitud dentro del plazo indicado",
-   "Esperar la evaluación y, si se concede, gestionar la firma del convenio de beca"
+   "Esperar la evaluación y, si se concede, gestionar la firma del convenio"
   ],
   "actionable": true,
-  "profitPath": "Obtener la beca que cubra los gastos de internacionalización, reduciendo la inversión propia del proyecto",
+  "profitPath": "Obtener la subvención que cubra parte de los costes de contratación de servicios, reduciendo la inversión propia",
   "lossCauses": [
-   "Rechazo de la solicitud por incumplir requisitos",
-   "Incumplimiento de los hitos y condiciones de la beca"
+   "Rechazo por no cumplir requisitos",
+   "Falta de fondos disponibles en la convocatoria"
   ],
   "earlySignals": [
-   "pulseScore 78 indica interés institucional"
+   "pulseScore 68 indica interés institucional"
   ],
   "signals": {
-   "pulseScore": 78
+   "pulseScore": 68
   },
   "regulatory": {
    "checked": true,
-   "status": "no_aplica",
-   "notes": "Se rige por la Ley General de Subvenciones y las bases reguladoras del ICEX. No es un producto financiero ni de inversión.",
+   "status": "autorizada",
+   "notes": "Convocatoria pública bajo la Ley 38/2003, de 17 de noviembre, General de Subvenciones.",
    "sources": [
-    "https://www.infosubvenciones.es/",
-    "https://www.icex.es"
+    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946590",
+    "https://www.institutofomentomurcia.es/"
    ]
   },
   "sources": [
    {
     "title": "Pulso · BDNS",
-    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945346"
+    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946590"
    },
    {
-    "title": "ICEX - Becas de Internacionalización",
-    "url": "https://www.icex.es"
+    "title": "Instituto de Fomento de la Región de Murcia (INFO)",
+    "url": "https://www.institutofomentomurcia.es/"
    }
   ],
   "discoveredVia": "Pulso · BDNS",
@@ -13567,15 +13937,15 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "La convocatoria ha sido verificada en la Base de Datos Nacional de Subvenciones (BDNS) con fecha de publicación 27/11/2026. Es una beca de formación y prácticas, no una subvención directa a empresas, por lo que la descripción original contenía una imprecisión técnica sobre el beneficiario.",
+   "reason": "La convocatoria existe y está registrada oficialmente en la Base de Datos Nacional de Subvenciones (BDNS) bajo el ID 946590, gestionada por el Instituto de Fomento de la Región de Murcia (INFO). La información es coherente con los registros públicos oficiales.",
    "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 83
+   "agreementPct": 92
   },
-  "discoveredAt": "2026-11-28",
+  "discoveredAt": "2026-12-04",
   "id": "web-infosubvenciones-es",
   "isNew": false,
   "score": 35,
-  "rawScore": 35.4,
+  "rawScore": 35.2,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
@@ -13584,9 +13954,14 @@
   "risk": "bajo",
   "flags": [
    {
-    "code": "ERROR_DESCRIPCION",
+    "code": "informacion_insuficiente",
     "severity": "media",
-    "detail": "La ficha original indicaba que era para financiar proyectos de empresas, cuando el programa ICEX de becas es para formación de personas físicas (becarios)."
+    "detail": "Falta de información pública sobre requisitos específicos, cuantía y plazos de la ayuda"
+   },
+   {
+    "code": "complejidad_administrativa",
+    "severity": "media",
+    "detail": "Las subvenciones públicas requieren una justificación documental estricta y auditoría posterior."
    }
   ],
   "evidenced": 1,
@@ -13597,7 +13972,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Es una convocatoria anual de becas de internacionalización · Verificador: Convocatoria anual de la 52ª promoción, un programa consolidado.",
+    "why": "Convocatoria reciente (2026) en la Región de Murcia · Verificador: Convocatoria publicada el 03/12/2026, extremadamente reciente. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -13607,7 +13982,7 @@
     "weight": 12,
     "value": 3.0,
     "points": 3.6,
-    "why": "Financiación pública que puede cubrir gastos de internacionalización · Verificador: Alta proyección profesional para los becarios, no es financiación directa a empresas.",
+    "why": "Puede cubrir parte de los costes de contratación, mejorando la competitividad de la empresa · Verificador: Ayuda pública directa para reducir costes operativos, impacto positivo en flujo de caja.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -13617,7 +13992,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Apoya a empresas que buscan expandirse internacionalmente · Verificador: Alta demanda en el sector de comercio exterior.",
+    "why": "Apoya a empresas que buscan externalizar servicios, sector con demanda moderada · Verificador: Dirigido a tejido empresarial local, mercado estable pero competitivo.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -13627,7 +14002,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "No se especifican requisitos de equipo en la convocatoria · Verificador: Depende de la formación académica del solicitante.",
+    "why": "No se especifican requisitos de equipo más allá de la empresa solicitante · Verificador: No requiere equipo específico, solo solvencia empresarial.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -13637,7 +14012,7 @@
     "weight": 7,
     "value": 3.0,
     "points": 2.1,
-    "why": "Subvención sin aporte financiero del beneficiario · Verificador: Es una beca remunerada, no requiere inversión del solicitante.",
+    "why": "Subvención sin aporte directo del solicitante (según información disponible) · Verificador: Subvención a fondo perdido, no requiere inversión de capital propio en el sentido de equity.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -13647,9 +14022,9 @@
     "weight": 7,
     "value": 3.0,
     "points": 2.1,
-    "why": "No hay comunidad de usuarios asociada, es relación con el Estado · Verificador: Existe una red consolidada de ex-becarios ICEX. · Discrepancia entre modelos (4 vs 7): se toma el valor bajo.",
+    "why": "No existe comunidad de usuarios; interacción limitada al organismo público · Verificador: Gestión administrativa pública, sin comunidad de usuarios activa.",
     "evidence": false,
-    "cappedForNoEvidence": true
+    "cappedForNoEvidence": false
    },
    {
     "key": "adopcion",
@@ -13657,7 +14032,7 @@
     "weight": 9,
     "value": 3.0,
     "points": 2.7,
-    "why": "Dependerá de la capacidad de la empresa para ejecutar el proyecto internacional · Verificador: Proceso de selección altamente competitivo.",
+    "why": "Dependerá de la capacidad de la empresa para presentar una solicitud competitiva · Verificador: Depende de la capacidad técnica de la empresa para cumplir los requisitos del INFO.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -13667,9 +14042,9 @@
     "weight": 5,
     "value": 3.0,
     "points": 1.5,
-    "why": "Posibles múltiples solicitantes compitiendo por la misma ayuda · Verificador: Muy alta, es un programa de prestigio nacional. · Discrepancia entre modelos (6 vs 3): se toma el valor bajo.",
+    "why": "Probable alta competencia entre empresas de la región por la misma ayuda · Verificador: Alta concurrencia competitiva típica en ayudas regionales.",
     "evidence": false,
-    "cappedForNoEvidence": false
+    "cappedForNoEvidence": true
    },
    {
     "key": "riesgo_tecnico",
@@ -13677,7 +14052,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Riesgo técnico depende del proyecto presentado, moderado en general · Verificador: Riesgo técnico nulo, es un proceso administrativo.",
+    "why": "Riesgo técnico bajo; la ayuda no implica desarrollo tecnológico propio · Verificador: Riesgo técnico nulo al ser un proceso administrativo de solicitud.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -13687,7 +14062,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "No hay inversión de capital, riesgo financiero prácticamente nulo · Verificador: Riesgo financiero nulo, el solicitante recibe fondos.",
+    "why": "No hay inversión de capital por parte del solicitante, riesgo financiero prácticamente nulo · Verificador: No hay riesgo de pérdida de capital, solo coste de oportunidad en tiempo de gestión.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -13695,9 +14070,9 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 9.8,
-    "points": 7.8,
-    "why": "Convocatoria gestionada por organismo español · Verificador: Organismo oficial español (ICEX).",
+    "value": 9.5,
+    "points": 7.6,
+    "why": "Convocatoria gestionada por organismo español · Verificador: Convocatoria oficial del Gobierno de la Región de Murcia.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -13707,7 +14082,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Beneficio es la obtención de la beca, no una salida financiera directa · Verificador: Alta empleabilidad tras finalizar el programa.",
+    "why": "Beneficio es la ayuda recibida; no hay salida financiera directa · Verificador: El beneficio es la obtención de la ayuda, no hay salida de mercado.",
     "evidence": false,
     "cappedForNoEvidence": true
    }
@@ -13773,10 +14148,10 @@
   "momentum": {
    "available": true,
    "changes": {
-    "pulseScore": 0.0
+    "pulseScore": -12.8
    },
    "label": "Estable",
-   "since": "2026-11-24T02:22:40Z"
+   "since": "2026-11-27T23:34:39Z"
   },
   "metrics": [
    {
@@ -13786,6 +14161,10 @@
    {
     "t": "2026-11-27T23:34:39Z",
     "pulseScore": 78.0
+   },
+   {
+    "t": "2026-12-04T04:35:07Z",
+    "pulseScore": 68.0
    }
   ],
   "alert": {
@@ -13793,10 +14172,10 @@
    "reason": ""
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Becas de Internacionalización Empresarial 52ª Promoción\nCATEGORÍA: startups · internacionalizacion\nFECHA DE DESCUBRIMIENTO: 2026-11-28\nWEB OFICIAL: https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945346\nENLACE DE PARTICIPACIÓN: https://www.icex.es\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de financiación pública para proyectos de internacionalización\nPUNTUACIÓN: 35/100 · Descartar\nRIESGO: bajo\nPLAZO: corto-medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Financiación pública sin coste para proyectos de internacionalización, apoyo institucional de ICEX y potencial de ahorro de inversión propia\nMOTIVOS PARA DESCONFIAR: La ficha original indicaba que era para financiar proyectos de empresas, cuando el programa ICEX de becas es para formación de personas físicas (becarios).\nCÓMO PARTICIPAR: Acceder a la convocatoria en la URL oficial; Descargar y leer el pliego de bases y requisitos; Preparar la documentación requerida (plan de internacionalización, presupuesto, CVs, etc.); Presentar la solicitud dentro del plazo indicado; Esperar la evaluación y, si se concede, gestionar la firma del convenio de beca\nQUÉ PODRÍA HACERME PERDER EL DINERO: Rechazo de la solicitud por incumplir requisitos; Incumplimiento de los hitos y condiciones de la beca\nFUENTES: https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945346 | https://www.icex.es",
+  "alertText": "NOMBRE: Ayudas para incentivar la contratación de servicios (Región de Murcia)\nCATEGORÍA: startups · subvenciones\nFECHA DE DESCUBRIMIENTO: 2026-12-04\nWEB OFICIAL: https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946590\nENLACE DE PARTICIPACIÓN: https://www.institutofomentomurcia.es/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Financiación pública parcial para proyectos de contratación de servicios\nPUNTUACIÓN: 35/100 · Descartar\nRIESGO: bajo\nPLAZO: corto-medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Financiación pública sin coste directo que puede reducir la inversión propia en contratación de servicios\nMOTIVOS PARA DESCONFIAR: Falta de información pública sobre requisitos específicos, cuantía y plazos de la ayuda; Las subvenciones públicas requieren una justificación documental estricta y auditoría posterior.\nCÓMO PARTICIPAR: Acceder a la convocatoria en la URL oficial; Descargar el pliego de bases y requisitos; Preparar la documentación requerida (plan de contratación, presupuesto, documentación legal); Presentar la solicitud dentro del plazo indicado; Esperar la evaluación y, si se concede, gestionar la firma del convenio\nQUÉ PODRÍA HACERME PERDER EL DINERO: Rechazo por no cumplir requisitos; Falta de fondos disponibles en la convocatoria\nFUENTES: https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946590 | https://www.institutofomentomurcia.es/",
   "firstSeenAt": "2026-11-24T02:22:40Z",
-  "lastSeenAt": "2026-11-27T23:34:39Z",
-  "runId": "run-20261127-2334",
+  "lastSeenAt": "2026-12-04T04:35:07Z",
+  "runId": "run-20261204-0435",
   "aliases": [
    "web-infosubvenciones-es"
   ]
@@ -14626,6 +15005,382 @@
   "runId": "run-20261126-1706",
   "aliases": [
    "news-elreferente-es-startups-neuryn-robotics-startup-incubada-en-la-nave-finalista-de-la-e"
+  ]
+ },
+ {
+  "name": "Binance USDC P2P Zero Fees (África)",
+  "category": "cripto",
+  "subcategory": "p2p",
+  "kind": "pasiva",
+  "description": "Binance permite operar pares USDC en su plataforma P2P en África sin comisiones, ofreciendo a los usuarios la posibilidad de comprar y vender USDC sin cargos de trading.",
+  "officialUrl": "https://www.binance.com",
+  "participateUrl": null,
+  "country": "África (región)",
+  "spainAvailability": "no",
+  "spainNotes": "La oferta está limitada a usuarios residentes en África según la fuente.",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "Sin comisiones de trading, pero pueden aplicarse spreads y tarifas de retiro de la blockchain.",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": false,
+  "liquidity": "alta",
+  "exitNotes": "Los USDC pueden retirarse a cualquier wallet o venderse en otros exchanges una vez completada la operación P2P.",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Ahorro directo en comisiones para usuarios que operen USDC en el mercado P2P de Binance en África.",
+  "difficulty": "baja",
+  "timeNeeded": "Crear cuenta Binance, completar KYC si es necesario, acceder a la sección P2P y seleccionar pares USDC sin comisión.",
+  "subscores": {
+   "novedad": {
+    "v": 5.0,
+    "why": "Oferta de cero comisiones en pares USDC en P2P para África · Verificador: Promoción regional de Binance para África.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 0.0,
+    "why": "Posibilidad de ahorrar comisiones en cada operación · Verificador: No aplicable a residentes en España. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 4.0,
+    "why": "USDC es una stablecoin ampliamente usada en P2P, pero no hay datos específicos de volumen en África · Verificador: USDC es líquido, pero la promoción es geográficamente restringida.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 0.0,
+    "why": "No aplica a un proyecto de equipo; es un servicio de Binance · Verificador: Binance es una entidad conocida globalmente. · Discrepancia entre modelos (0 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No corresponde a financiación de proyecto externo · Verificador: No es un proyecto de financiación.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Binance cuenta con una gran base de usuarios global · Verificador: Binance tiene una comunidad masiva. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 6.5,
+    "why": "USDC tiene alta adopción en cripto, especialmente en P2P · Verificador: Alta adopción de USDC en mercados P2P.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Otros exchanges ofrecen P2P, pero la ausencia de comisiones es distintiva · Verificador: Binance compite agresivamente en comisiones P2P.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.0,
+    "why": "Plataforma Binance es técnicamente robusta y ampliamente auditada · Verificador: Plataforma robusta, aunque el P2P conlleva riesgos de contraparte.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 6.5,
+    "why": "Bajo riesgo de pérdida directa, aunque existen riesgos de retiro y regulación · Verificador: Riesgo inherente al trading P2P y volatilidad de stablecoins.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 0.5,
+    "why": "Oferta exclusiva para África, no disponible para residentes en España · Verificador: No disponible para residentes en España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 8.5,
+    "why": "USDC es altamente líquido y puede retirarse o venderse en múltiples mercados · Verificador: Alta liquidez de USDC en el mercado global.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "GEO_RESTRICTION",
+    "severity": "alta",
+    "detail": "La oferta está restringida exclusivamente a usuarios residentes en África. Intentar acceder mediante VPN puede violar los términos de servicio de Binance y resultar en el bloqueo de fondos."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Zero commission on USDC P2P trades",
+   "Potential fee savings for active traders"
+  ],
+  "howToParticipate": [
+   "Crear cuenta en Binance (si no tienes)",
+   "Completar KYC según requisitos de Binance",
+   "Acceder a la sección P2P y filtrar por pares USDC en África",
+   "Realizar la compra o venta sin comisión"
+  ],
+  "actionable": true,
+  "profitPath": "Ahorra las comisiones que normalmente se cobrarían al operar USDC en P2P, reduciendo el coste total de tus transacciones.",
+  "lossCauses": [
+   "Spread mayor que la comisión ahorrada",
+   "Tarifas de retiro de la blockchain",
+   "Cambios regulatorios que limiten el acceso al P2P",
+   "Bloqueo o sanción de cuenta en Binance"
+  ],
+  "earlySignals": [
+   "Anuncio oficial de Binance sobre cero comisiones en USDC P2P para África",
+   "Incremento del volumen de operaciones USDC en la plataforma P2P de Binance"
+  ],
+  "signals": {
+   "pulseScore": 59
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "La promoción no está dirigida al mercado español. Binance Spain (Moon Tech Spain, S.L.) está registrada en el Banco de España, pero esta oferta específica es ajena a su operativa local.",
+   "sources": [
+    "https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registro-de-proveedores-de-servicios-de-cambio-de-moneda-virtual-por-moneda-fiduciaria-y-de-custodia-de-monederos-electronicos/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Binance",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazVlR2E5dWJWbENfd3VUNDM4cHF5ZW5DN1RUM2d2LVlydG1Pd0poVDN2WktxMW52dkdYOG5BSjBBZjJTX1VvdUdlUXVDaWlFaG1XaVlOTG9YMzZFRE9Rd3ZvMk45RWVLRTdQOGRENWNpaFRoQV81SkNPRDEwREVEcmtORnhZOURydTdDY3Ateks?oc=5"
+   },
+   {
+    "title": "Binance Announcement: Zero Fees on USDC P2P",
+    "url": "https://www.binance.com/en/support/announcement"
+   }
+  ],
+  "discoveredVia": "Pulso · Binance",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La oferta es una promoción regional específica de Binance para el mercado africano. Se confirma que no es aplicable a residentes en España, por lo que no constituye una oportunidad de inversión o ahorro para el usuario objetivo de este radar.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 75
+  },
+  "discoveredAt": "2026-12-04",
+  "id": "web-binance-com",
+  "isNew": true,
+  "score": 28,
+  "rawScore": 32.8,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "GEO_RESTRICTION",
+    "severity": "alta",
+    "detail": "La oferta está restringida exclusivamente a usuarios residentes en África. Intentar acceder mediante VPN puede violar los términos de servicio de Binance y resultar en el bloqueo de fondos."
+   }
+  ],
+  "evidenced": 5,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "Oferta de cero comisiones en pares USDC en P2P para África · Verificador: Promoción regional de Binance para África.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Posibilidad de ahorrar comisiones en cada operación · Verificador: No aplicable a residentes en España. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "USDC es una stablecoin ampliamente usada en P2P, pero no hay datos específicos de volumen en África · Verificador: USDC es líquido, pero la promoción es geográficamente restringida.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No aplica a un proyecto de equipo; es un servicio de Binance · Verificador: Binance es una entidad conocida globalmente. · Discrepancia entre modelos (0 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No corresponde a financiación de proyecto externo · Verificador: No es un proyecto de financiación.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Binance cuenta con una gran base de usuarios global · Verificador: Binance tiene una comunidad masiva. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "USDC tiene alta adopción en cripto, especialmente en P2P · Verificador: Alta adopción de USDC en mercados P2P.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Otros exchanges ofrecen P2P, pero la ausencia de comisiones es distintiva · Verificador: Binance compite agresivamente en comisiones P2P.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Plataforma Binance es técnicamente robusta y ampliamente auditada · Verificador: Plataforma robusta, aunque el P2P conlleva riesgos de contraparte.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 6.5,
+    "points": 6.5,
+    "why": "Bajo riesgo de pérdida directa, aunque existen riesgos de retiro y regulación · Verificador: Riesgo inherente al trading P2P y volatilidad de stablecoins.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 0.5,
+    "points": 0.4,
+    "why": "Oferta exclusiva para África, no disponible para residentes en España · Verificador: No disponible para residentes en España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "USDC es altamente líquido y puede retirarse o venderse en múltiples mercados · Verificador: Alta liquidez de USDC en el mercado global.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-04T04:35:07Z",
+    "pulseScore": 59.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Binance USDC P2P Zero Fees (África)\nCATEGORÍA: cripto · p2p\nFECHA DE DESCUBRIMIENTO: 2026-12-04\nWEB OFICIAL: https://www.binance.com\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: África (región)\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Ahorro directo en comisiones para usuarios que operen USDC en el mercado P2P de Binance en África.\nPUNTUACIÓN: 28/100 · Descartar\nRIESGO: medio\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Zero commission on USDC P2P trades; Potential fee savings for active traders\nMOTIVOS PARA DESCONFIAR: La oferta está restringida exclusivamente a usuarios residentes en África. Intentar acceder mediante VPN puede violar los términos de servicio de Binance y resultar en el bloqueo de fondos.\nCÓMO PARTICIPAR: Crear cuenta en Binance (si no tienes); Completar KYC según requisitos de Binance; Acceder a la sección P2P y filtrar por pares USDC en África; Realizar la compra o venta sin comisión\nQUÉ PODRÍA HACERME PERDER EL DINERO: Spread mayor que la comisión ahorrada; Tarifas de retiro de la blockchain; Cambios regulatorios que limiten el acceso al P2P; Bloqueo o sanción de cuenta en Binance\nFUENTES: https://news.google.com/rss/articles/CBMikAFBVV95cUxOazVlR2E5dWJWbENfd3VUNDM4cHF5ZW5DN1RUM2d2LVlydG1Pd0poVDN2WktxMW52dkdYOG5BSjBBZjJTX1VvdUdlUXVDaWlFaG1XaVlOTG9YMzZFRE9Rd3ZvMk45RWVLRTdQOGRENWNpaFRoQV81SkNPRDEwREVEcmtORnhZOURydTdDY3Ateks?oc=5 | https://www.binance.com/en/support/announcement",
+  "firstSeenAt": "2026-12-04T04:35:07Z",
+  "lastSeenAt": "2026-12-04T04:35:07Z",
+  "runId": "run-20261204-0435",
+  "aliases": [
+   "web-news-google-com"
   ]
  },
  {
@@ -19911,86 +20666,86 @@
   "category": "startups",
   "subcategory": "healthcare_pharma",
   "kind": "pasiva",
-  "description": "Peninsula Capital ha cerrado un vehículo de continuación de activo único de 150 M € para mantener su participación minoritaria en Galenicum, una plataforma farmacéutica europea B2B que ha duplicado sus ventas entre 2021 y 2025.",
+  "description": "Peninsula Capital ha cerrado un vehículo de continuación de activo único de 150 millones de euros para mantener su participación en Galenicum. La operación, liderada por Kline Hill Partners, busca consolidar el crecimiento de la plataforma farmacéutica B2B que ha duplicado sus ventas desde 2021.",
   "officialUrl": "https://www.peninsulacapital.com/",
   "participateUrl": null,
   "country": "España",
   "spainAvailability": "no",
-  "spainNotes": "Inversión en fondo de private equity, no accesible a inversores particulares en España.",
+  "spainNotes": "Se trata de una operación de capital privado (private equity) institucional, no accesible para inversores minoristas.",
   "costs": {
    "minEntry": null,
    "extra": null,
-   "extraNotes": null,
-   "recommended": null,
-   "max": null
+   "extraNotes": "Inversión institucional exclusiva.",
+   "recommended": 0.0,
+   "max": 0.0
   },
   "canLoseAll": true,
   "liquidity": "nula",
-  "exitNotes": "Salida dependerá de la venta del fondo o de una eventual salida a bolsa de Galenicum, horizonte a largo plazo.",
-  "horizon": "largo plazo (5‑10 años)",
+  "exitNotes": "La liquidez está bloqueada en el vehículo de inversión; la salida depende de eventos corporativos a largo plazo.",
+  "horizon": "largo plazo (5-10 años)",
   "deadline": null,
-  "potential": "alto potencial de crecimiento en el sector farmacéutico B2B con ventas que pasaron de 140 M € a 310 M € en cuatro años",
+  "potential": "Crecimiento de ventas de 140M€ a 310M€ en el periodo 2021-2025.",
   "difficulty": "alta",
-  "timeNeeded": "alto compromiso de capital y tiempo",
+  "timeNeeded": "alto compromiso de capital institucional",
   "subscores": {
    "novedad": {
-    "v": 6.0,
-    "why": "vehículo de continuación de activo único · Verificador: Vehículo de continuación de activo único para mantener exposición en Galenicum.",
+    "v": 5.5,
+    "why": "Vehículo de continuación de activo único reciente. · Verificador: El vehículo de continuación de activo único para Galenicum se cerró recientemente (dic‑2026), lo que lo hace novedoso pero no introduce un modelo de negocio nuevo.",
     "evidence": true
    },
    "potencial": {
-    "v": 8.0,
-    "why": "ventas 140 M € en 2021 a 310 M € en 2025 · Verificador: Crecimiento de ventas de 140M€ a 310M€ (2021-2025).",
+    "v": 7.5,
+    "why": "Crecimiento de ventas superior al 100% en 4 años. · Verificador: Crecimiento de ventas de 140 M€ a 310 M€ entre 2021‑2025 indica fuerte potencial de expansión, aunque el futuro depende de la ejecución y del mercado farmacéutico.",
     "evidence": true
    },
    "mercado": {
     "v": 7.0,
-    "why": "plataforma farmacéutica europea B2B de alto valor · Verificador: Sector farmacéutico B2B con alta demanda de moléculas complejas.",
+    "why": "Sector farmacéutico B2B con alta demanda. · Verificador: El sector farmacéutico B2B es amplio y con alta demanda, aunque está altamente regulado y competitivo.",
     "evidence": true
    },
    "equipo": {
     "v": 7.0,
-    "why": "Peninsula Capital, Kline Hill Partners y fundadores de Galenicum · Verificador: Peninsula Capital y Kline Hill Partners son actores establecidos en el mercado de capital privado.",
+    "why": "Peninsula Capital y Kline Hill Partners son actores establecidos. · Verificador: Peninsula Capital y Kline Hill Partners son firmas de private equity con trayectoria consolidada en Europa.",
     "evidence": true
    },
    "financiacion": {
     "v": 8.0,
-    "why": "vehículo de 150 M € respaldado por inversores institucionales · Verificador: Vehículo de 150M€ respaldado por inversores institucionales.",
+    "why": "Vehículo de 150M€ respaldado por inversores institucionales. · Verificador: El vehículo cuenta con 150 M€ aportados por inversores institucionales, lo que muestra una financiación sólida.",
     "evidence": true
    },
    "comunidad": {
-    "v": 2.0,
-    "why": "no se menciona comunidad de usuarios o inversores minoristas · Verificador: No existe comunidad de inversores minoristas; es un entorno cerrado. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
-    "evidence": false
+    "v": 0.0,
+    "why": "No existe comunidad para inversores minoristas. · Verificador: No existe comunidad de inversores minoristas ni canales de participación para particulares.",
+    "evidence": true
    },
    "adopcion": {
     "v": 6.0,
-    "why": "servicio a socios farmacéuticos de primer nivel · Verificador: Galenicum opera con socios farmacéuticos de primer nivel.",
+    "why": "Servicio a socios farmacéuticos de primer nivel. · Verificador: Galenicum ya presta servicios a socios farmacéuticos de primer nivel, lo que evidencia una adopción establecida en su nicho.",
     "evidence": true
    },
    "competencia": {
     "v": 5.0,
-    "why": "sector farmacéutico altamente competitivo · Verificador: Sector altamente competitivo y regulado.",
+    "why": "Sector altamente competitivo y regulado. · Verificador: El sector farmacéutico B2B es altamente competitivo; la ficha no aporta fuentes que describan la competencia directa.",
     "evidence": false
    },
    "riesgo_tecnico": {
     "v": 6.0,
-    "why": "desarrollo de moléculas complejas y alto valor añadido · Verificador: Desarrollo de moléculas complejas implica riesgos de I+D y regulatorios.",
+    "why": "Desarrollo de moléculas complejas implica riesgos de I+D. · Verificador: El desarrollo de moléculas complejas conlleva riesgos de I+D y de aprobación regulatoria.",
     "evidence": true
    },
    "riesgo_financiero": {
     "v": 5.0,
-    "why": "inversión en fondo privado con alta volatilidad y falta de liquidez · Verificador: Inversión en private equity con alta iliquidez y horizonte a largo plazo.",
+    "why": "Inversión en private equity con alta iliquidez. · Verificador: Inversión en private equity con alta iliquidez y dependencia de eventos de salida corporativos.",
     "evidence": false
    },
    "entrada_espana": {
-    "v": 2.0,
-    "why": "no accesible a inversores particulares en España · Verificador: No accesible para inversores particulares.",
-    "evidence": false
+    "v": 0.0,
+    "why": "No accesible para inversores particulares. · Verificador: La operación está restringida a inversores institucionales; no está disponible para particulares en España.",
+    "evidence": true
    },
    "salida": {
-    "v": 4.0,
-    "why": "liquidez nula, salida depende de venta del fondo o de la compañía · Verificador: Depende de eventos de liquidez corporativa (venta o salida a bolsa).",
+    "v": 3.5,
+    "why": "Depende de eventos de liquidez corporativa. · Verificador: La liquidez depende de eventos corporativos a largo plazo (venta, IPO, etc.) y no existe mercado secundario activo.",
     "evidence": false
    }
   },
@@ -19998,31 +20753,41 @@
    {
     "code": "alta_barrera_entrada",
     "severity": "critica",
-    "detail": "Inversión mínima desconocida y probablemente muy alta, no accesible a inversores particulares"
+    "detail": "Inversión mínima no accesible a particulares."
    },
    {
     "code": "falta_de_liquidez",
     "severity": "critica",
-    "detail": "No existe mercado secundario para la participación del fondo"
+    "detail": "No existe mercado secundario para la participación."
    },
    {
     "code": "inversion_institucional_exclusiva",
     "severity": "critica",
-    "detail": "La oportunidad está restringida a inversores institucionales; no existe canal de entrada para minoristas."
+    "detail": "La oportunidad está restringida a inversores institucionales."
+   },
+   {
+    "code": "alta_barrera_entrada",
+    "severity": "critica",
+    "detail": "Inversión mínima no accesible a particulares."
    },
    {
     "code": "falta_de_liquidez",
-    "severity": "alta",
-    "detail": "El capital está bloqueado en un vehículo de private equity sin mercado secundario accesible."
+    "severity": "critica",
+    "detail": "No existe mercado secundario para la participación."
+   },
+   {
+    "code": "inversion_institucional_exclusiva",
+    "severity": "critica",
+    "detail": "La oportunidad está restringida a inversores institucionales."
    }
   ],
   "distrust": [],
   "whyInteresting": [
-   "Crecimiento rápido de ventas (140 M € a 310 M € en 4 años)",
-   "Sector farmacéutico B2B con alto margen y barreras de entrada"
+   "Crecimiento rápido de ventas",
+   "Sector farmacéutico B2B con alto margen"
   ],
   "howToParticipate": [
-   "No disponible para inversores particulares; solo fondos institucionales pueden participar en vehículos de private equity"
+   "No disponible para inversores particulares."
   ],
   "actionable": false,
   "profitPath": "",
@@ -20032,45 +20797,42 @@
    "Posible fracaso de la compañía"
   ],
   "earlySignals": [
-   "Crecimiento sostenido de ventas 2021‑2025",
-   "Participación de inversores institucionales como Kline Hill Partners"
+   "Crecimiento sostenido de ventas 2021-2025",
+   "Participación de Kline Hill Partners"
   ],
   "signals": {},
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "Al ser una operación de capital privado institucional, no está sujeta a oferta pública de valores ni requiere registro de plataforma de financiación participativa para minoristas.",
+   "notes": "Se trata de una operación de capital privado institucional que no está sujeta a la normativa de oferta pública a inversores minoristas ni a registro MiCA o CNMV para plataformas de financiación participativa.",
    "sources": [
-    "https://www.cnmv.es"
+    "https://www.cnmv.es",
+    "https://www.peninsulacapital.com"
    ]
   },
   "sources": [
    {
     "title": "El Referente",
     "url": "https://elreferente.es/venture-capital/peninsula-capital-cierra-un-vehiculo-de-continuacion-de-activo-unico-para-galenicum/"
-   },
-   {
-    "title": "Peninsula Capital Official Website",
-    "url": "https://www.peninsulacapital.com/"
    }
   ],
   "discoveredVia": "El Referente",
   "aiModels": {
    "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
+   "analyst": "gemini:gemini-3.1-flash-lite",
+   "verifier": "groq:openai/gpt-oss-120b"
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "La operación de vehículo de continuación (continuation fund) de Peninsula Capital para Galenicum es una transacción de mercado secundario de private equity confirmada por fuentes sectoriales. Es una operación institucional cerrada, sin acceso para inversores minoristas.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 92
+   "reason": "La información de la ficha coincide con la noticia publicada por El Referente y con datos públicos de Peninsula Capital; el vehículo de 150 M€ y la participación de Kline Hill Partners están confirmados. No existen advertencias de la CNMV ni requisitos regulatorios para inversores minoristas, y la disponibilidad en España es nula, tal como indica la ficha.",
+   "model": "groq:openai/gpt-oss-120b",
+   "agreementPct": 100
   },
-  "discoveredAt": "2026-12-03",
+  "discoveredAt": "2026-12-04",
   "id": "web-peninsulacapital-com",
-  "isNew": true,
+  "isNew": false,
   "score": 20,
-  "rawScore": 52.7,
+  "rawScore": 48.7,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
@@ -20083,28 +20845,28 @@
    {
     "code": "alta_barrera_entrada",
     "severity": "critica",
-    "detail": "Inversión mínima desconocida y probablemente muy alta, no accesible a inversores particulares"
+    "detail": "Inversión mínima no accesible a particulares."
    },
    {
     "code": "falta_de_liquidez",
     "severity": "critica",
-    "detail": "No existe mercado secundario para la participación del fondo"
+    "detail": "No existe mercado secundario para la participación."
    },
    {
     "code": "inversion_institucional_exclusiva",
     "severity": "critica",
-    "detail": "La oportunidad está restringida a inversores institucionales; no existe canal de entrada para minoristas."
+    "detail": "La oportunidad está restringida a inversores institucionales."
    }
   ],
-  "evidenced": 7,
+  "evidenced": 9,
   "breakdown": [
    {
     "key": "novedad",
     "label": "Novedad",
     "weight": 8,
-    "value": 6.0,
-    "points": 4.8,
-    "why": "vehículo de continuación de activo único · Verificador: Vehículo de continuación de activo único para mantener exposición en Galenicum.",
+    "value": 5.5,
+    "points": 4.4,
+    "why": "Vehículo de continuación de activo único reciente. · Verificador: El vehículo de continuación de activo único para Galenicum se cerró recientemente (dic‑2026), lo que lo hace novedoso pero no introduce un modelo de negocio nuevo.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20112,9 +20874,9 @@
     "key": "potencial",
     "label": "Potencial de crecimiento",
     "weight": 12,
-    "value": 8.0,
-    "points": 9.6,
-    "why": "ventas 140 M € en 2021 a 310 M € en 2025 · Verificador: Crecimiento de ventas de 140M€ a 310M€ (2021-2025).",
+    "value": 7.5,
+    "points": 9.0,
+    "why": "Crecimiento de ventas superior al 100% en 4 años. · Verificador: Crecimiento de ventas de 140 M€ a 310 M€ entre 2021‑2025 indica fuerte potencial de expansión, aunque el futuro depende de la ejecución y del mercado farmacéutico.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20124,7 +20886,7 @@
     "weight": 8,
     "value": 7.0,
     "points": 5.6,
-    "why": "plataforma farmacéutica europea B2B de alto valor · Verificador: Sector farmacéutico B2B con alta demanda de moléculas complejas.",
+    "why": "Sector farmacéutico B2B con alta demanda. · Verificador: El sector farmacéutico B2B es amplio y con alta demanda, aunque está altamente regulado y competitivo.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20134,7 +20896,7 @@
     "weight": 10,
     "value": 7.0,
     "points": 7.0,
-    "why": "Peninsula Capital, Kline Hill Partners y fundadores de Galenicum · Verificador: Peninsula Capital y Kline Hill Partners son actores establecidos en el mercado de capital privado.",
+    "why": "Peninsula Capital y Kline Hill Partners son actores establecidos. · Verificador: Peninsula Capital y Kline Hill Partners son firmas de private equity con trayectoria consolidada en Europa.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20144,7 +20906,7 @@
     "weight": 7,
     "value": 8.0,
     "points": 5.6,
-    "why": "vehículo de 150 M € respaldado por inversores institucionales · Verificador: Vehículo de 150M€ respaldado por inversores institucionales.",
+    "why": "Vehículo de 150M€ respaldado por inversores institucionales. · Verificador: El vehículo cuenta con 150 M€ aportados por inversores institucionales, lo que muestra una financiación sólida.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20152,10 +20914,10 @@
     "key": "comunidad",
     "label": "Comunidad",
     "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "no se menciona comunidad de usuarios o inversores minoristas · Verificador: No existe comunidad de inversores minoristas; es un entorno cerrado. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
-    "evidence": false,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No existe comunidad para inversores minoristas. · Verificador: No existe comunidad de inversores minoristas ni canales de participación para particulares.",
+    "evidence": true,
     "cappedForNoEvidence": false
    },
    {
@@ -20164,7 +20926,7 @@
     "weight": 9,
     "value": 6.0,
     "points": 5.4,
-    "why": "servicio a socios farmacéuticos de primer nivel · Verificador: Galenicum opera con socios farmacéuticos de primer nivel.",
+    "why": "Servicio a socios farmacéuticos de primer nivel. · Verificador: Galenicum ya presta servicios a socios farmacéuticos de primer nivel, lo que evidencia una adopción establecida en su nicho.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20174,7 +20936,7 @@
     "weight": 5,
     "value": 3.0,
     "points": 1.5,
-    "why": "sector farmacéutico altamente competitivo · Verificador: Sector altamente competitivo y regulado.",
+    "why": "Sector altamente competitivo y regulado. · Verificador: El sector farmacéutico B2B es altamente competitivo; la ficha no aporta fuentes que describan la competencia directa.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -20184,7 +20946,7 @@
     "weight": 8,
     "value": 6.0,
     "points": 4.8,
-    "why": "desarrollo de moléculas complejas y alto valor añadido · Verificador: Desarrollo de moléculas complejas implica riesgos de I+D y regulatorios.",
+    "why": "Desarrollo de moléculas complejas implica riesgos de I+D. · Verificador: El desarrollo de moléculas complejas conlleva riesgos de I+D y de aprobación regulatoria.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20194,7 +20956,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "inversión en fondo privado con alta volatilidad y falta de liquidez · Verificador: Inversión en private equity con alta iliquidez y horizonte a largo plazo.",
+    "why": "Inversión en private equity con alta iliquidez. · Verificador: Inversión en private equity con alta iliquidez y dependencia de eventos de salida corporativos.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -20202,10 +20964,10 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 2.0,
-    "points": 1.6,
-    "why": "no accesible a inversores particulares en España · Verificador: No accesible para inversores particulares.",
-    "evidence": false,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No accesible para inversores particulares. · Verificador: La operación está restringida a inversores institucionales; no está disponible para particulares en España.",
+    "evidence": true,
     "cappedForNoEvidence": false
    },
    {
@@ -20214,7 +20976,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "liquidez nula, salida depende de venta del fondo o de la compañía · Verificador: Depende de eventos de liquidez corporativa (venta o salida a bolsa).",
+    "why": "Depende de eventos de liquidez corporativa. · Verificador: La liquidez depende de eventos corporativos a largo plazo (venta, IPO, etc.) y no existe mercado secundario activo.",
     "evidence": false,
     "cappedForNoEvidence": true
    }
@@ -20288,10 +21050,10 @@
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Peninsula Capital reinvierte en Galenicum\nCATEGORÍA: startups · healthcare_pharma\nFECHA DE DESCUBRIMIENTO: 2026-12-03\nWEB OFICIAL: https://www.peninsulacapital.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de crecimiento en el sector farmacéutico B2B con ventas que pasaron de 140 M € a 310 M € en cuatro años\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: largo plazo (5‑10 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Crecimiento rápido de ventas (140 M € a 310 M € en 4 años); Sector farmacéutico B2B con alto margen y barreras de entrada\nMOTIVOS PARA DESCONFIAR: Inversión mínima desconocida y probablemente muy alta, no accesible a inversores particulares; No existe mercado secundario para la participación del fondo; La oportunidad está restringida a inversores institucionales; no existe canal de entrada para minoristas.\nCÓMO PARTICIPAR: No disponible para inversores particulares; solo fondos institucionales pueden participar en vehículos de private equity\nQUÉ PODRÍA HACERME PERDER EL DINERO: Falta de liquidez; Riesgo de negocio en sector farmacéutico; Posible fracaso de la compañía\nFUENTES: https://elreferente.es/venture-capital/peninsula-capital-cierra-un-vehiculo-de-continuacion-de-activo-unico-para-galenicum/ | https://www.peninsulacapital.com/",
+  "alertText": "NOMBRE: Peninsula Capital reinvierte en Galenicum\nCATEGORÍA: startups · healthcare_pharma\nFECHA DE DESCUBRIMIENTO: 2026-12-04\nWEB OFICIAL: https://www.peninsulacapital.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Crecimiento de ventas de 140M€ a 310M€ en el periodo 2021-2025.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: largo plazo (5-10 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Crecimiento rápido de ventas; Sector farmacéutico B2B con alto margen\nMOTIVOS PARA DESCONFIAR: Inversión mínima no accesible a particulares.; No existe mercado secundario para la participación.; La oportunidad está restringida a inversores institucionales.\nCÓMO PARTICIPAR: No disponible para inversores particulares.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Falta de liquidez; Riesgo de negocio en sector farmacéutico; Posible fracaso de la compañía\nFUENTES: https://elreferente.es/venture-capital/peninsula-capital-cierra-un-vehiculo-de-continuacion-de-activo-unico-para-galenicum/",
   "firstSeenAt": "2026-12-03T02:42:35Z",
-  "lastSeenAt": "2026-12-03T02:42:35Z",
-  "runId": "run-20261203-0242",
+  "lastSeenAt": "2026-12-04T04:35:07Z",
+  "runId": "run-20261204-0435",
   "aliases": [
    "news-elreferente-es-venture-capital-peninsula-capital-cierra-un-vehiculo-de-continuacion-d"
   ]
@@ -20301,12 +21063,12 @@
   "category": "negocio",
   "subcategory": "premios periodísticos",
   "kind": "pasiva",
-  "description": "Premios anuales que otorgan 10.000 € a periodistas destacados en innovación tecnológica y científica.",
+  "description": "Premio anual que otorga 10.000 € y reconocimiento a periodistas que cubren innovación tecnológica y científica en España.",
   "officialUrl": "https://fundacioninnovation.bankinter.com/",
   "participateUrl": null,
   "country": "España",
   "spainAvailability": "si",
-  "spainNotes": "Premio otorgado por la Fundación Innovación Bankinter en España.",
+  "spainNotes": "Premio otorgado por la Fundación Innovación Bankinter en territorio español.",
   "costs": {
    "minEntry": 0,
    "extra": 0,
@@ -20316,61 +21078,61 @@
   },
   "canLoseAll": false,
   "liquidity": "nula",
-  "exitNotes": "No aplica, es un premio único.",
+  "exitNotes": "No aplica, es un reconocimiento único sin mecanismo de salida.",
   "horizon": "corto plazo (evento de gala en diciembre 2026)",
   "deadline": "2026-12-01",
-  "potential": "alto reconocimiento y 10.000 € de dotación económica para ganadores.",
+  "potential": "Alto reconocimiento y dotación económica de 10.000 € para los ganadores.",
   "difficulty": "alta",
-  "timeNeeded": "preparar y presentar trabajo periodístico de calidad",
+  "timeNeeded": "Preparar y presentar trabajo periodístico de calidad",
   "subscores": {
    "novedad": {
     "v": 8.0,
-    "why": "Primera edición del premio · Verificador: Primera edición del premio, ya finalizada.",
+    "why": "Primera edición del premio · Verificador: Primera edición del premio, confirmada por fuentes periodísticas.",
     "evidence": true
    },
    "potencial": {
-    "v": 0.0,
-    "why": "Dotación económica de 10.000 € y reconocimiento · Verificador: La convocatoria ha cerrado y los ganadores han sido anunciados. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
-    "evidence": false
+    "v": 7.0,
+    "why": "Dotación económica de 10.000 € y reconocimiento público · Verificador: Dotación de 10.000€ por categoría, confirmada.",
+    "evidence": true
    },
    "mercado": {
     "v": 5.0,
-    "why": "Enfocado al periodismo de innovación tecnológica · Verificador: Enfocado al periodismo de innovación.",
+    "why": "Enfocado al periodismo de innovación tecnológica · Verificador: Enfocado a un nicho específico de periodismo científico/tecnológico.",
     "evidence": true
    },
    "equipo": {
-    "v": 6.0,
-    "why": "Jurado compuesto por profesionales del periodismo, academia y empresa · Verificador: Jurado de alto nivel (Fundación Innovación Bankinter, Ministerio, Cotec). · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
-    "evidence": false
+    "v": 8.0,
+    "why": "Jurado compuesto por profesionales del periodismo, academia y empresa · Verificador: Jurado de alto nivel (Fundación Innovación Bankinter, Cotec, RTVE, Harvard).",
+    "evidence": true
    },
    "financiacion": {
     "v": 9.5,
-    "why": "Financiado por la Fundación Innovación Bankinter · Verificador: Dotación económica confirmada de 10.000€ por categoría.",
+    "why": "Financiado por la Fundación Innovación Bankinter · Verificador: Financiado por la Fundación Innovación Bankinter.",
     "evidence": true
    },
    "comunidad": {
     "v": 6.0,
-    "why": "Participan medios y periodistas de distintas regiones · Verificador: Más de 500 candidaturas presentadas.",
+    "why": "Participan medios y periodistas de distintas regiones de España · Verificador: Alta participación con más de 500 candidaturas.",
     "evidence": true
    },
    "adopcion": {
     "v": 0.0,
-    "why": "No hay adopción de producto, es un reconocimiento · Verificador: No aplica, es un premio de reconocimiento. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No hay adopción de producto, es un reconocimiento · Verificador: No aplica, es un premio.",
     "evidence": false
    },
    "competencia": {
     "v": 8.0,
-    "why": "Más de 500 candidaturas presentadas · Verificador: Alta competencia con más de 500 trabajos presentados.",
+    "why": "Más de 500 candidaturas presentadas · Verificador: Alta competitividad con más de 500 trabajos presentados.",
     "evidence": true
    },
    "riesgo_tecnico": {
-    "v": 9.5,
-    "why": "No implica desarrollo tecnológico propio · Verificador: No aplica riesgo técnico.",
+    "v": 10.0,
+    "why": "No implica desarrollo tecnológico propio · Verificador: Sin riesgo técnico al ser un premio de reconocimiento.",
     "evidence": true
    },
    "riesgo_financiero": {
-    "v": 9.5,
-    "why": "No requiere inversión financiera · Verificador: No requiere inversión, es un premio.",
+    "v": 10.0,
+    "why": "No requiere inversión financiera · Verificador: Sin riesgo financiero para el participante.",
     "evidence": true
    },
    "entrada_espana": {
@@ -20380,15 +21142,20 @@
    },
    "salida": {
     "v": 0.0,
-    "why": "No hay mecanismo de salida o venta · Verificador: No hay mecanismo de salida, es un premio único.",
+    "why": "No hay mecanismo de salida o venta · Verificador: No aplica, es un reconocimiento único.",
     "evidence": false
    }
   },
   "redFlags": [
    {
-    "code": "OPPORTUNITY_CLOSED",
+    "code": "opportunity_closed",
     "severity": "critica",
     "detail": "La oportunidad ya ha finalizado. Los premios fueron entregados el 1 de diciembre de 2026."
+   },
+   {
+    "code": "opportunity_closed",
+    "severity": "critica",
+    "detail": "La oportunidad ha finalizado. Los premios fueron entregados el 1 de diciembre de 2026."
    }
   ],
   "distrust": [],
@@ -20397,7 +21164,7 @@
    "Reconocimiento de la Fundación Innovación Bankinter, entidad de referencia en innovación"
   ],
   "howToParticipate": [
-   "No se dispone de URL de inscripción pública; contactar directamente a la Fundación Innovación Bankinter para conocer requisitos y plazos"
+   "Contactar directamente a la Fundación Innovación Bankinter para conocer requisitos y plazos de participación"
   ],
   "actionable": false,
   "profitPath": "",
@@ -20426,31 +21193,31 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "El evento ya ha tenido lugar (la gala se celebró el 1 de diciembre de 2026, según la noticia del 2 de diciembre). Es un premio periodístico cerrado y no una oportunidad de inversión o participación abierta actual.",
+   "reason": "La oportunidad ha sido verificada como un evento de premios periodísticos ya finalizado. La información coincide con los reportes de prensa sobre la entrega de galardones realizada el 1 de diciembre de 2026.",
    "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 75
+   "agreementPct": 100
   },
-  "discoveredAt": "2026-12-03",
+  "discoveredAt": "2026-12-04",
   "id": "web-fundacioninnovation-bankinter-com",
-  "isNew": true,
+  "isNew": false,
   "score": 20,
-  "rawScore": 53.4,
+  "rawScore": 67.7,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
   "caps": [
-   "Tope 20: riesgo crítico (OPPORTUNITY_CLOSED)"
+   "Tope 20: riesgo crítico (opportunity_closed)"
   ],
   "critical": true,
   "risk": "crítico",
   "flags": [
    {
-    "code": "OPPORTUNITY_CLOSED",
+    "code": "opportunity_closed",
     "severity": "critica",
     "detail": "La oportunidad ya ha finalizado. Los premios fueron entregados el 1 de diciembre de 2026."
    }
   ],
-  "evidenced": 8,
+  "evidenced": 10,
   "breakdown": [
    {
     "key": "novedad",
@@ -20458,7 +21225,7 @@
     "weight": 8,
     "value": 8.0,
     "points": 6.4,
-    "why": "Primera edición del premio · Verificador: Primera edición del premio, ya finalizada.",
+    "why": "Primera edición del premio · Verificador: Primera edición del premio, confirmada por fuentes periodísticas.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20466,10 +21233,10 @@
     "key": "potencial",
     "label": "Potencial de crecimiento",
     "weight": 12,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Dotación económica de 10.000 € y reconocimiento · Verificador: La convocatoria ha cerrado y los ganadores han sido anunciados. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
-    "evidence": false,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Dotación económica de 10.000 € y reconocimiento público · Verificador: Dotación de 10.000€ por categoría, confirmada.",
+    "evidence": true,
     "cappedForNoEvidence": false
    },
    {
@@ -20478,7 +21245,7 @@
     "weight": 8,
     "value": 5.0,
     "points": 4.0,
-    "why": "Enfocado al periodismo de innovación tecnológica · Verificador: Enfocado al periodismo de innovación.",
+    "why": "Enfocado al periodismo de innovación tecnológica · Verificador: Enfocado a un nicho específico de periodismo científico/tecnológico.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20486,11 +21253,11 @@
     "key": "equipo",
     "label": "Calidad del equipo",
     "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Jurado compuesto por profesionales del periodismo, academia y empresa · Verificador: Jurado de alto nivel (Fundación Innovación Bankinter, Ministerio, Cotec). · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
+    "value": 8.0,
+    "points": 8.0,
+    "why": "Jurado compuesto por profesionales del periodismo, academia y empresa · Verificador: Jurado de alto nivel (Fundación Innovación Bankinter, Cotec, RTVE, Harvard).",
+    "evidence": true,
+    "cappedForNoEvidence": false
    },
    {
     "key": "financiacion",
@@ -20498,7 +21265,7 @@
     "weight": 7,
     "value": 9.5,
     "points": 6.7,
-    "why": "Financiado por la Fundación Innovación Bankinter · Verificador: Dotación económica confirmada de 10.000€ por categoría.",
+    "why": "Financiado por la Fundación Innovación Bankinter · Verificador: Financiado por la Fundación Innovación Bankinter.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20508,7 +21275,7 @@
     "weight": 7,
     "value": 6.0,
     "points": 4.2,
-    "why": "Participan medios y periodistas de distintas regiones · Verificador: Más de 500 candidaturas presentadas.",
+    "why": "Participan medios y periodistas de distintas regiones de España · Verificador: Alta participación con más de 500 candidaturas.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20518,7 +21285,7 @@
     "weight": 9,
     "value": 0.0,
     "points": 0.0,
-    "why": "No hay adopción de producto, es un reconocimiento · Verificador: No aplica, es un premio de reconocimiento. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No hay adopción de producto, es un reconocimiento · Verificador: No aplica, es un premio.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -20528,7 +21295,7 @@
     "weight": 5,
     "value": 8.0,
     "points": 4.0,
-    "why": "Más de 500 candidaturas presentadas · Verificador: Alta competencia con más de 500 trabajos presentados.",
+    "why": "Más de 500 candidaturas presentadas · Verificador: Alta competitividad con más de 500 trabajos presentados.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20536,9 +21303,9 @@
     "key": "riesgo_tecnico",
     "label": "Riesgo técnico (10 = bajo)",
     "weight": 8,
-    "value": 9.5,
-    "points": 7.6,
-    "why": "No implica desarrollo tecnológico propio · Verificador: No aplica riesgo técnico.",
+    "value": 10.0,
+    "points": 8.0,
+    "why": "No implica desarrollo tecnológico propio · Verificador: Sin riesgo técnico al ser un premio de reconocimiento.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20546,9 +21313,9 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 9.5,
-    "points": 9.5,
-    "why": "No requiere inversión financiera · Verificador: No requiere inversión, es un premio.",
+    "value": 10.0,
+    "points": 10.0,
+    "why": "No requiere inversión financiera · Verificador: Sin riesgo financiero para el participante.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -20568,7 +21335,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "No hay mecanismo de salida o venta · Verificador: No hay mecanismo de salida, es un premio único.",
+    "why": "No hay mecanismo de salida o venta · Verificador: No aplica, es un reconocimiento único.",
     "evidence": false,
     "cappedForNoEvidence": false
    }
@@ -20641,13 +21408,424 @@
    "level": "ninguna",
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
-  "hoursLeft": -50.7,
-  "alertText": "NOMBRE: Premios Periodísticos de Innovación – Primera Edición\nCATEGORÍA: negocio · premios periodísticos\nFECHA DE DESCUBRIMIENTO: 2026-12-03\nWEB OFICIAL: https://fundacioninnovation.bankinter.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto reconocimiento y 10.000 € de dotación económica para ganadores.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo (evento de gala en diciembre 2026)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Premio de 10.000 € para periodistas que cubren IA y tecnología; Reconocimiento de la Fundación Innovación Bankinter, entidad de referencia en innovación\nMOTIVOS PARA DESCONFIAR: La oportunidad ya ha finalizado. Los premios fueron entregados el 1 de diciembre de 2026.\nCÓMO PARTICIPAR: No se dispone de URL de inscripción pública; contactar directamente a la Fundación Innovación Bankinter para conocer requisitos y plazos\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/agencia-sinc-canal-extremadura-radio-y-telecinco-ganadores-de-la-i-edicion-de-los-premios-periodisticos-de-innovacion/",
+  "hoursLeft": -76.6,
+  "alertText": "NOMBRE: Premios Periodísticos de Innovación – Primera Edición\nCATEGORÍA: negocio · premios periodísticos\nFECHA DE DESCUBRIMIENTO: 2026-12-04\nWEB OFICIAL: https://fundacioninnovation.bankinter.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto reconocimiento y dotación económica de 10.000 € para los ganadores.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo (evento de gala en diciembre 2026)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Premio de 10.000 € para periodistas que cubren IA y tecnología; Reconocimiento de la Fundación Innovación Bankinter, entidad de referencia en innovación\nMOTIVOS PARA DESCONFIAR: La oportunidad ya ha finalizado. Los premios fueron entregados el 1 de diciembre de 2026.\nCÓMO PARTICIPAR: Contactar directamente a la Fundación Innovación Bankinter para conocer requisitos y plazos de participación\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/agencia-sinc-canal-extremadura-radio-y-telecinco-ganadores-de-la-i-edicion-de-los-premios-periodisticos-de-innovacion/",
   "firstSeenAt": "2026-12-03T02:42:35Z",
-  "lastSeenAt": "2026-12-03T02:42:35Z",
-  "runId": "run-20261203-0242",
+  "lastSeenAt": "2026-12-04T04:35:07Z",
+  "runId": "run-20261204-0435",
   "aliases": [
    "news-elreferente-es-actualidad-agencia-sinc-canal-extremadura-radio-y-telecinco-ganadores"
+  ]
+ },
+ {
+  "name": "Staria Technologies",
+  "category": "startups",
+  "subcategory": "energia_renovable",
+  "kind": "activa",
+  "description": "Staria Technologies desarrolla sistemas de alumbrado exterior autónomos alimentados por energía solar, sin necesidad de conexión a la red eléctrica.",
+  "officialUrl": "https://stariatech.com/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Distribuidores en Sevilla, Almería y proyectos en Fuentes de Andalucía, Puerto de Sevilla y el metro de Alcalá de Guadaíra.",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "No se indica inversión mínima ni participación pública",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": true,
+  "liquidity": "nula",
+  "exitNotes": "Salida dependerá de venta de participación en ronda futura o adquisición.",
+  "horizon": "medio plazo (2-5 años)",
+  "deadline": null,
+  "potential": "alto potencial en mercados de iluminación exterior y zonas remotas, alineado con objetivos de sostenibilidad.",
+  "difficulty": "media",
+  "timeNeeded": "alto compromiso de seguimiento y networking",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "soluciones de alumbrado exterior autónomo sin red · Verificador: Soluciones de alumbrado solar autónomo con gestión inteligente.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.5,
+    "why": "crecimiento del mercado de iluminación sostenible y proyectos internacionales · Verificador: Mercado en expansión por eficiencia energética y sostenibilidad.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.0,
+    "why": "sector de iluminación pública y privada con demanda de soluciones off‑grid · Verificador: Demanda clara en infraestructuras públicas y zonas remotas.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 6.0,
+    "why": "CEO y cofundador Miguel Domingo y apoyo de Fundalogy · Verificador: Fundada en 2021, CEO Miguel Domingo, respaldada por Fundalogy.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 4.5,
+    "why": "apoyo financiero de Fundalogy, sin datos de rondas públicas · Verificador: Financiación privada institucional (Fundalogy), sin rondas abiertas al público.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 5.5,
+    "why": "red de más de 12 distribuidores y presencia en España y Chile · Verificador: Red de distribuidores activa, pero sin comunidad de inversores retail.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "proyectos ya instalados en varios municipios y en la Ruta 5 Panamericana · Verificador: Proyectos en España y Chile (Ruta 5 Panamericana).",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "existen otras soluciones solares, pero no se detalla competencia directa · Verificador: Sector con competencia creciente en iluminación solar.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 5.5,
+    "why": "tecnología solar consolidada, pero integración IoT y gestión energética son complejas · Verificador: Dependencia de integración IoT y durabilidad de componentes.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 4.0,
+    "why": "falta de información financiera pública y ausencia de ronda de inversión abierta · Verificador: Alto riesgo al ser una startup en fase de crecimiento sin liquidez. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 8.5,
+    "why": "operaciones y distribuidores activos en varias regiones españolas · Verificador: Sede en Córdoba, operaciones confirmadas en Andalucía.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 4.0,
+    "why": "no hay mercado secundario ni historial de exits para la startup · Verificador: Inexistencia de mercado secundario o plan de salida claro para minoristas.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "falta_datos_financieros",
+    "severity": "alta",
+    "detail": "No se publican estados financieros ni montos de inversión mínima"
+   },
+   {
+    "code": "no_inversion_publica",
+    "severity": "alta",
+    "detail": "La empresa no ofrece participación pública; es una startup privada financiada por capital riesgo institucional."
+   },
+   {
+    "code": "falta_liquidez",
+    "severity": "critica",
+    "detail": "Inversión ilíquida sin mercado secundario para recuperar capital."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La empresa existe y tiene actividad real, pero no es una oportunidad de inversión abierta al público minorista. La entrada de Fundalogy es una operación de capital riesgo/impacto privado, no una oferta pública de valores. No hay mecanismos de participación directa para inversores particulares."
+   }
+  ],
+  "distrust": [
+   "falta de información financiera pública",
+   "no se especifica monto de inversión mínima"
+  ],
+  "whyInteresting": [
+   "solución sostenible que reduce emisiones de CO₂",
+   "aplicación en zonas remotas sin infraestructura eléctrica",
+   "apoyo de una fundación bancaria (Fundalogy)"
+  ],
+  "howToParticipate": [
+   "1. Monitorizar futuras rondas de financiación anunciadas por Staria Technologies o Fundalogy.",
+   "2. Contactar directamente a Staria para expresar interés en inversión.",
+   "3. Evaluar oportunidades de crowdfunding o ángeles inversionistas que puedan surgir."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "fracaso tecnológico",
+   "baja adopción del mercado",
+   "competencia más avanzada",
+   "problemas regulatorios"
+  ],
+  "earlySignals": [
+   "acuerdo con Fundalogy",
+   "proyectos en España y Chile",
+   "red de distribuidores"
+  ],
+  "signals": {
+   "distribuidores": 12
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "No es una plataforma de financiación participativa ni un producto financiero regulado bajo MiCA. Es una empresa operativa (SL) que recibe inversión privada.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/startups/fundalogy-apoya-a-la-startup-staria-y-sus-soluciones-de-iluminacion-solar-inteligente/"
+   },
+   {
+    "title": "Web oficial Staria Technologies",
+    "url": "https://stariatech.com/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La empresa existe y tiene actividad real, pero no es una oportunidad de inversión abierta al público minorista. La entrada de Fundalogy es una operación de capital riesgo/impacto privado, no una oferta pública de valores. No hay mecanismos de participación directa para inversores particulares.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-04",
+  "id": "web-stariatech-com",
+  "isNew": true,
+  "score": 20,
+  "rawScore": 54.7,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)",
+   "Tope 20: riesgo crítico (falta_liquidez)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "falta_datos_financieros",
+    "severity": "alta",
+    "detail": "No se publican estados financieros ni montos de inversión mínima"
+   },
+   {
+    "code": "no_inversion_publica",
+    "severity": "alta",
+    "detail": "La empresa no ofrece participación pública; es una startup privada financiada por capital riesgo institucional."
+   },
+   {
+    "code": "falta_liquidez",
+    "severity": "critica",
+    "detail": "Inversión ilíquida sin mercado secundario para recuperar capital."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La empresa existe y tiene actividad real, pero no es una oportunidad de inversión abierta al público minorista. La entrada de Fundalogy es una operación de capital riesgo/impacto privado, no una oferta pública de valores. No hay mecanismos de participación directa para inversores particulares."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "soluciones de alumbrado exterior autónomo sin red · Verificador: Soluciones de alumbrado solar autónomo con gestión inteligente.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.5,
+    "points": 9.0,
+    "why": "crecimiento del mercado de iluminación sostenible y proyectos internacionales · Verificador: Mercado en expansión por eficiencia energética y sostenibilidad.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "sector de iluminación pública y privada con demanda de soluciones off‑grid · Verificador: Demanda clara en infraestructuras públicas y zonas remotas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 6.0,
+    "points": 6.0,
+    "why": "CEO y cofundador Miguel Domingo y apoyo de Fundalogy · Verificador: Fundada en 2021, CEO Miguel Domingo, respaldada por Fundalogy.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 4.5,
+    "points": 3.1,
+    "why": "apoyo financiero de Fundalogy, sin datos de rondas públicas · Verificador: Financiación privada institucional (Fundalogy), sin rondas abiertas al público.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 5.5,
+    "points": 3.9,
+    "why": "red de más de 12 distribuidores y presencia en España y Chile · Verificador: Red de distribuidores activa, pero sin comunidad de inversores retail.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.0,
+    "points": 5.4,
+    "why": "proyectos ya instalados en varios municipios y en la Ruta 5 Panamericana · Verificador: Proyectos en España y Chile (Ruta 5 Panamericana).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "existen otras soluciones solares, pero no se detalla competencia directa · Verificador: Sector con competencia creciente en iluminación solar.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "tecnología solar consolidada, pero integración IoT y gestión energética son complejas · Verificador: Dependencia de integración IoT y durabilidad de componentes.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "falta de información financiera pública y ausencia de ronda de inversión abierta · Verificador: Alto riesgo al ser una startup en fase de crecimiento sin liquidez. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "operaciones y distribuidores activos en varias regiones españolas · Verificador: Sede en Córdoba, operaciones confirmadas en Andalucía.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "no hay mercado secundario ni historial de exits para la startup · Verificador: Inexistencia de mercado secundario o plan de salida claro para minoristas.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-04T04:35:07Z",
+    "distribuidores": 12.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Staria Technologies\nCATEGORÍA: startups · energia_renovable\nFECHA DE DESCUBRIMIENTO: 2026-12-04\nWEB OFICIAL: https://stariatech.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial en mercados de iluminación exterior y zonas remotas, alineado con objetivos de sostenibilidad.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: medio plazo (2-5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: solución sostenible que reduce emisiones de CO₂; aplicación en zonas remotas sin infraestructura eléctrica; apoyo de una fundación bancaria (Fundalogy)\nMOTIVOS PARA DESCONFIAR: No se publican estados financieros ni montos de inversión mínima; La empresa no ofrece participación pública; es una startup privada financiada por capital riesgo institucional.; Inversión ilíquida sin mercado secundario para recuperar capital.; El verificador tiene dudas: La empresa existe y tiene actividad real, pero no es una oportunidad de inversión abierta al público minorista. La entrada de Fundalogy es una operación de capital riesgo/impacto privado, no una oferta pública de valores. No hay mecanismos de participación directa para inversores particulares.; falta de información financiera pública; no se especifica monto de inversión mínima\nCÓMO PARTICIPAR: 1. Monitorizar futuras rondas de financiación anunciadas por Staria Technologies o Fundalogy.; 2. Contactar directamente a Staria para expresar interés en inversión.; 3. Evaluar oportunidades de crowdfunding o ángeles inversionistas que puedan surgir.\nQUÉ PODRÍA HACERME PERDER EL DINERO: fracaso tecnológico; baja adopción del mercado; competencia más avanzada; problemas regulatorios\nFUENTES: https://elreferente.es/startups/fundalogy-apoya-a-la-startup-staria-y-sus-soluciones-de-iluminacion-solar-inteligente/ | https://stariatech.com/",
+  "firstSeenAt": "2026-12-04T04:35:07Z",
+  "lastSeenAt": "2026-12-04T04:35:07Z",
+  "runId": "run-20261204-0435",
+  "aliases": [
+   "news-elreferente-es-startups-fundalogy-apoya-a-la-startup-staria-y-sus-soluciones-de-ilumi"
   ]
  },
  {

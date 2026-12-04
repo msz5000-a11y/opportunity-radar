@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T02:46:29Z",
+ "generatedAt": "2026-12-04T04:39:00Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 72,
+ "studied": 75,
  "selected": [],
  "nearMisses": [
   {
@@ -71,6 +71,33 @@
    "hasManual": true
   },
   {
+   "id": "web-adra-riojaalta-org",
+   "name": "Convocatoria LEADER Rioja Alta 2026",
+   "category": "startups",
+   "score": 60,
+   "adjustedScore": 60,
+   "risk": "medio",
+   "officialUrl": "https://www.adra-riojaalta.org/",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": true,
+    "vigente": true
+   },
+   "passed": 8,
+   "failed": [
+    "Nota del radar de 70/100 o más"
+   ],
+   "hasManual": true
+  },
+  {
    "id": "web-bfhc-es",
    "name": "Business Factory Health&Care Incubation Program",
    "category": "startups",
@@ -95,34 +122,6 @@
    "failed": [
     "Nota del radar de 70/100 o más",
     "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": true
-  },
-  {
-   "id": "web-adra-riojaalta-org",
-   "name": "Convocatoria LEADER Rioja Alta 2026",
-   "category": "startups",
-   "score": 60,
-   "adjustedScore": 60,
-   "risk": "medio",
-   "officialUrl": "https://www.adra-riojaalta.org/",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": false,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": true,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Verificada por un segundo modelo de IA independiente"
    ],
    "hasManual": true
   },
@@ -316,59 +315,71 @@
   },
   "web-adra-riojaalta-org": {
    "segundaOpinion": {
-    "veredicto": "dudosa",
-    "motivo": "La subvención no está garantizada y depende de la valoración del proyecto frente a otros candidatos.",
+    "veredicto": "confirmada",
+    "motivo": "La convocatoria es pública, disponible para residentes de Rioja Alta y ofrece una subvención sin devolución de hasta 80.000 €",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": true,
-    "explicacion": "La convocatoria ofrece una ayuda sin devolución de hasta 80.000 €, por lo que el beneficio económico es la subvención misma."
+    "explicacion": "Se concede una ayuda pública sin devolución que puede cubrir gran parte del presupuesto del proyecto"
    },
-   "resumen": "Convocatoria LEADER Rioja Alta 2026 que permite solicitar una subvención pública de hasta 80.000 € para proyectos innovadores en la zona. No requiere devolución y está dirigida a emprendedores locales.",
-   "cuantoPoner": "2000",
+   "resumen": "Financiación pública sin devolución para proyectos innovadores en Rioja Alta. Se puede solicitar una subvención de hasta 80.000 €",
+   "cuantoPoner": "2000 €",
    "antesDeEmpezar": [
-    "Verificar que el proyecto cumpla con los requisitos de la convocatoria LEADER para Rioja Alta.",
-    "Consultar la fecha límite de presentación en la sede electrónica de ADRA o el Gobierno de La Rioja.",
-    "Reunir la documentación necesaria (plan de negocio, presupuesto, datos de la empresa y del proyecto)."
+    "Verificar requisitos de la convocatoria LEADER para Rioja Alta",
+    "Confirmar que la empresa o proyecto está dentro de la comarca de Rioja Alta",
+    "Revisar que el proyecto sea innovador y contribuya al desarrollo económico local",
+    "Consultar la fecha límite de presentación de la solicitud",
+    "Confirmar que no haya requisitos de cofinanciación"
    ],
    "pasos": [
     {
      "titulo": "Consultar requisitos",
-     "detalle": "Acceder a la web oficial de ADRA y revisar los criterios de elegibilidad y los plazos de la convocatoria.",
-     "tiempo": "1 día"
+     "detalle": "Acceder a la web oficial de ADRA y revisar los criterios de elegibilidad",
+     "tiempo": "1 día"
     },
     {
      "titulo": "Preparar documentación",
-     "detalle": "Elaborar el plan de negocio, el presupuesto detallado y recopilar los documentos legales de la empresa.",
-     "tiempo": "3 días"
+     "detalle": "Reunir plan de negocio, presupuesto y documentación legal del proyecto",
+     "tiempo": "1-2 semanas"
     },
     {
-     "titulo": "Presentar solicitud",
-     "detalle": "Acceder al portal de la entidad gestora, rellenar el formulario y adjuntar los documentos requeridos.",
-     "tiempo": "1 día"
+     "titulo": "Rellenar formulario",
+     "detalle": "Acceder al portal de la entidad gestora y completar el formulario de solicitud",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Adjuntar documentos",
+     "detalle": "Subir los archivos requeridos y verificar que no falte nada",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Enviar solicitud",
+     "detalle": "Confirmar envío y guardar copia de la confirmación",
+     "tiempo": "1 día"
     },
     {
      "titulo": "Esperar resolución",
-     "detalle": "Seguir el proceso de evaluación y esperar la notificación de aprobación.",
-     "tiempo": "varía (depende de la convocatoria)"
+     "detalle": "Seguir el estado de la solicitud y responder a posibles requerimientos",
+     "tiempo": "2-4 semanas"
     }
    ],
-   "planDeSalida": "Una vez aprobada, la subvención se desembolsa en la cuenta de la empresa; no hay necesidad de retirar beneficios ni de plan de salida, salvo que el proyecto no cumpla las condiciones y se requiera devolución.",
+   "planDeSalida": "Una vez aprobada, la subvención se desembolsa y se puede usar para financiar el proyecto; no hay salida de inversión ya que es no reembolsable",
    "senalesDeAlarma": [
     "Rechazo de la solicitud por no cumplir requisitos",
-    "Incumplimiento de las condiciones de la subvención"
+    "Incumplimiento de condiciones y posible devolución"
    ],
    "erroresTipicos": [
-    "No cumplir con los requisitos de elegibilidad",
-    "Presentar documentación incompleta o incorrecta",
-    "No seguir las instrucciones de la convocatoria"
+    "No cumplir requisitos de la convocatoria",
+    "No presentar documentación completa",
+    "No cumplir con la normativa de la zona"
    ],
-   "fiscalidad": "La subvención se considera ingreso tributario y debe incluirse en la declaración de la renta (IRPF) como rendimiento del capital o actividad económica, salvo que la normativa exima su tributación. Se recomienda consultar con un asesor fiscal.",
-   "tiempoNecesario": "Estimado 5 días de trabajo administrativo, más tiempo de espera para la resolución.",
+   "fiscalidad": "La subvención se considera ingreso exento de IRPF si se destina a gastos de inversión, pero debe declararse en la declaración de la renta. Se recomienda confirmar con un asesor fiscal",
+   "tiempoNecesario": "Preparar documentación y presentar la solicitud: estimado 2-4 semanas de trabajo",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-11-27T01:49:54Z",
+   "generadoEn": "2026-12-04T04:39:07Z",
    "fichaScore": 60
   },
   "web-madrid-es": {
@@ -424,12 +435,14 @@
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-03T02:46:29Z",
+  "at": "2026-12-04T04:39:07Z",
   "status": 200
  }
 }
