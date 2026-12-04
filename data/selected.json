@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:39:00Z",
+ "generatedAt": "2026-12-04T15:12:48Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,36 +40,9 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 75,
+ "studied": 78,
  "selected": [],
  "nearMisses": [
-  {
-   "id": "web-madrid-es",
-   "name": "DesafIA Madrid – Proyectos piloto de IA",
-   "category": "startups",
-   "score": 75,
-   "adjustedScore": 75,
-   "risk": "medio",
-   "officialUrl": "https://www.madrid.es",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": true,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 8,
-   "failed": [
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": true
-  },
   {
    "id": "web-adra-riojaalta-org",
    "name": "Convocatoria LEADER Rioja Alta 2026",
@@ -161,6 +134,34 @@
    "adjustedScore": 52,
    "risk": "medio",
    "officialUrl": "https://aliasrobotics.com/",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": false
+  },
+  {
+   "id": "web-uphold-com",
+   "name": "Uphold tokenized securities platform (Europa)",
+   "category": "cripto",
+   "score": 50,
+   "adjustedScore": 50,
+   "risk": "bajo",
+   "officialUrl": "https://uphold.com",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -381,68 +382,15 @@
    "webLeida": false,
    "generadoEn": "2026-12-04T04:39:07Z",
    "fichaScore": 60
-  },
-  "web-madrid-es": {
-   "segundaOpinion": {
-    "veredicto": "confirmada",
-    "motivo": "No requiere inversión y no implica riesgo financiero",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "El programa no ofrece retorno económico directo, solo colaboración y posibles oportunidades de empleo"
-   },
-   "resumen": "DesafIA Madrid es un programa público que financia ocho proyectos piloto de IA en la ciudad, sin requerir inversión de terceros. Su objetivo es mejorar servicios públicos y crear métricas operativas, con posibilidad de escalado a otras ciudades.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar que el programa sigue activo en la web del Ayuntamiento",
-    "Confirmar que las startups están abiertas a colaboraciones o empleo",
-    "Revisar que no haya requisitos de inversión o costes ocultos"
-   ],
-   "pasos": [
-    {
-     "titulo": "Seguir comunicados",
-     "detalle": "Suscribirse a boletines y seguir las redes sociales del Ayuntamiento de Madrid para recibir actualizaciones sobre el programa",
-     "tiempo": "30 min/mes"
-    },
-    {
-     "titulo": "Contactar startups",
-     "detalle": "Enviar un correo electrónico a las startups seleccionadas presentando tu perfil y proponiendo colaboración o empleo",
-     "tiempo": "1-2 h"
-    },
-    {
-     "titulo": "Explorar oportunidades",
-     "detalle": "Participar en reuniones o eventos organizados por el Ayuntamiento para conocer las necesidades de las startups",
-     "tiempo": "1-2 h"
-    }
-   ],
-   "planDeSalida": "No hay salida financiera; puedes dejar de participar en cualquier momento sin coste",
-   "senalesDeAlarma": [
-    "Esperar retorno económico sin inversión",
-    "Creer que el programa es una oportunidad de inversión"
-   ],
-   "erroresTipicos": [
-    "Interpretar la colaboración como inversión",
-    "No comprobar la vigencia del programa"
-   ],
-   "fiscalidad": "No se generan ingresos, por lo que no hay retención en IRPF. Si obtienes empleo, se aplican las normativas habituales de IRPF y Seguridad Social. Consulta con un asesor fiscal para confirmar.",
-   "tiempoNecesario": "Poco tiempo; estimado 1-2 h al mes",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": false,
-   "generadoEn": "2026-11-29T18:06:20Z",
-   "fichaScore": 75
   }
  },
  "ai": {
-  "used": 1,
+  "used": 0,
   "errors": [],
-  "calls": {
-   "groq": 1
-  }
+  "calls": {}
  },
  "geminiDiagnostic": {
-  "at": "2026-12-04T04:39:07Z",
+  "at": "2026-12-04T15:12:48Z",
   "status": 200
  }
 }
