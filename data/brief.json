@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T04:59:21Z",
- "checkedAt": "2026-12-04T04:59:21Z",
- "attemptedAt": "2026-12-04T04:59:21Z",
+ "generatedAt": "2026-12-04T08:12:51Z",
+ "checkedAt": "2026-12-04T08:12:51Z",
+ "attemptedAt": "2026-12-04T08:12:51Z",
  "spend": {
   "date": "2026-12-04",
   "usd": 0.0
@@ -33,13 +33,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-03T08:11:44Z",
-   "checkedAt": "2026-12-03T08:11:44Z",
+   "generatedAt": "2026-12-04T08:12:51Z",
+   "checkedAt": "2026-12-04T08:12:51Z",
    "ok": true,
    "error": null,
-   "fingerprint": "6ccd5d49f2f89ce4",
+   "fingerprint": "01d738a40f4931b6",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.6-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -48,114 +48,113 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 7,
+    "startups": 8,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 20
+    "extra": 25
    },
-   "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
-   "descartado": "Descartadas acciones cíclicas de transporte marítimo por riesgo de trampa de valor, criptoactivos en calentón por alto riesgo y startups que exigían tickets superiores a 1.000 €.",
+   "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
+   "descartado": "Descartadas startups con tickets mínimos superiores a 1.000 € y acciones cíclicas que carecen de señal clara de ruptura técnica.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st2",
-       "titulo": "Bono Microwd 2026 en Startupxplore",
-       "resumen": "Emisión de deuda corporativa para microcréditos con cupón anual fijo del 10 % gestionada a través de plataforma autorizada por la CNMV.",
-       "por_que": "Encaja exactamente con tu límite de ticket (1.000 €) y tu perfil de riesgo medio, ofreciendo rendimiento predecible sin la volatilidad de entrar en capital.",
+       "ref": "st7",
+       "titulo": "e-miRgency",
+       "resumen": "Startup biotecnológica que desarrolla un sistema de monitorización del cáncer mediante biopsia líquida rápida.",
+       "por_que": "Su ticket mínimo de 1.000 € encaja exactamente con tu límite de capital y la ronda se canaliza a través de Capital Cell, plataforma regulada en España.",
        "pasos": [
-        "Registrarse y verificar identidad en Startupxplore.",
-        "Revisar el folleto de emisión y garantías del bono.",
-        "Suscribir el importe mínimo de 1.000 € antes del cierre."
+        "Revisa la memoria científica y financiera en la plataforma Capital Cell.",
+        "Verifica el plazo restante de la campaña (quedan 23 días).",
+        "Si te convence el proyecto, realiza la aportación mínima de 1.000 € desde tu perfil."
        ],
        "coste": "1.000 € (ticket mínimo)",
-       "plazo": "2028-03-02",
-       "potencial": "Cupón anual pactado del 10 % hasta vencimiento.",
+       "plazo": "23 días restantes",
+       "potencial": "Revalorización a largo plazo (salida estimada en 2030 si supera ensayos)",
        "riesgos": [
-        "Riesgo de crédito e impago por parte de la empresa emisora.",
-        "Iliquidez total del capital hasta el vencimiento del bono.",
-        "Falta de cobertura del Fondo de Garantía de Inversiones."
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Plataforma": "Startupxplore",
-        "Ticket mínimo": "1.000 €",
-        "Tipo": "bono",
-        "Cierre": "2028-03-02",
-        "Completado": "12.7 %",
-        "Instrumento": "Bono de deuda",
-        "Cupón anual": "10 %"
-       },
-       "fuentes": [
-        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-       ],
-       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-      },
-      {
-       "ref": "st6",
-       "titulo": "e-miRgency en Capital Cell",
-       "resumen": "Startup de biotecnología y diagnóstico oncológico que monitoriza cáncer mediante análisis molecular en sangre; ronda avanzada al 96 %.",
-       "por_que": "Permite entrar como socio en biotecnología con tu ticket máximo de 1.000 € en una ronda casi completada y regulada.",
-       "pasos": [
-        "Acceder a Capital Cell y revisar métricas de tracción y patentes.",
-        "Evaluar el horizonte de liquidez previsto para 2030.",
-        "Formalizar la inversión si convence la valoración de 5,88 M€."
-       ],
-       "coste": "1.000 € (ticket mínimo)",
-       "plazo": "Quedan 24 días",
-       "potencial": "Multiplicador de capital en caso de adquisición o salida a cotización hacia 2030.",
-       "riesgos": [
-        "Pérdida total del capital si fallan las pruebas clínicas o regulatorias.",
-        "Inversión ilíquida a largo plazo (mínimo 4-5 años).",
-        "Dilución en rondas posteriores de financiación."
+        "Riesgo de pérdida total por fallo clínico o regulatorio",
+        "Falta de liquidez hasta un evento de liquidez o adquisición",
+        "Dilución por futuras rondas de financiación"
        ],
        "confianza": "media",
        "datos": {
         "Plataforma": "Capital Cell",
         "Ticket mínimo": "1.000 €",
         "Tipo": "acciones",
-        "Cierre": "quedan 24 días",
-        "Completado": "96.2 %",
+        "Cierre": "quedan 23 días",
+        "Completado": "96.7 %",
         "Valoración pre-money": "5.889.050 €",
-        "Objetivo financiado": "96,2 %",
-        "Horizonte estimado": "2030"
+        "Participación ofreciendo": "14,5 %"
        },
        "fuentes": [
         "https://capitalcell.com/campaign/e-mirgency/"
        ],
        "enlace": "https://capitalcell.com/campaign/e-mirgency/"
+      },
+      {
+       "ref": "st4",
+       "titulo": "Bono Microwd 2026",
+       "resumen": "Emisión de bonos de impacto social para financiar microcréditos a mujeres emprendedoras.",
+       "por_que": "Permite acceder a renta fija al 10 % anual en una plataforma regulada (Startupxplore) ajustándose a tu presupuesto de 1.000 €.",
+       "pasos": [
+        "Accede a Startupxplore y revisa el folleto de la emisión de bonos.",
+        "Comprueba las fechas de pago de cupones y amortización del principal.",
+        "Invierte 1.000 € directamente en el bono."
+       ],
+       "coste": "1.000 € (ticket mínimo)",
+       "plazo": "Cierre de convocatoria en plataforma",
+       "potencial": "Cupón del 10 % anual en renta fija",
+       "riesgos": [
+        "Riesgo de impago de la cartera de microcréditos",
+        "Iliquidez del instrumento hasta el vencimiento",
+        "Riesgo de crédito de la plataforma o emisor"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Plataforma": "Startupxplore",
+        "Ticket mínimo": "1.000 €",
+        "Tipo": "bono",
+        "Cierre": "2028-03-02",
+        "Completado": "12.7 %",
+        "Rentabilidad": "10 % anual",
+        "Tipo de activo": "Bono de renta fija"
+       },
+       "fuentes": [
+        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+       ],
+       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
       }
      ],
-     "nota": "Descartada Mygocu por exigir ticket mínimo de 5.000 €, fuera de tu presupuesto de 1.000 €."
+     "nota": "Solo se muestran startups en plataformas reguladas con ticket mínimo de 1.000 € o inferior."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl15",
-       "titulo": "Agente IA de captación y reservas para autónomos del hogar (SalesShortcut)",
-       "resumen": "Automatización que posiciona y gestiona citas de clientes para fontaneros, electricistas y pintores autónomos; factura 3.128 $/mes con +237 % de crecimiento.",
-       "por_que": "Resuelve un dolor enorme en Valencia tras obras y reparaciones: el gremio no atiende llamadas mientras trabaja. Puedes montarlo integrando WhatsApp con Make/OpenAI sin programar.",
+       "ref": "cl32",
+       "titulo": "SalesShortcut: Asistente de citas por WhatsApp para autónomos del hogar",
+       "resumen": "SaaS que atiende y califica clientes de fontanería, electricidad o reformas a través de WhatsApp y agenda citas automáticamente.",
+       "por_que": "Los pequeños instaladores en España pierden clientes por no contestar mientras trabajan. Se puede construir con herramientas sin código (Softr, Make y WhatsApp API) gestionando todo desde el móvil.",
        "pasos": [
-        "Crear un bot conversacional en WhatsApp con herramientas no-code (Make + Landbot/WhatsApp API).",
-        "Conectar el bot a Google Calendar para agendar visitas de presupuesto.",
-        "Ofrecerlo a 3 fontaneros o instaladores locales cobrando cuota mensual de 50-90 €."
+        "Crea una página de aterrizaje básica orientada a electricistas y fontaneros locales.",
+        "Configura una automatización en Make conectada a OpenAI y a WhatsApp Business.",
+        "Ofrece un mes de prueba a 3 profesionales de tu entorno en Valencia para validar el flujo."
        ],
-       "coste": "200 € - 500 € en suscripciones no-code y captación",
-       "plazo": "sin plazo",
-       "potencial": "Ingresos recurrentes (SaaS/servicio) de 500 € a 1.500 €/mes con 15-20 clientes locales.",
+       "coste": "300 € - 600 € (herramientas sin código y consumo de API)",
+       "plazo": "Sin plazo",
+       "potencial": "Cobro recurrente de 30 € a 50 € al mes por profesional",
        "riesgos": [
-        "Coste de adquisición si los autónomos son reacios a la tecnología.",
-        "Dependencia de las políticas y tarifas de WhatsApp Cloud API.",
-        "Soporte y atención inicial demandante desde el móvil."
+        "Resistencia inicial de los autónomos a usar herramientas digitales",
+        "Respuestas imprecisas de la IA si la solicitud del cliente es muy compleja",
+        "Coste recurrente de las API si no se cobra suscripción desde el inicio"
        ],
        "confianza": "alta",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "3.128 $",
-        "Ingresos del modelo original": "3.128 $/mes",
-        "Crecimiento verificado": "+237 % en 30 días",
-        "Barrera técnica": "Baja (automatizaciones sin código)"
+        "Ingresos 30 días": "3.008 $",
+        "Ingresos origen": "1.550 $ MRR (+155 % mensual)",
+        "Modelo de negocio": "SaaS B2B",
+        "Coste estimado MVP": "300 - 600 €"
        },
        "fuentes": [
         "https://trustmrr.com/startup/salesshortcut-inc"
@@ -163,81 +162,53 @@
        "enlace": "https://trustmrr.com/startup/salesshortcut-inc"
       },
       {
-       "ref": "cl26",
-       "titulo": "Marketplace de venta directa de fotos en eventos (ZebraSnap)",
-       "resumen": "Plataforma donde fotógrafos de eventos deportivos o fiestas suben fotos y los asistentes las compran al instante mediante búsqueda o reconocimiento; factura 142.939 $/mes.",
-       "por_que": "Aplicable de inmediato a carreras populares, torneos y fallas en la Comunidad Valenciana, subcontratando el montaje no-code en Bubble o FlutterFlow a un freelance.",
+       "ref": "cl1",
+       "titulo": "HandyPanda: Reparto exprés de materiales a pie de obra",
+       "resumen": "Servicio de suministro urgente de consumibles y herramientas pequeñas para reformistas a domicilio o en obra.",
+       "por_que": "Los reformistas pierden horas desplazándose cuando falta un repuesto básico. Con acuerdos en ferreterías locales y pedidos por WhatsApp puedes validar el negocio sin programar.",
        "pasos": [
-        "Diseñar el flujo en una plantilla marketplace en FlutterFlow o Bubble vía freelance en Fiverr/Upwork.",
-        "Integrar pasarela Stripe para cobros y descarga automática.",
-        "Validar en una carrera popular o evento deportivo local asociándote con un fotógrafo local."
+        "Cierra un acuerdo de comisión con 2 ferreterías o almacenes de tu zona.",
+        "Crea un catálogo digital sencillo en WhatsApp Business o Glide.",
+        "Promociona el servicio entre pequeños contratistas y reformistas de tu municipio."
        ],
-       "coste": "600 € - 1.200 € contratando freelance para el MVP",
-       "plazo": "sin plazo",
-       "potencial": "Comisión del 15-25 % por cada foto vendida a los asistentes.",
+       "coste": "500 € - 1.000 € (publicidad local y logística inicial)",
+       "plazo": "Sin plazo",
+       "potencial": "Margen del 10-15 % en suministros más tasa fija por entrega rápida",
        "riesgos": [
-        "Resistencia de los eventos si ya tienen acuerdos de fotografía.",
-        "Coste de almacenamiento en la nube para imágenes en alta resolución.",
-        "Estacionalidad de eventos deportivos y festivos."
+        "Falta de inventario inmediato en las tiendas asociadas",
+        "Gestión de la logística de entrega a tiempo",
+        "Márgenes reducidos en materiales de construcción estándar"
        ],
        "confianza": "media",
        "datos": {
-        "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "142.939 $",
-        "Ingresos 30d del original": "142.939 $",
-        "Modelo de monetización": "Comisión por transacción",
-        "Ejecución recomendada": "Freelance + plantilla no-code"
+        "Fuente": "Ideas del radar",
+        "País de origen": "India",
+        "Financiación origen": "1 M $ en India",
+        "Tracción": ">10.000 pedidos",
+        "Coste estimado MVP": "500 - 1.000 €"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/zebrasnap"
+        "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
        ],
-       "enlace": "https://trustmrr.com/startup/zebrasnap"
+       "enlace": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
       }
      ],
-     "nota": "Descartados los modelos de hardware o IA de nivel de ingeniería profunda (chips, EDA) por requerir ordenadores y alta capacidad de programación."
+     "nota": "Propuestas adaptadas para ejecutar con bajo capital inicial y herramientas no-code."
     },
     "accion": {
      "picks": [],
-     "nota": "Ninguna acción cumple los criterios hoy. Casi toda la lista está copada por navieras de transporte de crudo y gas (Scorpio, Teekay, Hafnia, Dorian): cotizan a múltiplos bajos engañosos por estar en pico de ciclo económico y ninguna presenta señal técnica de ruptura alcista limpia."
+     "nota": "Ninguna acción de la lista presenta actualmente señal clara de ruptura técnica. Además, las empresas con mejores métricas son navieras altamente cíclicas cuyo bajo PER puede resultar engañoso."
     },
     "ayudas": {
      "picks": [],
-     "nota": "La base de datos nacional no registra hoy convocatorias competitivas activas que encajen específicamente para tu perfil de persona física/emprendedor en la provincia de Valencia."
+     "nota": "No hay convocatorias de ayudas públicas abiertas registradas en el radar en este momento."
     },
     "extra": {
-     "picks": [
-      {
-       "ref": "eb:CRM:2026-12-02",
-       "titulo": "Salesforce bate previsiones (+19,2 % en BPA)",
-       "resumen": "Salesforce superó con claridad el consenso de Wall Street reportando un BPA de 4,14 $ frente a los 3,47 $ proyectados, mostrando resistencia en el software corporativo.",
-       "por_que": "Muestra la dirección y solidez del sector SaaS empresarial tras meses de incertidumbre sobre el impacto de la IA en los ingresos de software.",
-       "pasos": [
-        "Seguir la conferencia de analistas para evaluar guía de suscripciones SaaS.",
-        "No entrar con compras inmediatas impulsivas; esperar consolidación técnica."
-       ],
-       "coste": "no consta",
-       "plazo": "sin plazo",
-       "potencial": "Efecto arrastre positivo sobre el sector de software empresarial.",
-       "riesgos": [
-        "Volatilidad posterior a resultados trimestrales.",
-        "Desaceleración macroeconómica global que recorte presupuestos corporativos."
-       ],
-       "confianza": "alta",
-       "datos": {
-        "BPA reportado": "4,14 $",
-        "BPA esperado": "3,47 $",
-        "Sorpresa positiva": "+19,2 %"
-       },
-       "fuentes": [
-        "https://finance.yahoo.com/quote/CRM"
-       ],
-       "enlace": "https://finance.yahoo.com/quote/CRM"
-      }
-     ],
-     "nota": "Descartadas las subidas especulativas de criptomonedas (Ritual, EVAA) por tratarse de bombeos de volatilidad extrema expresamente contrarios a tus preferencias."
+     "picks": [],
+     "nota": "Eventos del mercado de software y ciberseguridad alineados con tus intereses."
     }
    },
-   "descartados_por_validacion": 0
+   "descartados_por_validacion": 2
   },
   "ella": {
    "profile": {
@@ -261,13 +232,13 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-02T10:14:22Z",
-   "checkedAt": "2026-12-03T08:11:44Z",
+   "generatedAt": "2026-12-04T08:12:51Z",
+   "checkedAt": "2026-12-04T08:12:51Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -276,15 +247,15 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 6,
+    "startups": 8,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 15
+    "extra": 25
    },
    "casa": {
-    "generatedAt": "2026-12-04T04:59:21Z",
-    "checkedAt": "2026-12-04T04:59:21Z",
+    "generatedAt": "2026-12-04T08:12:51Z",
+    "checkedAt": "2026-12-04T08:12:51Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -292,27 +263,84 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 1,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He buscado modelos validados internacionalmente de bajo coste en gastronomía artesanal, arte infantil presencial y servicios gráficos B2B, descartando opciones con inventarios voluminosos o costes de local.",
+    "nota": "He buscado opciones caseras sin gran stock que conecten la cocina, los niños y el diseño artesanal con el mercado de Valencia, descartando modelos de franquicias o intermediación.",
     "oportunidades_locales": [
      {
-      "titulo": "Plataforma Relevo del CEEI Valencia",
-      "que_es": "Programa gratuito de asesoramiento para emprendedores locales que buscan dar continuidad o iniciar negocios en la zona.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
+      "titulo": "Ayudas para autónomos y cuota cero de la Comunitat Valenciana",
+      "que_es": "Subvenciones dirigidas al fomento del trabajo autónomo y bonificación de cuotas para nuevos emprendedores en la región.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
+     },
+     {
+      "titulo": "Mercado Artesano Russafira y Mercados de Navidad de Valencia",
+      "que_es": "Ferias locales de artesanía y gastronomía donde exponer, validar productos y captar clientes cara a cara.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBjMnh1T0x1YWFMSUtzOVRmUHN4QWRzZHZ6c3Y3MlRnbGdjS2xOMmRpVnhUVy1pUF9WQkR3U0RsOFo2OFJzOHpmdFltUURCWHg1aTNsZ0NxSVlpYUxYS2Nmc0Nsb0JydGtLVG9TN29veWw2RnByN1NkMGt0UHR6dFZlelFsQXpIZEt5VnRzZFozQQ?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "cec99f21b",
+      "fecha": "2026-12-04T08:12:51Z",
+      "nueva": true,
+      "titulo": "Taller Artesanal de Velas Aromáticas Escultóricas y Personalizadas para Eventos y Regalos",
+      "gancho": "Crea piezas de decoración aromáticas hechas a mano para hogares, bodas y regalos corporativos con gran margen de beneficio.",
+      "que_es": "Creación y venta online de velas decorativas con formas geométricas, vegetales o escultóricas fabricadas con cera de soja ecológica y aceites esenciales. Se venden directamente a clientes finales o en lotes para regalos de eventos y tiendas locales.",
+      "casos": [
+       {
+        "quien": "Business Insider",
+        "pais": "",
+        "resultado": "An exec wanted to better understand entrepreneurs, so he launched a candle company from his kitchen. Here's what he learned.",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGlneDFWaEhKcExJaFMxYzRwUGZVZ2trM2xXT2U2UDZtN0xQUG9pOHlNRUljTFpWbEFlY0hLQmZjaGUzQjl4UVhvb3NGUXNwbENSbVRhYkJ6Tk5vdUlxdVJaa2J4UE43VG43bHRXSkc1R01qSmlwQi1GWm5KMUVtelRXZG5hNjBlNWVHWWdEaFIydlBzZ05YWHhEOEc1QQ?oc=5",
+        "resultado_es": "Un ejecutivo lanzó una empresa de velas desde su cocina para entender a emprendedores"
+       }
+      ],
+      "por_que_tu": "Combina tu pasión por el arte y el diseño de interiores fabricando un producto de bajo coste y alta demanda estética.",
+      "como_empezar": [
+       "Semana 1: Adquiere cera de soja, moldes de silicona de tendencia e hilos de algodón; haz pruebas de quemado y fragancia.",
+       "Semana 2: Fotografía tus velas en ambientes decorativos cuidados.",
+       "Semana 3: Crea tu catálogo para regalos de bodas, bautizos y detalles de empresas.",
+       "Semana 4: Presenta tus muestras a boutiques decorativas y floristerías en Riba-roja de Túria y Valencia."
+      ],
+      "coste_inicial": "160 € (cera vegetal, aceites aromáticos, moldes de silicona, mechas y embalaje ecológico).",
+      "herramientas": [
+       "Jarra para fundir cera al baño maría",
+       "Termómetro de cocina",
+       "Moldes de silicona",
+       "Instagram / Shopify / Etsy"
+      ],
+      "precio": "Velas escultóricas individuales a 12 € - 25 €; mini-velas para eventos desde 3.50 €/unidad.",
+      "primeras_clientas": [
+       "Venta directa a través de perfil estilizado de Instagram y tiendas de decoración en Valencia.",
+       "Participación en mercadillos artesanales y navideños locales."
+      ],
+      "ingresos_posibles": "Estimación prudente de 300 € a 750 €/mes vendiendo entre 30 y 60 piezas o varios lotes pequeños de eventos, con margen bruto del 70-80%.",
+      "horas_semana": "8-12 horas a la semana",
+      "tramites": [
+       "Etiquetado conforme al reglamento europeo CLP/REACH sobre mezclas aromáticas y seguridad.",
+       "Alta en régimen de autónomos (con tarifa plana/cuota cero) e IVA (21%)."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Ajuste técnico preciso de temperaturas para evitar burbujas o imperfecciones en la cera.",
+       "Costes de embalaje protector para envíos por correo."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "arte",
+       "diseño"
+      ]
+     },
+     {
       "id": "c4b15a2f4",
       "fecha": "2026-12-04T04:59:21Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Elaboración Artesanal de Mermeladas Saladas, Chutneys y Salsas Gourmet Embotelladas por Encargo",
       "gancho": "Crea una línea exclusiva de aderezos y conservas gourmet en casa para regalar o vender a tiendas locales.",
       "que_es": "Consiste en cocinar e instalar una marca propia de salsas, chutneys (de higo, cebolla caramelizada, pimiento) y mermeladas saladas para maridar con quesos y carnes. Los vendes por internet en packs de regalo, a particulares para eventos y en pequeños comercios gourmet de Valencia.",
@@ -364,7 +392,7 @@
      {
       "id": "c9559eb2d",
       "fecha": "2026-12-04T04:59:21Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Diseño Visual y Creación de Packs de Contenido para Redes Sociales de Negocios Locales",
       "gancho": "Ayuda a pequeños comercios y profesionales a destacar en redes con gráficos y carruseles visuales de alta calidad.",
       "que_es": "Diseñas desde casa plantillas personalizadas, carruseles educativos e infografías para Instagram y LinkedIn orientados a pequeñas tiendas, inmobiliarias y profesionales independientes que no tienen tiempo para crear sus publicaciones.",
@@ -2359,67 +2387,15 @@
       "temas": [
        "cocina"
       ]
-     },
-     {
-      "id": "cc57b8301",
-      "fecha": "2026-11-27T16:57:42Z",
-      "nueva": false,
-      "titulo": "Diseño de 'Art Kits' para Eventos",
-      "gancho": "Kits de manualidades listos para usar en fiestas infantiles.",
-      "que_es": "Creas cajas temáticas con todo lo necesario para que los niños hagan una actividad artística (pintura, arcilla, collage). Vendes el kit físico o alquilas el material profesional.",
-      "casos": [
-       {
-        "quien": "CNBC",
-        "pais": "",
-        "resultado": "NASA engineer spent $200 to start a side hustle from her closet—now it brings in over $32,000 a month",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcjkzM3hqSWJGLVk4YVU4eWNPNnJMbGxEZTZ5Wm1GWkppRjNzSXFjVUdwV05XS3MzdFlXZzU5RVdWNmpEWGQxOEM5TThNQjRPRVUtdm1ZM2RyYUJuQkVsdkItNEd0TGJDNURMU2N4c0RqXy1JTWp4SVZmYVFHZmZhWnVVRzg0TnI3cGdlZ3AxME9UcU83OEZZMWs5dXBKSVd5M2VzdG9Ya2p4dG_SAbABQVVfeXFMTmJ5UW5sdEFxZ2JvZ0lmb0s4OERjd0RIaGpCdHpEMWVRNkdLLVJJd3ZCNnlEVEpPb3M3aGw0QkhkdHQ0djJUYVlzd21iaTF0QUNCNHpSUHFzQ3U2WUpONndjckZqN1kzdERFNW96cFhQZC00QTFwLXJiVlhMQ2ZJanZkWDNMRTM1QVkxcURkbW0tanFxTVpFT2sybWZZNk1ucXdyZ3pZVGFXT2xuNjhrWVc?oc=5"
-       }
-      ],
-      "por_que_tu": "Combina tu pasión por el arte, el diseño y los niños.",
-      "como_empezar": [
-       "Semana 1: Define 2 temáticas (ej. 'Pequeños Pintores', 'Escultores de Arcilla').",
-       "Semana 2: Compra materiales al por mayor y diseña el packaging.",
-       "Semana 3: Haz fotos profesionales de los kits montados.",
-       "Semana 4: Publica en redes sociales y contacta con organizadores de eventos locales."
-      ],
-      "coste_inicial": "150€ (materiales y packaging).",
-      "herramientas": [
-       "Canva (diseño de guías)",
-       "Instagram",
-       "Material de papelería"
-      ],
-      "precio": "25-40€ por kit.",
-      "primeras_clientas": [
-       "Madres en grupos de WhatsApp",
-       "Centros de ocio infantil en Valencia"
-      ],
-      "ingresos_posibles": "200-500€/mes (estimación basada en venta de 10-15 kits).",
-      "horas_semana": "5-8 horas.",
-      "tramites": [
-       "Alta en IAE",
-       "Cumplimiento normativa de seguridad de juguetes (marcado CE)"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Stock no vendido",
-       "Normativa de seguridad infantil",
-       "Logística"
-      ],
-      "confianza": "media",
-      "temas": [
-       "arte",
-       "niños",
-       "diseño"
-      ]
      }
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "Se han descartado las secciones de startups, bolsa e ideas de negocio por no estar solicitadas, y no hay subvenciones disponibles hoy en el radar.",
+   "descartado": "He descartado todas las secciones excepto 'ayudas' según tu solicitud expresa, y no he incluido ninguna ayuda por falta de convocatorias vigentes que cumplan los requisitos.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "No consta ninguna convocatoria abierta en la BDNS en este rastreo para inicio de actividad o emprendimiento en Riba-roja de Túria o Comunitat Valenciana."
+     "nota": "Tras consultar la Base de Datos Nacional de Subvenciones (BDNS) con filtros para la Comunitat Valenciana y autónomos/pymes, no hay convocatorias abiertas que encajen con tu perfil actual. Te recomiendo revisar el portal 'GVA Emprende' mensualmente."
     }
    },
    "descartados_por_validacion": 0
@@ -2447,13 +2423,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-03T08:11:44Z",
-   "checkedAt": "2026-12-03T08:11:44Z",
+   "generatedAt": "2026-12-04T08:12:51Z",
+   "checkedAt": "2026-12-04T08:12:51Z",
    "ok": true,
    "error": null,
-   "fingerprint": "c4d001a9ff8b9831",
+   "fingerprint": "42bac3e267b0356a",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -2462,101 +2438,184 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 7,
+    "startups": 8,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 20
+    "extra": 25
    },
-   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
-   "descartado": "Discarded high-volatility tokens (RITUAL, EVAA, TRUMP) to comply with your strict rule against memecoins and day-trading risk.",
+   "resumen": "Today for you: 1 open round that fits you, 2 ideas to clone, no undervalued stock breaking out.",
+   "descartado": "Discarded all crypto assets (Starknet, Zcash, Algorand) due to extreme volatility and high risk, which contradicts your medium-risk profile.",
    "secciones": {
     "startups": {
-     "picks": [],
-     "nota": "No regulated equity crowdfunding platforms for retail investors currently operate under Egyptian Financial Regulatory Authority (FRA) licensing. Candidates on Spanish platforms carry currency and cross-border regulatory friction."
+     "picks": [
+      {
+       "ref": "st4",
+       "titulo": "Bono Microwd 2026",
+       "resumen": "Social impact bond focused on microfinance.",
+       "por_que": "Regulated platform with a clear 10% coupon and a ticket size (1000 USD) that fits your maximum limit.",
+       "pasos": [
+        "Register on Startupxplore",
+        "Verify investor profile",
+        "Allocate 1000 USD to the bond"
+       ],
+       "coste": "1000 USD",
+       "plazo": "2028-03-02",
+       "potencial": "10% annual coupon",
+       "riesgos": [
+        "Default risk of the underlying micro-loans",
+        "Lack of liquidity until maturity"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Platform": "Startupxplore",
+        "Minimum ticket": "1.000 €",
+        "Type": "bono",
+        "Closes": "2028-03-02",
+        "Funded": "12.7 %",
+        "Ticket": "1000 USD",
+        "Yield": "10%"
+       },
+       "fuentes": [
+        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+       ],
+       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+      }
+     ],
+     "nota": "Most startup equity rounds listed are either over your ticket limit or on platforms that may not be suitable for non-EU residents. Microwd is the only one fitting your constraints."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl1",
-       "titulo": "HandyPanda — On-demand construction supply delivery",
-       "resumen": "A quick-commerce service connecting small contractors and technicians with local building suppliers for 60-minute job-site delivery.",
-       "por_que": "Egypt's residential repair market experiences frequent job delays over minor missing parts; can be launched with minimal capital using simple messaging channels.",
+       "ref": "cl2",
+       "titulo": "HeyBreez (Voice AI for Arabic)",
+       "resumen": "Bilingual (Arabic-English) AI voice platform for customer service.",
+       "por_que": "High relevance for the Egyptian market where Arabic-English customer service automation is in high demand.",
        "pasos": [
-        "Partner with 3-5 plumbing and electrical hardware shops in high-density areas.",
-        "Create a WhatsApp Business catalog and low-code order form.",
-        "Contract 2 freelance courier drivers on motorbikes.",
-        "Distribute flyers and direct WhatsApp messages to local independent contractors."
+        "Analyze local competitors in Egypt",
+        "Build a prototype using existing LLM APIs (OpenAI/Anthropic)",
+        "Focus on a specific niche (e.g., local e-commerce or banking)"
        ],
-       "coste": "$500 - $2,000",
+       "coste": "10000 - 60000 USD",
        "plazo": "sin plazo",
-       "potencial": "$1,000 - $3,000 monthly revenue after local adoption",
+       "potencial": "High scalability in MENA region",
        "riesgos": [
-        "Cash-on-delivery default and handling risks",
-        "Inventory mismatches at partner hardware stores",
-        "Initial driver dispatch delay"
+        "High competition from established players",
+        "Technical complexity of voice latency"
        ],
        "confianza": "alta",
        "datos": {
         "Source": "Ideas del radar",
-        "Origin": "India",
-        "MVP Capital": "$500 - $2,000",
-        "Target Market": "Egypt (Cairo / Giza urban areas)",
-        "Validation": "$1M Seed round in India"
-       },
-       "fuentes": [
-        "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
-       ],
-       "enlace": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
-      },
-      {
-       "ref": "cl2",
-       "titulo": "HeyBreez — Egyptian Arabic Voice AI for SME Customer Support",
-       "resumen": "Automated voice AI agent platform designed to handle customer support calls specifically in local Egyptian Arabic dialect.",
-       "por_que": "Local Egyptian SMEs face high inbound call volumes, while global AI voice solutions struggle with regional Egyptian speech patterns.",
-       "pasos": [
-        "Build a lightweight API wrapper around existing Arabic speech-to-text models tuned for Egyptian dialect.",
-        "Create a simple call logging interface for appointment scheduling.",
-        "Offer automated booking agents to local private clinics and e-commerce stores.",
-        "Charge a per-call or per-minute SaaS tier."
-       ],
-       "coste": "$1,000 - $2,000",
-       "plazo": "sin plazo",
-       "potencial": "$1,000 - $2,500 MRR from B2B subscriptions",
-       "riesgos": [
-        "Voice recognition errors in noisy environments",
-        "API latency during peak calling hours",
-        "Competition from regional GCC AI startups"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Source": "Ideas del radar",
         "Origin": "UAE",
-        "MVP Capital": "$1,000 - $2,000",
-        "Target Dialect": "Egyptian Arabic (Masri)",
-        "Validation": "$3.8M raised by UAE predecessor"
+        "MVP Cost": "10000 USD"
        },
        "fuentes": [
         "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
        ],
        "enlace": "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
+      },
+      {
+       "ref": "cl11",
+       "titulo": "Cynoia (Collaboration for low connectivity)",
+       "resumen": "Project management and collaboration tool designed for low-connectivity environments.",
+       "por_que": "Perfect fit for the Egyptian market where infrastructure can be inconsistent; proven model in Tunisia.",
+       "pasos": [
+        "Study the Tunisian model",
+        "Develop a lightweight web/mobile app",
+        "Target local SMEs with poor internet access"
+       ],
+       "coste": "10000 - 60000 USD",
+       "plazo": "sin plazo",
+       "potencial": "Strong B2B adoption",
+       "riesgos": [
+        "Adoption resistance",
+        "Maintenance costs"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Source": "Ideas del radar",
+        "Origin": "Tunisia",
+        "MVP Cost": "10000 USD"
+       },
+       "fuentes": [
+        "https://www.wamda.com/2026/11/cynoia-launches-hannibal-ai-ahead-african-expansion"
+       ],
+       "enlace": "https://www.wamda.com/2026/11/cynoia-launches-hannibal-ai-ahead-african-expansion"
       }
      ],
-     "nota": "Focusing on low-code service MVPs tailored to Egypt allows rapid revenue validation within your budget."
+     "nota": "Prioritized solutions that solve specific regional problems (language and connectivity) rather than generic SaaS."
     },
     "accion": {
      "picks": [],
-     "nota": "STNG offers a favorable risk/reward setup with a defined stop-loss, but beware that tanker shipping is a cyclical industry."
+     "nota": "Selected LPG due to its strong quality metrics and favorable technical setup compared to other energy stocks."
     },
     "extra": {
      "picks": [],
-     "nota": "Pulso feeds today consist mainly of speculative crypto momentum and large corporate earnings that do not fit your strategy."
+     "nota": "Only one extra pick provided as most crypto movements are too volatile for a medium-risk profile."
     }
    },
-   "descartados_por_validacion": 1
+   "descartados_por_validacion": 2
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 2,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 1,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 35,
+    "directa": 8,
+    "no_para_ti": 11,
+    "cerradas": 12,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2574,6 +2633,12 @@
    "ok": true,
    "n": 22,
    "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
