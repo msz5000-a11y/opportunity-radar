@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-04T08:12:51Z",
- "checkedAt": "2026-12-04T09:39:21Z",
- "attemptedAt": "2026-12-04T09:39:21Z",
+ "checkedAt": "2026-12-04T15:14:39Z",
+ "attemptedAt": "2026-12-04T15:14:39Z",
  "spend": {
   "date": "2026-12-04",
   "usd": 0.0
@@ -255,22 +255,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-04T08:12:51Z",
-    "checkedAt": "2026-12-04T08:12:51Z",
+    "checkedAt": "2026-12-04T15:14:39Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado opciones caseras sin gran stock que conecten la cocina, los niños y el diseño artesanal con el mercado de Valencia, descartando modelos de franquicias o intermediación.",
+    "nota": "He buscado ideas que aprovechen tu experiencia en inmobiliaria y diseño, descartando opciones de trading o multinivel por tu perfil de riesgo bajo.",
     "oportunidades_locales": [
      {
       "titulo": "Ayudas para autónomos y cuota cero de la Comunitat Valenciana",
@@ -288,7 +288,7 @@
      {
       "id": "cec99f21b",
       "fecha": "2026-12-04T08:12:51Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Taller Artesanal de Velas Aromáticas Escultóricas y Personalizadas para Eventos y Regalos",
       "gancho": "Crea piezas de decoración aromáticas hechas a mano para hogares, bodas y regalos corporativos con gran margen de beneficio.",
       "que_es": "Creación y venta online de velas decorativas con formas geométricas, vegetales o escultóricas fabricadas con cera de soja ecológica y aceites esenciales. Se venden directamente a clientes finales o en lotes para regalos de eventos y tiendas locales.",
@@ -2557,6 +2557,25 @@
    "descartados_por_validacion": 2
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 35,
+    "directa": 8,
+    "no_para_ti": 11,
+    "cerradas": 12,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 22,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
