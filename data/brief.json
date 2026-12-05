@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T06:03:15Z",
- "checkedAt": "2026-12-05T06:03:15Z",
- "attemptedAt": "2026-12-05T06:03:15Z",
+ "generatedAt": "2026-12-05T06:49:33Z",
+ "checkedAt": "2026-12-05T06:49:33Z",
+ "attemptedAt": "2026-12-05T06:49:33Z",
  "spend": {
   "date": "2026-12-05",
   "usd": 0.0
@@ -33,11 +33,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-04T08:12:51Z",
-   "checkedAt": "2026-12-04T08:12:51Z",
+   "generatedAt": "2026-12-05T06:49:33Z",
+   "checkedAt": "2026-12-05T06:49:33Z",
    "ok": true,
    "error": null,
-   "fingerprint": "01d738a40f4931b6",
+   "fingerprint": "20d049979c563f58",
    "provider": "gemini",
    "model": "gemini-3.6-flash",
    "cost_usd": 0.0,
@@ -55,60 +55,27 @@
     "extra": 25
    },
    "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
-   "descartado": "Descartadas startups con tickets mínimos superiores a 1.000 € y acciones cíclicas que carecen de señal clara de ruptura técnica.",
+   "descartado": "Se han descartado la totalidad de las acciones navieras y cíclicas por encontrarse en techos de beneficio, así como las alertas cripto por su alta volatilidad a corto plazo.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st7",
-       "titulo": "e-miRgency",
-       "resumen": "Startup biotecnológica que desarrolla un sistema de monitorización del cáncer mediante biopsia líquida rápida.",
-       "por_que": "Su ticket mínimo de 1.000 € encaja exactamente con tu límite de capital y la ronda se canaliza a través de Capital Cell, plataforma regulada en España.",
+       "ref": "st2",
+       "titulo": "Bono Microwd 2026 (Startupxplore)",
+       "resumen": "Emisión de renta fija de impacto social que financia microcréditos para mujeres emprendedoras en Latinoamérica.",
+       "por_que": "Permite obtener un rendimiento fijo del 10 % anual ajustado a tu capital máximo de 1.000 € mediante una plataforma regulada por la CNMV.",
        "pasos": [
-        "Revisa la memoria científica y financiera en la plataforma Capital Cell.",
-        "Verifica el plazo restante de la campaña (quedan 23 días).",
-        "Si te convence el proyecto, realiza la aportación mínima de 1.000 € desde tu perfil."
+        "Regístrate en Startupxplore y completa el proceso de verificación de identidad.",
+        "Revisa las condiciones del Bono Microwd 2026 y la estructura de pagos de cupones.",
+        "Realiza la aportación por el importe mínimo de 1.000 €."
        ],
-       "coste": "1.000 € (ticket mínimo)",
-       "plazo": "23 días restantes",
-       "potencial": "Revalorización a largo plazo (salida estimada en 2030 si supera ensayos)",
+       "coste": "1.000 €",
+       "plazo": "02/03/2028",
+       "potencial": "Rendimiento fijo del 10 % anual",
        "riesgos": [
-        "Riesgo de pérdida total por fallo clínico o regulatorio",
-        "Falta de liquidez hasta un evento de liquidez o adquisición",
-        "Dilución por futuras rondas de financiación"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Plataforma": "Capital Cell",
-        "Ticket mínimo": "1.000 €",
-        "Tipo": "acciones",
-        "Cierre": "quedan 23 días",
-        "Completado": "96.7 %",
-        "Valoración pre-money": "5.889.050 €",
-        "Participación ofreciendo": "14,5 %"
-       },
-       "fuentes": [
-        "https://capitalcell.com/campaign/e-mirgency/"
-       ],
-       "enlace": "https://capitalcell.com/campaign/e-mirgency/"
-      },
-      {
-       "ref": "st4",
-       "titulo": "Bono Microwd 2026",
-       "resumen": "Emisión de bonos de impacto social para financiar microcréditos a mujeres emprendedoras.",
-       "por_que": "Permite acceder a renta fija al 10 % anual en una plataforma regulada (Startupxplore) ajustándose a tu presupuesto de 1.000 €.",
-       "pasos": [
-        "Accede a Startupxplore y revisa el folleto de la emisión de bonos.",
-        "Comprueba las fechas de pago de cupones y amortización del principal.",
-        "Invierte 1.000 € directamente en el bono."
-       ],
-       "coste": "1.000 € (ticket mínimo)",
-       "plazo": "Cierre de convocatoria en plataforma",
-       "potencial": "Cupón del 10 % anual en renta fija",
-       "riesgos": [
-        "Riesgo de impago de la cartera de microcréditos",
-        "Iliquidez del instrumento hasta el vencimiento",
-        "Riesgo de crédito de la plataforma o emisor"
+        "Riesgo de impago en la cartera de microcréditos subyacente",
+        "Iliquidez del capital hasta la fecha de vencimiento",
+        "Riesgo macroeconómico en los países de destino"
        ],
        "confianza": "media",
        "datos": {
@@ -116,99 +83,129 @@
         "Ticket mínimo": "1.000 €",
         "Tipo": "bono",
         "Cierre": "2028-03-02",
-        "Completado": "12.7 %",
-        "Rentabilidad": "10 % anual",
-        "Tipo de activo": "Bono de renta fija"
+        "Completado": "12.7 %"
        },
        "fuentes": [
         "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
        ],
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+      },
+      {
+       "ref": "st6",
+       "titulo": "Nanogrow Biotech (Capital Cell)",
+       "resumen": "Startup biotecnológica española que desarrolla productos biológicos para tratamientos de precisión contra el cáncer.",
+       "por_que": "Ofrece participación directa en capital dentro del sector salud con un ticket mínimo asumible de 1.000 € y alta tracción de ronda (93 % completado).",
+       "pasos": [
+        "Accede a Capital Cell y crea tu perfil de inversor.",
+        "Examina el memorando técnico, la valoración pre-money (17,3 M€) y la ventana de salida estimada.",
+        "Confirma tu reserva de participación con un ticket de 1.000 €."
+       ],
+       "coste": "1.000 €",
+       "plazo": "Quedan 43 días",
+       "potencial": "Revalorización del capital a largo plazo en caso de éxito clínico y venta estratégica",
+       "riesgos": [
+        "Elevado riesgo de fracaso en ensayos regulatorios o clínicos",
+        "Iliquidez total del capital invertido a medio-largo plazo",
+        "Dilución en futuras rondas de capital"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Plataforma": "Capital Cell",
+        "Ticket mínimo": "1.000 €",
+        "Tipo": "acciones",
+        "Cierre": "quedan 43 días",
+        "Completado": "93.2 %",
+        "Valoración pre-money": "17.326.000 €"
+       },
+       "fuentes": [
+        "https://capitalcell.com/campaign/nanogrow-biotech/"
+       ],
+       "enlace": "https://capitalcell.com/campaign/nanogrow-biotech/"
       }
      ],
-     "nota": "Solo se muestran startups en plataformas reguladas con ticket mínimo de 1.000 € o inferior."
+     "nota": "Se han descartado rondas con tickets mínimos superiores a tu capacidad actual (como Mygocu a 5.000 €) o sin información transparente de entrada."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl32",
-       "titulo": "SalesShortcut: Asistente de citas por WhatsApp para autónomos del hogar",
-       "resumen": "SaaS que atiende y califica clientes de fontanería, electricidad o reformas a través de WhatsApp y agenda citas automáticamente.",
-       "por_que": "Los pequeños instaladores en España pierden clientes por no contestar mientras trabajan. Se puede construir con herramientas sin código (Softr, Make y WhatsApp API) gestionando todo desde el móvil.",
-       "pasos": [
-        "Crea una página de aterrizaje básica orientada a electricistas y fontaneros locales.",
-        "Configura una automatización en Make conectada a OpenAI y a WhatsApp Business.",
-        "Ofrece un mes de prueba a 3 profesionales de tu entorno en Valencia para validar el flujo."
-       ],
-       "coste": "300 € - 600 € (herramientas sin código y consumo de API)",
-       "plazo": "Sin plazo",
-       "potencial": "Cobro recurrente de 30 € a 50 € al mes por profesional",
-       "riesgos": [
-        "Resistencia inicial de los autónomos a usar herramientas digitales",
-        "Respuestas imprecisas de la IA si la solicitud del cliente es muy compleja",
-        "Coste recurrente de las API si no se cobra suscripción desde el inicio"
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "3.008 $",
-        "Ingresos origen": "1.550 $ MRR (+155 % mensual)",
-        "Modelo de negocio": "SaaS B2B",
-        "Coste estimado MVP": "300 - 600 €"
-       },
-       "fuentes": [
-        "https://trustmrr.com/startup/salesshortcut-inc"
-       ],
-       "enlace": "https://trustmrr.com/startup/salesshortcut-inc"
-      },
-      {
        "ref": "cl1",
-       "titulo": "HandyPanda: Reparto exprés de materiales a pie de obra",
-       "resumen": "Servicio de suministro urgente de consumibles y herramientas pequeñas para reformistas a domicilio o en obra.",
-       "por_que": "Los reformistas pierden horas desplazándose cuando falta un repuesto básico. Con acuerdos en ferreterías locales y pedidos por WhatsApp puedes validar el negocio sin programar.",
+       "titulo": "HandyPanda: Suministro rápido de material de construcción",
+       "resumen": "Marketplace que conecta pequeños contratistas y fontaneros/electricistas con almacenes locales para entregar materiales en obra en menos de 60 minutos.",
+       "por_que": "Resuelve un problema muy común en reformas locales (paradas por falta de piezas) y se puede validar sin programar mediante WhatsApp Business y acuerdos con almacenes de la zona.",
        "pasos": [
-        "Cierra un acuerdo de comisión con 2 ferreterías o almacenes de tu zona.",
-        "Crea un catálogo digital sencillo en WhatsApp Business o Glide.",
-        "Promociona el servicio entre pequeños contratistas y reformistas de tu municipio."
+        "Negocia acuerdos de comisión o descuento con 2-3 almacenes de construcción en Valencia.",
+        "Monta un catálogo básico online sin código (Softr, Typeform o WhatsApp) para tomar pedidos.",
+        "Coordina los repartos iniciales con mensajeros locales o repartidores autónomos por comisión."
        ],
-       "coste": "500 € - 1.000 € (publicidad local y logística inicial)",
+       "coste": "500 € - 1.500 €",
        "plazo": "Sin plazo",
-       "potencial": "Margen del 10-15 % en suministros más tasa fija por entrega rápida",
+       "potencial": "Margen del 10-15 % por pedido intermediado más tarifa fija de entrega exprés",
        "riesgos": [
-        "Falta de inventario inmediato en las tiendas asociadas",
-        "Gestión de la logística de entrega a tiempo",
-        "Márgenes reducidos en materiales de construcción estándar"
+        "Complejidad logística y tiempos de entrega ajustados",
+        "Márgenes ajustados en productos de construcción estándar",
+        "Inercia del sector a comprar por canales presenciales tradicionales"
        ],
        "confianza": "media",
        "datos": {
         "Fuente": "Ideas del radar",
         "País de origen": "India",
-        "Financiación origen": "1 M $ en India",
-        "Tracción": ">10.000 pedidos",
-        "Coste estimado MVP": "500 - 1.000 €"
+        "MVP estimado": "500 - 1.500 €",
+        "Modelo": "Marketplace / Logística",
+        "Ejecución": "No-code + Alianzas locales"
        },
        "fuentes": [
         "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
        ],
        "enlace": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
+      },
+      {
+       "ref": "cl21",
+       "titulo": "AEO Engine: Agencia de Posicionamiento en Motores de IA",
+       "resumen": "Servicio B2B que audita y optimiza la visibilidad de empresas en las respuestas generadas por ChatGPT, Perplexity y Google AI Overviews.",
+       "por_que": "Negocio B2B de alta demanda y margen muy elevado que requiere cero programación y se puede gestionar íntegramente desde el móvil operando herramientas de IA existentes.",
+       "pasos": [
+        "Comprueba cómo aparecen las pymes locales cuando se pregunta a ChatGPT por su sector en la zona.",
+        "Diseña un informe tipo de auditoría mostrando lagunas de visibilidad o datos erróneos.",
+        "Vende un servicio recurrente de optimización de contenido y menciones web para entrenar a los LLMs."
+       ],
+       "coste": "100 € - 300 €",
+       "plazo": "Sin plazo",
+       "potencial": "Cuotas mensuales B2B de 300 € a 800 € por cliente",
+       "riesgos": [
+        "Opacidad en los cambios de algoritmo de los modelos de IA",
+        "Necesidad de educar al cliente sobre el concepto AEO frente al SEO clásico",
+        "Entrada rápida de competidores de marketing tradicional"
+       ],
+       "confianza": "alta",
+       "datos": {
+        "Fuente": "TrustMRR (ingresos verificados)",
+        "Ingresos 30 días": "206.729 $",
+        "MVP estimado": "100 - 300 €",
+        "Modelo": "Servicio / SaaS B2B",
+        "Tracción original": "206.729 $ / mes"
+       },
+       "fuentes": [
+        "https://trustmrr.com/startup/aeo-engine"
+       ],
+       "enlace": "https://trustmrr.com/startup/aeo-engine"
       }
      ],
-     "nota": "Propuestas adaptadas para ejecutar con bajo capital inicial y herramientas no-code."
+     "nota": "Ambas propuestas priorizan costes de arranque reducidos y la posibilidad de operar sin conocimientos de programación."
     },
     "accion": {
      "picks": [],
-     "nota": "Ninguna acción de la lista presenta actualmente señal clara de ruptura técnica. Además, las empresas con mejores métricas son navieras altamente cíclicas cuyo bajo PER puede resultar engañoso."
+     "nota": "No se recomienda ninguna acción hoy. La lista del radar está dominada por navieras y energéticas en máximos de ciclo (PER deceptivamente bajo) y ninguna presenta una clara señal de ruptura técnica con un ratio riesgo/beneficio favorable."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No hay convocatorias de ayudas públicas abiertas registradas en el radar en este momento."
+     "nota": "No constan convocatorias públicas abiertas registradas hoy en el radar aplicables a tu perfil o ámbito regional."
     },
     "extra": {
      "picks": [],
-     "nota": "Eventos del mercado de software y ciberseguridad alineados con tus intereses."
+     "nota": "El pulso del mercado está marcado por una alta volatilidad y caídas fuertes en criptomonedas (SOL, NEAR, UNI) y salidas de SPACs en EE. UU., los cuales no se alinean con tu perfil de riesgo medio y rechazo del trading diario."
     }
    },
-   "descartados_por_validacion": 2
+   "descartados_por_validacion": 0
   },
   "ella": {
    "profile": {
@@ -233,7 +230,7 @@
     "start_tab": "casa"
    },
    "generatedAt": "2026-12-04T08:12:51Z",
-   "checkedAt": "2026-12-04T08:12:51Z",
+   "checkedAt": "2026-12-05T06:49:33Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -2409,13 +2406,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-04T08:12:51Z",
-   "checkedAt": "2026-12-04T08:12:51Z",
+   "generatedAt": "2026-12-05T06:49:33Z",
+   "checkedAt": "2026-12-05T06:49:33Z",
    "ok": true,
    "error": null,
-   "fingerprint": "42bac3e267b0356a",
+   "fingerprint": "fe9b15a34055fe8c",
    "provider": "gemini",
-   "model": "gemini-3.1-flash-lite",
+   "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -2430,120 +2427,153 @@
     "ayudas": 0,
     "extra": 25
    },
-   "resumen": "Today for you: 1 open round that fits you, 2 ideas to clone, no undervalued stock breaking out.",
-   "descartado": "Discarded all crypto assets (Starknet, Zcash, Algorand) due to extreme volatility and high risk, which contradicts your medium-risk profile.",
+   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
+   "descartado": "Excluded cross-border startup crowdfunding due to Egyptian retail licensing and currency hurdles, all candidate stocks due to absence of breakout signals, and pulse crypto movers to respect your anti-speculation rules.",
    "secciones": {
     "startups": {
-     "picks": [
-      {
-       "ref": "st4",
-       "titulo": "Bono Microwd 2026",
-       "resumen": "Social impact bond focused on microfinance.",
-       "por_que": "Regulated platform with a clear 10% coupon and a ticket size (1000 USD) that fits your maximum limit.",
-       "pasos": [
-        "Register on Startupxplore",
-        "Verify investor profile",
-        "Allocate 1000 USD to the bond"
-       ],
-       "coste": "1000 USD",
-       "plazo": "2028-03-02",
-       "potencial": "10% annual coupon",
-       "riesgos": [
-        "Default risk of the underlying micro-loans",
-        "Lack of liquidity until maturity"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Platform": "Startupxplore",
-        "Minimum ticket": "1.000 €",
-        "Type": "bono",
-        "Closes": "2028-03-02",
-        "Funded": "12.7 %",
-        "Ticket": "1000 USD",
-        "Yield": "10%"
-       },
-       "fuentes": [
-        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-       ],
-       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-      }
-     ],
-     "nota": "Most startup equity rounds listed are either over your ticket limit or on platforms that may not be suitable for non-EU residents. Microwd is the only one fitting your constraints."
+     "picks": [],
+     "nota": "Egypt currently lacks domestic FRA-regulated equity crowdfunding platforms for retail investors. The European opportunities on the radar (Startupxplore, Capital Cell, Dozen) require EU tax residency, foreign exchange transfers, or tickets that exceed your $1,000 limit."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl2",
-       "titulo": "HeyBreez (Voice AI for Arabic)",
-       "resumen": "Bilingual (Arabic-English) AI voice platform for customer service.",
-       "por_que": "High relevance for the Egyptian market where Arabic-English customer service automation is in high demand.",
+       "ref": "cl35",
+       "titulo": "Mogura — Answer Engine Optimization (AEO) Agency & Audit Tool",
+       "resumen": "A service and toolkit that analyzes and optimizes how AI engines like ChatGPT, Claude, and Gemini recommend products and brands.",
+       "por_que": "Consumers across Egypt and the Gulf increasingly use AI assistants instead of Google. Egyptian brands currently have zero visibility strategy for AI search, creating an immediate, high-margin niche you can start with minimal capital.",
        "pasos": [
-        "Analyze local competitors in Egypt",
-        "Build a prototype using existing LLM APIs (OpenAI/Anthropic)",
-        "Focus on a specific niche (e.g., local e-commerce or banking)"
+        "Build a benchmark audit framework testing 50+ local commercial prompts across ChatGPT, Gemini, and Perplexity.",
+        "Offer free AEO visibility reports to 10 local B2B software and e-commerce companies to prove the gap.",
+        "Sell remediation packages (structured data, targeted digital PR, digital citations) on a $300–$600 monthly retainer.",
+        "Automate recurring reporting using basic LLM API scripts and no-code dashboards."
        ],
-       "coste": "10000 - 60000 USD",
+       "coste": "$300 – $800 for API credits, website, and prospecting tools",
        "plazo": "sin plazo",
-       "potencial": "High scalability in MENA region",
+       "potencial": "Fast path to $1,500–$3,000/month recurring revenue with high gross margins and no heavy development.",
        "riesgos": [
-        "High competition from established players",
-        "Technical complexity of voice latency"
+        "Frequent changes in how search engines and LLMs select sources",
+        "Need to educate traditional marketing heads on AEO value",
+        "Low barrier to entry from existing digital marketing agencies"
        ],
        "confianza": "alta",
        "datos": {
-        "Source": "Ideas del radar",
-        "Origin": "UAE",
-        "MVP Cost": "10000 USD"
+        "Source": "Y Combinator Fall 2026",
+        "Model": "B2B SaaS / Agency",
+        "Initial budget": "$300 - $800",
+        "Execution": "No-code & LLM APIs"
        },
        "fuentes": [
-        "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
+        "https://www.ycombinator.com/companies/mogura",
+        "https://mogura.ai/"
        ],
-       "enlace": "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
+       "enlace": "https://www.ycombinator.com/companies/mogura"
       },
       {
-       "ref": "cl11",
-       "titulo": "Cynoia (Collaboration for low connectivity)",
-       "resumen": "Project management and collaboration tool designed for low-connectivity environments.",
-       "por_que": "Perfect fit for the Egyptian market where infrastructure can be inconsistent; proven model in Tunisia.",
+       "ref": "cl1",
+       "titulo": "HandyPanda — On-Demand Finishing & Construction Supplies Marketplace",
+       "resumen": "A centralized ordering platform that allows local contractors and interior designers to order building materials via app/chat for fast on-site delivery.",
+       "por_que": "Procuring finishing materials (tashteeb) in Cairo is heavily fragmented across physical markets like Sabtia and El-Mosky. You can launch an asset-light concierge MVP serving local contractors without owning inventory.",
        "pasos": [
-        "Study the Tunisian model",
-        "Develop a lightweight web/mobile app",
-        "Target local SMEs with poor internet access"
+        "Partner with 5–8 vetted hardware and plumbing suppliers in one concentrated area (e.g., New Cairo or Maadi).",
+        "Create a simple WhatsApp Business catalog with fixed contractor pricing and clear delivery slots.",
+        "Outsource last-mile deliveries to local on-demand cargo tricycles or couriers.",
+        "Charge a 5–10% markup or negotiate supplier discounts once order volume grows."
        ],
-       "coste": "10000 - 60000 USD",
+       "coste": "$600 – $1,200 for supplier onboarding, catalog setup, and targeted local outreach",
        "plazo": "sin plazo",
-       "potencial": "Strong B2B adoption",
+       "potencial": "High order values and strong repeat purchase rates once you become a contractor's trusted supplier.",
        "riesgos": [
-        "Adoption resistance",
-        "Maintenance costs"
+        "Managing payment collection and customary contractor credit terms",
+        "Supplier stock inaccuracy and delivery delays in Cairo traffic",
+        "Quality inconsistency in delivered construction goods"
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
-        "Origin": "Tunisia",
-        "MVP Cost": "10000 USD"
+        "Origin": "India",
+        "Model": "B2B Marketplace / Concierge",
+        "Initial budget": "$600 - $1,200",
+        "Asset requirement": "Asset-light (no inventory)"
        },
        "fuentes": [
-        "https://www.wamda.com/2026/11/cynoia-launches-hannibal-ai-ahead-african-expansion"
+        "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
        ],
-       "enlace": "https://www.wamda.com/2026/11/cynoia-launches-hannibal-ai-ahead-african-expansion"
+       "enlace": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
       }
      ],
-     "nota": "Prioritized solutions that solve specific regional problems (language and connectivity) rather than generic SaaS."
+     "nota": "Selected solely the ideas executable with under $2,000 in Egypt, discarding multi-million enterprise SaaS models that require heavy technical teams."
     },
     "accion": {
      "picks": [],
-     "nota": "Selected LPG due to its strong quality metrics and favorable technical setup compared to other energy stocks."
+     "nota": "No actionable positions today. None of the radar candidates show a confirmed technical breakout signal. Most are cyclical shipping and tanker companies trading at peak-cycle multiples that risk being value traps, while IRWD is overextended (RSI > 84)."
     },
     "extra": {
      "picks": [],
-     "nota": "Only one extra pick provided as most crypto movements are too volatile for a medium-risk profile."
+     "nota": "No candidates selected. Pulse items are dominated by sharp 24-hour cryptocurrency drawdowns and day-trading momentum, which conflict with your moderate risk tolerance and explicit avoidance of speculation."
     }
    },
-   "descartados_por_validacion": 2
+   "descartados_por_validacion": 0
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 2,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 1,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 35,
+    "directa": 8,
+    "no_para_ti": 11,
+    "cerradas": 12,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2557,10 +2587,11 @@
     "abiertas": 0
    }
   },
-  "casa_historias_ella": {
+  "ayudas_eg": {
    "ok": true,
-   "n": 22,
-   "err": null
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
