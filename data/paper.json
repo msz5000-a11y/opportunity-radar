@@ -12,10 +12,10 @@
    "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
    "benchEntry": 59794.875617000005,
    "status": "abierta",
-   "returnPct": -4.7,
-   "last": 22.12,
-   "lastAt": "2026-12-04",
-   "benchPct": -13.47
+   "returnPct": -2.59,
+   "last": 22.61,
+   "lastAt": "2026-12-05",
+   "benchPct": -24.82
   },
   {
    "id": "cripto-RUNE-2026-11-26",
@@ -28,11 +28,13 @@
    "score": 87,
    "trigger": "Rebota en su media de 200 sesiones, que va subiendo",
    "benchEntry": 60505.50334549779,
-   "status": "abierta",
-   "returnPct": -6.83,
-   "last": 0.514264,
-   "lastAt": "2026-12-04",
-   "benchPct": -14.49
+   "status": "cerrada",
+   "returnPct": -24.89,
+   "last": 0.414587,
+   "lastAt": "2026-12-05",
+   "benchPct": -25.7,
+   "closedAt": "2026-12-05",
+   "exitReason": "stop"
   },
   {
    "id": "accion-STNG-2026-12-01",
@@ -46,18 +48,18 @@
    "trigger": "Rebota en su media de 200 sesiones, que va subiendo",
    "benchEntry": 732.92,
    "status": "abierta",
-   "returnPct": -5.03,
-   "last": 77.02,
-   "lastAt": "2026-12-04",
-   "benchPct": 0.85
+   "returnPct": -3.8,
+   "last": 78.02,
+   "lastAt": "2026-12-05",
+   "benchPct": -0.66
   }
  ],
  "summary": {
   "signals": 3,
-  "open": 3,
-  "closed": 0,
-  "avgReturn": -5.52,
-  "avgBench": -9.04,
-  "hitRate": null
+  "open": 2,
+  "closed": 1,
+  "avgReturn": -10.43,
+  "avgBench": -17.06,
+  "hitRate": 0.0
  }
 }
