@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T08:23:52Z",
- "checkedAt": "2026-12-05T08:23:52Z",
- "attemptedAt": "2026-12-05T08:23:52Z",
+ "generatedAt": "2026-12-05T11:51:50Z",
+ "checkedAt": "2026-12-05T11:51:50Z",
+ "attemptedAt": "2026-12-05T11:51:50Z",
  "spend": {
   "date": "2026-12-05",
   "usd": 0.0
@@ -251,41 +251,206 @@
     "extra": 25
    },
    "casa": {
-    "generatedAt": "2026-12-05T08:23:52Z",
-    "checkedAt": "2026-12-05T08:23:52Z",
+    "generatedAt": "2026-12-05T11:51:50Z",
+    "checkedAt": "2026-12-05T11:51:50Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.8-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 3,
+    "descartadas": 0,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 0,
      "vacia": 0
     },
-    "nota": "He descartado modelos de venta por multinivel o trading, enfocando la selección en servicios directos bajo pedido y tareas remotas validadas con costes mínimos de inicio.",
+    "nota": "Se buscaron modelos de negocio domésticos que combinaran diseño y manualidad sin necesidad de local comercial, descartando servicios gastronómicos con alto riesgo de perecederos o franquicias de intermediación inmobiliaria que requerían mayor capital o desplazamientos continuos.",
     "oportunidades_locales": [
      {
-      "titulo": "Nuevas ayudas para autónomos en la Comunitat Valenciana 2026",
-      "que_es": "Subvenciones y ayudas financieras autonómicas dirigidas a nuevos emprendedores y autónomos de la Comunitat Valenciana para cubrir cuotas iniciales e inversiones.",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
+      "titulo": "Campaña de Bonos de Comercio Local de Riba-roja de Túria",
+      "que_es": "Iniciativa del Ayuntamiento de Riba-roja de Túria con 2.000 bonos que duplican el valor de compra para consumir en los comercios del municipio. Ideal para aprovisionarte de materiales o presentar tus creaciones en tiendas adheridas.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      },
      {
-      "titulo": "Bonos de Comercio Local en Riba-roja de Túria",
-      "que_es": "Campaña municipal de bonos para potenciar las compras en el pequeño comercio y productores de Riba-roja.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
+      "titulo": "Plataforma Relevo del CEEI y Generalitat Valenciana",
+      "que_es": "Servicio de asesoramiento y conexión empresarial en Valencia que apoya a nuevos emprendedores con mentoría y continuidad para proyectos de negocio local.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
+     },
+     {
+      "titulo": "Feria de Artesanía y Mercados Navideños de Valencia",
+      "que_es": "Encuentros de creadores artesanos y mercadillos en la provincia que sirven de escaparate directo para validar creaciones de repostería festiva, diseño y artesanía.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTFBKU0ZZSU9jbkhVNHRPTmhtZUUtSTZVMnMzSXlXc3BuSlM1bUJ2V1VEWGdJX2R1STBtU0trd0lfWWhFcjkzLWRVa0drcEZsUTNDNE05TVBWenpzYjI1Y3NqUV92a0pidC12VzZxMFdCakx2Um5mYlo0Umw3dDBBLXFuSHFqaWRhOU42SVdUVC1ULU91Vy15bndhemRaMmFHRFoxTGxycUJSM1lObVFEQUI3dl9FalVaUjVjLTZNYWpzOVRsakREdG9WdEdpZw?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "c3d007238",
+      "fecha": "2026-12-05T11:51:50Z",
+      "nueva": true,
+      "titulo": "Taller de Galletas de Diseño y Glasa Real para Eventos y Regalos Corporativos",
+      "gancho": "Crea galletas artesanales personalizadas como pequeñas obras de arte comestibles para bodas, bautizos y empresas.",
+      "que_es": "Elaboración de galletas de mantequilla y vainilla decoradas meticulosamente a mano con glasa real, adaptadas a la temática de celebraciones infantiles, bodas o con el logotipo de negocios locales para detalles corporativos. Se venden en packs individuales empaquetados como regalo gourmet.",
+      "casos": [
+       {
+        "quien": "Green Bay Press-Gazette",
+        "pais": "",
+        "resultado": "Green Bay Cookie Co. grows from home bakery to retail success | Column",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ3ZPSjk5ZnkxY0FZWEZlMjVtU1RoVzF0a3BsMXRHY1JmNUtQYzdHOFFCakxiYVFQZGFHYzN1TWJRMF81M1ZhUkFRWjhNaUJtVzFvN3M2dUc2d0xxLVhiNWRqUGNhZld6dGQ4WkxlVEJ1TmN4M2dPakQ3eDZrN092RWVJNmlvVFRqbHNldTM2cU9Pdm5xSldoTFEtc0RESXNyUkQ4RkdWNHFaeHNRSWRSQXNIdl9hVUl0UUl6RkdINF9KZkdCc1BtYjZ5OVRaTUFTbk1WQjRKLU94UDBHZVBMbUFJRUQ?oc=5"
+       }
+      ],
+      "por_que_tu": "Combina a la perfección tu pasión por la cocina con tus dotes artísticas y de diseño para crear piezas visualmente impecables que entran por los ojos.",
+      "como_empezar": [
+       "Semana 1: Estandariza 2 recetas base (mantequilla y jengibre) y perfecciona la consistencia de la glasa real con colorantes aptos.",
+       "Semana 2: Diseña un catálogo visual de 3 colecciones piloto (cumpleaños infantil, bautizo/comunión y pack corporativo navideño o de bienvenida) y tómales fotos profesionales con luz natural.",
+       "Semana 3: Presenta muestras físicas en papelerías de Riba-roja de Túria, agencias de eventos locales y wedding planners de la comarca del Camp de Túria.",
+       "Semana 4: Lanza tu perfil en Instagram y abre pedidos anticipados para las primeras fechas festivas con un pedido mínimo de 12 unidades."
+      ],
+      "coste_inicial": "120 € - 180 € (ingredientes de repostería de calidad, boquillas y mangas pasteleras, colorantes alimentarios en gel, cajas kraft con ventana y papel celofán te…",
+      "herramientas": [
+       "Canva para diseñar etiquetas de alérgenos y catálogo",
+       "Instagram Business",
+       "Horno doméstico y batidora de varillas",
+       "Selladora térmica manual de bolsas"
+      ],
+      "precio": "Cobro por unidad o lote: entre 3,50 € y 5,50 € por galleta según complejidad del diseño (pedido mínimo habitual de 12 o 24 unidades, desde 45 € por encargo).",
+      "primeras_clientas": [
+       "Lleva un pack degustación de bienvenida a inmobiliarias y comercios del centro de Riba-roja de Túria como detalle para sus clientes VIP.",
+       "Publica vídeos breves del proceso de glaseado (satisficing art) en reels de Instagram y grupos locales de familias en Facebook."
+      ],
+      "ingresos_posibles": "Estimación prudente basada en 4 encargos medianos al mes (unos 150-200 € netos iniciales) escalable a 600 € - 900 € mensuales en temporada alta de comuniones y navidades.",
+      "horas_semana": "8 a 12 horas (concentradas en jornadas de horneado y decoración por lotes).",
+      "tramites": [
+       "Para comercializar alimentos preparados, la normativa española (RD 1021/2022) exige carné de manipulador de alimentos, trazabilidad y etiquetado claro de alérgenos (Reglamento UE 1169/2011).",
+       "Para producción regular fuera del ámbito estrictamente doméstico o artesano puntual, se recomienda alquilar horas en un obrador/cocina compartida autorizada en Valencia.",
+       "Alta en el censo del IAE (modelo 036/037) y en el RETA (tarifa plana estatal de 80 €/mes o cuota cero de la Comunitat Valenciana)."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Rotura de piezas en envíos por mensajería (solución: priorizar entrega local en mano y embalaje con burbuja individual).",
+       "Mano de obra intensiva en diseños complejos (solución: limitar paleta de colores y definir plantillas estandarizadas)."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "cocina",
+       "arte",
+       "diseño"
+      ]
+     },
+     {
+      "id": "c2103facd",
+      "fecha": "2026-12-05T11:51:50Z",
+      "nueva": true,
+      "titulo": "Kits Imprimibles de Escape Room y Búsquedas del Tesoro para Cumpleaños Infantiles en Casa",
+      "gancho": "Crea juegos temáticos descargables en PDF para que los padres monten una fiesta inolvidable en 15 minutos.",
+      "que_es": "Diseño de aventuras temáticas completas (detectives, magia, exploradores, espacio) en formato digital descargable listo para imprimir en casa. Incluye pistas visuales, puzles ilustrados, mapa del juego, invitaciones y guía paso a paso para que los padres organicen la fiesta sin estrés.",
+      "casos": [
+       {
+        "quien": "Business Insider",
+        "pais": "",
+        "resultado": "I earn $263,000 in annual revenue from my Substack side hustle. It's an incredible bonus to my writing career.",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUNZbExtdUNkOXRRVVh0QmlUVVV5ZGExQllaWnYtb29XMWxLSmpLTmViQXBBYWRPQ09JaEJwTWY3clRvYndPOUh6MjRkaUVGVktoNXUxdEhtbXZINzlvd3ZxN1hEbmRIU28zRkVWTUo0WmZNaGhSX09SNDhkVmtkQ2lPb0p0clZnZm4zTEdEOFlENFNBLWI0aEdR?oc=5"
+       }
+      ],
+      "por_que_tu": "Une tu conocimiento sobre los intereses y ritmos infantiles con tu destreza en diseño gráfico para crear experiencias divertidas que resuelven un problema real a madres y padres.",
+      "como_empezar": [
+       "Semana 1: Diseña la narrativa y los 7 enigmas de tu primer juego temático pensado para niños de 6 a 9 años (por ejemplo, 'El misterio del museo de arte').",
+       "Semana 2: Maqueta el kit completo en Canva o Illustrator (pistas, diplomas, invitaciones, póster y guía del organizador).",
+       "Semana 3: Valídalo haciéndolo probar a un grupo de niños de amigos o familiares y ajusta la dificultad de los acertijos.",
+       "Semana 4: Sube el producto a una tienda de Etsy y crea un perfil de TikTok/Instagram mostrando ideas de juegos sencillos para cumpleaños infantiles."
+      ],
+      "coste_inicial": "30 € - 60 € (suscripción de diseño gráfico Canva Pro o banco de recursos vectoriales y prueba de impresión en papel grueso).",
+      "herramientas": [
+       "Canva Pro / Adobe Illustrator",
+       "Etsy / Gumroad",
+       "CapCut para vídeos cortos",
+       "Pinterest para posicionar pines visuales de cumpleaños infantiles"
+      ],
+      "precio": "Venta por descarga digital inmediata entre 12 € y 18 € por kit temático completo.",
+      "primeras_clientas": [
+       "Ofrece el primer kit de prueba gratuito a 3 familias de AMPAs locales o colegios de Riba-roja a cambio de fotos y reseñas reales.",
+       "Publica pines en Pinterest optimizados con palabras clave como 'juegos caseros cumpleaños 7 años' que enlacen directamente a tu tienda digital."
+      ],
+      "ingresos_posibles": "Estimación prudente: 10 a 20 descargas al mes tras consolidar el catálogo inicial representan entre 120 € y 300 € mensuales de ingresos pasivos, escalables sin coste logístico.",
+      "horas_semana": "4 a 8 horas (diseño y publicación inicial; el mantenimiento es casi nulo una ve…",
+      "tramites": [
+       "Venta digital en plataformas como Etsy: la plataforma actúa como intermediaria y gestiona el IVA comunitario automáticamente en la mayoría de transacciones digitales.",
+       "Si la actividad se vuelve habitual y recurrente, alta en IAE correspondiente (servicios de diseño o comercio minorista online) y RETA con bonificación de tarifa plana.",
+       "Cumplimiento de propiedad intelectual: usar exclusivamente gráficos propios o con licencia comercial extendida."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Competencia de juegos gratuitos en internet (se supera ofreciendo un diseño gráfico impecable y una guía de montaje de 10 minutos para padres ocupados).",
+       "Piratería o reenvío del PDF (riesgo asumible compensado por el bajo coste de distribución y la venta continua a nuevos públicos)."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "niños",
+       "diseño",
+       "arte"
+      ]
+     },
+     {
+      "id": "cff5e5e68",
+      "fecha": "2026-12-05T11:51:50Z",
+      "nueva": true,
+      "titulo": "Diseño y Fabricación Bajo Demanda de Cortadores de Galletas y Sellos 3D Personalizados",
+      "gancho": "Convierte bocetos, logotipos y siluetas en cortadores de repostería y arcilla únicos con impresión 3D desde casa.",
+      "que_es": "Servicio de diseño y fabricación personalizada de cortadores de masa, sellos marcadores de relieve y plantillas para repostería creativa, artesanas de arcilla polimérica y jabones. El cliente envía una foto, silueta o logotipo y recibe en casa el cortador exacto a medida.",
+      "casos": [
+       {
+        "quien": "Moneycontrol.com",
+        "pais": "",
+        "resultado": "Man gets 3D printer as birthday gift, turns it into a business earning Rs 18.5 lakh a month",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZHhRNVVXaU9YSHMzVm5aRi1GcmN0R2dnUl9JVzQ0UnozM0RXWHhTaFVZaGNUY0tlbi1WU0tJR2VkTXRUMXNsV2ZMai16RFJHbVNNMlFvSTN3Q3lWUFh0ZWtMMHhuNDYxejhlR0FROTB4RC1xWTVrUDdXVi1VLVFDWW15dU00SEFXTmRFWFZsZUZKcTRqT1hjdEtlVmlHZHF6WEpkcXgzMTMxNFhEcW9lZ3lzWllFR1V6MzYtVHdJTXU1cWdMNVhoZ2xmZlhzYUpidkx2X2xfVUJsZGs1cDV6SDVnSdIB4wFBVV95cUxNZHhRNVVXaU9YSHMzVm5aRi1GcmN0R2dnUl9JVzQ0UnozM0RXWHhTaFVZaGNUY0tlbi1WU0tJR2VkTXRUMXNsV2ZMai16RFJHbVNNMlFvSTN3Q3lWUFh0ZWtMMHhuNDYxejhlR0FROTB4RC1xWTVrUDdXVi1VLVFDWW15dU00SEFXTmRFWFZsZUZKcTRqT1hjdEtlVmlHZHF6WEpkcXgzMTMxNFhEcW9lZ3lzWllFR1V6MzYtVHdJTXU1cWdMNVhoZ2xmZlhzYUpidkx2X2xfVUJsZGs1cDV6SDVnSQ?oc=5",
+        "resultado_es": "Hombre recibe impresora 3D de regalo y la convierte en negocio que gana Rs 18,5 lakh al mes"
+       }
+      ],
+      "por_que_tu": "Conecta tus conocimientos de cocina y repostería con tu criterio de diseño visual y espacial, resolviendo una necesidad muy común entre reposteras que no encuentran cortadores comerciales para temáticas específicas.",
+      "como_empezar": [
+       "Semana 1: Adquiere una impresora 3D básica y fiable (por ejemplo, Bambu Lab A1 Mini o Ender 3 V3, con coste inferior a 250 €) y bobinas de filamento PLA apto para contacto alimentario.",
+       "Semana 2: Aprende a modelar cortadores en herramientas gratuitas e intuitivas como Cookiecad o Tinkercad (se tarda menos de 1 hora en dominar la conversión de siluetas a cortador 3D).",
+       "Semana 3: Crea un muestrario de 5 cortadores temáticos (flores, motivos valencianos, nombres personalizados, eventos infantiles) y prueba su corte en masa real.",
+       "Semana 4: Contacta por mensaje directo con pastelerías locales de la provincia de Valencia, creadoras de galletas en Instagram y artesanas de cerámica/arcilla ofreciéndoles personalizar su herramienta de trabajo."
+      ],
+      "coste_inicial": "220 € - 290 € (impresora 3D de entrada rápida y precisa, 2 bobinas de filamento PLA food-safe y cajas de cartón planas para envíos postales).",
+      "herramientas": [
+       "Cookiecad (software específico online gratuito para cortadores)",
+       "Tinkercad / Fusion 360",
+       "Impresora 3D FDM",
+       "Wallapop / Etsy / Correos Paq Ligero"
+      ],
+      "precio": "Cobro de 4 € a 7 € por modelo prediseñado y de 9 € a 15 € por cortador o sello con diseño 100% personalizado según encargo.",
+      "primeras_clientas": [
+       "Escribe a reposteras creativas de la Comunitat Valenciana que hagan tartas y galletas personalizadas ofreciéndoles un sello con su propio logo a precio reducido.",
+       "Publica en grupos de repostería casera y arcilla polimérica de Facebook mostrando cómo transformar cualquier dibujo infantil en un cortador de galletas real."
+      ],
+      "ingresos_posibles": "Estimación prudente basada en 20-30 cortadores al mes: entre 180 € y 320 € netos (el filamento cuesta apenas unos céntimos de euro por pieza, dejando un margen bruto superior al 85%).",
+      "horas_semana": "6 a 10 horas (el diseño lleva unos 15 minutos por pieza y la impresora trabaja…",
+      "tramites": [
+       "No requiere registro sanitario de alimentos al tratarse de un utensilio no perecedero; utilizar filamento PLA biodegradable con certificado de aptitud para contacto alimentario e instrucciones de lavado a mano (no lavav…",
+       "Alta censal de actividad económica (modelo 036/037) y RETA cuando los pedidos generen ingresos regulares (con tarifa plana reducida).",
+       "Envío económico nacional mediante tarifa postal de sobre acolchado/paquete pequeño sin necesidad de contratar mensajería urgente cara."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Calibración y fallos mecánicos de impresión iniciales (solución: utilizar impresoras de nueva generación con autocalibrado de cama tipo Bambu Lab).",
+       "Confusión del cliente sobre la resistencia térmica del PLA (solución: incluir tarjeta de cuidados indicando que no debe lavarse con agua hirviendo ni en lavavajillas)."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "diseño",
+       "cocina",
+       "arte"
+      ]
+     },
+     {
       "id": "c339ad621",
       "fecha": "2026-12-05T08:23:52Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Confección y Venta Online de Mantas y Cojines Temáticos Personalizados para Niños",
       "gancho": "Piezas textiles artesanales acolchadas con diseños únicos para decorar habitaciones infantiles y regalar en nacimientos.",
       "que_es": "Creación artesanal de mantas textiles (técnica de quilting/patchwork) y cojines personalizados con el nombre, colores o temáticas favoritas del niño (animales, estrellas, superhéroes). Se vende bajo pedido a través de redes sociales y plataformas de artesanía.",
@@ -338,7 +503,7 @@
      {
       "id": "c66bba6e4",
       "fecha": "2026-12-05T08:23:52Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Evaluadora y Anotadora de Datos Visuales de Arte y Diseño para Modelos de IA",
       "gancho": "Entrena y evalúa contenidos visuales, ilustraciones y arquitectura para empresas globales de IA desde tu ordenador.",
       "que_es": "Trabajo 100% remoto en el que evalúas, etiquetas y corriges imágenes generadas por inteligencia artificial, verificando su calidad estética, composición, perspectiva artística o coherencia arquitectónica para plataformas globales.",
@@ -2217,163 +2382,6 @@
        "arte",
        "diseño"
       ]
-     },
-     {
-      "id": "cfebfa8c8",
-      "fecha": "2026-11-28T23:38:48Z",
-      "nueva": false,
-      "titulo": "Organización de un Club Social de Paseos y Creatividad Urbana (Social Walk & Art Club)",
-      "gancho": "Crea una comunidad local de encuentros, rutas lúdicas y talleres de arte al aire libre monetizados por cuotas o entradas.",
-      "que_es": "Consiste en organizar quedadas grupales los fines de semana (por la Ribera del Túria o centro de Valencia) que combinan caminata ligera, cafés comunitarios y pequeños talleres de acuarela o sketch urbano. Ganas dinero cobrando entradas por evento, cuotas de socios o patrocinio de comercios locales.",
-      "casos": [
-       {
-        "quien": "CNBC",
-        "pais": "",
-        "resultado": "27-year-old started a run club to meet new people—now his NYC side hustle brings in $640K a year",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZclpVQkFjSGZQZ3pfMGtBbkNWR3o3NFZfSnFGbUJkSHlfaWhiSjZ2M29CWlNTdVlSZndNa2JScFNZVk9Lc2VHbFJ3aTZ0bkx2cHhJYkZhSkFxX0xicFpUeHpNN3dXMHFqd1VzdUd5Z05LOGxMREp6eNIBfkFVX3lxTE4zWmoyY1ItUUdMSWRwZEZGQ2JjVGNDYzZCQ2preEptNTVDeDIycVpsLUxUdUZ6dlhhdjB4enpTNG84d1dsV2RWT1g5ajBlWWFIMDRfZHduaVBCaEcwWTh2UHdUWTRrNlJaa1dBaGlIdk5YMTZuakVUWG9kbS1IUQ?oc=5"
-       }
-      ],
-      "por_que_tu": "Te permite explotar tu faceta artística para dinamizar actividades al aire libre, sin necesidad de stock ni gastos fijos.",
-      "como_empezar": [
-       "Semana 1: Define la temática del club (ej. 'Paseo & Acuarela Túria') y crea el perfil en Meetup, Instagram y grupo de WhatsApp.",
-       "Semana 2: Diseña la primera ruta de 1,5 horas finalizando en un parque con un micro-taller de dibujo exprés.",
-       "Semana 3: Promociona la primera quedada gratuita para captar las primeras 15-20 integrantes y grabar contenido en vídeo.",
-       "Semana 4: Lanza la modalidad de pago por evento o suscripción mensual para los siguientes eventos programados."
-      ],
-      "coste_inicial": "50 € - 100 € (materiales básicos de dibujo/acuarela de iniciación y cartelería digital).",
-      "herramientas": [
-       "Meetup o Eventbrite para gestionar inscripciones",
-       "WhatsApp / Telegram para comunicación del club",
-       "Instagram / TikTok para Reels del ambiente grupal"
-      ],
-      "precio": "12 € a 20 € por sesión individual (incluye material artístico básico) o suscripción de 29 €/mes para 3 quedadas.",
-      "primeras_clientas": [
-       "Difusión en grupos de vecinos y residentes de Riba-roja de Túria y área metropolitana de Valencia.",
-       "Publicidad local en Instagram dirigida a mujeres e interesadas en arte y vida saludable."
-      ],
-      "ingresos_posibles": "Estimación prudente: 300 € a 800 €/mes organizando 4 encuentros mensuales con 15-20 asistentes por sesión.",
-      "horas_semana": "6 - 10 horas semanales (diseño de rutas, comunicación digital y 2-3 horas de qu…",
-      "tramites": [
-       "Alta en RETA (actividades recreativas/culturales) al regularizar ingresos recurrentes.",
-       "Seguro de Responsabilidad Civil para actividades en grupo al aire libre."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Dependencia del buen tiempo meteorológico para la celebración de actividades exteriores.",
-       "Necesidad de mantener una comunidad activa mediante comunicación fluida en redes sociales.",
-       "Fluctuación inicial de asistencia hasta consolidar un núcleo de socias habituales."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "arte",
-       "diseño"
-      ]
-     },
-     {
-      "id": "c958b11a0",
-      "fecha": "2026-11-28T21:14:21Z",
-      "nueva": false,
-      "titulo": "Servicio de Diseño de Planos 2D y 3D Decorativos para Portales e Inmobiliarias",
-      "gancho": "Convierte bocetos o planos técnicos fríos en planos de planta visuales, amueblados y atractivos que aumentan los clics y visitas en pisos a la venta o alquiler.",
-      "que_es": "Ofrece a agentes inmobiliarios y propietarios particulares el rediseño digital de los planos de sus viviendas. A partir de un plano en papel, croquis a mano o plano catastral, creas una versión 2D/3D limpia, amueblada a escala y estética para publicar en Idealista, Fotocasa o dossier de venta.",
-      "casos": [
-       {
-        "quien": "Khosmos",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 29.382 $ en 30 días",
-        "url": "https://trustmrr.com/startup/khosmos"
-       }
-      ],
-      "por_que_tu": "Aprovechas tu conocimiento directo del sector inmobiliario y tu ojo para el diseño para ofrecer un servicio digital muy demandado que los agentes suelen subcontratar.",
-      "como_empezar": [
-       "Semana 1: Domina una herramienta de software sencilla para planos 2D/3D (Floorplanner, Planner 5D o RoomSketcher).",
-       "Semana 2: Crea un portafolio de muestra con 4 estilos de planos (piso pequeño, chalet, alquiler turístico y reforma previa/posterior).",
-       "Semana 3: Redacta un dossier de presentación express en PDF y contacta por correo y teléfono a 20 agencias inmobiliarias de Valencia, Camp de Túria y alrededores.",
-       "Semana 4: Ofrece la primera prueba con un 50 % de descuento para captar los primeros 3 clientes fijos."
-      ],
-      "coste_inicial": "30 € (suscripción básica a software de planos y material de marketing digital).",
-      "herramientas": [
-       "Floorplanner o RoomSketcher",
-       "Canva para dossiers",
-       "WhatsApp Business",
-       "Ordenador con conexión a internet"
-      ],
-      "precio": "25 € - 40 € por plano 2D amueblado; 50 € - 80 € por pack completo (Plano 2D + Render 3D básico por vivienda).",
-      "primeras_clientas": [
-       "Agentes inmobiliarios independientes en Valencia y la comarca del Camp de Túria.",
-       "Propietarios particulares que alquilan o venden por su cuenta en portales inmobiliarios.",
-       "Empresas de reformas locales que quieren mostrar el proyecto final al cliente."
-      ],
-      "ingresos_posibles": "Estimación prudente: 400 € a 1.200 €/mes elaborando de 15 a 35 planos mensuales.",
-      "horas_semana": "10 - 15 horas a la semana.",
-      "tramites": [
-       "Alta en Autónomos (Tarifa Plana de 80 €/mes).",
-       "Facturación con IVA (21 %) y retención de IRPF."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Tardar demasiado tiempo por plano si no se domina la plantilla del software.",
-       "Dependencia del volumen de captación de las agencias inmobiliarias clientes.",
-       "Competencia de servicios automatizados si no se añade un toque de diseño cuidado."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "inmobiliaria",
-       "diseño"
-      ]
-     },
-     {
-      "id": "c20619eef",
-      "fecha": "2026-11-28T21:14:21Z",
-      "nueva": false,
-      "titulo": "Venta Online de Tarjetas con Mensaje Emotivo y Bisutería Fina para Regalos con Encanto",
-      "gancho": "Diseña elegantes tarjetas con mensajes emocionales acompañadas de pulseras o colgantes finos en cajitas de regalo listas para regalar.",
-      "que_es": "Consiste en la creación de productos de regalo con alto valor emocional. Diseñas tarjetas de felicitación personalizadas con mensajes dedicados a madres, amigas, profesoras o parejas, presentadas en cajas elegantes junto con piezas de bisutería fina (acero inoxidable o plata). Se vende a través de tienda online (Shopify/Etsy) y redes sociales.",
-      "casos": [
-       {
-        "quien": "All Love Here",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 6.416 $ en 30 días",
-        "url": "https://trustmrr.com/startup/all-love-here"
-       }
-      ],
-      "por_que_tu": "Tu inclinación artística y de diseño te permite crear composiciones de texto y presentación de gran sensibilidad que destacan en el mercado de regalos.",
-      "como_empezar": [
-       "Semana 1: Diseña 10 modelos de tarjetas con frases emotivas para distintas ocasiones (cumpleaños, agradecimiento, día de la madre, profesoras).",
-       "Semana 2: Compra un lote inicial de bisutería de calidad (acero/plata) y cajas de regalo elegantes con relleno de espuma.",
-       "Semana 3: Monta la tienda online en Etsy o Shopify y graba vídeos envolviendo los pedidos para publicar en Instagram Reels y TikTok.",
-       "Semana 4: Lanza campañas pequeñas de publicidad en Instagram (3 €/día) enfocadas a cumpleaños cercanos y fechas especiales."
-      ],
-      "coste_inicial": "150 € (lote inicial de bisutería, cajitas, impresión de tarjetas de calidad y dominio web).",
-      "herramientas": [
-       "Canva o Illustrator para diseño de tarjetas",
-       "Etsy o Shopify",
-       "Instagram / TikTok",
-       "Impresora doméstica o imprenta local"
-      ],
-      "precio": "19,90 € a 29,90 € por caja de regalo (coste de materiales aprox. 4 € - 6 € por unidad).",
-      "primeras_clientas": [
-       "Ventas orgánicas a través de Instagram Reels y TikTok mostrando el empaquetado del regalo.",
-       "Compradores en Etsy buscando regalos personalizados y emotivos.",
-       "Contactos locales e interacciones en grupos de Facebook o WhatsApp del municipio."
-      ],
-      "ingresos_posibles": "Estimación prudente: 300 € a 1.000 €/mes vendiendo entre 15 y 40 cajitas al mes.",
-      "horas_semana": "8 - 12 horas a la semana.",
-      "tramites": [
-       "Alta en Autónomos (Tarifa Plana de 80 €/mes).",
-       "Cumplimiento de la LSSI-CE para comercio electrónico y política de devoluciones."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Estacionalidad ligada a fechas clave como Navidad, San Valentín o Día de la Madre.",
-       "Costo de adquisición de clientes en publicidad online si no se trabaja el tráfico orgánico.",
-       "Gestión de inventario y stock inicial sin sobreinvertir."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "arte",
-       "diseño"
-      ]
      }
     ]
    },
@@ -2535,7 +2543,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 23,
+   "n": 21,
    "err": null
   }
  },
