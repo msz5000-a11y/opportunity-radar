@@ -12,10 +12,10 @@
    "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
    "benchEntry": 59794.875617000005,
    "status": "abierta",
-   "returnPct": -2.59,
-   "last": 22.61,
-   "lastAt": "2026-12-05",
-   "benchPct": -24.82
+   "returnPct": 1.64,
+   "last": 23.59,
+   "lastAt": "2026-12-06",
+   "benchPct": -26.61
   },
   {
    "id": "cripto-RUNE-2026-11-26",
@@ -50,16 +50,30 @@
    "status": "abierta",
    "returnPct": -3.8,
    "last": 78.02,
-   "lastAt": "2026-12-05",
+   "lastAt": "2026-12-06",
    "benchPct": -0.66
+  },
+  {
+   "id": "cripto-STRK-2026-12-06",
+   "type": "cripto",
+   "symbol": "STRK",
+   "name": "Starknet",
+   "date": "2026-12-06",
+   "entry": 0.06564,
+   "stop": 0.027377,
+   "score": 82,
+   "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
+   "benchEntry": 43881.327161099995,
+   "status": "abierta",
+   "returnPct": 0.0
   }
  ],
  "summary": {
-  "signals": 3,
-  "open": 2,
+  "signals": 4,
+  "open": 3,
   "closed": 1,
-  "avgReturn": -10.43,
-  "avgBench": -17.06,
+  "avgReturn": -6.76,
+  "avgBench": -17.66,
   "hitRate": 0.0
  }
 }

@@ -13049,6 +13049,451 @@
   ]
  },
  {
+  "name": "Defi Saver Asset Management",
+  "category": "cripto",
+  "subcategory": "cdp_manager",
+  "kind": "activa",
+  "description": "Defi Saver Asset Management es una plataforma de gestión automatizada de activos DeFi que actúa como CDP manager sin token propio. Permite a los usuarios depositar capital y obtener una parte de los fees generados por las estrategias automatizadas. Su TVL ha crecido rápidamente, alcanzando $347.98 M en diciembre 2026.",
+  "officialUrl": "https://defisaver.com/",
+  "participateUrl": "https://defisaver.com/app",
+  "country": "desconocido",
+  "spainAvailability": "disponible_tecnicamente",
+  "spainNotes": "La normativa española sobre servicios DeFi y gestión de CDP aún no está claramente definida, lo que genera incertidumbre para usuarios locales.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Costes de gas y posibles tarifas de gestión del protocolo",
+   "recommended": 2000,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "alta",
+  "exitNotes": "Los fondos pueden retirarse en cualquier momento, sujetos a comisiones de gas y posibles tiempos de liquidación en la cadena.",
+  "horizon": "mediano",
+  "deadline": null,
+  "potential": "Alto potencial por el rápido aumento del TVL y la generación de fees mensuales significativos.",
+  "difficulty": "media",
+  "timeNeeded": "baja",
+  "subscores": {
+   "novedad": {
+    "v": 5.0,
+    "why": "El protocolo está activo desde 2020, según historial de TVL · Verificador: Protocolo activo desde 2020; no es una novedad, sino una herramienta consolidada.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "TVL +64.6% en 24 h y fees 30 d $1.45 M indican fuerte crecimiento · Verificador: El TVL es volátil y depende de la actividad en protocolos subyacentes como MakerDAO.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.5,
+    "why": "Rank #125 entre 1,838 protocolos CDP, indica posición competitiva · Verificador: Posición consolidada en el ecosistema DeFi como gestor de posiciones.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 3.5,
+    "why": "No se dispone de información pública sobre el equipo en la fuente · Verificador: El equipo detrás de Defi Saver es conocido en la comunidad, pero no hay transparencia corporativa formal.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 2.5,
+    "why": "No hay datos sobre financiación externa del proyecto · Verificador: No hay datos públicos de rondas de inversión de capital riesgo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Ausencia de métricas de comunidad en la fuente · Verificador: Presencia activa en X y foros de gobernanza DeFi.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 7.0,
+    "why": "TVL $347.98 M y fees mensuales > $1 M reflejan adopción real · Verificador: TVL significativo y uso constante de herramientas de automatización.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 6.5,
+    "why": "Existen otros CDP managers como MakerDAO que compiten en el mismo nicho · Verificador: Alta competencia con otros agregadores y gestores de CDP.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 4.0,
+    "why": "Aunque hay auditorías, los contratos inteligentes siempre conllevan riesgo de bugs · Verificador: Riesgo inherente a contratos inteligentes, aunque auditados.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "El TVL ha mostrado alta volatilidad en los últimos meses · Verificador: Exposición directa a la volatilidad de los activos depositados y riesgos de liquidación.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 2.5,
+    "why": "Incertidumbre regulatoria española para servicios DeFi · Verificador: No tiene registro en CNMV ni licencia MiCA; es un servicio DeFi sin intermediario local.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 7.5,
+    "why": "Los usuarios pueden retirar sus activos directamente sin token propio · Verificador: Al ser autocustodia, la salida es inmediata mediante la blockchain.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "tvl_volatility",
+    "severity": "media",
+    "detail": "El TVL ha fluctuado significativamente en los últimos meses"
+   },
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "media",
+    "detail": "Falta de claridad normativa en España para servicios DeFi"
+   },
+   {
+    "code": "no_token",
+    "severity": "baja",
+    "detail": "El protocolo no emite token propio, limitando incentivos de participación"
+   },
+   {
+    "code": "regulatory_void",
+    "severity": "alta",
+    "detail": "El servicio no está regulado en España ni bajo supervisión de la CNMV."
+   },
+   {
+    "code": "smart_contract_risk",
+    "severity": "media",
+    "detail": "Riesgo de bugs en los contratos inteligentes de automatización."
+   },
+   {
+    "code": "volatility",
+    "severity": "media",
+    "detail": "El TVL muestra alta volatilidad histórica, lo que afecta la estabilidad de los fees."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: Defi Saver es un agregador DeFi legítimo y conocido, pero 'Defi Saver Asset Management' como producto de inversión con rentabilidad directa es una interpretación de sus herramientas de automatización. No es una entidad regulada en España ni un producto de inversión colectiva, sino una interfaz para interactuar con protocolos DeFi. La falta de información sobre el equipo y la naturaleza descentralizada del protocolo impiden una validación de seguridad financiera tradicional."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Crecimiento rápido del TVL indica alta demanda de gestión automatizada",
+   "Generación de fees que pueden distribuirse a los usuarios participantes"
+  ],
+  "howToParticipate": [
+   "Crear una wallet compatible con Ethereum (MetaMask, etc.)",
+   "Conectar la wallet a la plataforma Defi Saver",
+   "Depositar activos (ETH, stablecoins) en los vaults ofrecidos",
+   "Configurar la estrategia de gestión automática",
+   "Monitorear el rendimiento y retirar ganancias cuando se desee"
+  ],
+  "actionable": true,
+  "profitPath": "Depositar capital en los vaults de Defi Saver y recibir una parte de los fees generados por la gestión automatizada",
+  "lossCauses": [
+   "Caída del TVL y reducción de fees",
+   "Vulnerabilidades o bugs en los contratos inteligentes",
+   "Cambios regulatorios adversos en España o EU",
+   "Problemas de liquidez o altos costes de gas al retirar"
+  ],
+  "earlySignals": [
+   "Incremento sostenido del TVL en los últimos 30 días",
+   "Aumento continuo de fees mensuales",
+   "Auditorías de seguridad completadas y publicadas"
+  ],
+  "signals": {
+   "pulseScore": 80
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Defi Saver es un software (interfaz) para interactuar con protocolos DeFi. No es una entidad financiera, por lo que no está registrada en la CNMV ni bajo el marco MiCA como proveedor de servicios de activos virtuales (CASP) en España.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · DefiLlama",
+    "url": "https://defillama.com/protocol/defi-saver-asset-management"
+   },
+   {
+    "title": "Defi Saver Official Website",
+    "url": "https://defisaver.com/"
+   }
+  ],
+  "discoveredVia": "Pulso · DefiLlama",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "Defi Saver es un agregador DeFi legítimo y conocido, pero 'Defi Saver Asset Management' como producto de inversión con rentabilidad directa es una interpretación de sus herramientas de automatización. No es una entidad regulada en España ni un producto de inversión colectiva, sino una interfaz para interactuar con protocolos DeFi. La falta de información sobre el equipo y la naturaleza descentralizada del protocolo impiden una validación de seguridad financiera tradicional.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-06",
+  "id": "web-defisaver-com",
+  "isNew": false,
+  "score": 40,
+  "rawScore": 50.2,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "tvl_volatility",
+    "severity": "media",
+    "detail": "El TVL ha fluctuado significativamente en los últimos meses"
+   },
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "media",
+    "detail": "Falta de claridad normativa en España para servicios DeFi"
+   },
+   {
+    "code": "no_token",
+    "severity": "baja",
+    "detail": "El protocolo no emite token propio, limitando incentivos de participación"
+   },
+   {
+    "code": "regulatory_void",
+    "severity": "alta",
+    "detail": "El servicio no está regulado en España ni bajo supervisión de la CNMV."
+   },
+   {
+    "code": "smart_contract_risk",
+    "severity": "media",
+    "detail": "Riesgo de bugs en los contratos inteligentes de automatización."
+   },
+   {
+    "code": "volatility",
+    "severity": "media",
+    "detail": "El TVL muestra alta volatilidad histórica, lo que afecta la estabilidad de los fees."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: Defi Saver es un agregador DeFi legítimo y conocido, pero 'Defi Saver Asset Management' como producto de inversión con rentabilidad directa es una interpretación de sus herramientas de automatización. No es una entidad regulada en España ni un producto de inversión colectiva, sino una interfaz para interactuar con protocolos DeFi. La falta de información sobre el equipo y la naturaleza descentralizada del protocolo impiden una validación de seguridad financiera tradicional."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "El protocolo está activo desde 2020, según historial de TVL · Verificador: Protocolo activo desde 2020; no es una novedad, sino una herramienta consolidada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "TVL +64.6% en 24 h y fees 30 d $1.45 M indican fuerte crecimiento · Verificador: El TVL es volátil y depende de la actividad en protocolos subyacentes como MakerDAO.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.5,
+    "points": 5.2,
+    "why": "Rank #125 entre 1,838 protocolos CDP, indica posición competitiva · Verificador: Posición consolidada en el ecosistema DeFi como gestor de posiciones.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No se dispone de información pública sobre el equipo en la fuente · Verificador: El equipo detrás de Defi Saver es conocido en la comunidad, pero no hay transparencia corporativa formal.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 2.5,
+    "points": 1.8,
+    "why": "No hay datos sobre financiación externa del proyecto · Verificador: No hay datos públicos de rondas de inversión de capital riesgo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Ausencia de métricas de comunidad en la fuente · Verificador: Presencia activa en X y foros de gobernanza DeFi.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 7.0,
+    "points": 6.3,
+    "why": "TVL $347.98 M y fees mensuales > $1 M reflejan adopción real · Verificador: TVL significativo y uso constante de herramientas de automatización.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 6.5,
+    "points": 3.2,
+    "why": "Existen otros CDP managers como MakerDAO que compiten en el mismo nicho · Verificador: Alta competencia con otros agregadores y gestores de CDP.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 4.0,
+    "points": 3.2,
+    "why": "Aunque hay auditorías, los contratos inteligentes siempre conllevan riesgo de bugs · Verificador: Riesgo inherente a contratos inteligentes, aunque auditados.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 5.0,
+    "points": 5.0,
+    "why": "El TVL ha mostrado alta volatilidad en los últimos meses · Verificador: Exposición directa a la volatilidad de los activos depositados y riesgos de liquidación.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 2.5,
+    "points": 2.0,
+    "why": "Incertidumbre regulatoria española para servicios DeFi · Verificador: No tiene registro en CNMV ni licencia MiCA; es un servicio DeFi sin intermediario local.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "Los usuarios pueden retirar sus activos directamente sin token propio · Verificador: Al ser autocustodia, la salida es inmediata mediante la blockchain.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -2000.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 3960.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 9900.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 19800.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 39600.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 99000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 198000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 594000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "pulseScore": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-12-05T18:12:02Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-05T18:12:02Z",
+    "pulseScore": 80.0
+   },
+   {
+    "t": "2026-12-06T07:50:55Z",
+    "pulseScore": 80.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Defi Saver Asset Management\nCATEGORÍA: cripto · cdp_manager\nFECHA DE DESCUBRIMIENTO: 2026-12-06\nWEB OFICIAL: https://defisaver.com/\nENLACE DE PARTICIPACIÓN: https://defisaver.com/app\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: disponible_tecnicamente\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Alto potencial por el rápido aumento del TVL y la generación de fees mensuales significativos.\nPUNTUACIÓN: 40/100 · Especulativa\nRIESGO: muy alto\nPLAZO: mediano\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Crecimiento rápido del TVL indica alta demanda de gestión automatizada; Generación de fees que pueden distribuirse a los usuarios participantes\nMOTIVOS PARA DESCONFIAR: El TVL ha fluctuado significativamente en los últimos meses; Falta de claridad normativa en España para servicios DeFi; El protocolo no emite token propio, limitando incentivos de participación; El servicio no está regulado en España ni bajo supervisión de la CNMV.; Riesgo de bugs en los contratos inteligentes de automatización.; El TVL muestra alta volatilidad histórica, lo que afecta la estabilidad de los fees.; El verificador tiene dudas: Defi Saver es un agregador DeFi legítimo y conocido, pero 'Defi Saver Asset Management' como producto de inversión con rentabilidad directa es una interpretación de sus herramientas de automatización. No es una entidad regulada en España ni un producto de inversión colectiva, sino una interfaz para interactuar con protocolos DeFi. La falta de información sobre el equipo y la naturaleza descentralizada del protocolo impiden una validación de seguridad financiera tradicional.\nCÓMO PARTICIPAR: Crear una wallet compatible con Ethereum (MetaMask, etc.); Conectar la wallet a la plataforma Defi Saver; Depositar activos (ETH, stablecoins) en los vaults ofrecidos; Configurar la estrategia de gestión automática; Monitorear el rendimiento y retirar ganancias cuando se desee\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del TVL y reducción de fees; Vulnerabilidades o bugs en los contratos inteligentes; Cambios regulatorios adversos en España o EU; Problemas de liquidez o altos costes de gas al retirar\nFUENTES: https://defillama.com/protocol/defi-saver-asset-management | https://defisaver.com/",
+  "firstSeenAt": "2026-12-05T18:12:02Z",
+  "lastSeenAt": "2026-12-06T07:50:55Z",
+  "runId": "run-20261206-0750",
+  "aliases": [
+   "web-defillama-com"
+  ]
+ },
+ {
   "name": "Octo Health",
   "category": "startups",
   "subcategory": "healthtech",
@@ -15441,409 +15886,6 @@
    "at": "2026-11-29T17:59:06Z"
   },
   "notifiedAt": "2026-11-29T17:59:06Z"
- },
- {
-  "name": "Defi Saver Asset Management",
-  "category": "cripto",
-  "subcategory": "cdp_manager",
-  "kind": "pasiva",
-  "description": "Defi Saver Asset Management es una plataforma de gestión de CDP que permite a los usuarios depositar cripto y obtener ingresos automáticos mediante las tarifas del protocolo. No tiene token propio y opera principalmente en Ethereum.",
-  "officialUrl": "https://defisaver.com",
-  "participateUrl": "https://app.defisaver.com",
-  "country": "descentralizado",
-  "spainAvailability": "disponible",
-  "spainNotes": "La normativa española sobre servicios DeFi es incierta; no hay restricciones explícitas, pero la falta de regulación clara genera dudas.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "Costes de gas al interactuar con la plataforma",
-   "recommended": 2000,
-   "max": 2000
-  },
-  "canLoseAll": true,
-  "liquidity": "alta",
-  "exitNotes": "Los fondos pueden retirarse a la cadena subyacente; dependerá de la liquidez de los activos subyacentes y de los costes de gas.",
-  "horizon": "mediano",
-  "deadline": null,
-  "potential": "Alto potencial de generación de ingresos por tarifas, respaldado por un TVL de varios cientos de millones y crecimiento reciente de fees.",
-  "difficulty": "baja",
-  "timeNeeded": "baja",
-  "subscores": {
-   "novedad": {
-    "v": 4.5,
-    "why": "Protocolo activo desde 2020 sin token propio · Verificador: Protocolo veterano en el ecosistema DeFi (desde 2020).",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 6.5,
-    "why": "Genera $1.04 M en fees en 30 d y TVL $603 M · Verificador: Generación constante de fees, aunque el TVL es volátil.",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 6.5,
-    "why": "Compite con otros gestores de CDP como MakerDAO · Verificador: Líder en herramientas de gestión de posiciones apalancadas.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 5.0,
-    "why": "Audits realizados, pero poca información pública del equipo · Verificador: Equipo conocido en la comunidad, pero sin estructura corporativa pública tradicional.",
-    "evidence": true
-   },
-   "financiacion": {
-    "v": 3.5,
-    "why": "No se dispone de datos públicos sobre financiación externa · Verificador: Modelo basado en ingresos por comisiones, sin rondas de capital riesgo públicas recientes.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 5.0,
-    "why": "Actividad comunitaria no detallada en la fuente · Verificador: Presencia activa en X y foros de gobernanza de protocolos integrados.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 7.0,
-    "why": "TVL alto y fees crecientes indican adopción significativa · Verificador: TVL significativo y uso constante de sus herramientas de automatización.",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5.5,
-    "why": "Existen varios protocolos CDP manager en el mercado · Verificador: Compite con interfaces como Instadapp o Zapper.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 4.5,
-    "why": "Depende de contratos inteligentes; aunque auditados, persiste riesgo de bugs · Verificador: Auditorías públicas disponibles, pero el riesgo de smart contract es inherente.",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 4.5,
-    "why": "TVL ha caído un 60 % en los últimos 30 d, indicando volatilidad · Verificador: TVL volátil; depende de la salud de los protocolos subyacentes (Maker, Aave, etc.).",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 3.5,
-    "why": "Falta de claridad regulatoria en España para servicios DeFi · Verificador: Acceso libre vía web, pero sin supervisión regulatoria local.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 7.0,
-    "why": "Los fondos pueden retirarse con alta liquidez y bajo slippage · Verificador: Alta liquidez al interactuar directamente con protocolos DeFi principales.",
-    "evidence": true
-   }
-  },
-  "redFlags": [
-   {
-    "code": "decrecimiento_tvl",
-    "severity": "alta",
-    "detail": "TVL cayó un 60 % en los últimos 30 días"
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "Incertidumbre regulatoria en España para servicios DeFi"
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "Protocolo DeFi sin licencia ni registro en la CNMV; opera fuera del marco MiCA."
-   },
-   {
-    "code": "smart_contract_risk",
-    "severity": "alta",
-    "detail": "El usuario asume riesgo de fallo en el código del protocolo o de los protocolos integrados."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Genera ingresos pasivos mediante las tarifas del protocolo",
-   "Permite gestionar posiciones apalancadas sin token propio"
-  ],
-  "howToParticipate": [
-   "Crear una wallet compatible (MetaMask, etc.)",
-   "Conectar la wallet a la interfaz de Defi Saver",
-   "Depositar activos soportados (p.ej. ETH, USDC)",
-   "Activar la estrategia de gestión automática",
-   "Retirar los fondos cuando se desee"
-  ],
-  "actionable": true,
-  "profitPath": "Depositar cripto en Defi Saver y recibir una parte de las tarifas generadas por el protocolo.",
-  "lossCauses": [
-   "Caída del TVL y de la demanda de servicios",
-   "Vulnerabilidades en los contratos inteligentes",
-   "Cambios regulatorios adversos",
-   "Pérdida de fondos por errores de usuario o costes de gas elevados"
-  ],
-  "earlySignals": [
-   "Incremento sostenido de fees mensuales",
-   "Aumento del TVL",
-   "Nuevas auditorías o mejoras de seguridad"
-  ],
-  "signals": {
-   "pulseScore": 80
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "Al ser un protocolo DeFi descentralizado, no es una entidad financiera sujeta a autorización de la CNMV. No figura en los registros de plataformas de financiación participativa.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · DefiLlama",
-    "url": "https://defillama.com/protocol/defi-saver-asset-management"
-   },
-   {
-    "title": "Defi Saver Official Website",
-    "url": "https://defisaver.com"
-   }
-  ],
-  "discoveredVia": "Pulso · DefiLlama",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "confirmada",
-   "reason": "Defi Saver es un protocolo DeFi consolidado (desde 2020) que actúa como interfaz de gestión para protocolos de préstamos (CDP). La información técnica es verificable en DefiLlama, aunque no es una entidad regulada bajo MiCA ni registrada en la CNMV, lo cual es estándar para protocolos DeFi descentralizados.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-12-05",
-  "id": "web-defisaver-com",
-  "isNew": true,
-  "score": 37,
-  "rawScore": 46.9,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "muy alto",
-  "flags": [
-   {
-    "code": "decrecimiento_tvl",
-    "severity": "alta",
-    "detail": "TVL cayó un 60 % en los últimos 30 días"
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "Incertidumbre regulatoria en España para servicios DeFi"
-   },
-   {
-    "code": "smart_contract_risk",
-    "severity": "alta",
-    "detail": "El usuario asume riesgo de fallo en el código del protocolo o de los protocolos integrados."
-   }
-  ],
-  "evidenced": 7,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 4.5,
-    "points": 3.6,
-    "why": "Protocolo activo desde 2020 sin token propio · Verificador: Protocolo veterano en el ecosistema DeFi (desde 2020).",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 6.5,
-    "points": 7.8,
-    "why": "Genera $1.04 M en fees en 30 d y TVL $603 M · Verificador: Generación constante de fees, aunque el TVL es volátil.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Compite con otros gestores de CDP como MakerDAO · Verificador: Líder en herramientas de gestión de posiciones apalancadas.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 5.0,
-    "points": 5.0,
-    "why": "Audits realizados, pero poca información pública del equipo · Verificador: Equipo conocido en la comunidad, pero sin estructura corporativa pública tradicional.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "No se dispone de datos públicos sobre financiación externa · Verificador: Modelo basado en ingresos por comisiones, sin rondas de capital riesgo públicas recientes.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Actividad comunitaria no detallada en la fuente · Verificador: Presencia activa en X y foros de gobernanza de protocolos integrados.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 7.0,
-    "points": 6.3,
-    "why": "TVL alto y fees crecientes indican adopción significativa · Verificador: TVL significativo y uso constante de sus herramientas de automatización.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Existen varios protocolos CDP manager en el mercado · Verificador: Compite con interfaces como Instadapp o Zapper.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 4.5,
-    "points": 3.6,
-    "why": "Depende de contratos inteligentes; aunque auditados, persiste riesgo de bugs · Verificador: Auditorías públicas disponibles, pero el riesgo de smart contract es inherente.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 4.5,
-    "points": 4.5,
-    "why": "TVL ha caído un 60 % en los últimos 30 d, indicando volatilidad · Verificador: TVL volátil; depende de la salud de los protocolos subyacentes (Maker, Aave, etc.).",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Falta de claridad regulatoria en España para servicios DeFi · Verificador: Acceso libre vía web, pero sin supervisión regulatoria local.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Los fondos pueden retirarse con alta liquidez y bajo slippage · Verificador: Alta liquidez al interactuar directamente con protocolos DeFi principales.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 2000.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -2000.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 4000.0,
-     "netEur": 3960.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 10000.0,
-     "netEur": 9900.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 20000.0,
-     "netEur": 19800.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 40000.0,
-     "netEur": 39600.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 100000.0,
-     "netEur": 99000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 200000.0,
-     "netEur": 198000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 600000.0,
-     "netEur": 594000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-12-05T18:12:02Z",
-    "pulseScore": 80.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Defi Saver Asset Management\nCATEGORÍA: cripto · cdp_manager\nFECHA DE DESCUBRIMIENTO: 2026-12-05\nWEB OFICIAL: https://defisaver.com\nENLACE DE PARTICIPACIÓN: https://app.defisaver.com\nPAÍS: descentralizado\nDISPONIBILIDAD EN ESPAÑA: disponible\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Alto potencial de generación de ingresos por tarifas, respaldado por un TVL de varios cientos de millones y crecimiento reciente de fees.\nPUNTUACIÓN: 37/100 · Descartar\nRIESGO: muy alto\nPLAZO: mediano\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Genera ingresos pasivos mediante las tarifas del protocolo; Permite gestionar posiciones apalancadas sin token propio\nMOTIVOS PARA DESCONFIAR: TVL cayó un 60 % en los últimos 30 días; Incertidumbre regulatoria en España para servicios DeFi; El usuario asume riesgo de fallo en el código del protocolo o de los protocolos integrados.\nCÓMO PARTICIPAR: Crear una wallet compatible (MetaMask, etc.); Conectar la wallet a la interfaz de Defi Saver; Depositar activos soportados (p.ej. ETH, USDC); Activar la estrategia de gestión automática; Retirar los fondos cuando se desee\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del TVL y de la demanda de servicios; Vulnerabilidades en los contratos inteligentes; Cambios regulatorios adversos; Pérdida de fondos por errores de usuario o costes de gas elevados\nFUENTES: https://defillama.com/protocol/defi-saver-asset-management | https://defisaver.com",
-  "firstSeenAt": "2026-12-05T18:12:02Z",
-  "lastSeenAt": "2026-12-05T18:12:02Z",
-  "runId": "run-20261205-1812",
-  "aliases": [
-   "web-defillama-com"
-  ]
  },
  {
   "name": "Braiins advierte sobre ataques a mineros de Bitcoin",
