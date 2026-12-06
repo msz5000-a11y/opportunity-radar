@@ -1,10 +1,10 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T22:28:11Z",
- "checkedAt": "2026-12-05T22:28:11Z",
- "attemptedAt": "2026-12-05T22:28:11Z",
+ "generatedAt": "2026-12-06T00:45:56Z",
+ "checkedAt": "2026-12-06T00:45:56Z",
+ "attemptedAt": "2026-12-06T00:45:56Z",
  "spend": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "usd": 0.0
  },
  "profiles": {
@@ -251,46 +251,197 @@
     "extra": 25
    },
    "casa": {
-    "generatedAt": "2026-12-05T22:28:11Z",
-    "checkedAt": "2026-12-05T22:28:11Z",
+    "generatedAt": "2026-12-06T00:45:56Z",
+    "checkedAt": "2026-12-06T00:45:56Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 3,
+    "descartadas": 0,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 0,
      "vacia": 0
     },
-    "nota": "He buscado modelos validados de comida por encomienda, costura creativa infantil y servicios de diseño inmobiliario, descartando negocios que requerían stock de alto coste o licencias complejas de local físico.",
+    "nota": "He descartado ideas de dropshipping y trading por tu aversión al riesgo y falta de control sobre la calidad del producto.",
     "oportunidades_locales": [
      {
-      "titulo": "Plataforma Relevo de la Generalitat y CEEI Valencia",
-      "que_es": "Programa gratuito que conecta a emprendedores con oportunidades de negocio locales y tutorías para consolidar proyectos.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
+      "titulo": "Bonos Riba-roja",
+      "que_es": "Bonos para dinamizar el comercio local que puedes usar para adquirir materiales o promocionar tus servicios.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB"
      },
      {
-      "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
-      "que_es": "Iniciativa del ayuntamiento para activar las compras locales; ideal para adquirir materiales o establecer colaboraciones en el municipio.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
-     },
-     {
-      "titulo": "Mercados Artesanales y Navideños de Valencia",
-      "que_es": "Ferias locales idóneas para validar productos artesanales o gastronómicos de forma presencial y darse a conocer.",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTFBKU0ZZSU9jbkhVNHRPTmhtZUUtSTZVMnMzSXlXc3BuSlM1bUJ2V1VEWGdJX2R1STBtU0trd0lfWWhFcjkzLWRVa0drcEZsUTNDNE05TVBWenpzYjI1Y3NqUV92a0pidC12VzZxMFdCakx2Um5mYlo0Umw3dDBBLXFuSHFqaWRhOU42SVdUVC1ULU91Vy15bndhemRaMmFHRFoxTGxycUJSM1lObVFEQUI3dl9FalVaUjVjLTZNYWpzOVRsakREdG9WdEdpZw?oc=5"
+      "titulo": "Plataforma Relevo (CEEI Valencia)",
+      "que_es": "Programa para conectar emprendedores con negocios en traspaso, ideal si buscas un local o base de clientes ya establecida.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "c5bc9f9f4",
+      "fecha": "2026-12-06T00:45:56Z",
+      "nueva": true,
+      "titulo": "Catering de 'Lunch Boxes' Temáticas para Cumpleaños Escolares",
+      "gancho": "Soluciona el problema de los padres que no tienen tiempo para preparar meriendas saludables y divertidas para el colegio.",
+      "que_es": "Preparación de cajas de merienda individuales, equilibradas y con una estética temática (superhéroes, animales, etc.) para celebraciones en el aula. Incluye opciones sin alérgenos, cumpliendo con la normativa de seguridad alimentaria.",
+      "casos": [
+       {
+        "quien": "The Better India",
+        "pais": "",
+        "resultado": "At 48, Kashmiri Teacher Ruksana Begum Started ‘Ghar Batti’, a Food Business Serving Hospitals & Banks",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUZhQ2RsWlY4aUtldEpiT21heExlN2FzRUNHekhabThhOVBzQlRkbnhpZGZCNS1vRE1QQm1ZcVJJTTB0NWxhQWdSeWxRWUsyZHRkRDhXbzhpZGZQR2VXUE1TMFJfUDk4NVliR1kyZW9yV3dmYkxmRGJjZENrVmJHWHNwa29jWncycHJwN1J6dkp0Vk9f0gGaAUFVX3lxTFB5ZjZnZnRyeWJ1SGc1YlBtT3ZCZGZsbE5DTURBMzA4cFAzN0xXWWtCc1UtWTNXZWFrQVREWjdIcjlsQ1RENXNvelpGS3dwWnQ5VVRtTDc0NW1GS3VSRFZTM3NXWENjOEttTEx2MDlub2RmbHJnSTdzQ3ZiVENuZmpDbkxfSFhKN0RkSkFDYklGSlA2Y3NhX0Z5T0E",
+        "resultado_es": "A los 48 años, la profesora Ruksana Begum crea ‘Ghar Batti’, negocio de comida para hospitales y bancos"
+       }
+      ],
+      "por_que_tu": "Aprovecha tu experiencia en cocina y tu interés por los niños, operando desde tu cocina en Riba-roja.",
+      "como_empezar": [
+       "Semana 1: Diseñar 3 menús tipo y calcular costes. Crear perfil en Instagram con fotos atractivas.",
+       "Semana 2: Contactar con AMPAs de colegios en Riba-roja para ofrecer el servicio.",
+       "Semana 3: Realizar pruebas gratuitas para 2 familias conocidas y pedir testimonios.",
+       "Semana 4: Lanzar campaña local en grupos de Facebook de padres de Valencia."
+      ],
+      "coste_inicial": "150 € (envases ecológicos, ingredientes iniciales, registro de manipulador de alimentos).",
+      "herramientas": [
+       "Instagram",
+       "Canva (para menús)",
+       "WhatsApp Business"
+      ],
+      "precio": "8-12 € por caja, según ingredientes y complejidad.",
+      "primeras_clientas": [
+       "Grupos de WhatsApp de padres del colegio",
+       "Publicidad en grupos de Facebook 'Madres y Padres de Riba-roja'"
+      ],
+      "ingresos_posibles": "300-600 €/mes (estimación basada en 10-15 cajas semanales).",
+      "horas_semana": "10-12 horas.",
+      "tramites": [
+       "Alta en el Registro General Sanitario de Empresas Alimentarias (RGSEAA) para cocina doméstica",
+       "Alta en IAE (Epígrafe 677.9)",
+       "Seguro de responsabilidad civil"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Normativa sanitaria estricta",
+       "Gestión de alérgenos",
+       "Dependencia de la demanda escolar"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "cocina",
+       "niños"
+      ]
+     },
+     {
+      "id": "cd8d1beae",
+      "fecha": "2026-12-06T00:45:56Z",
+      "nueva": true,
+      "titulo": "Diseño de 'Moodboards' y Guías de Estilo para Reformas Inmobiliarias",
+      "gancho": "Ayuda a propietarios a visualizar el potencial de su vivienda antes de venderla o alquilarla.",
+      "que_es": "Creación de tableros de inspiración (moodboards) digitales con paletas de colores, mobiliario y materiales para pisos que necesitan un lavado de cara, facilitando la venta rápida.",
+      "casos": [
+       {
+        "quien": "Laper",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 49.400 $ en 30 días",
+        "url": "https://trustmrr.com/startup/laper"
+       }
+      ],
+      "por_que_tu": "Combina tu experiencia en el sector inmobiliario con tus habilidades de diseño.",
+      "como_empezar": [
+       "Semana 1: Crear un portfolio con 5 ejemplos de 'antes y después' usando herramientas de diseño.",
+       "Semana 2: Contactar con agencias inmobiliarias locales en Riba-roja para ofrecer el servicio como valor añadido.",
+       "Semana 3: Publicar en LinkedIn y redes sociales enfocadas al sector inmobiliario.",
+       "Semana 4: Ofrecer una auditoría gratuita de 15 min a propietarios."
+      ],
+      "coste_inicial": "50 € (suscripción a herramientas de diseño).",
+      "herramientas": [
+       "Canva",
+       "Pinterest",
+       "Adobe Express"
+      ],
+      "precio": "50-150 € por pack de diseño (moodboard + lista de compras).",
+      "primeras_clientas": [
+       "Agentes inmobiliarios locales",
+       "Particulares en portales como Idealista"
+      ],
+      "ingresos_posibles": "400-800 €/mes (estimación basada en 4-6 proyectos mensuales).",
+      "horas_semana": "8-10 horas.",
+      "tramites": [
+       "Alta en autónomos (si se supera el SMI)",
+       "Protección de datos (RGPD)"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Competencia con IA gratuita",
+       "Dificultad de cobro a particulares",
+       "Dependencia del mercado inmobiliario"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "inmobiliaria",
+       "diseño"
+      ]
+     },
+     {
+      "id": "cc47bad1c",
+      "fecha": "2026-12-06T00:45:56Z",
+      "nueva": true,
+      "titulo": "Servicio de 'Curaduría de Arte' para Decoración de Oficinas y Locales",
+      "gancho": "Transforma espacios de trabajo aburridos en entornos inspiradores mediante arte local y diseño.",
+      "que_es": "Selección y gestión de piezas de arte (cuadros, láminas, esculturas pequeñas) para decorar oficinas, clínicas o locales comerciales, trabajando con artistas locales de Valencia.",
+      "casos": [
+       {
+        "quien": "ZebraSnap",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 145.253 $ en 30 días",
+        "url": "https://trustmrr.com/startup/zebrasnap"
+       }
+      ],
+      "por_que_tu": "Tu pasión por el arte y el diseño te permite actuar como puente entre artistas y negocios locales.",
+      "como_empezar": [
+       "Semana 1: Identificar 5 artistas locales en Valencia y crear un catálogo digital.",
+       "Semana 2: Visitar negocios locales en Riba-roja para proponer la renovación de su decoración.",
+       "Semana 3: Crear una propuesta de valor (alquiler de arte o venta directa).",
+       "Semana 4: Cerrar el primer acuerdo de 'decoración temporal' con un local."
+      ],
+      "coste_inicial": "100 € (material de marketing y visitas).",
+      "herramientas": [
+       "Instagram",
+       "Portfolio digital (Behance o web propia)",
+       "WhatsApp"
+      ],
+      "precio": "Comisión por venta (20-30%) o tarifa de consultoría (50 €/hora).",
+      "primeras_clientas": [
+       "Clínicas dentales",
+       "Despachos de abogados",
+       "Cafeterías"
+      ],
+      "ingresos_posibles": "300-700 €/mes (estimación basada en comisiones y horas de consultoría).",
+      "horas_semana": "6-8 horas.",
+      "tramites": [
+       "Contratos de cesión de obra",
+       "Alta en IAE (servicios de diseño/arte)"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Baja rotación de clientes",
+       "Dificultad para valorar el arte",
+       "Logística de transporte de piezas"
+      ],
+      "confianza": "media",
+      "temas": [
+       "arte",
+       "diseño"
+      ]
+     },
+     {
       "id": "cb16eb9fc",
       "fecha": "2026-12-05T22:28:11Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Planos Ilustrados Decorativos y Guías Digitales de la Zona para Alquileres Vacacionales",
       "gancho": "Transforma planos fríos en atractivas ilustraciones visuales y guías locales en PDF para anfitriones de Airbnb.",
       "que_es": "Es un servicio digital remoto en el que conviertes planos arquitectónicos básicos o croquis a mano en hermosas ilustraciones 2D decorativas con colores e iconos de estilo mediterráneo. Incluye además el diseño de guías turísticas digitales en PDF para que los anfitriones se las envíen a sus huéspedes.",
@@ -2232,162 +2383,6 @@
        "diseño",
        "niños"
       ]
-     },
-     {
-      "id": "c595b07ae",
-      "fecha": "2026-11-29T10:40:22Z",
-      "nueva": false,
-      "titulo": "Servicio de Fotografía Inmobiliaria y Tours Virtuales 360° Low-Cost",
-      "gancho": "Ayuda a inmobiliarias y propietarios de la zona a publicar anuncios espectaculares con visitas virtuales 360° interactivas sin gastar una fortuna.",
-      "que_es": "Ofrece un servicio rápido y económico para capturar viviendas en venta o alquiler. Realizas la sesión de fotos con tu smartphone y una lente panorámica o cámara 360° básica, procesas las imágenes en software accesible y entregas el recorrido interactivo listo para subir a Idealista o Fotocasa.",
-      "casos": [
-       {
-        "quien": "ZebraSnap",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 135.820 $ en 30 días",
-        "url": "https://trustmrr.com/startup/zebrasnap"
-       }
-      ],
-      "por_que_tu": "Combina tu bagaje en el sector inmobiliario con tus habilidades de arte y diseño para componer los espacios y resaltar los mejores ángulos de cada vivienda.",
-      "como_empezar": [
-       "Semana 1: Adquiere un trípode para móvil y una lente panorámica/360° económica; prueba el software de recorridos (ej. Kuula o Momento360).",
-       "Semana 2: Fotografía 2 pisos de familiares o amigos en Riba-roja de Túria para crear tu portfolio digital.",
-       "Semana 3: Presenta tu servicio en 5 agencias inmobiliarias pequeñas de Riba-roja, Manises y Torrent ofreciendo una prueba al 50 %.",
-       "Semana 4: Entrega tus primeros trabajos, solicita reseñas y ofrece un bono mensual a agencias recurrentes."
-      ],
-      "coste_inicial": "180 € (trípode, lente 360° o cámara de entrada y suscripción básica a plataforma 360°)",
-      "herramientas": [
-       "Smartphone con buena cámara",
-       "Trípode con nivelador",
-       "App Kuula o Momento360",
-       "Canva para el portfolio"
-      ],
-      "precio": "60 € a 120 € por inmueble (tour 360° + 10 fotos HD procesadas)",
-      "primeras_clientas": [
-       "Contactar directamente a agentes inmobiliarios independientes de tu comarca y propietarios con anuncios particulares de más de 30 días en portales."
-      ],
-      "ingresos_posibles": "Estimación de 450 € a 1.200 €/mes realizando de 8 a 15 tours virtuales al mes.",
-      "horas_semana": "10 - 15 horas a la semana",
-      "tramites": [
-       "Alta en el IAE (epígrafe de servicios fotográficos/técnicos)",
-       "Alta en autónomos (aprovechando la Cuota Cero de la Comunitat Valenciana)",
-       "Cumplimiento del RGPD al fotografiar viviendas"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Baja demanda inicial si no visitas agencias en persona",
-       "Curva de aprendizaje inicial en el cosido de fotos 360°",
-       "Dependencia del estado de orden de la vivienda"
-      ],
-      "confianza": "alta",
-      "temas": [
-       "inmobiliaria",
-       "diseño"
-      ]
-     },
-     {
-      "id": "cabfcbbb8",
-      "fecha": "2026-11-29T07:20:49Z",
-      "nueva": false,
-      "titulo": "Diseño y Venta de Plantillas (Stencils) de Arte Mural DIY para Habitaciones Infantiles",
-      "gancho": "Crea y comercializa plantillas creativas reutilizables para que los padres puedan pintar murales decorativos en la habitación de sus hijos sin contratar a un pintor.",
-      "que_es": "Diseñas digitalmente motivos artísticos e infantiles (animales, naturaleza, formas geométricas) y cortas o imprimes plantillas de acetato o vinilo reutilizable. Las vendes en línea junto con una guía paso a paso para aplicarlas en la pared de forma rápida y limpia.",
-      "casos": [
-       {
-        "quien": "Stencil AI",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 56.433 $ en 30 días",
-        "url": "https://trustmrr.com/startup/stencil-ai"
-       }
-      ],
-      "por_que_tu": "Combina tu talento para el arte y el diseño con tu interés por el mundo infantil, creando un producto físico escalable que se vende por internet.",
-      "como_empezar": [
-       "Semana 1: Diseña digitalmente una colección inicial de 5 patrones infantiles (ej. estilo nórdico, selva, estrellas).",
-       "Semana 2: Contacta con una imprenta/servicio de corte de vinilo local para producir el primer lote de plantillas de prueba.",
-       "Semana 3: Pinta una pared de muestra en casa o en un lienzo grande, graba vídeos de la aplicación paso a paso y abre tu tienda en Etsy o Shopify.",
-       "Semana 4: Lanza campañas en redes sociales dirigidas a futuras madres y padres interesados en decoración infantil."
-      ],
-      "coste_inicial": "Aprox. 120 € (materiales de prueba, licencias de diseño y embalaje para envíos).",
-      "herramientas": [
-       "Adobe Illustrator / Inkscape / Canva",
-       "Etsy / Tiendanube",
-       "Instagram / Pinterest"
-      ],
-      "precio": "18 € - 35 € por kit de plantilla reutilizable + guía ilustrada de aplicación.",
-      "primeras_clientas": [
-       "Publica tutoriales breves en TikTok y Reels mostrando la transformación de una pared aburrida en un mural infantil en menos de 30 minutos.",
-       "Colabora con decoradores de interiores infantiles y tiendas de puericultura locales dejando muestras de tus diseños."
-      ],
-      "ingresos_posibles": "Estimación prudente: 300 € - 800 €/mes vendiendo de 15 a 30 plantillas mensuales por internet.",
-      "horas_semana": "8 - 12 horas a la semana.",
-      "tramites": [
-       "Alta en autónomos cuando las ventas sean continuadas.",
-       "Propiedad intelectual: registrar los diseños propios en el Registro de la Propiedad Intelectual para evitar copias.",
-       "Cumplimiento de normativa de comercio electrónico e IVA (21%)."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Copia de los diseños digitales por competidores (protégelos firmando digitalmente y vendiendo productos físicos terminados).",
-       "Mal uso de la plantilla por parte del cliente final (evítalo incluyendo una guía clara y consejos de tipo de pintura recomendada)."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "arte",
-       "diseño",
-       "niños"
-      ]
-     },
-     {
-      "id": "cfc21ec36",
-      "fecha": "2026-11-29T02:15:40Z",
-      "nueva": false,
-      "titulo": "Creación de Webs Únicas por Propiedad (Single-Property Landing Pages) para Agentes Inmobiliarios",
-      "gancho": "Crea webs exclusivas para viviendas destacadas en venta o alquiler con fotos, vídeo y mapa interactivo para agencias de Valencia.",
-      "que_es": "Desarrollas micrositios web elegantes para inmuebles de gama media-alta o en exclusiva. Los agentes inmobiliarios usan estas webs para impresionar a los propietarios captados y enviar un enlace único a los compradores interesados.",
-      "casos": [
-       {
-        "quien": "Jiro Build",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 7.607 $ en 30 días",
-        "url": "https://trustmrr.com/startup/jiro-build"
-       }
-      ],
-      "por_que_tu": "Combinas tus conocimientos del sector inmobiliario con tu criterio de diseño visual, sabiendo exactamente qué información busca un comprador.",
-      "como_empezar": [
-       "Semana 1: Elige una herramienta fácil (Framer, Canva Websites o Carrd) y crea 2 plantillas modelo para pisos de venta y alquiler.",
-       "Semana 2: Diseña un dossier de presentación en PDF de 1 página mostrando el beneficio para la agencia inmobiliaria.",
-       "Semana 3: Contacta por LinkedIn y teléfono con 15 agentes independientes y agencias locales de Riba-roja, Manises y Valencia ofreciendo una web de prueba.",
-       "Semana 4: Entrega el primer encargo, pide testimonio y cierra un paquete mensual de 3 a 5 webs con la agencia."
-      ],
-      "coste_inicial": "Unos 60 € (dominio propio, suscripción a Carrd/Framer y material promocional).",
-      "herramientas": [
-       "Carrd / Framer",
-       "Canva",
-       "WhatsApp Business",
-       "Google Drive"
-      ],
-      "precio": "Entre 75 € y 150 € por web de propiedad individual (o paquete de 4 webs al mes por 350 €).",
-      "primeras_clientas": [
-       "Agentes independientes y pequeñas inmobiliarias de Camp de Túria y Valencia.",
-       "Propietarios particulares que venden su casa directamente en portales inmobiliarios y quieren destacar."
-      ],
-      "ingresos_posibles": "Estimación prudente: 450 € a 900 €/mes realizando de 4 a 8 landing pages al mes.",
-      "horas_semana": "8 - 12 horas a la semana",
-      "tramites": [
-       "Alta en el censo de IAE (epígrafe de servicios informáticos/diseño).",
-       "Alta en el Régimen Especial de Trabajadores Autónomos (RETA) acogiéndote a la Tarifa Plana de 80 €/mes (con opción a la Cuota Cero de la Comunitat Valenciana).",
-       "Cumplimiento del RGPD en los formularios de contacto de los clientes."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Resistencia inicial de agencias acostumbradas a usar solo portales tradicionales.",
-       "Dependencia del flujo de captaciones de las inmobiliarias cliente."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "inmobiliaria",
-       "diseño"
-      ]
      }
     ]
    },
@@ -2549,7 +2544,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 20,
+   "n": 21,
    "err": null
   }
  },
