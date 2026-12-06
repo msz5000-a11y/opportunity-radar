@@ -382,7 +382,7 @@
   "costs": {
    "minEntry": 0,
    "extra": 0,
-   "extraNotes": "No se indica coste de inscripción; se asume gratuito",
+   "extraNotes": "Evento gratuito según información disponible",
    "recommended": 0,
    "max": 0
   },
@@ -396,53 +396,53 @@
   "timeNeeded": "3 horas (10:00‑13:00 CET)",
   "subscores": {
    "novedad": {
-    "v": 7.8,
+    "v": 7.9,
     "why": "Evento nuevo anunciado para diciembre 2026 · Verificador: Evento formativo específico programado para diciembre de 2026.",
     "evidence": true
    },
    "potencial": {
-    "v": 6.0,
-    "why": "Puede facilitar acceso a inversores y financiación, aunque no garantiza resultados · Verificador: Alto valor en networking y formación, aunque el éxito depende de la ejecución del asistente.",
+    "v": 6.2,
+    "why": "Facilita acceso a inversores y financiación aunque sin garantía de resultados · Verificador: Alto valor en networking y conocimiento técnico para startups.",
     "evidence": true
    },
    "mercado": {
-    "v": 6.2,
-    "why": "Refleja la demanda de financiación en startups tecnológicas en Madrid · Verificador: Alta demanda de formación en financiación para startups en el ecosistema de Madrid.",
+    "v": 6.6,
+    "why": "Refleja la demanda de financiación en startups tecnológicas en Madrid · Verificador: Alta demanda de formación en financiación para el ecosistema startup en Madrid.",
     "evidence": false
    },
    "equipo": {
-    "v": 6.5,
-    "why": "Organizado por 28DIGITAL, entidad reconocida en el ecosistema madrileño · Verificador: 28DIGITAL es una entidad con presencia en el ecosistema de innovación.",
+    "v": 7.0,
+    "why": "Organizado por 28DIGITAL, entidad reconocida en el ecosistema madrileño · Verificador: 28DIGITAL es una entidad activa en el ecosistema de innovación madrileño.",
     "evidence": true
    },
    "financiacion": {
-    "v": 7.2,
-    "why": "Financiado 30 % por la Comunidad de Madrid y 20 % por FEDER · Verificador: Proyecto financiado por la Comunidad de Madrid y fondos FEDER (2025-2027).",
+    "v": 7.6,
+    "why": "Financiado 30 % por la Comunidad de Madrid y 20 % por FEDER · Verificador: Financiación pública confirmada (Comunidad de Madrid y FEDER).",
     "evidence": true
    },
    "comunidad": {
-    "v": 7.2,
-    "why": "Conecta startups, inversores, universidades y centros tecnológicos en la Comunidad de Madrid · Verificador: Enfocado en conectar startups, inversores y centros tecnológicos.",
+    "v": 7.3,
+    "why": "Conecta startups, inversores, universidades y centros tecnológicos en la Comunidad de Madrid · Verificador: El proyecto Madrid TechConnect busca explícitamente la conexión entre actores del ecosistema.",
     "evidence": true
    },
    "adopcion": {
-    "v": 5.0,
-    "why": "Depende de la asistencia y participación activa de los asistentes · Verificador: La adopción depende de la capacidad de convocatoria del organizador.",
+    "v": 5.5,
+    "why": "Depende de la asistencia y participación activa de los asistentes · Verificador: La adopción depende de la asistencia presencial y el interés del tejido empresarial.",
     "evidence": false
    },
    "competencia": {
-    "v": 5.2,
-    "why": "Existen otros eventos similares de formación en financiación en Madrid · Verificador: Existen múltiples eventos de formación en financiación en Madrid.",
+    "v": 5.1,
+    "why": "Existen otros eventos similares de formación en financiación en Madrid · Verificador: Existen múltiples eventos de formación en Madrid, aunque este cuenta con respaldo institucional.",
     "evidence": false
    },
    "riesgo_tecnico": {
-    "v": 9.8,
-    "why": "No implica riesgo tecnológico; es una formación presencial · Verificador: Evento presencial, sin riesgo tecnológico asociado.",
+    "v": 9.9,
+    "why": "No implica riesgo tecnológico; es una formación presencial · Verificador: No aplica riesgo técnico al ser un evento presencial.",
     "evidence": true
    },
    "riesgo_financiero": {
-    "v": 9.8,
-    "why": "No hay inversión económica requerida para participar · Verificador: Actividad gratuita, sin inversión de capital requerida.",
+    "v": 9.9,
+    "why": "No hay inversión económica requerida para participar · Verificador: Evento gratuito, sin inversión de capital requerida.",
     "evidence": true
    },
    "entrada_espana": {
@@ -451,8 +451,8 @@
     "evidence": true
    },
    "salida": {
-    "v": 6.8,
-    "why": "Genera contactos y conocimientos que pueden traducirse en futuras rondas de financiación · Verificador: La 'salida' es el conocimiento adquirido y los contactos generados.",
+    "v": 6.4,
+    "why": "Genera contactos y conocimientos que pueden traducirse en futuras rondas de financiación · Verificador: La 'salida' es el beneficio intangible de contactos y conocimiento.",
     "evidence": true
    }
   },
@@ -476,7 +476,7 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "Al ser un evento de formación y networking, no constituye un servicio de inversión ni requiere autorización de la CNMV.",
+   "notes": "Al tratarse de un evento de formación y networking sin captación de fondos ni oferta de valores, no requiere supervisión de la CNMV.",
    "sources": [
     "https://www.cnmv.es"
    ]
@@ -495,15 +495,15 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "El evento es una iniciativa formativa pública promovida por 28DIGITAL, financiada por la Comunidad de Madrid y fondos FEDER. La información es coherente con el anuncio en El Referente y no presenta riesgos financieros ni regulatorios al ser una actividad de formación y networking sin captación de capital.",
+   "reason": "El evento es una iniciativa de formación pública promovida por 28DIGITAL, financiada por la Comunidad de Madrid y fondos FEDER. La información es coherente con la fuente oficial (El Referente) y no presenta riesgos financieros al ser una actividad formativa gratuita.",
    "model": "gemini:gemini-3.1-flash-lite",
    "agreementPct": 100
   },
-  "discoveredAt": "2026-12-05",
+  "discoveredAt": "2026-12-06",
   "id": "web-elreferente-es",
   "isNew": false,
-  "score": 68,
-  "rawScore": 67.7,
+  "score": 69,
+  "rawScore": 68.7,
   "tier": "investigar",
   "tierLabel": "Interesante, necesita investigación",
   "humanReview": false,
@@ -517,8 +517,8 @@
     "key": "novedad",
     "label": "Novedad",
     "weight": 8,
-    "value": 7.8,
-    "points": 6.2,
+    "value": 7.9,
+    "points": 6.3,
     "why": "Evento nuevo anunciado para diciembre 2026 · Verificador: Evento formativo específico programado para diciembre de 2026.",
     "evidence": true,
     "cappedForNoEvidence": false
@@ -527,9 +527,9 @@
     "key": "potencial",
     "label": "Potencial de crecimiento",
     "weight": 12,
-    "value": 6.0,
-    "points": 7.2,
-    "why": "Puede facilitar acceso a inversores y financiación, aunque no garantiza resultados · Verificador: Alto valor en networking y formación, aunque el éxito depende de la ejecución del asistente.",
+    "value": 6.2,
+    "points": 7.4,
+    "why": "Facilita acceso a inversores y financiación aunque sin garantía de resultados · Verificador: Alto valor en networking y conocimiento técnico para startups.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -539,7 +539,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Refleja la demanda de financiación en startups tecnológicas en Madrid · Verificador: Alta demanda de formación en financiación para startups en el ecosistema de Madrid.",
+    "why": "Refleja la demanda de financiación en startups tecnológicas en Madrid · Verificador: Alta demanda de formación en financiación para el ecosistema startup en Madrid.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -547,9 +547,9 @@
     "key": "equipo",
     "label": "Calidad del equipo",
     "weight": 10,
-    "value": 6.5,
-    "points": 6.5,
-    "why": "Organizado por 28DIGITAL, entidad reconocida en el ecosistema madrileño · Verificador: 28DIGITAL es una entidad con presencia en el ecosistema de innovación.",
+    "value": 7.0,
+    "points": 7.0,
+    "why": "Organizado por 28DIGITAL, entidad reconocida en el ecosistema madrileño · Verificador: 28DIGITAL es una entidad activa en el ecosistema de innovación madrileño.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -557,9 +557,9 @@
     "key": "financiacion",
     "label": "Financiación",
     "weight": 7,
-    "value": 7.2,
-    "points": 5.0,
-    "why": "Financiado 30 % por la Comunidad de Madrid y 20 % por FEDER · Verificador: Proyecto financiado por la Comunidad de Madrid y fondos FEDER (2025-2027).",
+    "value": 7.6,
+    "points": 5.3,
+    "why": "Financiado 30 % por la Comunidad de Madrid y 20 % por FEDER · Verificador: Financiación pública confirmada (Comunidad de Madrid y FEDER).",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -567,9 +567,9 @@
     "key": "comunidad",
     "label": "Comunidad",
     "weight": 7,
-    "value": 7.2,
-    "points": 5.0,
-    "why": "Conecta startups, inversores, universidades y centros tecnológicos en la Comunidad de Madrid · Verificador: Enfocado en conectar startups, inversores y centros tecnológicos.",
+    "value": 7.3,
+    "points": 5.1,
+    "why": "Conecta startups, inversores, universidades y centros tecnológicos en la Comunidad de Madrid · Verificador: El proyecto Madrid TechConnect busca explícitamente la conexión entre actores del ecosistema.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -579,7 +579,7 @@
     "weight": 9,
     "value": 3.0,
     "points": 2.7,
-    "why": "Depende de la asistencia y participación activa de los asistentes · Verificador: La adopción depende de la capacidad de convocatoria del organizador.",
+    "why": "Depende de la asistencia y participación activa de los asistentes · Verificador: La adopción depende de la asistencia presencial y el interés del tejido empresarial.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -589,7 +589,7 @@
     "weight": 5,
     "value": 3.0,
     "points": 1.5,
-    "why": "Existen otros eventos similares de formación en financiación en Madrid · Verificador: Existen múltiples eventos de formación en financiación en Madrid.",
+    "why": "Existen otros eventos similares de formación en financiación en Madrid · Verificador: Existen múltiples eventos de formación en Madrid, aunque este cuenta con respaldo institucional.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -597,9 +597,9 @@
     "key": "riesgo_tecnico",
     "label": "Riesgo técnico (10 = bajo)",
     "weight": 8,
-    "value": 9.8,
-    "points": 7.8,
-    "why": "No implica riesgo tecnológico; es una formación presencial · Verificador: Evento presencial, sin riesgo tecnológico asociado.",
+    "value": 9.9,
+    "points": 7.9,
+    "why": "No implica riesgo tecnológico; es una formación presencial · Verificador: No aplica riesgo técnico al ser un evento presencial.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -607,9 +607,9 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 9.8,
-    "points": 9.8,
-    "why": "No hay inversión económica requerida para participar · Verificador: Actividad gratuita, sin inversión de capital requerida.",
+    "value": 9.9,
+    "points": 9.9,
+    "why": "No hay inversión económica requerida para participar · Verificador: Evento gratuito, sin inversión de capital requerida.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -627,9 +627,9 @@
     "key": "salida",
     "label": "Posibilidad de salida o monetización",
     "weight": 8,
-    "value": 6.8,
-    "points": 5.4,
-    "why": "Genera contactos y conocimientos que pueden traducirse en futuras rondas de financiación · Verificador: La 'salida' es el conocimiento adquirido y los contactos generados.",
+    "value": 6.4,
+    "points": 5.1,
+    "why": "Genera contactos y conocimientos que pueden traducirse en futuras rondas de financiación · Verificador: La 'salida' es el beneficio intangible de contactos y conocimiento.",
     "evidence": true,
     "cappedForNoEvidence": false
    }
@@ -716,11 +716,11 @@
    "level": "ninguna",
    "reason": ""
   },
-  "hoursLeft": 101.8,
-  "alertText": "NOMBRE: Madrid TechConnect: Funding & Investor Relations\nCATEGORÍA: startups · financiación\nFECHA DE DESCUBRIMIENTO: 2026-12-05\nWEB OFICIAL: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/\nENLACE DE PARTICIPACIÓN: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial de aprendizaje y networking para acceder a financiación privada\nPUNTUACIÓN: 68/100 · Interesante, necesita investigación\nRIESGO: bajo\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Aprender a estructurar rondas de financiación; Conocer criterios de inversores de VC, Venture Debt y CVC; Networking directo con expertos y potenciales inversores\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: Acceder al enlace de registro indicado en la página de El Referente; Rellenar el formulario de inscripción si se requiere; Asistir presencialmente el 10‑dic‑2026 de 10:00 a 13:00 en Madrid\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/",
+  "hoursLeft": 78.0,
+  "alertText": "NOMBRE: Madrid TechConnect: Funding & Investor Relations\nCATEGORÍA: startups · financiación\nFECHA DE DESCUBRIMIENTO: 2026-12-06\nWEB OFICIAL: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/\nENLACE DE PARTICIPACIÓN: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial de aprendizaje y networking para acceder a financiación privada\nPUNTUACIÓN: 69/100 · Interesante, necesita investigación\nRIESGO: bajo\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Aprender a estructurar rondas de financiación; Conocer criterios de inversores de VC, Venture Debt y CVC; Networking directo con expertos y potenciales inversores\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: Acceder al enlace de registro indicado en la página de El Referente; Rellenar el formulario de inscripción si se requiere; Asistir presencialmente el 10‑dic‑2026 de 10:00 a 13:00 en Madrid\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/",
   "firstSeenAt": "2026-11-21T02:32:23Z",
-  "lastSeenAt": "2026-12-05T18:12:02Z",
-  "runId": "run-20261205-1812",
+  "lastSeenAt": "2026-12-06T18:00:13Z",
+  "runId": "run-20261206-1800",
   "aliases": [
    "news-elreferente-es-actualidad-28digital-acerca-las-oportunidades-de-financiacion-privada",
    "news-elreferente-es-actualidad-28digital-refuerza-su-apoyo-a-las-empresas-en-la-busqueda-d",
@@ -6454,6 +6454,395 @@
   ]
  },
  {
+  "name": "Dot de ChatGPT para organizar el amigo invisible",
+  "category": "ia_tecnologia",
+  "subcategory": "productividad|asistentes",
+  "kind": "activa",
+  "description": "Utiliza el agente Dot de ChatGPT para planificar y gestionar el amigo invisible, automatizando emparejamientos, normas y recordatorios. Permite ahorrar tiempo y evitar errores al delegar la organización en IA a través de WhatsApp u otros canales.",
+  "officialUrl": "https://chatgpt.com",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Disponible para usuarios de ChatGPT con acceso a la función Dot; no requiere instalación adicional y funciona con canales como WhatsApp o Telegram en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No hay costes obligatorios; solo se necesita acceso a ChatGPT (posible suscripción).",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "No aplica, es una herramienta de uso personal sin activo que vender.",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "alto",
+  "difficulty": "baja",
+  "timeNeeded": "poco (configurar prompt y revisar resultados)",
+  "subscores": {
+   "novedad": {
+    "v": 6.0,
+    "why": "Uso de Dot para organizar eventos sociales es una aplicación emergente de IA · Verificador: Uso de agentes de IA (Dot) para automatización de tareas sociales es una tendencia creciente.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 5.0,
+    "why": "Ahorro de tiempo y posible reducción de costes al no contratar servicios externos · Verificador: Ahorro de tiempo en gestión logística, aunque limitado a tareas de organización personal.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 4.0,
+    "why": "Existe un mercado amplio de asistentes IA, pero no se detalla en la fuente · Verificador: Mercado de asistentes IA masivo, pero la aplicación específica es nicho.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 3.0,
+    "why": "No se menciona equipo de desarrollo específico para esta aplicación · Verificador: No aplica equipo de desarrollo; es uso de tecnología de OpenAI.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 3.0,
+    "why": "No se indica financiación externa; el usuario usa su propia cuenta de ChatGPT · Verificador: No requiere financiación externa, es una herramienta de usuario final.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 4.0,
+    "why": "No se citan comunidades de usuarios en la fuente · Verificador: Comunidad de usuarios de ChatGPT muy amplia, pero sin comunidad específica para este prompt.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "La adopción de agentes IA está en crecimiento, pero no se cuantifica en el artículo · Verificador: Adopción de agentes IA en crecimiento constante.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Existen otras apps y bots para organizar eventos, aunque no se enumeran · Verificador: Existen múltiples apps dedicadas al Amigo Invisible, la IA es una alternativa más.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.0,
+    "why": "El agente funciona con la infraestructura probada de ChatGPT · Verificador: Dependencia de la estabilidad de la API de OpenAI y la interfaz de ChatGPT.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 9.0,
+    "why": "No implica inversión económica directa, riesgo financiero mínimo · Verificador: No hay inversión monetaria, riesgo financiero nulo.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.0,
+    "why": "El artículo está en Xataka (España) y describe uso con WhatsApp en España · Verificador: ChatGPT está plenamente disponible en España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 9.0,
+    "why": "No hay mecanismo de salida o reventa; la herramienta es de uso interno · Verificador: No aplica, es una herramienta de uso personal sin activo financiero.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "privacidad",
+    "severity": "media",
+    "detail": "Uso de IA con contactos personales implica riesgos de privacidad y manejo de datos"
+   },
+   {
+    "code": "politica_whatsapp",
+    "severity": "media",
+    "detail": "El agente puede chocar con la política de uso de WhatsApp al enviar mensajes automatizados"
+   },
+   {
+    "code": "privacidad",
+    "severity": "alta",
+    "detail": "El uso de IA con datos personales de terceros (nombres, teléfonos) requiere consentimiento explícito de los participantes bajo RGPD."
+   },
+   {
+    "code": "politica_whatsapp",
+    "severity": "media",
+    "detail": "El uso de automatizaciones no oficiales en WhatsApp puede derivar en el bloqueo de la cuenta del usuario."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Uso práctico de IA para organizar eventos sociales",
+   "Ahorro de tiempo y evita errores humanos en la coordinación"
+  ],
+  "howToParticipate": [
+   "Acceder a ChatGPT con la función Dot (suscripción si procede)",
+   "Preparar la lista de participantes y sus datos de contacto",
+   "Enviar el prompt descrito en el artículo a Dot",
+   "Revisar los emparejamientos y normas generados",
+   "Utilizar WhatsApp, Telegram u otro canal para enviar los mensajes automáticos"
+  ],
+  "actionable": true,
+  "profitPath": "Ahorro de tiempo y posibles costes al no contratar servicios externos de organización, evitando errores que puedan generar gastos adicionales",
+  "lossCauses": [
+   "Fallos de privacidad al compartir datos con la IA",
+   "Bloqueo por políticas de WhatsApp al enviar mensajes automatizados",
+   "Errores en los emparejamientos o recordatorios que requieran intervención manual"
+  ],
+  "earlySignals": [
+   "PulseScore 55 indica interés moderado en la publicación"
+  ],
+  "signals": {
+   "pulseScore": 55
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "No es un servicio financiero ni de inversión. Es una herramienta de productividad personal. No requiere registro en CNMV ni MiCA.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Xataka",
+    "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado"
+   }
+  ],
+  "discoveredVia": "Pulso · Xataka",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La herramienta es una aplicación de uso personal mediante prompts en ChatGPT, no un servicio financiero ni una plataforma regulada. La ficha describe correctamente el uso de IA como asistente de productividad. Se han verificado los riesgos de privacidad y las limitaciones técnicas mencionadas en el artículo original.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-06",
+  "id": "web-chatgpt-com",
+  "isNew": true,
+  "score": 50,
+  "rawScore": 49.6,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "bajo",
+  "flags": [
+   {
+    "code": "privacidad",
+    "severity": "media",
+    "detail": "Uso de IA con contactos personales implica riesgos de privacidad y manejo de datos"
+   },
+   {
+    "code": "politica_whatsapp",
+    "severity": "media",
+    "detail": "El agente puede chocar con la política de uso de WhatsApp al enviar mensajes automatizados"
+   }
+  ],
+  "evidenced": 5,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Uso de Dot para organizar eventos sociales es una aplicación emergente de IA · Verificador: Uso de agentes de IA (Dot) para automatización de tareas sociales es una tendencia creciente.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 5.0,
+    "points": 6.0,
+    "why": "Ahorro de tiempo y posible reducción de costes al no contratar servicios externos · Verificador: Ahorro de tiempo en gestión logística, aunque limitado a tareas de organización personal.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Existe un mercado amplio de asistentes IA, pero no se detalla en la fuente · Verificador: Mercado de asistentes IA masivo, pero la aplicación específica es nicho.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No se menciona equipo de desarrollo específico para esta aplicación · Verificador: No aplica equipo de desarrollo; es uso de tecnología de OpenAI.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se indica financiación externa; el usuario usa su propia cuenta de ChatGPT · Verificador: No requiere financiación externa, es una herramienta de usuario final.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se citan comunidades de usuarios en la fuente · Verificador: Comunidad de usuarios de ChatGPT muy amplia, pero sin comunidad específica para este prompt.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "La adopción de agentes IA está en crecimiento, pero no se cuantifica en el artículo · Verificador: Adopción de agentes IA en crecimiento constante.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Existen otras apps y bots para organizar eventos, aunque no se enumeran · Verificador: Existen múltiples apps dedicadas al Amigo Invisible, la IA es una alternativa más.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "El agente funciona con la infraestructura probada de ChatGPT · Verificador: Dependencia de la estabilidad de la API de OpenAI y la interfaz de ChatGPT.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 9.0,
+    "points": 9.0,
+    "why": "No implica inversión económica directa, riesgo financiero mínimo · Verificador: No hay inversión monetaria, riesgo financiero nulo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "El artículo está en Xataka (España) y describe uso con WhatsApp en España · Verificador: ChatGPT está plenamente disponible en España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No hay mecanismo de salida o reventa; la herramienta es de uso interno · Verificador: No aplica, es una herramienta de uso personal sin activo financiero.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-06T18:00:13Z",
+    "pulseScore": 55.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Dot de ChatGPT para organizar el amigo invisible\nCATEGORÍA: ia_tecnologia · productividad|asistentes\nFECHA DE DESCUBRIMIENTO: 2026-12-06\nWEB OFICIAL: https://chatgpt.com\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 50/100 · Especulativa\nRIESGO: bajo\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Uso práctico de IA para organizar eventos sociales; Ahorro de tiempo y evita errores humanos en la coordinación\nMOTIVOS PARA DESCONFIAR: Uso de IA con contactos personales implica riesgos de privacidad y manejo de datos; El agente puede chocar con la política de uso de WhatsApp al enviar mensajes automatizados\nCÓMO PARTICIPAR: Acceder a ChatGPT con la función Dot (suscripción si procede); Preparar la lista de participantes y sus datos de contacto; Enviar el prompt descrito en el artículo a Dot; Revisar los emparejamientos y normas generados; Utilizar WhatsApp, Telegram u otro canal para enviar los mensajes automáticos\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fallos de privacidad al compartir datos con la IA; Bloqueo por políticas de WhatsApp al enviar mensajes automatizados; Errores en los emparejamientos o recordatorios que requieran intervención manual\nFUENTES: https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+  "firstSeenAt": "2026-12-06T18:00:13Z",
+  "lastSeenAt": "2026-12-06T18:00:13Z",
+  "runId": "run-20261206-1800",
+  "aliases": [
+   "web-xataka-com"
+  ]
+ },
+ {
   "name": "PhoneBox",
   "category": "ia_tecnologia",
   "subcategory": "software|dashboard|IoT",
@@ -8368,62 +8757,62 @@
   "subscores": {
    "novedad": {
     "v": 8.0,
-    "why": "Desarrolla su propia transmisión y hélice para motor fuera de borda de 75 kW · Verificador: Desarrollo propio de transmisión y hélice para fueraborda eléctrico de 75kW.",
+    "why": "Desarrolla su propia transmisión y hélice para motor fuera de borda de 75 kW · Verificador: Desarrollo propio de transmisión y hélice para fueraborda de 75kW.",
     "evidence": true
    },
    "potencial": {
     "v": 7.0,
-    "why": "Objetivo de lanzar comercialmente 2027‑2028, mercado de embarcaciones eléctricas en expansión · Verificador: Mercado náutico en transición eléctrica con producto enfocado a uso intensivo.",
+    "why": "Objetivo de lanzar comercialmente 2027‑2028, mercado de embarcaciones eléctricas en expansión · Verificador: Mercado de descarbonización náutica con producto específico para uso intensivo.",
     "evidence": true
    },
    "mercado": {
     "v": 6.0,
-    "why": "Se dirige a operadores portuarios y chárter que buscan reducir combustible y ruido · Verificador: Segmento B2B (servicios portuarios/chárter) con clara propuesta de valor.",
+    "why": "Se dirige a operadores portuarios y chárter que buscan reducir combustible y ruido · Verificador: Enfoque B2B en servicios portuarios y chárter.",
     "evidence": true
    },
    "equipo": {
     "v": 7.0,
-    "why": "CEO con experiencia en SEAT/CUPRA y CTO con trayectoria en náutica y automoción · Verificador: Fundadores con experiencia relevante en automoción (SEAT/CUPRA) y náutica.",
+    "why": "CEO con experiencia en SEAT/CUPRA y CTO con trayectoria en náutica y automoción · Verificador: Fundadores con experiencia en automoción (SEAT/CUPRA) y náutica.",
     "evidence": true
    },
    "financiacion": {
     "v": 6.0,
-    "why": "Ya captó 340 000 € y planea una ronda de 1 M € en 2027 · Verificador: Ronda de 340.000€ cerrada y apoyo de SPRI (nota convertible).",
+    "why": "Ya captó 340 000 € y planea una ronda de 1 M € en 2027 · Verificador: Ronda de 340.000€ cerrada; ronda de 1M€ prevista para 2027.",
     "evidence": true
    },
    "comunidad": {
     "v": 5.0,
-    "why": "Participación de business angels, family office, fabricante y empresa del sector náutico · Verificador: Inversores privados, family office y socios industriales confirmados.",
+    "why": "Participación de business angels, family office, fabricante y empresa del sector náutico · Verificador: Apoyo de inversores industriales (Zerbimek) y SPRI.",
     "evidence": true
    },
    "adopcion": {
-    "v": 4.2,
-    "why": "En fase piloto, pruebas en mar previstas para 2026‑2027 · Verificador: Fase de prototipo/piloto; comercialización prevista para 2027-2028.",
+    "v": 4.1,
+    "why": "En fase piloto, pruebas en mar previstas para 2026‑2027 · Verificador: Fase de prototipo/piloto, sin comercialización masiva aún.",
     "evidence": true
    },
    "competencia": {
     "v": 4.0,
-    "why": "Mercado con varios actores de propulsión eléctrica · Verificador: Mercado con actores establecidos y startups emergentes en propulsión eléctrica.",
+    "why": "Mercado con varios actores de propulsión eléctrica · Verificador: Mercado creciente con competencia establecida en motores eléctricos.",
     "evidence": false
    },
    "riesgo_tecnico": {
-    "v": 4.8,
-    "why": "Desarrollo propio de transmisión, hélice y sistemas de inclinación con riesgos de ingeniería · Verificador: Desarrollo de hardware complejo (transmisión/inclinación) con hitos de certificación pendientes.",
+    "v": 4.9,
+    "why": "Desarrollo propio de transmisión, hélice y sistemas de inclinación con riesgos de ingeniería · Verificador: Desarrollo de hardware complejo (transmisión, hélice, inclinación).",
     "evidence": true
    },
    "riesgo_financiero": {
     "v": 5.0,
-    "why": "Dependencia de futuras rondas de financiación y posible dilución · Verificador: Dependencia de rondas futuras para escalar a producción preserie.",
+    "why": "Dependencia de futuras rondas de financiación y posible dilución · Verificador: Dependencia de rondas futuras para escalar a preserie.",
     "evidence": true
    },
    "entrada_espana": {
-    "v": 7.8,
-    "why": "Empresa española con sede en Gipuzkoa y foco inicial en operadores españoles · Verificador: Empresa española con sede en Gipuzkoa y apoyo institucional local.",
+    "v": 7.9,
+    "why": "Empresa española con sede en Gipuzkoa y foco inicial en operadores españoles · Verificador: Empresa española con sede en Gipuzkoa.",
     "evidence": true
    },
    "salida": {
-    "v": 4.2,
-    "why": "Salida mediante venta de la compañía o ronda de salida futura · Verificador: Horizonte a largo plazo mediante M&A o rondas de crecimiento.",
+    "v": 4.1,
+    "why": "Salida mediante venta de la compañía o ronda de salida futura · Verificador: Salida a largo plazo mediante M&A o rondas posteriores.",
     "evidence": true
    }
   },
@@ -8452,6 +8841,21 @@
     "code": "iliquidez_extrema",
     "severity": "alta",
     "detail": "Inversión en capital riesgo (equity) sin mercado secundario ni liquidez a corto plazo."
+   },
+   {
+    "code": "acceso_limitado",
+    "severity": "alta",
+    "detail": "No es una oferta pública de inversión; acceso restringido a inversores privados."
+   },
+   {
+    "code": "iliquidez_extrema",
+    "severity": "alta",
+    "detail": "Inversión en capital riesgo (equity) sin mercado secundario."
+   },
+   {
+    "code": "riesgo_ejecucion",
+    "severity": "media",
+    "detail": "El éxito depende de la certificación y validación técnica del PD100."
    }
   ],
   "distrust": [],
@@ -8478,7 +8882,7 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "Al tratarse de una startup en fase de desarrollo captando capital privado (rondas de inversión), no requiere registro en la CNMV como plataforma de financiación participativa ni bajo MiCA.",
+   "notes": "Al tratarse de una startup captando capital privado (rondas de inversión), no requiere registro en la CNMV como plataforma de financiación participativa ni bajo MiCA.",
    "sources": [
     "https://www.boe.es/eli/es/l/2022/12/21/28"
    ]
@@ -8497,11 +8901,11 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "La startup existe, tiene actividad real, cuenta con respaldo de entidades como SPRI y socios industriales (Zerbimek), y ha cerrado una ronda de financiación documentada. No es una oportunidad de inversión pública ni abierta al público general.",
+   "reason": "La startup existe y ha cerrado una ronda de financiación real según fuentes sectoriales (El Referente). La información técnica y de equipo es coherente con el desarrollo de hardware industrial. No es una oportunidad de inversión pública ni abierta al público general.",
    "model": "gemini:gemini-3.1-flash-lite",
    "agreementPct": 100
   },
-  "discoveredAt": "2026-12-05",
+  "discoveredAt": "2026-12-06",
   "id": "web-esea-propulsion-com",
   "isNew": false,
   "score": 48,
@@ -8524,6 +8928,11 @@
     "code": "iliquidez_extrema",
     "severity": "alta",
     "detail": "Inversión en capital riesgo (equity) sin mercado secundario."
+   },
+   {
+    "code": "riesgo_ejecucion",
+    "severity": "media",
+    "detail": "El éxito depende de la certificación y validación técnica del PD100."
    }
   ],
   "evidenced": 11,
@@ -8534,7 +8943,7 @@
     "weight": 8,
     "value": 8.0,
     "points": 6.4,
-    "why": "Desarrolla su propia transmisión y hélice para motor fuera de borda de 75 kW · Verificador: Desarrollo propio de transmisión y hélice para fueraborda eléctrico de 75kW.",
+    "why": "Desarrolla su propia transmisión y hélice para motor fuera de borda de 75 kW · Verificador: Desarrollo propio de transmisión y hélice para fueraborda de 75kW.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8544,7 +8953,7 @@
     "weight": 12,
     "value": 7.0,
     "points": 8.4,
-    "why": "Objetivo de lanzar comercialmente 2027‑2028, mercado de embarcaciones eléctricas en expansión · Verificador: Mercado náutico en transición eléctrica con producto enfocado a uso intensivo.",
+    "why": "Objetivo de lanzar comercialmente 2027‑2028, mercado de embarcaciones eléctricas en expansión · Verificador: Mercado de descarbonización náutica con producto específico para uso intensivo.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8554,7 +8963,7 @@
     "weight": 8,
     "value": 6.0,
     "points": 4.8,
-    "why": "Se dirige a operadores portuarios y chárter que buscan reducir combustible y ruido · Verificador: Segmento B2B (servicios portuarios/chárter) con clara propuesta de valor.",
+    "why": "Se dirige a operadores portuarios y chárter que buscan reducir combustible y ruido · Verificador: Enfoque B2B en servicios portuarios y chárter.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8564,7 +8973,7 @@
     "weight": 10,
     "value": 7.0,
     "points": 7.0,
-    "why": "CEO con experiencia en SEAT/CUPRA y CTO con trayectoria en náutica y automoción · Verificador: Fundadores con experiencia relevante en automoción (SEAT/CUPRA) y náutica.",
+    "why": "CEO con experiencia en SEAT/CUPRA y CTO con trayectoria en náutica y automoción · Verificador: Fundadores con experiencia en automoción (SEAT/CUPRA) y náutica.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8574,7 +8983,7 @@
     "weight": 7,
     "value": 6.0,
     "points": 4.2,
-    "why": "Ya captó 340 000 € y planea una ronda de 1 M € en 2027 · Verificador: Ronda de 340.000€ cerrada y apoyo de SPRI (nota convertible).",
+    "why": "Ya captó 340 000 € y planea una ronda de 1 M € en 2027 · Verificador: Ronda de 340.000€ cerrada; ronda de 1M€ prevista para 2027.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8584,7 +8993,7 @@
     "weight": 7,
     "value": 5.0,
     "points": 3.5,
-    "why": "Participación de business angels, family office, fabricante y empresa del sector náutico · Verificador: Inversores privados, family office y socios industriales confirmados.",
+    "why": "Participación de business angels, family office, fabricante y empresa del sector náutico · Verificador: Apoyo de inversores industriales (Zerbimek) y SPRI.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8592,9 +9001,9 @@
     "key": "adopcion",
     "label": "Adopción",
     "weight": 9,
-    "value": 4.2,
-    "points": 3.8,
-    "why": "En fase piloto, pruebas en mar previstas para 2026‑2027 · Verificador: Fase de prototipo/piloto; comercialización prevista para 2027-2028.",
+    "value": 4.1,
+    "points": 3.7,
+    "why": "En fase piloto, pruebas en mar previstas para 2026‑2027 · Verificador: Fase de prototipo/piloto, sin comercialización masiva aún.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8604,7 +9013,7 @@
     "weight": 5,
     "value": 3.0,
     "points": 1.5,
-    "why": "Mercado con varios actores de propulsión eléctrica · Verificador: Mercado con actores establecidos y startups emergentes en propulsión eléctrica.",
+    "why": "Mercado con varios actores de propulsión eléctrica · Verificador: Mercado creciente con competencia establecida en motores eléctricos.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -8612,9 +9021,9 @@
     "key": "riesgo_tecnico",
     "label": "Riesgo técnico (10 = bajo)",
     "weight": 8,
-    "value": 4.8,
-    "points": 3.8,
-    "why": "Desarrollo propio de transmisión, hélice y sistemas de inclinación con riesgos de ingeniería · Verificador: Desarrollo de hardware complejo (transmisión/inclinación) con hitos de certificación pendientes.",
+    "value": 4.9,
+    "points": 3.9,
+    "why": "Desarrollo propio de transmisión, hélice y sistemas de inclinación con riesgos de ingeniería · Verificador: Desarrollo de hardware complejo (transmisión, hélice, inclinación).",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8624,7 +9033,7 @@
     "weight": 10,
     "value": 5.0,
     "points": 5.0,
-    "why": "Dependencia de futuras rondas de financiación y posible dilución · Verificador: Dependencia de rondas futuras para escalar a producción preserie.",
+    "why": "Dependencia de futuras rondas de financiación y posible dilución · Verificador: Dependencia de rondas futuras para escalar a preserie.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8632,9 +9041,9 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 7.8,
-    "points": 6.2,
-    "why": "Empresa española con sede en Gipuzkoa y foco inicial en operadores españoles · Verificador: Empresa española con sede en Gipuzkoa y apoyo institucional local.",
+    "value": 7.9,
+    "points": 6.3,
+    "why": "Empresa española con sede en Gipuzkoa y foco inicial en operadores españoles · Verificador: Empresa española con sede en Gipuzkoa.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -8642,9 +9051,9 @@
     "key": "salida",
     "label": "Posibilidad de salida o monetización",
     "weight": 8,
-    "value": 4.2,
-    "points": 3.4,
-    "why": "Salida mediante venta de la compañía o ronda de salida futura · Verificador: Horizonte a largo plazo mediante M&A o rondas de crecimiento.",
+    "value": 4.1,
+    "points": 3.3,
+    "why": "Salida mediante venta de la compañía o ronda de salida futura · Verificador: Salida a largo plazo mediante M&A o rondas posteriores.",
     "evidence": true,
     "cappedForNoEvidence": false
    }
@@ -8718,10 +9127,10 @@
    "reason": ""
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: ESEA Propulsion\nCATEGORÍA: startups · propulsion_electrica_náutica\nFECHA DE DESCUBRIMIENTO: 2026-12-05\nWEB OFICIAL: https://esea-propulsion.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial en mercado de embarcaciones eléctricas, pero depende de validar el PD100.\nPUNTUACIÓN: 48/100 · Especulativa\nRIESGO: muy alto\nPLAZO: mediano plazo (2027‑2028)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Tecnología de propulsión eléctrica para embarcaciones; Potencial de reducción de emisiones en sector náutico\nMOTIVOS PARA DESCONFIAR: No hay URL de participación ni información pública para invertir; Inversión en capital riesgo (equity) sin mercado secundario.\nCÓMO PARTICIPAR: Contactar directamente a ESEA Propulsion para preguntar sobre oportunidades de inversión privada; Seguir su evolución y esperar próximas rondas de financiación\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso técnico del PD100; Incapacidad de conseguir clientes; Falta de financiación futura\nFUENTES: https://elreferente.es/inversiones/esea-propulsion-cierra-una-ronda-de-inversion-de-340-000-euros/",
+  "alertText": "NOMBRE: ESEA Propulsion\nCATEGORÍA: startups · propulsion_electrica_náutica\nFECHA DE DESCUBRIMIENTO: 2026-12-06\nWEB OFICIAL: https://esea-propulsion.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial en mercado de embarcaciones eléctricas, pero depende de validar el PD100.\nPUNTUACIÓN: 48/100 · Especulativa\nRIESGO: muy alto\nPLAZO: mediano plazo (2027‑2028)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Tecnología de propulsión eléctrica para embarcaciones; Potencial de reducción de emisiones en sector náutico\nMOTIVOS PARA DESCONFIAR: No hay URL de participación ni información pública para invertir; Inversión en capital riesgo (equity) sin mercado secundario.; El éxito depende de la certificación y validación técnica del PD100.\nCÓMO PARTICIPAR: Contactar directamente a ESEA Propulsion para preguntar sobre oportunidades de inversión privada; Seguir su evolución y esperar próximas rondas de financiación\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso técnico del PD100; Incapacidad de conseguir clientes; Falta de financiación futura\nFUENTES: https://elreferente.es/inversiones/esea-propulsion-cierra-una-ronda-de-inversion-de-340-000-euros/",
   "firstSeenAt": "2026-12-04T15:05:44Z",
-  "lastSeenAt": "2026-12-05T18:12:02Z",
-  "runId": "run-20261205-1812",
+  "lastSeenAt": "2026-12-06T18:00:13Z",
+  "runId": "run-20261206-1800",
   "aliases": [
    "news-elreferente-es-inversiones-esea-propulsion-cierra-una-ronda-de-inversion-de-340-000-e"
   ]
@@ -11456,12 +11865,12 @@
   "category": "startups",
   "subcategory": "automoción|seguridad",
   "kind": "activa",
-  "description": "Startup española que desarrolla un casco de moto con sistema patentado de filtración de aire (Breath Safe System). Ha captado 2,2 millones de euros (1,7M€ equity y 0,5M€ deuda) para industrialización y comercialización.",
+  "description": "Startup española que ha desarrollado el primer casco de moto con sistema integrado de filtración de aire (Breath Safe System). Ha cerrado una ronda de 2,2 M€ (1,7 M€ equity y 0,5 M€ deuda) para montar la línea de producción y lanzar el producto al mercado.",
   "officialUrl": null,
-  "participateUrl": null,
+  "participateUrl": "no disponible",
   "country": "España",
   "spainAvailability": "si",
-  "spainNotes": "La empresa tiene sede en España y el producto está diseñado para el mercado europeo con estándares de alta gama.",
+  "spainNotes": "Empresa española con sede en Madrid y objetivo de comercializar el casco en el mercado local y europeo.",
   "costs": {
    "minEntry": 0,
    "extra": 0,
@@ -11480,62 +11889,62 @@
   "subscores": {
    "novedad": {
     "v": 8.0,
-    "why": "Primer casco con sistema de filtración de aire (BSS) integrado. · Verificador: Primer casco con sistema de filtración de aire integrado (BSS) según el artículo de El Referente.",
+    "why": "Primer casco con sistema de filtración de aire (BSS) integrado. Verificador: Primer casco con sistema de filtración de aire integrado (BSS) según el artículo de El Referente. · Verificador: Propuesta de valor única con el sistema BSS integrado en cascos.",
     "evidence": true
    },
    "potencial": {
     "v": 7.0,
-    "why": "Alta demanda de innovación en seguridad y salud del motorista. · Verificador: Alta demanda potencial de innovaciones en seguridad para motoristas, respaldada por la ronda de financiación.",
+    "why": "Alta demanda de innovación en seguridad y salud del motorista. Verificador: Alta demanda potencial de innovaciones en seguridad para motoristas, respaldada por la ronda de financiación. · Verificador: Mercado de seguridad vial con alta demanda de innovación.",
     "evidence": true
    },
    "mercado": {
     "v": 6.0,
-    "why": "Mercado de accesorios de moto consolidado pero altamente competitivo. · Verificador: Mercado consolidado de accesorios de moto, pero con espacio para diferenciación de alta gama.",
+    "why": "Mercado de accesorios de moto consolidado pero altamente competitivo. Verificador: Mercado consolidado de accesorios de moto, pero con espacio para diferenciación de alta gama. · Verificador: Sector altamente competitivo con barreras de entrada técnicas.",
     "evidence": true
    },
    "equipo": {
-    "v": 4.5,
-    "why": "CEO identificado (Tanguy Uzel), pero estructura corporativa completa no pública. · Verificador: Solo se identifica al CEO (Tanguy Uzel); no hay información pública sobre el resto del equipo ni estructura corporativa.",
+    "v": 3.8,
+    "why": "CEO identificado (Tanguy Uzel), pero estructura corporativa completa no pública. Verificador: Solo se identifica al CEO (Tanguy Uzel); no hay información pública sobre el resto del equipo ni estructura corporativa. · Verificador: Solo se menciona al CEO Tanguy Uzel; falta transparencia sobre el resto del equipo técnico.",
     "evidence": false
    },
    "financiacion": {
-    "v": 7.5,
-    "why": "Ronda de 2,2M€ cerrada y comunicada. · Verificador: Ronda de 2,2 M€ cerrada y comunicada por la propia startup y medios especializados.",
+    "v": 7.8,
+    "why": "Ronda de 2,2M€ cerrada y comunicada. Verificador: Ronda de 2,2 M€ cerrada y comunicada por la propia startup y medios especializados. · Verificador: Ronda de 2,2M€ confirmada por medios especializados.",
     "evidence": true
    },
    "comunidad": {
-    "v": 3.5,
-    "why": "Sin presencia pública relevante o comunidad de usuarios activa. · Verificador: No se detecta presencia pública relevante ni comunidad de usuarios activa alrededor del producto.",
+    "v": 2.2,
+    "why": "Sin presencia pública relevante o comunidad de usuarios activa. Verificador: No se detecta presencia pública relevante ni comunidad de usuarios activa alrededor del producto. · Verificador: Inexistente; no hay rastro de comunidad o usuarios.",
     "evidence": false
    },
    "adopcion": {
     "v": 2.0,
-    "why": "Producto en fase de montaje de línea de producción, sin ventas comerciales. · Verificador: El casco está en fase de montaje de línea de producción y aún sin ventas comerciales confirmadas.",
+    "why": "Producto en fase de montaje de línea de producción, sin ventas comerciales. Verificador: El casco está en fase de montaje de línea de producción y aún sin ventas comerciales confirmadas. · Verificador: Fase de prototipado/pre-producción; sin ventas.",
     "evidence": true
    },
    "competencia": {
     "v": 4.0,
-    "why": "Riesgo alto frente a fabricantes de cascos establecidos (Shoei, Arai, AGV). · Verificador: Competencia fuerte de fabricantes consolidados (Shoei, Arai, AGV) que dominan el mercado de cascos.",
+    "why": "Riesgo alto frente a fabricantes de cascos establecidos (Shoei, Arai, AGV). Verificador: Competencia fuerte de fabricantes consolidados (Shoei, Arai, AGV) que dominan el mercado de cascos. · Verificador: Alta presión de marcas líderes (Shoei, Arai).",
     "evidence": true
    },
    "riesgo_tecnico": {
-    "v": 4.5,
-    "why": "Desafío de homologación de seguridad (ECE 22.06) con filtración integrada. · Verificador: Necesidad de homologación ECE 22.06 con sistema de filtración integrado, proceso complejo y costoso.",
+    "v": 4.8,
+    "why": "Desafío de homologación de seguridad (ECE 22.06) con filtración integrada. Verificador: Necesidad de homologación ECE 22.06 con sistema de filtración integrado, proceso complejo y costoso. · Verificador: Desafío crítico de homologación ECE 22.06.",
     "evidence": true
    },
    "riesgo_financiero": {
-    "v": 3.5,
-    "why": "Dependencia de capital riesgo futuro para escalar producción. · Verificador: Dependencia de futuras rondas de capital riesgo para escalar la producción y comercialización.",
+    "v": 3.8,
+    "why": "Dependencia de capital riesgo futuro para escalar producción. Verificador: Dependencia de futuras rondas de capital riesgo para escalar la producción y comercialización. · Verificador: Dependencia total de capital externo para escalar.",
     "evidence": true
    },
    "entrada_espana": {
-    "v": 8.5,
-    "why": "Empresa española con objetivo de comercializar en su mercado local. · Verificador: Empresa española con objetivo explícito de comercializar en el mercado local y europeo.",
+    "v": 8.2,
+    "why": "Empresa española con objetivo de comercializar en su mercado local. Verificador: Empresa española con objetivo explícito de comercializar en el mercado local y europeo. · Verificador: Empresa constituida en España con sede en Madrid.",
     "evidence": true
    },
    "salida": {
-    "v": 4.0,
-    "why": "Dependiente de M&A por parte de grandes grupos del sector. · Verificador: Salida prevista mediante adquisición por un fabricante mayor o futura ronda/IPO, pero sin evidencia concreta de interés comprador.",
+    "v": 3.5,
+    "why": "Dependiente de M&A por parte de grandes grupos del sector. Verificador: Salida prevista mediante adquisición por un fabricante mayor o futura ronda/IPO, pero sin evidencia concreta de interés comprador. · Verificador: Dependencia de M&A sin estrategia de salida clara comunicada.",
     "evidence": false
    }
   },
@@ -11551,16 +11960,6 @@
     "detail": "El producto debe superar estrictas normativas de seguridad vial (ECE) para ser comercializado."
    },
    {
-    "code": "ronda_cerrada",
-    "severity": "media",
-    "detail": "La ronda de financiación está ya completada; no hay acceso para nuevos inversores minoristas."
-   },
-   {
-    "code": "riesgo_homologacion",
-    "severity": "alta",
-    "detail": "El casco debe superar la homologación ECE 22.06 con el sistema de filtración integrado antes de poder comercializarse."
-   },
-   {
     "code": "falta_web_oficial",
     "severity": "media",
     "detail": "No se ha encontrado dominio web oficial verificable; riesgo de suplantación o falta de transparencia."
@@ -11573,7 +11972,27 @@
    {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La información disponible confirma la captación de 2,2 M€ y la existencia del producto, pero no se dispone de dominio web oficial, datos completos del equipo ni de registro de la ronda en plataformas reguladas. La falta de acceso para nuevos inversores y la necesidad de homologación del casco aumentan la incertidumbre."
+    "detail": "La información disponible confirma la captación de 2,2 M€ y la existencia del producto, pero no se dispone de dominio web oficial, datos completos del equipo ni de registro de la ronda en plataformas reguladas. La falta de acceso para nuevos inversores y la necesidad de homologación del casco aumentan la incertidumbre."
+   },
+   {
+    "code": "falta_web_oficial",
+    "severity": "alta",
+    "detail": "No se ha localizado un dominio web oficial, lo que impide verificar la veracidad del producto y la transparencia de la empresa."
+   },
+   {
+    "code": "ronda_cerrada",
+    "severity": "media",
+    "detail": "La oportunidad de inversión no está abierta al público general."
+   },
+   {
+    "code": "riesgo_homologacion",
+    "severity": "alta",
+    "detail": "La viabilidad comercial depende totalmente de superar normativas de seguridad vial muy estrictas."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La existencia de la ronda de financiación está respaldada por una fuente periodística fiable (El Referente), pero la empresa carece de presencia digital pública (web oficial, registro mercantil verificable o redes sociales activas), lo cual es inusual para una startup que anuncia el inicio de su fase de producción y comercialización."
    }
   ],
   "distrust": [
@@ -11605,7 +12024,7 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "Al tratarse de una ronda de inversión privada (equity) no se requiere registro como plataforma de financiación participativa en la CNMV. No se han encontrado advertencias ni sanciones de la CNMV relacionadas con Zyon Helmets.",
+   "notes": "Al ser una ronda de inversión privada (equity) en una startup, no requiere registro como plataforma de financiación participativa en la CNMV. No hay advertencias de la CNMV sobre esta entidad.",
    "sources": [
     "https://www.cnmv.es"
    ]
@@ -11619,16 +12038,16 @@
   "discoveredVia": "El Referente",
   "aiModels": {
    "searcher": null,
-   "analyst": "gemini:gemini-3.1-flash-lite",
-   "verifier": "groq:openai/gpt-oss-120b"
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
   },
   "verification": {
    "verdict": "dudosa",
-   "reason": "La información disponible confirma la captación de 2,2 M€ y la existencia del producto, pero no se dispone de dominio web oficial, datos completos del equipo ni de registro de la ronda en plataformas reguladas. La falta de acceso para nuevos inversores y la necesidad de homologación del casco aumentan la incertidumbre.",
-   "model": "groq:openai/gpt-oss-120b",
-   "agreementPct": 100
+   "reason": "La existencia de la ronda de financiación está respaldada por una fuente periodística fiable (El Referente), pero la empresa carece de presencia digital pública (web oficial, registro mercantil verificable o redes sociales activas), lo cual es inusual para una startup que anuncia el inicio de su fase de producción y comercialización.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
   },
-  "discoveredAt": "2026-12-05",
+  "discoveredAt": "2026-12-06",
   "id": "n-zyon-helmets",
   "isNew": false,
   "score": 40,
@@ -11665,7 +12084,7 @@
    {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La información disponible confirma la captación de 2,2 M€ y la existencia del producto, pero no se dispone de dominio web oficial, datos completos del equipo ni de registro de la ronda en plataformas reguladas. La falta de acceso para nuevos inversores y la necesidad de homologación del casco aumentan la incertidumbre."
+    "detail": "La información disponible confirma la captación de 2,2 M€ y la existencia del producto, pero no se dispone de dominio web oficial, datos completos del equipo ni de registro de la ronda en plataformas reguladas. La falta de acceso para nuevos inversores y la necesidad de homologación del casco aumentan la incertidumbre."
    }
   ],
   "evidenced": 9,
@@ -11676,7 +12095,7 @@
     "weight": 8,
     "value": 8.0,
     "points": 6.4,
-    "why": "Primer casco con sistema de filtración de aire (BSS) integrado. · Verificador: Primer casco con sistema de filtración de aire integrado (BSS) según el artículo de El Referente.",
+    "why": "Primer casco con sistema de filtración de aire (BSS) integrado. Verificador: Primer casco con sistema de filtración de aire integrado (BSS) según el artículo de El Referente. · Verificador: Propuesta de valor única con el sistema BSS integrado en cascos.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -11686,7 +12105,7 @@
     "weight": 12,
     "value": 7.0,
     "points": 8.4,
-    "why": "Alta demanda de innovación en seguridad y salud del motorista. · Verificador: Alta demanda potencial de innovaciones en seguridad para motoristas, respaldada por la ronda de financiación.",
+    "why": "Alta demanda de innovación en seguridad y salud del motorista. Verificador: Alta demanda potencial de innovaciones en seguridad para motoristas, respaldada por la ronda de financiación. · Verificador: Mercado de seguridad vial con alta demanda de innovación.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -11696,7 +12115,7 @@
     "weight": 8,
     "value": 6.0,
     "points": 4.8,
-    "why": "Mercado de accesorios de moto consolidado pero altamente competitivo. · Verificador: Mercado consolidado de accesorios de moto, pero con espacio para diferenciación de alta gama.",
+    "why": "Mercado de accesorios de moto consolidado pero altamente competitivo. Verificador: Mercado consolidado de accesorios de moto, pero con espacio para diferenciación de alta gama. · Verificador: Sector altamente competitivo con barreras de entrada técnicas.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -11706,7 +12125,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "CEO identificado (Tanguy Uzel), pero estructura corporativa completa no pública. · Verificador: Solo se identifica al CEO (Tanguy Uzel); no hay información pública sobre el resto del equipo ni estructura corporativa.",
+    "why": "CEO identificado (Tanguy Uzel), pero estructura corporativa completa no pública. Verificador: Solo se identifica al CEO (Tanguy Uzel); no hay información pública sobre el resto del equipo ni estructura corporativa. · Verificador: Solo se menciona al CEO Tanguy Uzel; falta transparencia sobre el resto del equipo técnico.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -11714,9 +12133,9 @@
     "key": "financiacion",
     "label": "Financiación",
     "weight": 7,
-    "value": 7.5,
-    "points": 5.2,
-    "why": "Ronda de 2,2M€ cerrada y comunicada. · Verificador: Ronda de 2,2 M€ cerrada y comunicada por la propia startup y medios especializados.",
+    "value": 7.8,
+    "points": 5.5,
+    "why": "Ronda de 2,2M€ cerrada y comunicada. Verificador: Ronda de 2,2 M€ cerrada y comunicada por la propia startup y medios especializados. · Verificador: Ronda de 2,2M€ confirmada por medios especializados.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -11724,11 +12143,11 @@
     "key": "comunidad",
     "label": "Comunidad",
     "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Sin presencia pública relevante o comunidad de usuarios activa. · Verificador: No se detecta presencia pública relevante ni comunidad de usuarios activa alrededor del producto.",
+    "value": 2.2,
+    "points": 1.5,
+    "why": "Sin presencia pública relevante o comunidad de usuarios activa. Verificador: No se detecta presencia pública relevante ni comunidad de usuarios activa alrededor del producto. · Verificador: Inexistente; no hay rastro de comunidad o usuarios.",
     "evidence": false,
-    "cappedForNoEvidence": true
+    "cappedForNoEvidence": false
    },
    {
     "key": "adopcion",
@@ -11736,7 +12155,7 @@
     "weight": 9,
     "value": 2.0,
     "points": 1.8,
-    "why": "Producto en fase de montaje de línea de producción, sin ventas comerciales. · Verificador: El casco está en fase de montaje de línea de producción y aún sin ventas comerciales confirmadas.",
+    "why": "Producto en fase de montaje de línea de producción, sin ventas comerciales. Verificador: El casco está en fase de montaje de línea de producción y aún sin ventas comerciales confirmadas. · Verificador: Fase de prototipado/pre-producción; sin ventas.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -11746,7 +12165,7 @@
     "weight": 5,
     "value": 4.0,
     "points": 2.0,
-    "why": "Riesgo alto frente a fabricantes de cascos establecidos (Shoei, Arai, AGV). · Verificador: Competencia fuerte de fabricantes consolidados (Shoei, Arai, AGV) que dominan el mercado de cascos.",
+    "why": "Riesgo alto frente a fabricantes de cascos establecidos (Shoei, Arai, AGV). Verificador: Competencia fuerte de fabricantes consolidados (Shoei, Arai, AGV) que dominan el mercado de cascos. · Verificador: Alta presión de marcas líderes (Shoei, Arai).",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -11754,9 +12173,9 @@
     "key": "riesgo_tecnico",
     "label": "Riesgo técnico (10 = bajo)",
     "weight": 8,
-    "value": 4.5,
-    "points": 3.6,
-    "why": "Desafío de homologación de seguridad (ECE 22.06) con filtración integrada. · Verificador: Necesidad de homologación ECE 22.06 con sistema de filtración integrado, proceso complejo y costoso.",
+    "value": 4.8,
+    "points": 3.8,
+    "why": "Desafío de homologación de seguridad (ECE 22.06) con filtración integrada. Verificador: Necesidad de homologación ECE 22.06 con sistema de filtración integrado, proceso complejo y costoso. · Verificador: Desafío crítico de homologación ECE 22.06.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -11764,9 +12183,9 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 3.5,
-    "points": 3.5,
-    "why": "Dependencia de capital riesgo futuro para escalar producción. · Verificador: Dependencia de futuras rondas de capital riesgo para escalar la producción y comercialización.",
+    "value": 3.8,
+    "points": 3.8,
+    "why": "Dependencia de capital riesgo futuro para escalar producción. Verificador: Dependencia de futuras rondas de capital riesgo para escalar la producción y comercialización. · Verificador: Dependencia total de capital externo para escalar.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -11774,9 +12193,9 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 8.5,
-    "points": 6.8,
-    "why": "Empresa española con objetivo de comercializar en su mercado local. · Verificador: Empresa española con objetivo explícito de comercializar en el mercado local y europeo.",
+    "value": 8.2,
+    "points": 6.6,
+    "why": "Empresa española con objetivo de comercializar en su mercado local. Verificador: Empresa española con objetivo explícito de comercializar en el mercado local y europeo. · Verificador: Empresa constituida en España con sede en Madrid.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -11786,7 +12205,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Dependiente de M&A por parte de grandes grupos del sector. · Verificador: Salida prevista mediante adquisición por un fabricante mayor o futura ronda/IPO, pero sin evidencia concreta de interés comprador.",
+    "why": "Dependiente de M&A por parte de grandes grupos del sector. Verificador: Salida prevista mediante adquisición por un fabricante mayor o futura ronda/IPO, pero sin evidencia concreta de interés comprador. · Verificador: Dependencia de M&A sin estrategia de salida clara comunicada.",
     "evidence": false,
     "cappedForNoEvidence": true
    }
@@ -11853,7 +12272,7 @@
    "available": true,
    "changes": {},
    "label": "Estable",
-   "since": "2026-12-04T15:05:44Z"
+   "since": "2026-12-05T18:12:02Z"
   },
   "metrics": [
    {
@@ -11863,6 +12282,10 @@
    {
     "t": "2026-12-05T18:12:02Z",
     "métrica": 0.0
+   },
+   {
+    "t": "2026-12-06T18:00:13Z",
+    "métrica": 0.0
    }
   ],
   "alert": {
@@ -11870,10 +12293,10 @@
    "reason": ""
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Zyon Helmets\nCATEGORÍA: startups · automoción|seguridad\nFECHA DE DESCUBRIMIENTO: 2026-12-05\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 40/100 · Especulativa\nRIESGO: muy alto\nPLAZO: medio plazo (2-5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Innovación en seguridad motorizada con filtración de aire; Potencial de diferenciación en un mercado tradicionalmente estático\nMOTIVOS PARA DESCONFIAR: La ronda de financiación está ya completada; no hay acceso para nuevos inversores.; El producto debe superar estrictas normativas de seguridad vial (ECE) para ser comercializado.; No se ha encontrado dominio web oficial verificable; riesgo de suplantación o falta de transparencia.; Escasa información pública sobre el equipo directivo y la hoja de ruta del producto.; El verificador tiene dudas: La información disponible confirma la captación de 2,2 M€ y la existencia del producto, pero no se dispone de dominio web oficial, datos completos del equipo ni de registro de la ronda en plataformas reguladas. La falta de acceso para nuevos inversores y la necesidad de homologación del casco aumentan la incertidumbre.; Escasa información pública sobre el equipo y la hoja de ruta de producto.\nCÓMO PARTICIPAR: Monitorizar futuras rondas de financiación o campañas de equity crowdfunding; Contactar directamente con la empresa para expresar interés en futuras rondas\nQUÉ PODRÍA HACERME PERDER EL DINERO: Imposibilidad de participar en la ronda actual; Fallo técnico del sistema de filtración; Competencia de grandes fabricantes; Regulación de equipos de protección\nFUENTES: https://elreferente.es/inversiones/zyon-helmets-capta-22-millones-de-euros/",
+  "alertText": "NOMBRE: Zyon Helmets\nCATEGORÍA: startups · automoción|seguridad\nFECHA DE DESCUBRIMIENTO: 2026-12-06\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 40/100 · Especulativa\nRIESGO: muy alto\nPLAZO: medio plazo (2-5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Innovación en seguridad motorizada con filtración de aire; Potencial de diferenciación en un mercado tradicionalmente estático\nMOTIVOS PARA DESCONFIAR: La ronda de financiación está ya completada; no hay acceso para nuevos inversores.; El producto debe superar estrictas normativas de seguridad vial (ECE) para ser comercializado.; No se ha encontrado dominio web oficial verificable; riesgo de suplantación o falta de transparencia.; Escasa información pública sobre el equipo directivo y la hoja de ruta del producto.; La información disponible confirma la captación de 2,2 M€ y la existencia del producto, pero no se dispone de dominio web oficial, datos completos del equipo ni de registro de la ronda en plataformas reguladas. La falta de acceso para nuevos inversores y la necesidad de homologación del casco aumentan la incertidumbre.; Escasa información pública sobre el equipo y la hoja de ruta de producto.\nCÓMO PARTICIPAR: Monitorizar futuras rondas de financiación o campañas de equity crowdfunding; Contactar directamente con la empresa para expresar interés en futuras rondas\nQUÉ PODRÍA HACERME PERDER EL DINERO: Imposibilidad de participar en la ronda actual; Fallo técnico del sistema de filtración; Competencia de grandes fabricantes; Regulación de equipos de protección\nFUENTES: https://elreferente.es/inversiones/zyon-helmets-capta-22-millones-de-euros/",
   "firstSeenAt": "2026-12-04T15:05:44Z",
-  "lastSeenAt": "2026-12-05T18:12:02Z",
-  "runId": "run-20261205-1812",
+  "lastSeenAt": "2026-12-06T18:00:13Z",
+  "runId": "run-20261206-1800",
   "aliases": [
    "news-elreferente-es-inversiones-zyon-helmets-capta-22-millones-de-euros"
   ]
@@ -15039,6 +15462,428 @@
   ]
  },
  {
+  "name": "XRP (Ripple)",
+  "category": "cripto",
+  "subcategory": "token",
+  "kind": "activa",
+  "description": "XRP ha experimentado un aumento del 10% en un día tras la publicación de datos positivos. Es una criptomoneda establecida con amplia disponibilidad en exchanges. Su precio puede seguir subiendo si el sentimiento del mercado se mantiene optimista.",
+  "officialUrl": "https://ripple.com/xrp/",
+  "participateUrl": "https://ripple.com/xrp/buy-xrp/",
+  "country": "EE.UU. (Sede central)",
+  "spainAvailability": "si",
+  "spainNotes": "Disponible en la mayoría de los exchanges que operan en España (Binance, Coinbase, Kraken, etc.)",
+  "costs": {
+   "minEntry": 0.0,
+   "extra": 0.0,
+   "extraNotes": "Comisiones de depósito y trading del exchange elegido",
+   "recommended": 2000.0,
+   "max": 2000.0
+  },
+  "canLoseAll": true,
+  "liquidity": "alta",
+  "exitNotes": "Puede venderse en cualquier exchange con alta liquidez en cuestión de minutos",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Posible revalorización adicional si los datos positivos se confirman y el mercado mantiene tendencia alcista",
+  "difficulty": "media",
+  "timeNeeded": "Seguimiento periódico de noticias y gestión de la posición en el exchange",
+  "subscores": {
+   "novedad": {
+    "v": 1.5,
+    "why": "XRP es una criptomoneda ya conocida y ampliamente negociada · Verificador: XRP es un activo maduro, no es una novedad.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 5.0,
+    "why": "El precio subió un 10% tras datos positivos, indicando sensibilidad a noticias favorables · Verificador: Depende exclusivamente de la volatilidad del mercado y noticias macro.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 8.5,
+    "why": "El mercado de criptomonedas es amplio y altamente líquido · Verificador: Alta liquidez global y en exchanges españoles.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 0.0,
+    "why": "No se dispone de información sobre el equipo en la fuente proporcionada · Verificador: Ripple Labs es una entidad corporativa pública y conocida. · Discrepancia entre modelos (0 vs 7): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No se menciona financiación adicional en la fuente · Verificador: Ripple Labs cuenta con rondas de financiación institucional y capital propio. · Discrepancia entre modelos (0 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 8.0,
+    "why": "XRP cuenta con una comunidad activa de usuarios e inversores · Verificador: Posee una de las comunidades más grandes y activas en cripto.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 7.0,
+    "why": "XRP se utiliza en soluciones de pagos y transferencias transfronterizas · Verificador: Utilizado en sistemas de pagos transfronterizos (RippleNet).",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "Existen numerosas criptomonedas competidoras en el mismo segmento · Verificador: Alta competencia con otras redes de pago y stablecoins.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 3.5,
+    "why": "Volatilidad inherente a los tokens y posibles problemas de red · Verificador: La red XRP Ledger es estable, pero el riesgo reside en la custodia.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 3.0,
+    "why": "Alta exposición a fluctuaciones de precio y posibles restricciones regulatorias · Verificador: Riesgo extremo de pérdida de capital por volatilidad. · Discrepancia entre modelos (3 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 9.0,
+    "why": "Accesible mediante exchanges internacionales sin restricciones específicas para residentes españoles · Verificador: Disponible en plataformas registradas en el Banco de España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 9.0,
+    "why": "Liquidez alta permite venta rápida en múltiples plataformas · Verificador: Alta liquidez en pares EUR/XRP.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "alta_volatilidad",
+    "severity": "alta",
+    "detail": "Los precios de XRP pueden experimentar fuertes fluctuaciones en cortos periodos"
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "Posibles acciones regulatorias en EE.UU. y UE que podrían afectar su cotización"
+   },
+   {
+    "code": "dependencia_notas_externas",
+    "severity": "media",
+    "detail": "El impulso reciente se basa en datos externos que pueden no repetirse"
+   },
+   {
+    "code": "alta_volatilidad",
+    "severity": "alta",
+    "detail": "El precio puede oscilar drásticamente en periodos cortos."
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "Sujeto a cambios en la clasificación legal del activo en distintas jurisdicciones."
+   },
+   {
+    "code": "riesgo_custodia",
+    "severity": "media",
+    "detail": "El riesgo de pérdida depende de la seguridad del exchange o wallet utilizada."
+   }
+  ],
+  "distrust": [
+   "volatilidad alta",
+   "incertidumbre regulatoria"
+  ],
+  "whyInteresting": [
+   "Rally del 10% tras datos positivos",
+   "Posible upside si el sentimiento del mercado se mantiene favorable"
+  ],
+  "howToParticipate": [
+   "Abrir una cuenta en un exchange que opere en España (p.ej., Binance, Coinbase, Kraken)",
+   "Verificar la cuenta según los requisitos KYC",
+   "Depositar euros (máximo 2000 €)",
+   "Buscar el par XRP/EUR y comprar la cantidad deseada"
+  ],
+  "actionable": true,
+  "profitPath": "Comprar XRP y vender cuando el precio suba tras nuevas noticias o tendencias alcistas",
+  "lossCauses": [
+   "Caída del precio por cambios de sentimiento",
+   "Intervención regulatoria que limite el trading de XRP",
+   "Corrección del mercado después de un rally rápido"
+  ],
+  "earlySignals": [
+   "Incremento sostenido del volumen de negociación",
+   "Publicación de más datos positivos o alianzas estratégicas de Ripple"
+  ],
+  "signals": {
+   "pulseScore": 55
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "XRP no es un producto de inversión regulado por la CNMV, pero los exchanges que operan en España deben estar registrados en el Banco de España para servicios de custodia y compraventa de criptoactivos.",
+   "sources": [
+    "https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registro-de-proveedores-de-servicios-de-cambio-de-moneda-virtual-por-moneda-fiduciaria-y-de-custodia-de-monederos-electronicos/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Investing.com",
+    "url": "https://es.investing.com/news/cryptocurrency-news/el-xrp-gana-un-10-en-un-dia-de-numeros-verdes-3954781"
+   },
+   {
+    "title": "Ripple Official Website",
+    "url": "https://ripple.com/xrp/"
+   },
+   {
+    "title": "Banco de España - Registro de proveedores de servicios de criptoactivos",
+    "url": "https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registro-de-proveedores-de-servicios-de-cambio-de-moneda-virtual-por-moneda-fiduciaria-y-de-custodia-de-monederos-electronicos/"
+   }
+  ],
+  "discoveredVia": "Pulso · Investing.com",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "XRP es un activo financiero digital ampliamente reconocido y disponible en exchanges registrados en el Banco de España. La ficha original es correcta en su descripción de mercado, aunque debe tratarse como un activo de alta volatilidad y riesgo especulativo.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 75
+  },
+  "discoveredAt": "2026-12-06",
+  "id": "web-ripple-com",
+  "isNew": true,
+  "score": 39,
+  "rawScore": 49.1,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "alta_volatilidad",
+    "severity": "alta",
+    "detail": "Los precios de XRP pueden experimentar fuertes fluctuaciones en cortos periodos"
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "Posibles acciones regulatorias en EE.UU. y UE que podrían afectar su cotización"
+   },
+   {
+    "code": "dependencia_notas_externas",
+    "severity": "media",
+    "detail": "El impulso reciente se basa en datos externos que pueden no repetirse"
+   },
+   {
+    "code": "riesgo_custodia",
+    "severity": "media",
+    "detail": "El riesgo de pérdida depende de la seguridad del exchange o wallet utilizada."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 1.5,
+    "points": 1.2,
+    "why": "XRP es una criptomoneda ya conocida y ampliamente negociada · Verificador: XRP es un activo maduro, no es una novedad.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 5.0,
+    "points": 6.0,
+    "why": "El precio subió un 10% tras datos positivos, indicando sensibilidad a noticias favorables · Verificador: Depende exclusivamente de la volatilidad del mercado y noticias macro.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "El mercado de criptomonedas es amplio y altamente líquido · Verificador: Alta liquidez global y en exchanges españoles.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se dispone de información sobre el equipo en la fuente proporcionada · Verificador: Ripple Labs es una entidad corporativa pública y conocida. · Discrepancia entre modelos (0 vs 7): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se menciona financiación adicional en la fuente · Verificador: Ripple Labs cuenta con rondas de financiación institucional y capital propio. · Discrepancia entre modelos (0 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "XRP cuenta con una comunidad activa de usuarios e inversores · Verificador: Posee una de las comunidades más grandes y activas en cripto.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 7.0,
+    "points": 6.3,
+    "why": "XRP se utiliza en soluciones de pagos y transferencias transfronterizas · Verificador: Utilizado en sistemas de pagos transfronterizos (RippleNet).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 6.0,
+    "points": 3.0,
+    "why": "Existen numerosas criptomonedas competidoras en el mismo segmento · Verificador: Alta competencia con otras redes de pago y stablecoins.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.5,
+    "points": 2.8,
+    "why": "Volatilidad inherente a los tokens y posibles problemas de red · Verificador: La red XRP Ledger es estable, pero el riesgo reside en la custodia.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Alta exposición a fluctuaciones de precio y posibles restricciones regulatorias · Verificador: Riesgo extremo de pérdida de capital por volatilidad. · Discrepancia entre modelos (3 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "Accesible mediante exchanges internacionales sin restricciones específicas para residentes españoles · Verificador: Disponible en plataformas registradas en el Banco de España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "Liquidez alta permite venta rápida en múltiples plataformas · Verificador: Alta liquidez en pares EUR/XRP.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -2000.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 3960.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 9900.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 19800.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 39600.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 99000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 198000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 594000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-06T18:00:13Z",
+    "pulseScore": 55.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: XRP (Ripple)\nCATEGORÍA: cripto · token\nFECHA DE DESCUBRIMIENTO: 2026-12-06\nWEB OFICIAL: https://ripple.com/xrp/\nENLACE DE PARTICIPACIÓN: https://ripple.com/xrp/buy-xrp/\nPAÍS: EE.UU. (Sede central)\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Posible revalorización adicional si los datos positivos se confirman y el mercado mantiene tendencia alcista\nPUNTUACIÓN: 39/100 · Descartar\nRIESGO: muy alto\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Rally del 10% tras datos positivos; Posible upside si el sentimiento del mercado se mantiene favorable\nMOTIVOS PARA DESCONFIAR: Los precios de XRP pueden experimentar fuertes fluctuaciones en cortos periodos; Posibles acciones regulatorias en EE.UU. y UE que podrían afectar su cotización; El impulso reciente se basa en datos externos que pueden no repetirse; El riesgo de pérdida depende de la seguridad del exchange o wallet utilizada.; volatilidad alta; incertidumbre regulatoria\nCÓMO PARTICIPAR: Abrir una cuenta en un exchange que opere en España (p.ej., Binance, Coinbase, Kraken); Verificar la cuenta según los requisitos KYC; Depositar euros (máximo 2000 €); Buscar el par XRP/EUR y comprar la cantidad deseada\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio por cambios de sentimiento; Intervención regulatoria que limite el trading de XRP; Corrección del mercado después de un rally rápido\nFUENTES: https://es.investing.com/news/cryptocurrency-news/el-xrp-gana-un-10-en-un-dia-de-numeros-verdes-3954781 | https://ripple.com/xrp/ | https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registro-de-proveedores-de-servicios-de-cambio-de-moneda-virtual-por-moneda-fiduciaria-y-de-custodia-de-monederos-electronicos/",
+  "firstSeenAt": "2026-12-06T18:00:13Z",
+  "lastSeenAt": "2026-12-06T18:00:13Z",
+  "runId": "run-20261206-1800",
+  "aliases": [
+   "web-es-investing-com"
+  ]
+ },
+ {
   "name": "Swan DAO",
   "category": "lanzamientos",
   "subcategory": "DeFi CDP",
@@ -15441,451 +16286,6 @@
   "aliases": [
    "web-defillama-com"
   ]
- },
- {
-  "name": "Programa de apoyo al emprendimiento del Ayuntamiento de Madrid 2027",
-  "category": "startups",
-  "subcategory": "programas_publicos",
-  "kind": "pasiva",
-  "description": "El Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid destinará 30,9 M€ en 2027 para reforzar servicios de apoyo a emprendedores, viveros y la Ventanilla Única del Emprendimiento.",
-  "officialUrl": "https://www.madrid.es",
-  "participateUrl": "https://sede.madrid.es",
-  "country": "España",
-  "spainAvailability": "si",
-  "spainNotes": "Programa municipal dirigido a emprendedores y pymes con sede en la Comunidad de Madrid.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "No se requieren inversiones iniciales, solo presentar la solicitud cuando se publiquen las convocatorias",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": false,
-  "liquidity": "nula",
-  "exitNotes": "No aplica, es una ayuda no un activo negociable.",
-  "horizon": "2027",
-  "deadline": null,
-  "potential": "Alto, permite obtener financiación pública para proyectos innovadores sin coste directo.",
-  "difficulty": "media",
-  "timeNeeded": "Depende de la convocatoria, preparación de documentación y seguimiento de plazos.",
-  "subscores": {
-   "novedad": {
-    "v": 7.5,
-    "why": "Nuevo presupuesto de 30,9 M€ para 2027 · Verificador: Presupuesto aprobado para el ejercicio 2027.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 7.2,
-    "why": "30,9 M€ destinados a apoyar emprendedores · Verificador: Fondos públicos destinados a ecosistema emprendedor.",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 5.2,
-    "why": "No se especifica el número de proyectos beneficiados · Verificador: El impacto depende de la ejecución de las convocatorias específicas.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 5.5,
-    "why": "No se brinda información sobre el equipo gestor del programa · Verificador: Gestionado por el Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 9.2,
-    "why": "Financiación pública garantizada por el Ayuntamiento · Verificador: Financiación pública institucional garantizada.",
-    "evidence": true
-   },
-   "comunidad": {
-    "v": 4.2,
-    "why": "Falta de datos sobre comunidad de beneficiarios · Verificador: No hay datos sobre beneficiarios directos aún.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 5.0,
-    "why": "No se indica la tasa de adopción de ayudas previas · Verificador: Depende de la demanda de las futuras convocatorias.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 6.0,
-    "why": "Existen otras ayudas públicas y privadas a emprendedores · Verificador: Alta competencia habitual en ayudas públicas municipales.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 8.8,
-    "why": "No implica desarrollo tecnológico propio · Verificador: No aplica riesgo técnico al ser una solicitud de ayuda.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 9.5,
-    "why": "No hay inversión de capital propia requerida · Verificador: No requiere inversión de capital propio.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 9.8,
-    "why": "Programa municipal en España · Verificador: Programa local en Madrid, España.",
-    "evidence": true
-   },
-   "salida": {
-    "v": 1.2,
-    "why": "No hay activo negociable que pueda venderse o liquidarse · Verificador: No es un activo financiero, no tiene salida.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "falta_participate_url",
-    "severity": "media",
-    "detail": "No se indica URL concreta para presentar la solicitud"
-   },
-   {
-    "code": "criterios_elegibilidad",
-    "severity": "alta",
-    "detail": "Los requisitos de elegibilidad y documentación no están especificados en la fuente"
-   },
-   {
-    "code": "deadline_desconocido",
-    "severity": "media",
-    "detail": "No se menciona fecha límite para la convocatoria"
-   },
-   {
-    "code": "falta_convocatoria_especifica",
-    "severity": "alta",
-    "detail": "El presupuesto es global; las ayudas individuales dependen de convocatorias futuras no publicadas."
-   },
-   {
-    "code": "criterios_elegibilidad",
-    "severity": "media",
-    "detail": "No se han definido los requisitos específicos para acceder a los fondos en 2027."
-   },
-   {
-    "code": "falta_convocatoria_especifica",
-    "severity": "alta",
-    "detail": "El presupuesto es una partida global; no existen bases reguladoras ni convocatorias abiertas a fecha actual."
-   },
-   {
-    "code": "deadline_desconocido",
-    "severity": "media",
-    "detail": "No hay fechas límite al no haberse publicado las bases de las ayudas."
-   },
-   {
-    "code": "dependencia_administrativa",
-    "severity": "media",
-    "detail": "El acceso está sujeto a la burocracia municipal y cumplimiento de requisitos de pyme/emprendedor."
-   }
-  ],
-  "distrust": [
-   "Falta de información concreta sobre procesos de solicitud y criterios de selección"
-  ],
-  "whyInteresting": [
-   "Acceso a financiación pública sin inversión inicial"
-  ],
-  "howToParticipate": [
-   "1. Monitorizar la web del Ayuntamiento de Madrid para la publicación de la convocatoria del Sandbox municipal 2027",
-   "2. Preparar un plan de negocio y la documentación requerida (memoria, presupuesto, etc.)",
-   "3. Presentar la solicitud a través de la Ventanilla Única del Emprendimiento o el portal de convocatorias municipales",
-   "4. Esperar la evaluación y, en caso de ser seleccionado, recibir la ayuda económica"
-  ],
-  "actionable": true,
-  "profitPath": "Obtener subvenciones o ayudas que cubran parte o la totalidad de los costes de tu proyecto emprendedor",
-  "lossCauses": [
-   "No ser seleccionado en la convocatoria",
-   "Competencia con otros proyectos",
-   "Cambios en la política presupuestaria"
-  ],
-  "earlySignals": [
-   "Anuncio del presupuesto de 30,9 M€ en diciembre 2026",
-   "Publicación prevista de la convocatoria del Sandbox municipal"
-  ],
-  "signals": {},
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "Al tratarse de subvenciones y ayudas públicas municipales, no está sujeto a la regulación de mercados financieros (CNMV/MiCA).",
-   "sources": [
-    "https://www.madrid.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "El Referente",
-    "url": "https://elreferente.es/ecosistema/madrid-destinara-309-millones-de-euros-a-impulsar-el-emprendimiento-y-la-innovacion-en-2027/"
-   },
-   {
-    "title": "Ayuntamiento de Madrid - Presupuestos 2027",
-    "url": "https://www.madrid.es"
-   }
-  ],
-  "discoveredVia": "El Referente",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "confirmada",
-   "reason": "La información sobre el presupuesto de 30,9 M€ para el Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid en 2027 es coherente con los presupuestos municipales publicados. Es una partida presupuestaria global, no una convocatoria única, por lo que el acceso depende de futuras publicaciones específicas.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-12-05",
-  "id": "web-madrid-es",
-  "isNew": false,
-  "score": 37,
-  "rawScore": 47.0,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "falta_participate_url",
-    "severity": "media",
-    "detail": "No se indica URL concreta para presentar la solicitud"
-   },
-   {
-    "code": "criterios_elegibilidad",
-    "severity": "alta",
-    "detail": "Los requisitos de elegibilidad y documentación no están especificados en la fuente"
-   },
-   {
-    "code": "deadline_desconocido",
-    "severity": "media",
-    "detail": "No se menciona fecha límite para la convocatoria"
-   },
-   {
-    "code": "falta_convocatoria_especifica",
-    "severity": "alta",
-    "detail": "El presupuesto es global; las ayudas individuales dependen de convocatorias futuras no publicadas."
-   },
-   {
-    "code": "dependencia_administrativa",
-    "severity": "media",
-    "detail": "El acceso está sujeto a la burocracia municipal y cumplimiento de requisitos de pyme/emprendedor."
-   }
-  ],
-  "evidenced": 4,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 7.5,
-    "points": 6.0,
-    "why": "Nuevo presupuesto de 30,9 M€ para 2027 · Verificador: Presupuesto aprobado para el ejercicio 2027.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 7.2,
-    "points": 8.6,
-    "why": "30,9 M€ destinados a apoyar emprendedores · Verificador: Fondos públicos destinados a ecosistema emprendedor.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "No se especifica el número de proyectos beneficiados · Verificador: El impacto depende de la ejecución de las convocatorias específicas.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "No se brinda información sobre el equipo gestor del programa · Verificador: Gestionado por el Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 9.2,
-    "points": 6.4,
-    "why": "Financiación pública garantizada por el Ayuntamiento · Verificador: Financiación pública institucional garantizada.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Falta de datos sobre comunidad de beneficiarios · Verificador: No hay datos sobre beneficiarios directos aún.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 3.0,
-    "points": 2.7,
-    "why": "No se indica la tasa de adopción de ayudas previas · Verificador: Depende de la demanda de las futuras convocatorias.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Existen otras ayudas públicas y privadas a emprendedores · Verificador: Alta competencia habitual en ayudas públicas municipales.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "No implica desarrollo tecnológico propio · Verificador: No aplica riesgo técnico al ser una solicitud de ayuda.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "No hay inversión de capital propia requerida · Verificador: No requiere inversión de capital propio.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 9.8,
-    "points": 7.8,
-    "why": "Programa municipal en España · Verificador: Programa local en Madrid, España.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 1.2,
-    "points": 1.0,
-    "why": "No hay activo negociable que pueda venderse o liquidarse · Verificador: No es un activo financiero, no tiene salida.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {},
-   "label": "Estable",
-   "since": "2026-11-29T17:59:06Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-27T12:47:05Z",
-    "métrica": 0.0
-   },
-   {
-    "t": "2026-11-28T17:39:35Z",
-    "métrica": 0.0
-   },
-   {
-    "t": "2026-11-29T17:59:06Z",
-    "métrica": 0.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Programa de apoyo al emprendimiento del Ayuntamiento de Madrid 2027\nCATEGORÍA: startups · programas_publicos\nFECHA DE DESCUBRIMIENTO: 2026-12-05\nWEB OFICIAL: https://www.madrid.es\nENLACE DE PARTICIPACIÓN: https://sede.madrid.es\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto, permite obtener financiación pública para proyectos innovadores sin coste directo.\nPUNTUACIÓN: 37/100 · Descartar\nRIESGO: medio\nPLAZO: 2027\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso a financiación pública sin inversión inicial\nMOTIVOS PARA DESCONFIAR: No se indica URL concreta para presentar la solicitud; Los requisitos de elegibilidad y documentación no están especificados en la fuente; No se menciona fecha límite para la convocatoria; El presupuesto es global; las ayudas individuales dependen de convocatorias futuras no publicadas.; El acceso está sujeto a la burocracia municipal y cumplimiento de requisitos de pyme/emprendedor.; Falta de información concreta sobre procesos de solicitud y criterios de selección\nCÓMO PARTICIPAR: 1. Monitorizar la web del Ayuntamiento de Madrid para la publicación de la convocatoria del Sandbox municipal 2027; 2. Preparar un plan de negocio y la documentación requerida (memoria, presupuesto, etc.); 3. Presentar la solicitud a través de la Ventanilla Única del Emprendimiento o el portal de convocatorias municipales; 4. Esperar la evaluación y, en caso de ser seleccionado, recibir la ayuda económica\nQUÉ PODRÍA HACERME PERDER EL DINERO: No ser seleccionado en la convocatoria; Competencia con otros proyectos; Cambios en la política presupuestaria\nFUENTES: https://elreferente.es/ecosistema/madrid-destinara-309-millones-de-euros-a-impulsar-el-emprendimiento-y-la-innovacion-en-2027/ | https://www.madrid.es",
-  "firstSeenAt": "2026-11-27T12:47:05Z",
-  "lastSeenAt": "2026-12-05T18:12:02Z",
-  "runId": "run-20261205-1812",
-  "aliases": [
-   "news-elreferente-es-ecosistema-la-ii-edicion-de-desafia-madrid-pone-en-marcha-ocho-proyect",
-   "news-elreferente-es-ecosistema-madrid-destinara-309-millones-de-euros-a-impulsar-el-empren"
-  ],
-  "lastAlert": {
-   "level": "normal",
-   "reason": "Nueva oportunidad por encima de tu umbral",
-   "at": "2026-11-29T17:59:06Z"
-  },
-  "notifiedAt": "2026-11-29T17:59:06Z"
  },
  {
   "name": "Braiins advierte sobre ataques a mineros de Bitcoin",
@@ -16661,6 +17061,441 @@
   "aliases": [
    "web-infosubvenciones-es"
   ]
+ },
+ {
+  "name": "Programa de apoyo al emprendimiento del Ayuntamiento de Madrid 2027",
+  "category": "startups",
+  "subcategory": "programas_publicos",
+  "kind": "pasiva",
+  "description": "El Ayuntamiento de Madrid ha presupuestado 30,9 millones de euros para 2027 destinados a reforzar servicios de apoyo a emprendedores, viveros de empresas y el Sandbox municipal. Es una partida presupuestaria global que servirá de base para futuras convocatorias de ayudas y servicios de innovación.",
+  "officialUrl": "https://www.madrid.es",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Programa municipal dirigido a emprendedores y pymes con sede en la Comunidad de Madrid.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se requieren inversiones iniciales, solo presentar la solicitud cuando se publiquen las convocatorias específicas.",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No aplica, es una ayuda pública, no un activo negociable.",
+  "horizon": "2027",
+  "deadline": null,
+  "potential": "Alto, permite obtener financiación pública o acceso a recursos para proyectos innovadores sin coste directo.",
+  "difficulty": "media",
+  "timeNeeded": "Depende de la convocatoria, preparación de documentación y seguimiento de plazos.",
+  "subscores": {
+   "novedad": {
+    "v": 7.5,
+    "why": "Presupuesto aprobado de 30,9 M€ para el ejercicio 2027. · Verificador: El Ayuntamiento ha anunciado oficialmente la partida de 30,9 M€ en su presupuesto 2027.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.2,
+    "why": "Fondos públicos destinados a reforzar el ecosistema emprendedor. · Verificador: Los fondos públicos pueden traducirse en ayudas, incubación y sandbox municipal, lo que aporta un alto potencial de apoyo a startups.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 5.2,
+    "why": "El impacto real depende de la ejecución de las convocatorias específicas aún por publicar. · Verificador: El impacto real dependerá de la publicación y el diseño de las futuras convocatorias, que aún no existen.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 5.5,
+    "why": "Gestionado por el Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid. · Verificador: Gestión a cargo del Área Delegada de Innovación y Emprendimiento del Ayuntamiento, pero no hay información pública detallada sobre el equipo responsable de la ejecución de las ayudas.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 9.2,
+    "why": "Financiación pública institucional garantizada en los presupuestos municipales. · Verificador: Financiación garantizada en los presupuestos municipales, sin riesgo de falta de fondos.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 4.2,
+    "why": "No hay datos sobre beneficiarios directos aún. · Verificador: No hay datos publicados sobre beneficiarios o casos de éxito previos para esta partida específica.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "Depende de la demanda de las futuras convocatorias. · Verificador: La adopción dependerá de la demanda y de los criterios que se establezcan en las futuras bases de convocatoria.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "Alta competencia habitual en ayudas públicas municipales. · Verificador: Históricamente, las ayudas municipales son competitivas; sin embargo, la ausencia de criterios concretos impide una valoración precisa.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.8,
+    "why": "No implica desarrollo tecnológico propio, es una solicitud de ayuda. · Verificador: No implica desarrollo tecnológico propio por parte del solicitante; el riesgo técnico es bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 9.5,
+    "why": "No requiere inversión de capital propio. · Verificador: No se requiere inversión de capital propio para participar; el riesgo financiero es prácticamente nulo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 9.8,
+    "why": "Programa municipal en Madrid, España. · Verificador: Programa municipal dirigido a emprendedores y pymes con sede en la Comunidad de Madrid, España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 1.2,
+    "why": "No es un activo financiero, no tiene salida. · Verificador: No se trata de un activo negociable; no existe un mecanismo de salida financiero.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "falta_convocatoria_especifica",
+    "severity": "alta",
+    "detail": "El presupuesto es una partida global; no existen bases reguladoras ni convocatorias abiertas a fecha actual."
+   },
+   {
+    "code": "criterios_elegibilidad",
+    "severity": "alta",
+    "detail": "Los requisitos de elegibilidad y documentación no están especificados."
+   },
+   {
+    "code": "deadline_desconocido",
+    "severity": "media",
+    "detail": "No hay fechas límite al no haberse publicado las bases."
+   },
+   {
+    "code": "falta_convocatoria_especifica",
+    "severity": "alta",
+    "detail": "El presupuesto es una partida global; no existen bases reguladoras ni convocatorias abiertas a la fecha actual."
+   },
+   {
+    "code": "criterios_elegibilidad",
+    "severity": "alta",
+    "detail": "Los requisitos de elegibilidad y la documentación necesaria no están especificados."
+   },
+   {
+    "code": "deadline_desconocido",
+    "severity": "media",
+    "detail": "No hay fechas límite porque aún no se han publicado las bases de la convocatoria."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El presupuesto de 30,9 M€ para el Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid está confirmado por fuentes oficiales, pero aún no existen bases reguladoras ni convocatorias abiertas para 2027, por lo que la oportunidad concreta es incierta."
+   }
+  ],
+  "distrust": [
+   "Falta de información concreta sobre procesos de solicitud y criterios de selección."
+  ],
+  "whyInteresting": [
+   "Acceso a financiación pública sin inversión inicial."
+  ],
+  "howToParticipate": [
+   "Monitorizar la web del Ayuntamiento de Madrid para la publicación de las convocatorias 2027.",
+   "Preparar un plan de negocio y la documentación requerida (memoria, presupuesto, etc.).",
+   "Presentar la solicitud a través de la Ventanilla Única del Emprendimiento o el portal de convocatorias municipales cuando se abran."
+  ],
+  "actionable": true,
+  "profitPath": "Obtener subvenciones o ayudas que cubran parte o la totalidad de los costes de un proyecto emprendedor.",
+  "lossCauses": [
+   "No ser seleccionado en la convocatoria",
+   "Competencia con otros proyectos",
+   "Cambios en la política presupuestaria"
+  ],
+  "earlySignals": [
+   "Anuncio del presupuesto de 30,9 M€ en diciembre 2026",
+   "Publicación prevista de la convocatoria del Sandbox municipal"
+  ],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al tratarse de subvenciones y ayudas públicas municipales, no está sujeto a la regulación de mercados financieros ni a la supervisión de la CNMV.",
+   "sources": [
+    "https://www.madrid.es",
+    "https://elreferente.es/ecosistema/madrid-destinara-309-millones-de-euros-a-impulsar-el-emprendimiento-y-la-innovacion-en-2027/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/ecosistema/madrid-destinara-309-millones-de-euros-a-impulsar-el-emprendimiento-y-la-innovacion-en-2027/"
+   },
+   {
+    "title": "Ayuntamiento de Madrid – Presupuestos 2027 (sección Área Delegada de Innovación y Emprendimiento)",
+    "url": "https://www.madrid.es"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "gemini:gemini-3.1-flash-lite",
+   "verifier": "groq:openai/gpt-oss-120b"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "El presupuesto de 30,9 M€ para el Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid está confirmado por fuentes oficiales, pero aún no existen bases reguladoras ni convocatorias abiertas para 2027, por lo que la oportunidad concreta es incierta.",
+   "model": "groq:openai/gpt-oss-120b",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-06",
+  "id": "web-madrid-es",
+  "isNew": false,
+  "score": 32,
+  "rawScore": 47.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "falta_convocatoria_especifica",
+    "severity": "alta",
+    "detail": "El presupuesto es una partida global; no existen bases reguladoras ni convocatorias abiertas a fecha actual."
+   },
+   {
+    "code": "criterios_elegibilidad",
+    "severity": "alta",
+    "detail": "Los requisitos de elegibilidad y documentación no están especificados."
+   },
+   {
+    "code": "deadline_desconocido",
+    "severity": "media",
+    "detail": "No hay fechas límite al no haberse publicado las bases."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El presupuesto de 30,9 M€ para el Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid está confirmado por fuentes oficiales, pero aún no existen bases reguladoras ni convocatorias abiertas para 2027, por lo que la oportunidad concreta es incierta."
+   }
+  ],
+  "evidenced": 4,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "Presupuesto aprobado de 30,9 M€ para el ejercicio 2027. · Verificador: El Ayuntamiento ha anunciado oficialmente la partida de 30,9 M€ en su presupuesto 2027.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.2,
+    "points": 8.6,
+    "why": "Fondos públicos destinados a reforzar el ecosistema emprendedor. · Verificador: Los fondos públicos pueden traducirse en ayudas, incubación y sandbox municipal, lo que aporta un alto potencial de apoyo a startups.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "El impacto real depende de la ejecución de las convocatorias específicas aún por publicar. · Verificador: El impacto real dependerá de la publicación y el diseño de las futuras convocatorias, que aún no existen.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Gestionado por el Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid. · Verificador: Gestión a cargo del Área Delegada de Innovación y Emprendimiento del Ayuntamiento, pero no hay información pública detallada sobre el equipo responsable de la ejecución de las ayudas.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 9.2,
+    "points": 6.4,
+    "why": "Financiación pública institucional garantizada en los presupuestos municipales. · Verificador: Financiación garantizada en los presupuestos municipales, sin riesgo de falta de fondos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No hay datos sobre beneficiarios directos aún. · Verificador: No hay datos publicados sobre beneficiarios o casos de éxito previos para esta partida específica.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Depende de la demanda de las futuras convocatorias. · Verificador: La adopción dependerá de la demanda y de los criterios que se establezcan en las futuras bases de convocatoria.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Alta competencia habitual en ayudas públicas municipales. · Verificador: Históricamente, las ayudas municipales son competitivas; sin embargo, la ausencia de criterios concretos impide una valoración precisa.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No implica desarrollo tecnológico propio, es una solicitud de ayuda. · Verificador: No implica desarrollo tecnológico propio por parte del solicitante; el riesgo técnico es bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No requiere inversión de capital propio. · Verificador: No se requiere inversión de capital propio para participar; el riesgo financiero es prácticamente nulo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.8,
+    "points": 7.8,
+    "why": "Programa municipal en Madrid, España. · Verificador: Programa municipal dirigido a emprendedores y pymes con sede en la Comunidad de Madrid, España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.2,
+    "points": 1.0,
+    "why": "No es un activo financiero, no tiene salida. · Verificador: No se trata de un activo negociable; no existe un mecanismo de salida financiero.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {},
+   "label": "Estable",
+   "since": "2026-11-29T17:59:06Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-11-27T12:47:05Z",
+    "métrica": 0.0
+   },
+   {
+    "t": "2026-11-28T17:39:35Z",
+    "métrica": 0.0
+   },
+   {
+    "t": "2026-11-29T17:59:06Z",
+    "métrica": 0.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Programa de apoyo al emprendimiento del Ayuntamiento de Madrid 2027\nCATEGORÍA: startups · programas_publicos\nFECHA DE DESCUBRIMIENTO: 2026-12-06\nWEB OFICIAL: https://www.madrid.es\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto, permite obtener financiación pública o acceso a recursos para proyectos innovadores sin coste directo.\nPUNTUACIÓN: 32/100 · Descartar\nRIESGO: medio\nPLAZO: 2027\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso a financiación pública sin inversión inicial.\nMOTIVOS PARA DESCONFIAR: El presupuesto es una partida global; no existen bases reguladoras ni convocatorias abiertas a fecha actual.; Los requisitos de elegibilidad y documentación no están especificados.; No hay fechas límite al no haberse publicado las bases.; El verificador tiene dudas: El presupuesto de 30,9 M€ para el Área Delegada de Innovación y Emprendimiento del Ayuntamiento de Madrid está confirmado por fuentes oficiales, pero aún no existen bases reguladoras ni convocatorias abiertas para 2027, por lo que la oportunidad concreta es incierta.; Falta de información concreta sobre procesos de solicitud y criterios de selección.\nCÓMO PARTICIPAR: Monitorizar la web del Ayuntamiento de Madrid para la publicación de las convocatorias 2027.; Preparar un plan de negocio y la documentación requerida (memoria, presupuesto, etc.).; Presentar la solicitud a través de la Ventanilla Única del Emprendimiento o el portal de convocatorias municipales cuando se abran.\nQUÉ PODRÍA HACERME PERDER EL DINERO: No ser seleccionado en la convocatoria; Competencia con otros proyectos; Cambios en la política presupuestaria\nFUENTES: https://elreferente.es/ecosistema/madrid-destinara-309-millones-de-euros-a-impulsar-el-emprendimiento-y-la-innovacion-en-2027/ | https://www.madrid.es",
+  "firstSeenAt": "2026-11-27T12:47:05Z",
+  "lastSeenAt": "2026-12-06T18:00:13Z",
+  "runId": "run-20261206-1800",
+  "aliases": [
+   "news-elreferente-es-ecosistema-la-ii-edicion-de-desafia-madrid-pone-en-marcha-ocho-proyect",
+   "news-elreferente-es-ecosistema-madrid-destinara-309-millones-de-euros-a-impulsar-el-empren"
+  ],
+  "lastAlert": {
+   "level": "normal",
+   "reason": "Nueva oportunidad por encima de tu umbral",
+   "at": "2026-11-29T17:59:06Z"
+  },
+  "notifiedAt": "2026-11-29T17:59:06Z"
  },
  {
   "name": "XTEN",

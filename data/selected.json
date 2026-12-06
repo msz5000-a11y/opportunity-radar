@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T07:51:39Z",
+ "generatedAt": "2026-12-06T18:04:21Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 84,
+ "studied": 86,
  "selected": [],
  "nearMisses": [
   {
@@ -71,34 +71,6 @@
    "hasManual": true
   },
   {
-   "id": "web-bfhc-es",
-   "name": "Business Factory Health&Care Incubation Program",
-   "category": "startups",
-   "score": 61,
-   "adjustedScore": 61,
-   "risk": "medio",
-   "officialUrl": "https://bfhc.es/",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": true
-  },
-  {
    "id": "web-bfbiotrack-com",
    "name": "BFBioTrack Accelerator Program",
    "category": "startups",
@@ -116,43 +88,14 @@
     "presupuesto": true,
     "riesgo_global": true,
     "fuentes": true,
-    "beneficio": false,
+    "beneficio": true,
     "vigente": true
    },
-   "passed": 7,
+   "passed": 8,
    "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
+    "Nota del radar de 70/100 o más"
    ],
-   "hasManual": false
-  },
-  {
-   "id": "web-aliasrobotics-com",
-   "name": "Alias Robotics",
-   "category": "startups",
-   "score": 52,
-   "adjustedScore": 52,
-   "risk": "medio",
-   "officialUrl": "https://aliasrobotics.com/",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": false
+   "hasManual": true
   },
   {
    "id": "web-uphold-com",
@@ -181,139 +124,65 @@
     "Vía clara y legal para ganar dinero"
    ],
    "hasManual": false
+  },
+  {
+   "id": "web-chatgpt-com",
+   "name": "Dot de ChatGPT para organizar el amigo invisible",
+   "category": "ia_tecnologia",
+   "score": 50,
+   "adjustedScore": 50,
+   "risk": "bajo",
+   "officialUrl": "https://chatgpt.com",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": false
+  },
+  {
+   "id": "web-near-org",
+   "name": "NEAR Post‑Quantum Key Upgrade",
+   "category": "cripto",
+   "score": 49,
+   "adjustedScore": 49,
+   "risk": "medio",
+   "officialUrl": "https://near.org",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": false
   }
  ],
  "manuals": {
-  "web-bfsport-gal": {
-   "segundaOpinion": {
-    "veredicto": "dudosa",
-    "motivo": "El programa es gratuito pero solo acepta proyectos de Galicia y hay solo 12 plazas, lo que reduce la probabilidad de ser aceptado.",
-    "contradicciones": [
-     "El red flag \"plazas_limitadas\" aparece dos veces en la ficha"
-    ]
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "No hay retorno financiero directo; la participación solo ofrece mentoría y acceso a la red del ecosistema."
-   },
-   "resumen": "Programa de incubación gratuito de 8 semanas para startups de deporte en Galicia, con mentoría y acceso a la red del ecosistema.",
-   "cuantoPoner": 0,
-   "antesDeEmpezar": [
-    "Confirmar que el proyecto está basado en Galicia, ya que el programa está dirigido a emprendedores y empresas de Galicia.",
-    "Revisar la fecha límite de la convocatoria (22‑12‑2026) y los requisitos de la candidatura en la web oficial.",
-    "Verificar que no haya costes ocultos o requisitos de inversión previa.",
-    "Leer las Bases Legales del programa para entender los compromisos y la duración del itinerario."
-   ],
-   "pasos": [
-    {
-     "titulo": "Acceder al portal",
-     "detalle": "Visitar https://bfsport.gal/ y localizar la sección de convocatoria Pre‑Seed 2027.",
-     "tiempo": "30 min"
-    },
-    {
-     "titulo": "Completar formulario",
-     "detalle": "Rellenar el formulario de candidatura con descripción clara del proyecto, objetivo y estado actual.",
-     "tiempo": "1‑2 h"
-    },
-    {
-     "titulo": "Adjuntar documentación",
-     "detalle": "Incluir cualquier material adicional solicitado (plan de negocio, prototipo, etc.).",
-     "tiempo": "30 min"
-    },
-    {
-     "titulo": "Esperar decisión",
-     "detalle": "El Consejo Ejecutivo de BF Sport revisará las candidaturas y notificará la selección.",
-     "tiempo": "varía (hasta la fecha límite)"
-    },
-    {
-     "titulo": "Participar en itinerario",
-     "detalle": "Si seleccionado, asistir al itinerario híbrido de 8 semanas (25 ene‑25 mar 2027) y aprovechar mentoría y eventos.",
-     "tiempo": "8 semanas (≈8 h/semana)"
-    }
-   ],
-   "planDeSalida": "Al finalizar el itinerario, el equipo puede buscar financiación externa o continuar su negocio; no hay retorno financiero directo para los participantes.",
-   "senalesDeAlarma": [
-    "No ser seleccionado tras la convocatoria.",
-    "No conseguir financiación externa después del programa.",
-    "No aprovechar la mentoría o los eventos del ecosistema."
-   ],
-   "erroresTipicos": [
-    "No preparar la candidatura con suficiente detalle.",
-    "No cumplir con los requisitos de elegibilidad (ubicación en Galicia).",
-    "No buscar activamente financiación tras la incubación."
-   ],
-   "fiscalidad": "Como la participación es gratuita y no genera ingresos, no hay obligación fiscal directa. Cualquier ingreso futuro derivado del proyecto debe declararse en el IRPF; se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "Preparar candidatura (1‑2 h) + 8 semanas de participación (≈8 h/semana) = ~24 h total",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": true,
-   "generadoEn": "2026-11-29T18:06:24Z",
-   "fichaScore": 63
-  },
-  "web-bfhc-es": {
-   "segundaOpinion": {
-    "veredicto": "confirmada",
-    "motivo": "El programa no impone costes y ofrece recursos valiosos, aunque con riesgos regulatorios y de financiación post‑incubación.",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "El programa no genera ingresos directos; su beneficio es el apoyo y la validación clínica."
-   },
-   "resumen": "Programa de incubación de 12 meses para startups de salud en Galicia, con mentorización y recursos sin coste.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar que tu proyecto sea una startup de salud con sede en España.",
-    "Revisar los requisitos de elegibilidad en la web oficial (aunque no se pudo acceder, se indica que es abierto a startups españolas).",
-    "Preparar un dossier de negocio y un plan de validación clínica.",
-    "Consultar con un asesor legal sobre la necesidad de certificaciones CE/FDA."
-   ],
-   "pasos": [
-    {
-     "titulo": "Visitar la web",
-     "detalle": "Acceder a https://bfhc.es/ y leer la sección de requisitos.",
-     "tiempo": "5 min"
-    },
-    {
-     "titulo": "Preparar candidatura",
-     "detalle": "Reunir documentación de la startup, plan de negocio y propuesta de valor.",
-     "tiempo": "2 h"
-    },
-    {
-     "titulo": "Enviar solicitud",
-     "detalle": "Completar el formulario o enviar correo según indicaciones del sitio.",
-     "tiempo": "30 min"
-    },
-    {
-     "titulo": "Esperar respuesta",
-     "detalle": "El proceso de selección suele tardar unas semanas.",
-     "tiempo": "varios días"
-    },
-    {
-     "titulo": "Participar",
-     "detalle": "Si se acepta, comprometerse a tiempo completo durante 12 meses.",
-     "tiempo": "12 meses"
-    }
-   ],
-   "planDeSalida": "Al finalizar el programa, la salida se produce mediante la graduación y la búsqueda de financiación externa o la comercialización del producto.",
-   "senalesDeAlarma": [
-    "No conseguir financiación tras la incubación",
-    "Falta de validación clínica",
-    "Incumplimiento de requisitos regulatorios"
-   ],
-   "erroresTipicos": [
-    "No preparar un plan de negocio sólido",
-    "Ignorar requisitos regulatorios",
-    "No buscar financiación externa tras la incubación"
-   ],
-   "fiscalidad": "Los gastos de incubación pueden deducirse como gastos de actividad en el IRPF, pero se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "Compromiso de tiempo completo durante 12 meses",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": false,
-   "generadoEn": "2026-11-29T18:06:40Z",
-   "fichaScore": 61
-  },
   "web-adra-riojaalta-org": {
    "segundaOpinion": {
     "veredicto": "confirmada",
@@ -382,15 +251,131 @@
    "webLeida": false,
    "generadoEn": "2026-12-04T04:39:07Z",
    "fichaScore": 60
+  },
+  "web-bfbiotrack-com": {
+   "segundaOpinion": {
+    "veredicto": "confirmada",
+    "motivo": "Programa sin coste, con financiación a fondo perdido y mentoría especializada, aunque la competencia es alta.",
+    "contradicciones": []
+   },
+   "viaDeBeneficio": {
+    "existe": true,
+    "explicacion": "Se obtiene mediante la financiación a fondo perdido que la aceleradora otorga a las startups seleccionadas, sin requerir pago de capital ni dilución."
+   },
+   "resumen": "Programa de aceleración en biotecnología en Galicia que ofrece mentoría, acceso a laboratorios y financiación sin dilución a startups seleccionadas. La convocatoria es competitiva, con solo ocho plazas disponibles.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Confirmar que la startup cumple los criterios de elegibilidad (sector biotecnológico, española o europea).",
+    "Verificar la fecha de convocatoria de la próxima edición y los plazos de presentación.",
+    "Reunir la documentación requerida (pitch, plan de negocio, datos financieros).",
+    "Asegurarse de que la financiación es a fondo perdido y no implica obligaciones de devolución. ",
+    "Consultar si existen costes ocultos o requisitos adicionales tras la selección."
+   ],
+   "pasos": [
+    {
+     "titulo": "Monitorizar convocatoria",
+     "detalle": "Revisar la web oficial y redes sociales de BF BioTrack para conocer la fecha de apertura de la segunda edición.",
+     "tiempo": "1-2 semanas"
+    },
+    {
+     "titulo": "Preparar pitch y documentación",
+     "detalle": "Elaborar un pitch claro y conciso, junto con el plan de negocio y los estados financieros solicitados.",
+     "tiempo": "2-4 semanas"
+    },
+    {
+     "titulo": "Presentar solicitud",
+     "detalle": "Completar el formulario de inscripción en la web oficial y enviar la documentación requerida.",
+     "tiempo": "1 semana"
+    },
+    {
+     "titulo": "Entrevistas y selección",
+     "detalle": "Participar en las entrevistas y dinámicas de selección organizadas por el programa.",
+     "tiempo": "1-2 semanas"
+    },
+    {
+     "titulo": "Firmar acuerdo",
+     "detalle": "Si se es seleccionada, firmar el convenio de participación y aceptar los términos del programa.",
+     "tiempo": "1 semana"
+    },
+    {
+     "titulo": "Participar en el programa",
+     "detalle": "Asistir a las sesiones de mentoría, acceder a laboratorios y participar en eventos de networking durante los 12 meses.",
+     "tiempo": "12 meses"
+    }
+   ],
+   "planDeSalida": "Al finalizar el programa, la startup puede acceder a la financiación recibida y a la red de contactos sin obligación de devolución si es a fondo perdido; la co‑inversión puede implicar aportaciones adicionales según el acuerdo.",
+   "senalesDeAlarma": [
+    "No ser seleccionada tras la convocatoria. ",
+    "No recibir la financiación prometida. ",
+    "No cumplir con los requisitos de la convocatoria. ",
+    "No poder acceder a los recursos ofrecidos (laboratorios, mentoría)."
+   ],
+   "erroresTipicos": [
+    "No preparar la documentación completa y de calidad. ",
+    "Subestimar el tiempo necesario para la preparación del pitch. ",
+    "No aprovechar la red de contactos durante el programa. ",
+    "Ignorar los requisitos de la convocatoria y presentar una solicitud incompleta."
+   ],
+   "fiscalidad": "Los fondos a fondo perdido pueden considerarse ingresos y tributar en el IRPF como rendimientos del capital empresarial. La co‑inversión puede implicar obligaciones fiscales adicionales. Se recomienda confirmar con un asesor fiscal.",
+   "tiempoNecesario": "Preparación previa: 4-6 semanas. Programa intensivo: 12 meses con reuniones semanales de mentoría y actividades de networking. Post‑programa: 1-2 meses para consolidar acuerdos y aprovechar la financiación.",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": true,
+   "generadoEn": "2026-12-06T18:04:28Z",
+   "fichaScore": 60
+  },
+  "web-aliasrobotics-com": {
+   "segundaOpinion": {
+    "veredicto": "rechazada",
+    "motivo": "No ofrece participación accionarial ni instrumentos financieros para inversores.",
+    "contradicciones": [
+     "El sitio web indica que se puede comprar la licencia CSI on-prem, pero la ficha indica que no hay coste de participación"
+    ]
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "No existe ningún mecanismo de beneficio económico para inversores, ya que la empresa no ofrece participación accionarial ni instrumentos de inversión."
+   },
+   "resumen": "Alias Robotics es una startup española que desarrolla soluciones de ciberseguridad basadas en IA y colabora con defensa europea.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar si la empresa ofrece algún programa de inversión o participación accionarial",
+    "Confirmar que no hay costes de licencia o compra de productos"
+   ],
+   "pasos": [
+    {
+     "titulo": "Seguir noticias",
+     "detalle": "Suscribirse a newsletters y seguir redes sociales de la empresa para estar al tanto de oportunidades de empleo o colaboraciones",
+     "tiempo": "5 min"
+    }
+   ],
+   "planDeSalida": "No aplica, ya que no hay inversión.",
+   "senalesDeAlarma": [
+    "No ofrece participación accionarial",
+    "No hay retorno financiero esperado"
+   ],
+   "erroresTipicos": [
+    "Invertir dinero en licencias sin retorno",
+    "Confiar en la empresa como inversión"
+   ],
+   "fiscalidad": "No se generan ingresos, por lo que no hay obligación de declarar IRPF por esta actividad. Se recomienda confirmar con un asesor fiscal.",
+   "tiempoNecesario": "0 horas",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": true,
+   "generadoEn": "2026-12-06T18:04:30Z",
+   "fichaScore": 52
   }
  },
  "ai": {
-  "used": 0,
+  "used": 2,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 2
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-06T07:51:39Z",
-  "status": 200
+  "at": "2026-12-06T18:04:30Z",
+  "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)"
  }
 }
