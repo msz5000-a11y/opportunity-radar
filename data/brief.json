@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T15:56:30Z",
- "checkedAt": "2026-12-06T20:27:16Z",
- "attemptedAt": "2026-12-06T20:27:16Z",
+ "generatedAt": "2026-12-06T21:14:38Z",
+ "checkedAt": "2026-12-06T21:14:38Z",
+ "attemptedAt": "2026-12-06T21:14:38Z",
  "spend": {
   "date": "2026-12-06",
   "usd": 0.0
@@ -224,8 +224,8 @@
     "extra": 25
    },
    "casa": {
-    "generatedAt": "2026-12-06T15:56:30Z",
-    "checkedAt": "2026-12-06T18:13:29Z",
+    "generatedAt": "2026-12-06T21:14:38Z",
+    "checkedAt": "2026-12-06T21:14:38Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -233,33 +233,85 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 0,
-    "descartadas": 3,
+    "nuevas": 1,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 3,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He filtrado opciones que requerían inversión en maquinaria cara o reformas de local, seleccionando tres negocios combinables con su perfil visual, gastronómico y familiar.",
+    "nota": "He buscado opciones de bajo capital que encajen con niños, cocina y diseño/arte, descartando negocios que requieran locales comerciales, licencias complejas de manipulación industrial o altos gastos de inventario.",
     "oportunidades_locales": [
      {
-      "titulo": "Nuevas Ayudas para Autónomos en la Comunitat Valenciana 2026 (Cuota Cero)",
-      "que_es": "Programa autonómico para emprendedores que financia o bonifica la cuota de autónomo y concede subvenciones al inicio de la actividad por cuenta propia.",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
-     },
-     {
-      "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
-      "que_es": "Iniciativa del Ayuntamiento de Riba-roja para incentivar el consumo en negocios locales, útil para tejer alianzas de venta o adquirir suministros.",
+      "titulo": "Bonos Comercio Local Riba-roja de Túria",
+      "que_es": "Programa municipal que duplica el valor de compra en comercios del municipio. Puedes aprovecharlo para adquirir materiales de partida en negocios locales.",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      },
      {
-      "titulo": "Mercado Artesano Russafira y Mercados Temáticos de Valencia",
-      "que_es": "Mercados urbanos y de artesanía en el Parc Central y puntos de Valencia ideales para testar productos físicos de repostaría o moda vintage directamente con clientes.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBjMnh1T0x1YWFMSUtzOVRmUHN4QWRzZHZ6c3Y3MlRnbGdjS2xOMmRpVnhUVy1pUF9WQkR3U0RsOFo2OFJzOHpmdFltUURCWHg1aTNsZ0NxSVlpYUxYS2Nmc0Nsb0JydGtLVG9TN29veWw2RnByN1NkMGt0UHR6dFZlelFsQXpIZEt5VnRzZFozQQ?oc=5"
+      "titulo": "Nuevas Ayudas para Autónomos Comunitat Valenciana",
+      "que_es": "Subvenciones y programas de apoyo económico para la consolidación del trabajo autónomo y nuevos emprendedores en la Comunitat Valenciana.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
+     },
+     {
+      "titulo": "Mercados Navideños y de Artesanía en Valencia",
+      "que_es": "Mercados estacionales ideales para visitar, analizar tendencias de productos artesanales, contactar con organizadores y solicitar puestos de venta.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTFBKU0ZZSU9jbkhVNHRPTmhtZUUtSTZVMnMzSXlXc3BuSlM1bUJ2V1VEWGdJX2R1STBtU0trd0lfWWhFcjkzLWRVa0drcEZsUTNDNE05TVBWenpzYjI1Y3NqUV92a0pidC12VzZxMFdCakx2Um5mYlo0Umw3dDBBLXFuSHFqaWRhOU42SVdUVC1ULU91Vy15bndhemRaMmFHRFoxTGxycUJSM1lObVFEQUI3dl9FalVaUjVjLTZNYWpzOVRsakREdG9WdEdpZw?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
+     {
+      "id": "ca3ed255a",
+      "fecha": "2026-12-06T21:14:38Z",
+      "nueva": true,
+      "titulo": "Gestión de Armarios Digitales y Fotografía de Estilismo para Venta en Moda Circular",
+      "gancho": "Ayuda a particulares a monetizar la ropa que no usan encargándote del estilismo, fotos y venta en Vinted a comisión.",
+      "que_es": "Ofreces un servicio cómodo para vecinas de tu zona: recoges la ropa de segunda mano que quieren vender, la preparas y planchas, realizas fotos de catálogo atractivas con buena iluminación y gestionas la publicación, negociación y envíos en plataformas como Vinted o Wallapop.",
+      "casos": [
+       {
+        "quien": "Il Messaggero",
+        "pais": "",
+        "resultado": "«Ho lasciato il lavoro per vendere vestiti usati su Vinted: ora guadagno quasi 10 mila euro al mese». La storia della 25enne Chloe Lovett",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQThJWHktNGN3eWZ2LVR2WVlQRXkxTUpGWUhXV2pzWHpULS12UWJMM2NnRElVZWN0TWQ1cGFYbE5wNDhtdWtlMXVqNnRYS2g0aGxUMXJtMTRuR2lCQzRzUXhfMjNqQmZLbkloNmtXUlk4V1ZDSWRneUU0VUJFYlR5cDdRWmRvbjhoeVBBTnh1QnhQdFdSeHhxaDQwWm1kVVFic0dNLWtlSWdjZEpZbXVZQnV0N2ZzWU9qdDVNNVp6dURWNGRCTmpERGc5dWHSAdIBQVVfeXFMT0xrb3lJel9sRVBGWGZ0MUZ5T09sdFpGQWVhRFo4bFJRWW1WTzNLYlhpZ29vejlMM09KOHF5TDdScGoycTY4aFpTNmgxUUg0QUdRQy1XRGhkT09Ta3lKZ2x2NGtNdDJub0VpX2dtTWlVc0dvVHRaTDBUaXNSUVlSbFJEZmQ1VkgxaEt3R0JQbkczWDVEVUYzSjk4RzVUYmlRc1l0bGxJbVdLLTVjNFNIYW56SkMxU0E3dmdtaDNkZDlGUUtMV1RncG1TcmJzZ3k5Y3ln?oc=5"
+       }
+      ],
+      "por_que_tu": "Tu buen ojo para el arte y la combinación estética te permite presentar las prendas con estilo profesional para venderlas rápido.",
+      "como_empezar": [
+       "Semana 1: Define las condiciones del servicio y porcentaje de comisión (ej. 35% de la venta).",
+       "Semana 2: Monta un pequeño rincón fotográfico en casa con luz natural, un perchero estético y vaporizador.",
+       "Semana 3: Realiza un proyecto piloto con prendas de tu armario o de amigas cercanas para crear tu catálogo de muestra.",
+       "Semana 4: Anúnciate en grupos locales de Facebook y WhatsApp en Riba-roja de Túria como organizadora de armarios."
+      ],
+      "coste_inicial": "75 € (aro de luz, perchero estético, vaporizador manual de ropa y bolsas de embalaje).",
+      "herramientas": [
+       "Aplicación Vinted y Wallapop",
+       "Lightroom Mobile para retoque",
+       "Canva para tarifas",
+       "WhatsApp Business"
+      ],
+      "precio": "Comisión del 30% al 40% sobre el precio final de cada prenda vendida, o tarifa plana por pack de 15 prendas.",
+      "primeras_clientas": [
+       "Vecinas y conocidas en Riba-roja de Túria que no tienen tiempo de fotografiar e ir a correos",
+       "Publicaciones en grupos de compraventa locales y boca a boca"
+      ],
+      "ingresos_posibles": "Estimación prudente de 300 € a 750 €/mes gestionando entre 3 y 5 lotes de armarios al mes.",
+      "horas_semana": "10-15 horas",
+      "tramites": [
+       "Alta en autónomos",
+       "Hoja de contrato simple de depósito de bienes con el cliente",
+       "Cumplimiento de la normativa básica de protección de datos (RGPD)"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Prendas que tardan en venderse y ocupan espacio en casa (solucionable con límite de tiempo de depósito)",
+       "Falta de acuerdo en la fijación inicial de precios con el cliente"
+      ],
+      "confianza": "media",
+      "temas": [
+       "arte",
+       "diseño"
+      ]
+     },
      {
       "id": "ca8a3ccd3",
       "fecha": "2026-12-06T15:56:30Z",
@@ -2315,58 +2367,6 @@
       "temas": [
        "diseño"
       ]
-     },
-     {
-      "id": "c53d21284",
-      "fecha": "2026-11-30T10:36:25Z",
-      "nueva": false,
-      "titulo": "Gestión de 'Social Media' para Pequeños Negocios Locales",
-      "gancho": "Ayuda a negocios de tu zona a brillar en redes sociales con contenido visual y creativo.",
-      "que_es": "Gestionas la presencia digital de comercios locales (peluquerías, tiendas, restaurantes) creando contenido visual (fotos/vídeos) y programando sus publicaciones.",
-      "casos": [
-       {
-        "quien": "Redak",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 28.614 $ en 30 días",
-        "url": "https://trustmrr.com/startup/redak"
-       }
-      ],
-      "por_que_tu": "Tu ojo artístico y experiencia en diseño te permiten crear contenido visual superior al de un gestor de redes promedio.",
-      "como_empezar": [
-       "Semana 1: Crea un portafolio con ejemplos de posts para 3 negocios ficticios.",
-       "Semana 2: Identifica 10 negocios en Riba-roja con redes sociales descuidadas.",
-       "Semana 3: Visítalos personalmente o contacta por DM ofreciendo una auditoría gratuita.",
-       "Semana 4: Cierra tu primer contrato de gestión mensual."
-      ],
-      "coste_inicial": "50 € (herramientas de diseño y programación).",
-      "herramientas": [
-       "Canva",
-       "CapCut (para vídeos)",
-       "Meta Business Suite"
-      ],
-      "precio": "150-300 € al mes por cliente, según volumen de publicaciones.",
-      "primeras_clientas": [
-       "Comercios locales en Riba-roja",
-       "Negocios de hostelería y servicios"
-      ],
-      "ingresos_posibles": "Estimación de 600-1200 €/mes con 4-6 clientes, basado en tarifas de mercado.",
-      "horas_semana": "15",
-      "tramites": [
-       "Alta en autónomos",
-       "Contrato de prestación de servicios"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Dificultad para demostrar retorno de inversión",
-       "Clientes que no valoran el trabajo creativo",
-       "Gestión de expectativas"
-      ],
-      "confianza": "alta",
-      "temas": [
-       "diseño",
-       "arte",
-       "otros"
-      ]
      }
     ]
    },
@@ -2510,6 +2510,25 @@
    "descartados_por_validacion": 0
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 35,
+    "directa": 8,
+    "no_para_ti": 11,
+    "cerradas": 12,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 17,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
