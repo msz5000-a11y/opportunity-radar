@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T03:17:51Z",
- "checkedAt": "2026-12-07T03:17:51Z",
- "attemptedAt": "2026-12-07T03:17:51Z",
+ "generatedAt": "2026-12-07T11:46:38Z",
+ "checkedAt": "2026-12-07T11:46:38Z",
+ "attemptedAt": "2026-12-07T11:46:38Z",
  "spend": {
   "date": "2026-12-07",
   "usd": 0.0
@@ -33,13 +33,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-06T08:09:19Z",
-   "checkedAt": "2026-12-06T08:09:19Z",
+   "generatedAt": "2026-12-07T11:46:38Z",
+   "checkedAt": "2026-12-07T11:46:38Z",
    "ok": true,
    "error": null,
-   "fingerprint": "d27a12ffc0a0ad3b",
+   "fingerprint": "63973f6b715f6840",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.6-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -48,45 +48,73 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 8,
+    "startups": 9,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
     "extra": 25
    },
-   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
-   "descartado": "Descartadas todas las acciones del radar por ser trampas de valor cíclicas y las alertas de criptomonedas por responder a pura especulación a corto plazo.",
+   "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
+   "descartado": "Descartadas startups que superan el ticket de 1.000 €, criptomonedas con fuerte volatilidad diaria y compras en bolsa por situación de mercado global en Risk-Off.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st7",
-       "titulo": "e-miRgency: Diagnóstico precoz y monitorización oncológica",
-       "resumen": "Startup española que desarrolla tecnología para monitorizar el cáncer mediante biopsia líquida rápida a partir de una extracción de sangre.",
-       "por_que": "Plataforma regulada en España (Capital Cell, supervisada por CNMV) y ronda ya validada al 101 %. El ticket mínimo (1.000 €) entra justo en tu límite máximo.",
+       "ref": "st1",
+       "titulo": "Bono Microwd 2026 (Startupxplore)",
+       "resumen": "Emisión de bonos para financiar microcréditos a mujeres emprendedoras en Latinoamérica con un cupón anual del 10 %.",
+       "por_que": "Se ajusta exactamente a tu límite de 1.000 € por inversión y opera en una plataforma regulada por la CNMV, ofreciendo rentabilidad fija anual.",
        "pasos": [
-        "Registrarse y verificar identidad en Capital Cell desde el navegador móvil.",
-        "Revisar el memorando de inversión, métricas clínicas y pacto de socios.",
-        "Decidir si comprometer 1.000 € teniendo en cuenta que es el 50 % de tu capital total disponible.",
-        "Formalizar la inversión antes del cierre de la ronda (quedan 21 días)."
+        "Regístrate en Startupxplore y completa el proceso de verificación.",
+        "Revisa la documentación e información financiera del Bono Microwd 2026.",
+        "Realiza la aportación mínima de 1.000 € desde la plataforma."
        ],
        "coste": "1.000 € (ticket mínimo)",
-       "plazo": "Quedan 21 días para el cierre",
-       "potencial": "Salida prevista para 2030 vía adquisición corporativa o licencia фармаcéutica con múltiplos altos del sector salud.",
+       "plazo": "2028-03-02",
+       "potencial": "Cupón anual del 10 %",
        "riesgos": [
-        "Iliquidez absoluta del capital hasta al menos 2030.",
-        "Riesgo de ensayos clínicos y aprobaciones regulatorias.",
-        "Concentración elevada de tu patrimonio (representa la mitad de tus 2.000 €)."
+        "Riesgo de morosidad en la cartera de microcréditos",
+        "Falta de liquidez hasta el vencimiento del bono"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Plataforma": "Startupxplore",
+        "Ticket mínimo": "1.000 €",
+        "Tipo": "bono",
+        "Cierre": "2028-03-02",
+        "Completado": "12.7 %",
+        "Tipo de activo": "Bono (10% cupón)"
+       },
+       "fuentes": [
+        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+       ],
+       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+      },
+      {
+       "ref": "st8",
+       "titulo": "e-miRgency (Capital Cell)",
+       "resumen": "Biotech española que convierte extracciones de sangre en diagnósticos moleculares para monitorizar la evolución del cáncer.",
+       "por_que": "Está en Capital Cell (plataforma regulada de biotecnología), permite entrada desde 1.000 € y ya ha superado el 100 % del objetivo de financiación.",
+       "pasos": [
+        "Crea tu perfil de inversor en Capital Cell.",
+        "Examina el plan de negocio y estimaciones de salida corporativa.",
+        "Aporta tu inversión de 1.000 € antes del cierre definitivo de la ronda."
+       ],
+       "coste": "1.000 € (ticket mínimo)",
+       "plazo": "Quedan 20 días",
+       "potencial": "Venta a multinacional farmacéutica o salida a bolsa estimada en 2030",
+       "riesgos": [
+        "Incertidumbre en la aprobación regulatoria de la tecnología médica",
+        "Iliquidez prolongada a varios años vista"
        ],
        "confianza": "media",
        "datos": {
         "Plataforma": "Capital Cell",
         "Ticket mínimo": "1.000 €",
         "Tipo": "acciones",
-        "Cierre": "quedan 21 días",
+        "Cierre": "quedan 20 días",
         "Completado": "101.8 %",
-        "Valoración pre-money": "5.889.050 €",
-        "Estado de ronda": "101,8 % financiado"
+        "Valoración premoney": "5.889.050 €"
        },
        "fuentes": [
         "https://capitalcell.com/campaign/e-mirgency/"
@@ -94,88 +122,108 @@
        "enlace": "https://capitalcell.com/campaign/e-mirgency/"
       }
      ],
-     "nota": "Descartadas rondas con tickets superiores a tu capacidad o vehículos de deuda con menor retorno potencial."
+     "nota": "Se han descartado rondas con ticket mínimo superior a tu capital disponible (como Mygocu con 5.000 €)."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl19",
-       "titulo": "AEO Engine: Agencia de optimización para motores de IA",
-       "resumen": "Servicio que audita y optimiza a empresas para aparecer como respuesta recomendada cuando un usuario pregunta en ChatGPT, Perplexity o Gemini.",
-       "por_que": "Factura más de 200.000 $/mes en EE. UU. En España casi ninguna agencia ofrece AEO puro; puedes venderlo a pymes locales mediante prospección por WhatsApp y LinkedIn desde el móvil.",
+       "ref": "cl15",
+       "titulo": "Asistente AI de reservas para autónomos del hogar (inspirado en SalesShortcut)",
+       "resumen": "SaaS/bot en WhatsApp que atiende a clientes de fontaneros, electricistas y reformistas para dar presupuesto y agendar citas automáticamente.",
+       "por_que": "Los pequeños profesionales en España pierden llamadas mientras trabajan. Puedes construir el prototipo usando herramientas No-Code conectadas a la API de OpenAI.",
        "pasos": [
-        "Realizar pruebas con ChatGPT y Perplexity buscando sectores clave en Valencia (restauración, clínicas, reformas) para ver qué marcas recomienda la IA.",
-        "Diseñar una propuesta comercial sencilla en PDF desde el móvil ofreciendo una 'Auditoría de presencia en IA'.",
-        "Cerrar tus primeras 3 auditorías gratuitas a cambio de testimonio y ofrecer el plan mensual de posicionamiento.",
-        "Subcontratar la redacción y optimización técnica a un redactor freelance especializado."
+        "Diseña el flujo de atención al cliente en plataformas No-Code como Make o Zapier.",
+        "Integra la API de WhatsApp Business con un modelo conversacional.",
+        "Ofrece una prueba gratuita a 5 profesionales locales en tu zona para validar el servicio."
        ],
-       "coste": "150 - 300 € (suscripciones a modelos IA y materiales básicos)",
+       "coste": "50 € - 150 € (suscripciones de herramientas no-code)",
        "plazo": "sin plazo",
-       "potencial": "Cuotas mensuales recurrentes de 300 € a 800 € por cliente en retención.",
+       "potencial": "Suscripción recurrente de 29 € a 49 € al mes por profesional",
        "riesgos": [
-        "Evolución y cambios constantes en los algoritmos de OpenAI y Google.",
-        "Necesidad de educar al cliente que aún solo conoce el SEO tradicional.",
-        "Exige alta intensidad comercial manual."
+        "Poca adopción inicial de tecnologías automatizadas en el sector tradicional",
+        "Costes de consumo por volumen de mensajes en API"
        ],
        "confianza": "alta",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "204.617 $",
-        "Ingresos del original (30d)": "204.617 $",
-        "MRR original": "190.516 $",
-        "Dificultad técnica": "Baja (servicio/agencia)"
+        "Ingresos 30 días": "3.008 $",
+        "Métrica de referencia": "SalesShortcut ($1.300 MRR, +200% crecimiento)",
+        "Requisito técnico": "Herramientas sin código (No-Code)"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/aeo-engine"
+        "https://trustmrr.com/startup/salesshortcut-inc"
        ],
-       "enlace": "https://trustmrr.com/startup/aeo-engine"
+       "enlace": "https://trustmrr.com/startup/salesshortcut-inc"
       },
       {
-       "ref": "cl23",
-       "titulo": "Clipster: Red de micro-creadores y clipping para marcas",
-       "resumen": "Marketplace y agencia que coordina a jóvenes creadores para recortar, editar y distribuir contenido en formato corto (TikTok/Reels) cobrando a éxito o por paquete.",
-       "por_que": "Ingresos verificados de 156.000 $/mes. No requieres ordenador: se gestiona coordinando creadores por Telegram y marcas por correo o teléfono.",
+       "ref": "cl35",
+       "titulo": "Servicio AEO: Posicionamiento para respuestas de IA (inspirado en Mogura)",
+       "resumen": "Agencia o servicio de auditoría para garantizar que marcas y negocios locales aparezcan recomendados cuando los usuarios preguntan a ChatGPT o Gemini.",
+       "por_que": "El uso de motores de búsqueda por IA crece rápido. Es un servicio muy demandado que puedes auditar y comercializar directamente desde tu teléfono móvil.",
        "pasos": [
-        "Reclutar a 5 editores freelance jóvenes en TikTok/Instagram ofreciéndoles clientes.",
-        "Contactar con negocios locales o marcas de e-commerce españolas ofreciendo 20 vídeos cortos al mes.",
-        "Supervisar las entregas y métricas desde el smartphone usando hojas de cálculo compartidas.",
-        "Cobrar un margen del 30-40 % sobre cada paquete entregado."
+        "Haz pruebas de búsqueda en ChatGPT/Gemini sobre negocios de tu entorno.",
+        "Crea un formato de informe sencillo evaluando la visibilidad del cliente en IA.",
+        "Contacta con empresas locales para vender el servicio de optimización de perfil."
        ],
-       "coste": "200 - 400 € (anticipos a creadores y captación)",
+       "coste": "0 € - 50 €",
        "plazo": "sin plazo",
-       "potencial": "Márgenes netos del 35 % con paquetes de 1.000 € a 2.500 € por marca.",
+       "potencial": "Cobro único por informe (100 € - 200 €) o mantenimiento mensual",
        "riesgos": [
-        "Irregularidad en la calidad de entrega de los creadores.",
-        "Riesgo de cancelación rápida de clientes si el contenido no viraliza.",
-        "Gestión manual intensa de mensajes y resolución de incidencias."
+        "Falta de conocimiento del concepto por parte de los comercios",
+        "Cambios continuos en la forma en que responden los modelos de IA"
        ],
-       "confianza": "media",
+       "confianza": "alta",
        "datos": {
-        "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "156.412 $",
-        "Ingresos del original (30d)": "156.412 $",
-        "Modelo": "Intermediación / Marketplace",
-        "Dificultad técnica": "Nula"
+        "Fuente": "Y Combinator Fall 2026",
+        "Referencia": "Mogura (YC Fall 2026)",
+        "Ejecución": "Gestión comercial directa sin programar"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/clipster"
+        "https://www.ycombinator.com/companies/mogura"
        ],
-       "enlace": "https://trustmrr.com/startup/clipster"
+       "enlace": "https://www.ycombinator.com/companies/mogura"
       }
      ],
-     "nota": "Descartados modelos que exigen programar software complejo o plataformas con desarrollo web pesado no apto para operar solo con smartphone."
+     "nota": "Propuestas adaptadas para lanzar con presupuesto muy ajustado y operables mediante herramientas sin código."
     },
     "accion": {
      "picks": [],
-     "nota": "Ninguna acción pasa el filtro hoy: el S&P 500 cotiza bajo su media de 200 días (mercado defensivo) y la lista del radar está dominada por navieras y energéticas cíclicas con PER engañoso sin señales claras de ruptura."
+     "nota": "Sin recomendaciones bursátiles hoy. El S&P 500 cotiza en fase Risk-Off (por debajo de su media de 200 sesiones) y los valores filtrados presentan alta ciclicidad o falta de señal clara de ruptura."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No constan hoy convocatorias abiertas en concurrencia competitiva en la BDNS aplicables a tu perfil y municipio."
+     "nota": "No hay convocatorias abiertas en la base de datos de subvenciones registradas hoy para tu ubicación y perfil."
     },
     "extra": {
-     "picks": [],
-     "nota": "El pulso de las últimas 36 horas solo registra subidas especulativas en criptomonedas alternativas (+40 % a +60 % en 24 h), lo que constituye trading intradiario de alto riesgo contrario a tus pautas de prudencia."
+     "picks": [
+      {
+       "ref": "n:83cbfd15196c",
+       "titulo": "Programa Take Off - VI Edición (La Terminal)",
+       "resumen": "Convocatoria abierta para transformar e impulsar proyectos de base tecnológica en empresas validadas.",
+       "por_que": "Te permite acceder a soporte y mentoría gratuita si decide estructurar y validar un proyecto de negocio sin arriesgar capital propio.",
+       "pasos": [
+        "Accede a la noticia e información de La Terminal.",
+        "Consulta los requisitos de la VI edición del programa.",
+        "Envía tu solicitud con la idea o SaaS que quieras desarrollar."
+       ],
+       "coste": "Gratuito",
+       "plazo": "Consultar bases en la convocatoria",
+       "potencial": "Acceso a mentorías, validación de mercado y red de contactos",
+       "riesgos": [
+        "Proceso de selección sujeto a plazas limitadas"
+       ],
+       "confianza": "alta",
+       "datos": {
+        "Entidad": "La Terminal",
+        "Programa": "Take Off VI Edición"
+       },
+       "fuentes": [
+        "https://elreferente.es/ecosistema/la-terminal-abre-convocatoria-para-la-vi-edicion-de-take-off-el-programa-que-convierte-ideas-tecnologicas-en-negocios-validados/"
+       ],
+       "enlace": "https://elreferente.es/ecosistema/la-terminal-abre-convocatoria-para-la-vi-edicion-de-take-off-el-programa-que-convierte-ideas-tecnologicas-en-negocios-validados/"
+      }
+     ],
+     "nota": "Descartadas las alertas de movimientos bruscos en criptomonedas por no encajar con un perfil de riesgo medio ni con la prevención ante memecoins y trading diario."
     }
    },
    "descartados_por_validacion": 0
@@ -202,13 +250,13 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-06T08:09:19Z",
-   "checkedAt": "2026-12-06T08:09:19Z",
+   "generatedAt": "2026-12-07T11:46:38Z",
+   "checkedAt": "2026-12-07T11:46:38Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -217,15 +265,15 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 8,
+    "startups": 9,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
     "extra": 25
    },
    "casa": {
-    "generatedAt": "2026-12-07T03:17:51Z",
-    "checkedAt": "2026-12-07T03:17:51Z",
+    "generatedAt": "2026-12-07T11:46:38Z",
+    "checkedAt": "2026-12-07T11:46:38Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -233,27 +281,128 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 2,
+    "descartadas": 1,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 1,
      "vacia": 0
     },
-    "nota": "He buscado opciones orientadas a niños, cocina e inmobiliaria que no requieran local ni gran inversión inicial, descartando modelos de reventa genérica y talleres presenciales complejos.",
+    "nota": "Se han descartado negocios que requerían un local físico comercial o licencias complejas e inversiones superiores a 1.000 € para priorizar ideas digitales y artesanales escalables desde casa.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de comercio local en Riba-roja de Túria",
-      "que_es": "Programa municipal de bonos que duplican el poder de compra en comercios locales, ideal para promocionar tus untables artesanales o captar clientes en tiendas del municipio.",
+      "que_es": "Iniciativa del ayuntamiento para dinamizar las compras en comercios locales que duplica el presupuesto de compra del consumidor.",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "cf0e45973",
+      "fecha": "2026-12-07T11:46:38Z",
+      "nueva": true,
+      "titulo": "Creación y Venta de Cajas Gourmet de Té, Infusiones Orgánicas y Botánicos Decorativos",
+      "gancho": "Mezclas artesanales de plantas y flores gourmet presentadas en botes de diseño ideal para regalar.",
+      "que_es": "Consiste en comprar botánicos, especias y tés ecológicos a granel de calidad premium, crear mezclas únicas (ej. digestivo valenciano con azahar, botánicos para gintonics) y empaquetarlos en frascos de cristal con etiquetas personalizadas de diseño cuidando al máximo la estética.",
+      "casos": [
+       {
+        "quien": "Entrepreneur",
+        "pais": "",
+        "resultado": "The ‘Flavorful’ Side Hustle He Started While Working at UPS Made $30K a Month — Then 7 Figures a Year: ‘Completely Bootstrapped’",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdG1JenByZGkwNF80SmtidEg0SnNWN2swTVdwWlRCSmd4RUJ3WEVjci1mT2hJVlZOa3dVdUt0cHcxeFdBM3NNNXZTa2tqZU9VOVpXcU5wbXdzbW9ValFlSm1KNFNSTG1fZ3Q2c3lMQ2NTUEZPbm9TenRTTDBKdHA3M0J1djAwdXcwQ2JhQmUzV1BDYXhqV2w4SUlVd1YtSmtxR2l2RkdobzJqSVVKVmRCOTV6emNyZw?oc=5"
+       }
+      ],
+      "por_que_tu": "Combina tu afinidad por la cocina, el gusto por el diseño de empaquetados y la facilidad para crear experiencias gastronómicas visualmente atractivas.",
+      "como_empezar": [
+       "Semana 1: Define 4 recetas de mezclas exclusivas y adquiere ingredientes a granel con certificación ecológica.",
+       "Semana 2: Diseña las etiquetas corporativas con un toque artístico y compra frascos herméticos de vidrio con estética gourmet.",
+       "Semana 3: Solicita la inscripción en el registro sanitario simplificado y acondiciona tu zona de trabajo conforme a la norma de higiene.",
+       "Semana 4: Ofrece lotes de regalo para eventos, bodas y tiendas delicatessen locales en Valencia y Riba-roja."
+      ],
+      "coste_inicial": "220 € (materia prima a granel 90 €, envases y etiquetas 80 €, carné de manipulador y trámites sanitarios 50 €).",
+      "herramientas": [
+       "Canva para diseño de etiquetado",
+       "Báscula de precisión",
+       "Selladora o frascos herméticos de vidrio"
+      ],
+      "precio": "25 € - 35 € por caja regalo con 3 frascos; 4.50 € por detalles individuales para eventos.",
+      "primeras_clientas": [
+       "Puestos de mercadillos de artesanía y ferias gastronómicas locales.",
+       "Contactos directos con organizadores de bodas y eventos corporativos."
+      ],
+      "ingresos_posibles": "Estimación prudente de 500 € a 1.200 €/mes vendiendo 25-40 packs al mes.",
+      "horas_semana": "8 - 12 horas",
+      "tramites": [
+       "Inscripción en el Registro Sanitario (RGSEAA / Registro Autonómico de Empresas Alimentarias)",
+       "Carné de Manipulador de Alimentos",
+       "Cumplimiento del etiquetado obligatorio (alérgenos, lote, fecha de consumo)"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Caducidad e higiene en el almacenamiento de materia prima.",
+       "Requisitos estrictos de etiquetado alimentario."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "cocina",
+       "diseño"
+      ]
+     },
+     {
+      "id": "cbee7a581",
+      "fecha": "2026-12-07T11:46:38Z",
+      "nueva": true,
+      "titulo": "Creación de Guías Digitales Interactivas con QR para Propietarios de Alquiler Vacacional y Casas Rurales",
+      "gancho": "Convierte manuales aburridos de pisos turísticos en microsites web estéticos con recomendaciones locales.",
+      "que_es": "Ofrece a propietarios de casas rurales y pisos turísticos la creación de un microsite/manual digital interactivo adaptado a móviles. Incluye fotos, instrucciones en varios idiomas, normas de la casa, vídeos explicativos de electrodomésticos y recomendaciones gastronómicas y culturales de la zona, accesible para los huéspedes mediante un código QR decorativo.",
+      "casos": [
+       {
+        "quien": "Jiro Build",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 8.530 $ en 30 días",
+        "url": "https://trustmrr.com/startup/jiro-build"
+       }
+      ],
+      "por_que_tu": "Aprovecha tus conocimientos del sector inmobiliario, tu sentido del diseño visual y la cercanía a zonas de turismo rural y costero en Valencia.",
+      "como_empezar": [
+       "Semana 1: Crea una plantilla modelo atractiva en plataformas no-code como Carrd, Notion o Canva Websites.",
+       "Semana 2: Prepara expositores de madera o soportes con un código QR impreso elegantemente para mostrar como prototipo.",
+       "Semana 3: Contacta con propietarios de alquiler vacacional y pequeñas casas rurales en la Comunitat Valenciana presentándoles la demostración.",
+       "Semana 4: Entrega tus primeras 3 guías personalizadas y solicita valoraciones para tu web."
+      ],
+      "coste_inicial": "60 € (suscripción a plataforma no-code 20 €, compra de soportes de muestra con QR 40 €).",
+      "herramientas": [
+       "Carrd.co / Canva Websites",
+       "Generador de QR profesional (ej. QR Code AI)",
+       "Mockups digitales"
+      ],
+      "precio": "90 € - 150 € por la creación del microsite + 30 € por el soporte físico del QR listo para la vivienda.",
+      "primeras_clientas": [
+       "Mensajería directa a anfitriones de Airbnb/Booking en zonas de interior (Requena, Chulilla) y costa de Valencia.",
+       "Grupos de propietarios de alquiler vacacional en redes sociales."
+      ],
+      "ingresos_posibles": "Estimación prudente de 600 € a 1.500 €/mes realizando de 5 a 10 guías digitales mensuales.",
+      "horas_semana": "10 - 15 horas",
+      "tramites": [
+       "Alta en el régimen de autónomos (Tarifa Plana)",
+       "Facturación de servicios con IVA (21%)"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Cambios en los datos de las casas que requieran actualizaciones (se pueden cobrar como mantenimiento anual).",
+       "Competencia de plantillas gratuitas descargables en PDF."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "inmobiliaria",
+       "diseño"
+      ]
+     },
+     {
       "id": "c8e8313f2",
       "fecha": "2026-12-07T03:17:51Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Auditoría de Facturas y Optimización de Gastos para Alquileres y Hogares",
       "gancho": "Ayuda a propietarios de inmuebles y familias a reducir sus facturas de luz, gas e internet a cambio de una comisión sobre el ahorro.",
       "que_es": "Una consultoría desde casa donde analizas las facturas de suministros de viviendas en alquiler o residencia habitual. Negocias con las comercializadoras o cambias de tarifa a opciones más eficientes, cobrando un porcentaje del ahorro generado.",
@@ -2251,121 +2400,15 @@
       "temas": [
        "cocina"
       ]
-     },
-     {
-      "id": "c321972f1",
-      "fecha": "2026-12-01T06:17:34Z",
-      "nueva": false,
-      "titulo": "Servicio de Infografías 3D de Potencial de Reforma (Virtual Renovation) para Pisos a Reformar",
-      "gancho": "Ayuda a inmobiliarias y propietarios a vender inmuebles antiguos mostrando imágenes 3D de cómo quedarían tras una reforma.",
-      "que_es": "Creas renders sencillos de interiorismo virtual y planos de distribución optimizados para pisos que necesitan reforma. Permite a las agencias inmobiliarias mostrar el potencial real de una vivienda en sus portales y acelerar la venta.",
-      "casos": [
-       {
-        "quien": "Redak",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 29.892 $ en 30 días",
-        "url": "https://trustmrr.com/startup/redak"
-       }
-      ],
-      "por_que_tu": "Aprovecha tu doble perfil: tu conocimiento del sector inmobiliario para saber qué busca un comprador y tu talento visual para el diseño.",
-      "como_empezar": [
-       "Semana 1: Practica con herramientas intuitivas de renderizado 3D (como Planner 5D, SketchUp o RoomSketcher) y crea 2 casos de ejemplo (Antes/Después).",
-       "Semana 2: Prepara un dossier visual digital mostrando la diferencia entre vender un piso vacío o envejecido y uno con proyecto virtual.",
-       "Semana 3: Presenta la propuesta directamente en agencias inmobiliarias de Riba-roja, Manises y Valencia capital.",
-       "Semana 4: Ofrece el primer render con un 50% de descuento para validar el servicio con la primera agencia."
-      ],
-      "coste_inicial": "50 € a 150 € (suscripción a software de renderizado 3D y dominio web personal).",
-      "herramientas": [
-       "Planner 5D / SketchUp / RoomSketcher",
-       "Canva para la maquetación del dossier",
-       "Portafolio en Notion o web sencilla",
-       "WhatsApp Business"
-      ],
-      "precio": "Paquete por inmueble (2-3 renders + plano de reforma 2D) a 120 € - 180 €.",
-      "primeras_clientas": [
-       "Contacta directamente con agentes inmobiliarios locales que tengan captaciones de pisos antiguos en Idealista o Fotocasa.",
-       "Ofrece tu servicio a propietarios particulares que intentan vender inmuebles para reformar entre particulares."
-      ],
-      "ingresos_posibles": "Estimación prudente: 600 € a 1.200 €/mes realizando de 5 a 8 paquetes mensuales.",
-      "horas_semana": "10 a 15 horas.",
-      "tramites": [
-       "Alta en Régimen de Autónomos (Tarifa Plana / Cuota Cero autonómica)",
-       "Registro en el IAE como diseñadora / servicios auxiliares a la propiedad inmobiliaria",
-       "Facturación con IVA (21%) y retención IRPF a profesionales"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Ajustar los tiempos de renderizado para mantener rentabilidad",
-       "Cumplir con los plazos de entrega exigidos por los agentes inmobiliarios",
-       "Necesidad de mantener los renders realistas sin engañar al comprador final"
-      ],
-      "confianza": "alta",
-      "temas": [
-       "inmobiliaria",
-       "diseño"
-      ]
-     },
-     {
-      "id": "c855ea43d",
-      "fecha": "2026-11-30T22:30:09Z",
-      "nueva": false,
-      "titulo": "Gestión y Conciergerie Digital de Mudanzas y Transiciones de Vivienda",
-      "gancho": "Coordina la logística de empaquetado, inventario, suministros y vaciado de viviendas para inquilinos y propietarios en transición sin mover muebles tú misma.",
-      "que_es": "Es un servicio integral de organización y gestión digital de mudanzas para personas que cambian de vivienda, se divorcian o alquilan inmuebles. Diseñas la lista de verificación, organizas el etiquetado por estancias, tramitas el cambio de suministros y gestionas las ofertas con empresas locales de transporte desde tu ordenador.",
-      "casos": [
-       {
-        "quien": "MoneyWise.com",
-        "pais": "",
-        "resultado": "Women are paying a 29-year-old to move them out after breakups — her side hustle now brings in $13K/month",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREUwbDRwY1FPTmxwaXFmQ01PM2NVNjJIb1BLQVYyZjRZbXIzeldubnZSeVZrYV9SUVhZcEFybTNCOHJIWDRXWWlHWXRJLWFJNGlJVEhOcU9CcDlGOXlXbXVxa255dDBITWhfQlo5NU9wSmdPNVE2d2FJaGFRbFg3STJKbTJfaFFsbGpVU2IwX0Jya1BkbWZVUUJ1RHZiWVltbmVXRzRB?oc=5",
-        "resultado_es": "Mujeres pagan a una joven de 29 años para mudarse tras rupturas — su negocio genera $13K/mes"
-       }
-      ],
-      "por_que_tu": "Al conocer el sector inmobiliario, comprendes perfectamente los plazos críticos entre la firma de un contrato y la entrega de llaves, aportando la tranquilidad y empatía que las familias necesitan.",
-      "como_empezar": [
-       "Semana 1: Diseña la plantilla de inventario digital en Notion o Google Sheets y prepara un dossier en PDF con tus paquetes de organización.",
-       "Semana 2: Contacta con 3 empresas locales de mudanzas y portes de Valencia para negociar acuerdos de colaboración o comisión por recomendación.",
-       "Semana 3: Crea un perfil profesional en Instagram y publica contenidos breves con consejos para empaquetar de forma inteligente.",
-       "Semana 4: Presenta el servicio a agencias inmobiliarias y administradores de fincas de Riba-roja y el Camp de Túria como valor añadido para sus clientes."
-      ],
-      "coste_inicial": "30 € (dominio web y maquetación de plantillas digitales en Canva).",
-      "herramientas": [
-       "Canva",
-       "Notion / Google Sheets",
-       "WhatsApp Business",
-       "Trello"
-      ],
-      "precio": "250 € - 450 € por paquete completo de coordinación de mudanza (según el tamaño de la vivienda).",
-      "primeras_clientas": [
-       "Agentes inmobiliarios locales que necesiten resolver la entrega rápida de viviendas vendidas o alquiladas.",
-       "Anuncios dirigidos en grupos de Facebook locales de Riba-roja de Túria, Paterna y L'Eliana para personas que buscan piso."
-      ],
-      "ingresos_posibles": "Estimación de 1.000 € a 1.800 €/mes coordinando de 3 a 5 mudanzas al mes, basándonos en la demanda constante de alquileres en la zona de Valencia.",
-      "horas_semana": "15 - 20 horas a la semana.",
-      "tramites": [
-       "Alta en el RETA (autónomos) con la Tarifa Plana estatal o la Cuota Cero autonómica según la normativa vigente en la Comunitat Valenciana.",
-       "Cumplimiento de la Normativa de Protección de Datos (RGPD) para gestionar información personal de clientes.",
-       "Contrato de servicios especificando la delimitación de responsabilidad logística sobre el transporte físico."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Retrasos o desperfectos causados por las empresas de portes subcontratadas.",
-       "Gestión de expectativas emocionales de clientes en momentos de alto estrés.",
-       "Estacionalidad en los meses de mayor rotación de alquileres."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "inmobiliaria"
-      ]
      }
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "Se han omitido todas las secciones no solicitadas (startups, ideas para clonar, acciones y extra) al pedir exclusivamente ayudas.",
+   "descartado": "He descartado todas las secciones excepto 'ayudas' según tu petición expresa y no he encontrado convocatorias vigentes para evitar ruido innecesario.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "No hay convocatorias abiertas en la BDNS que encajen hoy con tu perfil y ubicación geográfica."
+     "nota": "Actualmente no hay convocatorias abiertas en la BDNS que cumplan con los criterios de elegibilidad para tu perfil en la Comunitat Valenciana."
     }
    },
    "descartados_por_validacion": 0
@@ -2393,13 +2436,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-06T08:09:19Z",
-   "checkedAt": "2026-12-06T08:09:19Z",
+   "generatedAt": "2026-12-07T11:46:38Z",
+   "checkedAt": "2026-12-07T11:46:38Z",
    "ok": true,
    "error": null,
-   "fingerprint": "de05e56bb58ac174",
+   "fingerprint": "d83075f1d18d6951",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.6-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -2408,99 +2451,156 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 8,
+    "startups": 9,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
     "extra": 25
    },
    "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
-   "descartado": "Discarded all crypto volatility alerts due to day-trading risk, and eliminated cyclical tanker stocks whose single-digit P/E ratios mask late-cycle operational exposure.",
+   "descartado": "Discarded cyclical shipping/energy stocks, speculative crypto/memecoins, and European startup crowdfunding campaigns incompatible with your location and ticket size.",
    "secciones": {
     "startups": {
      "picks": [],
-     "nota": "Egypt lacks FRA-regulated equity crowdfunding platforms for retail investors, and European platforms require higher minimums (€1,000+) plus cross-border FX hurdles. Capital preservation is strongly advised."
+     "nota": "No regulated equity crowdfunding platforms exist for retail investors in Egypt, and European platforms (Startupxplore, Capital Cell) require EU residency or minimum tickets exceeding your $1,000 limit."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl19",
-       "titulo": "AEO Engine Clone: AI Search Optimization Agency for MENA",
-       "resumen": "B2B service and audit tool helping regional brands get recommended directly inside ChatGPT, Claude, and Google AI Overviews.",
-       "por_que": "Requires minimal capital, leverages your small team, and targets an untapped blue ocean across Egypt and GCC brands still stuck on legacy SEO.",
+       "ref": "cl3",
+       "titulo": "HeyBreez – Egyptian-Arabic Voice AI for Local SMBs",
+       "resumen": "Automate inbound customer support calls for Egyptian clinics, real estate brokers, and service businesses using localized Egyptian dialect voice AI.",
+       "por_que": "Egypt has over 100M Arabic speakers where text chatbots suffer from dialect nuances; small businesses struggle to handle high call volumes cost-effectively.",
        "pasos": [
-        "Manually audit 15 local Egyptian brands across ChatGPT and Gemini to document where competitors appear.",
-        "Package the findings into a clear 'AI Visibility Scorecard' template.",
-        "Reach out to marketing directors on LinkedIn offering a free baseline audit.",
-        "Deliver monthly optimization retainers and automate queries using Python or no-code."
+        "Build a working prototype using Retell AI or Vapi combined with OpenAI Realtime API tuned for Egyptian dialect.",
+        "Partner with 3 local clinics or real estate agents for a 14-day free trial.",
+        "Charge a monthly retainer ($50-$150/month) based on call minutes consumed."
        ],
-       "coste": "$200 - $500 for landing page and outreach tools",
-       "plazo": "sin plazo",
-       "potencial": "$2,000 - $6,000/month with 5-10 retainer clients",
+       "coste": "$500 – $1,000 for API credits and phone line integration",
+       "plazo": "Sin plazo",
+       "potencial": "Recurring revenue of $500–$2,000/month with 10–20 active business clients.",
        "riesgos": [
-        "Requires educating clients on AEO vs traditional SEO",
-        "Rapid changes in LLM search synthesis algorithms",
-        "Initial reliance on manual consulting before automation"
+        "Voice latency or dialect misunderstanding during noisy calls.",
+        "API cost spikes during unoptimized call duration."
        ],
        "confianza": "alta",
        "datos": {
-        "Source": "TrustMRR (ingresos verificados)",
-        "Revenue 30 days": "204.617 $",
-        "Benchmark Revenue": "$204,617/mo (AEO Engine)",
-        "Model": "B2B Agency / Micro-SaaS"
+        "Source": "Ideas del radar",
+        "Origin": "UAE",
+        "Target Market": "Egyptian SMBs (Clinics, Real Estate)",
+        "MVP Tech Stack": "Vapi / Retell AI + Twilio",
+        "Estimated MVP Cost": "$500 - $1,000"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/aeo-engine"
+        "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
        ],
-       "enlace": "https://trustmrr.com/startup/aeo-engine"
+       "enlace": "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
       },
       {
-       "ref": "cl34",
-       "titulo": "Dropkiller Clone: Egyptian Social Commerce Intelligence Platform",
-       "resumen": "Curated database of trending social commerce products, local supplier contacts, and winning Meta ad creatives tailored to Egyptian sellers.",
-       "por_que": "Egypt has a massive social commerce ecosystem that faces severe FX and import restrictions; local merchants urgently need domestic sourcing insights.",
+       "ref": "cl2",
+       "titulo": "HandyPanda – Quick-Commerce for Construction Supplies in Cairo",
+       "resumen": "A WhatsApp catalog and quick-fulfillment service delivering urgent hardware, plumbing, and electrical items to micro-contractors within 60 minutes.",
+       "por_que": "Cairo micro-contractors lose billable hours traveling through traffic to wholesale markets for basic spare parts; localized micro-fulfillment solves a severe bottleneck.",
        "pasos": [
-        "Monitor Egypt-targeted winning ads using the public Meta Ad Library.",
-        "Map winning product categories to trusted domestic suppliers and wholesalers.",
-        "Validate demand via a gated Telegram VIP community or simple Softr portal.",
-        "Introduce monthly recurring billing via local payment gateways (InstaPay/Paymob)."
+        "Set up a WhatsApp Business catalog featuring top 100 fast-moving electrical and plumbing items.",
+        "Partner with 2 local hardware wholesalers in a high-density area (e.g. Nasr City).",
+        "Hire freelance motorcycle couriers for same-hour delivery.",
+        "Acquire initial clients by visiting local residential renovation sites."
        ],
-       "coste": "$300 - $800 using no-code stack and scrapers",
-       "plazo": "sin plazo",
-       "potencial": "$1,500 - $4,000/month in subscriptions ($15 - $30/seat)",
+       "coste": "$1,000 – $1,500 for catalog setup, partner deposits, and local outreach",
+       "plazo": "Sin plazo",
+       "potencial": "10-15% margin per order, scaling to $1,000+/month in net profit per target zone.",
        "riesgos": [
-        "Platform changes breaking ad scrapers",
-        "High merchant churn typical in e-commerce",
-        "Subscription payment collection frictions"
+        "Delivery delays caused by extreme Cairo traffic congestion.",
+        "Wholesale inventory availability fluctuations."
        ],
        "confianza": "media",
        "datos": {
-        "Source": "TrustMRR (ingresos verificados)",
-        "Revenue 30 days": "49.511 $",
-        "Benchmark MRR": "$60,179/mo (Dropkiller)",
-        "Model": "Subscription SaaS"
+        "Source": "Ideas del radar",
+        "Origin": "India",
+        "Target Market": "Cairo micro-contractors and technicians",
+        "MVP Tech Stack": "WhatsApp Business + Shopify/No-code",
+        "Estimated MVP Cost": "$1,000 - $1,500"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/dropkiller"
+        "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
        ],
-       "enlace": "https://trustmrr.com/startup/dropkiller"
+       "enlace": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
       }
      ],
-     "nota": "Selected two software-enabled models that require less than $800 to reach an MVP and solve pressing operational needs in the local market."
+     "nota": "Both business models address clear operational pain points in Egypt and can be launched leanly using no-code tools and existing APIs within your budget."
     },
     "accion": {
      "picks": [],
-     "nota": "No actionable breakout signals exist today. The broader market (S&P 500) trades below its 200-day moving average (risk-off), and the radar's low P/E candidates are predominantly cyclical shipping and energy firms at peak cycle margins."
+     "nota": "All low-P/E stock candidates currently in the radar belong to highly cyclical marine shipping and energy sectors near peak profitability, which present strong value-trap risks."
     },
     "extra": {
      "picks": [],
-     "nota": "The pulse feed is entirely dominated by high-volatility crypto swings (ALGO, STRK) and leveraged DeFi vaults, directly conflicting with your medium-risk profile and mandate against day trading."
+     "nota": "All trending items in the current radar pulse are high-volatility crypto assets or memecoins, which conflict with your risk profile and explicit exclusion criteria."
     }
    },
    "descartados_por_validacion": 0
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 3,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 1,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 35,
+    "directa": 8,
+    "no_para_ti": 11,
+    "cerradas": 12,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2516,8 +2616,14 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 15,
+   "n": 14,
    "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
