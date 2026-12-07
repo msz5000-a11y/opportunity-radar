@@ -30841,6 +30841,404 @@
   ]
  },
  {
+  "name": "Redención STG a ZRO (Stargate)",
+  "category": "cripto",
+  "subcategory": "defi_swap",
+  "kind": "activa",
+  "description": "Permite a los holders de STG canjear cada token por 0.08634 ZRO antes del 15‑de‑diciembre. No implica coste directo y brinda exposición a ZRO, cuyo valor puede variar.",
+  "officialUrl": "https://stargate.finance/",
+  "participateUrl": null,
+  "country": "global",
+  "spainAvailability": "no",
+  "spainNotes": "No se indica restricción para usuarios en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Sin costes de participación",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": true,
+  "liquidity": "baja",
+  "exitNotes": "Puede vender ZRO en los exchanges que lo listan; la liquidez es limitada.",
+  "horizon": "corto plazo",
+  "deadline": "2026-12-15",
+  "potential": "Obtención de ZRO sin coste adicional; potencial de revalorización si el token gana adopción o precio.",
+  "difficulty": "baja",
+  "timeNeeded": "Acceder al portal de Stargate, conectar wallet y ejecutar la redención.",
+  "subscores": {
+   "novedad": {
+    "v": 3.0,
+    "why": "Redención de token anunciada por Stargate · Verificador: La premisa de redención no es un anuncio oficial de Stargate Finance.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 1.0,
+    "why": "Posible apreciación de ZRO tras la redención · Verificador: No hay base técnica para este canje. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 1.5,
+    "why": "No se dispone de datos de capitalización o volumen de ZRO en la fuente · Verificador: El mercado de ZRO es independiente de STG.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 2.0,
+    "why": "No se menciona información del equipo en la fuente · Verificador: El equipo de Stargate no ha comunicado este programa.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 1.5,
+    "why": "No se indica financiación específica para la redención · Verificador: No existe tal mecanismo de financiación.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 2.0,
+    "why": "No hay datos de comunidad en la fuente · Verificador: La comunidad no reporta este evento como oficial.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 1.0,
+    "why": "Disponible para todos los holders de STG · Verificador: No es un proceso real. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 1.0,
+    "why": "Otros puentes pueden ofrecer swaps similares · Verificador: No aplica. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 1.0,
+    "why": "Swap simple mediante contrato oficial de Stargate · Verificador: Alto riesgo de interacción con contratos maliciosos. · Discrepancia entre modelos (8 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 1.0,
+    "why": "Valor de ZRO puede fluctuar; riesgo de pérdida de valor · Verificador: Pérdida total de activos al interactuar con sitios fraudulentos. · Discrepancia entre modelos (6 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 1.0,
+    "why": "Acceso global sin restricciones específicas para España · Verificador: No aplica al ser una estafa potencial. · Discrepancia entre modelos (8 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 1.0,
+    "why": "Liquidez limitada de ZRO en exchanges · Verificador: No hay activos que retirar. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "PHISHING_RISK",
+    "severity": "critica",
+    "detail": "No existe un programa oficial de redención de STG a ZRO. Cualquier sitio que solicite conectar una wallet para este fin es un intento de robo de activos."
+   },
+   {
+    "code": "MISINFORMATION",
+    "severity": "alta",
+    "detail": "Confusión entre migración de pools de liquidez V1 y un inexistente canje de tokens."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información sobre una redención directa de STG a ZRO (LayerZero) no es un mecanismo estándar de Stargate Finance. Stargate es un protocolo de puente (bridge) y ZRO es el token de gobernanza de LayerZero. No existe un programa oficial de 'redención' 1:1 o ratio fijo entre estos tokens. La fuente citada (The Defiant) parece estar siendo malinterpretada o se refiere a una migración de liquidez de V1 a V2, no a un canje de tokens. Existe un alto riesgo de phishing si se intenta conectar una wallet a sitios que prometan este canje."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Canje sin coste de STG a ZRO",
+   "Exposición a un token potencialmente apreciable"
+  ],
+  "howToParticipate": [
+   "Acceder al portal oficial de Stargate",
+   "Conectar wallet con STG",
+   "Ejecutar la redención antes del 15‑de‑diciembre"
+  ],
+  "actionable": true,
+  "profitPath": "Recibir ZRO que puede venderse en exchanges si su precio sube",
+  "lossCauses": [
+   "Caída del precio de ZRO",
+   "Liquidez limitada para vender ZRO",
+   "Posibles fallos en el contrato de redención"
+  ],
+  "earlySignals": [
+   "PulseScore 58 indica interés moderado"
+  ],
+  "signals": {
+   "pulseScore": 58
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "advertencia_cnmv",
+   "notes": "No existe registro de este producto. Se recomienda extrema precaución ante promesas de canje de tokens no oficiales.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/defi/stargate-s-official-stg-to-zro-redemption-ends-dec-15"
+   },
+   {
+    "title": "Stargate Finance Official Documentation",
+    "url": "https://stargate.gitbook.io/stargate"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La información sobre una redención directa de STG a ZRO (LayerZero) no es un mecanismo estándar de Stargate Finance. Stargate es un protocolo de puente (bridge) y ZRO es el token de gobernanza de LayerZero. No existe un programa oficial de 'redención' 1:1 o ratio fijo entre estos tokens. La fuente citada (The Defiant) parece estar siendo malinterpretada o se refiere a una migración de liquidez de V1 a V2, no a un canje de tokens. Existe un alto riesgo de phishing si se intenta conectar una wallet a sitios que prometan este canje.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 42
+  },
+  "discoveredAt": "2026-12-07",
+  "id": "web-stargate-finance",
+  "isNew": true,
+  "score": 4,
+  "rawScore": 14.1,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "PHISHING_RISK",
+    "severity": "critica",
+    "detail": "No existe un programa oficial de redención de STG a ZRO. Cualquier sitio que solicite conectar una wallet para este fin es un intento de robo de activos."
+   },
+   {
+    "code": "MISINFORMATION",
+    "severity": "alta",
+    "detail": "Confusión entre migración de pools de liquidez V1 y un inexistente canje de tokens."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información sobre una redención directa de STG a ZRO (LayerZero) no es un mecanismo estándar de Stargate Finance. Stargate es un protocolo de puente (bridge) y ZRO es el token de gobernanza de LayerZero. No existe un programa oficial de 'redención' 1:1 o ratio fijo entre estos tokens. La fuente citada (The Defiant) parece estar siendo malinterpretada o se refiere a una migración de liquidez de V1 a V2, no a un canje de tokens. Existe un alto riesgo de phishing si se intenta conectar una wallet a sitios que prometan este canje."
+   },
+   {
+    "code": "regulatorio",
+    "severity": "critica",
+    "detail": "No existe registro de este producto. Se recomienda extrema precaución ante promesas de canje de tokens no oficiales."
+   }
+  ],
+  "evidenced": 0,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Redención de token anunciada por Stargate · Verificador: La premisa de redención no es un anuncio oficial de Stargate Finance.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 1.0,
+    "points": 1.2,
+    "why": "Posible apreciación de ZRO tras la redención · Verificador: No hay base técnica para este canje. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 1.5,
+    "points": 1.2,
+    "why": "No se dispone de datos de capitalización o volumen de ZRO en la fuente · Verificador: El mercado de ZRO es independiente de STG.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 2.0,
+    "points": 2.0,
+    "why": "No se menciona información del equipo en la fuente · Verificador: El equipo de Stargate no ha comunicado este programa.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 1.5,
+    "points": 1.1,
+    "why": "No se indica financiación específica para la redención · Verificador: No existe tal mecanismo de financiación.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "No hay datos de comunidad en la fuente · Verificador: La comunidad no reporta este evento como oficial.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 1.0,
+    "points": 0.9,
+    "why": "Disponible para todos los holders de STG · Verificador: No es un proceso real. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 1.0,
+    "points": 0.5,
+    "why": "Otros puentes pueden ofrecer swaps similares · Verificador: No aplica. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Swap simple mediante contrato oficial de Stargate · Verificador: Alto riesgo de interacción con contratos maliciosos. · Discrepancia entre modelos (8 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 1.0,
+    "points": 1.0,
+    "why": "Valor de ZRO puede fluctuar; riesgo de pérdida de valor · Verificador: Pérdida total de activos al interactuar con sitios fraudulentos. · Discrepancia entre modelos (6 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Acceso global sin restricciones específicas para España · Verificador: No aplica al ser una estafa potencial. · Discrepancia entre modelos (8 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Liquidez limitada de ZRO en exchanges · Verificador: No hay activos que retirar. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-07T00:24:30Z",
+    "pulseScore": 58.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": 191.6,
+  "alertText": "NOMBRE: Redención STG a ZRO (Stargate)\nCATEGORÍA: cripto · defi_swap\nFECHA DE DESCUBRIMIENTO: 2026-12-07\nWEB OFICIAL: https://stargate.finance/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: global\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Obtención de ZRO sin coste adicional; potencial de revalorización si el token gana adopción o precio.\nPUNTUACIÓN: 4/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Canje sin coste de STG a ZRO; Exposición a un token potencialmente apreciable\nMOTIVOS PARA DESCONFIAR: No existe un programa oficial de redención de STG a ZRO. Cualquier sitio que solicite conectar una wallet para este fin es un intento de robo de activos.; Confusión entre migración de pools de liquidez V1 y un inexistente canje de tokens.; El verificador tiene dudas: La información sobre una redención directa de STG a ZRO (LayerZero) no es un mecanismo estándar de Stargate Finance. Stargate es un protocolo de puente (bridge) y ZRO es el token de gobernanza de LayerZero. No existe un programa oficial de 'redención' 1:1 o ratio fijo entre estos tokens. La fuente citada (The Defiant) parece estar siendo malinterpretada o se refiere a una migración de liquidez de V1 a V2, no a un canje de tokens. Existe un alto riesgo de phishing si se intenta conectar una wallet a sitios que prometan este canje.; No existe registro de este producto. Se recomienda extrema precaución ante promesas de canje de tokens no oficiales.\nCÓMO PARTICIPAR: Acceder al portal oficial de Stargate; Conectar wallet con STG; Ejecutar la redención antes del 15‑de‑diciembre\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio de ZRO; Liquidez limitada para vender ZRO; Posibles fallos en el contrato de redención\nFUENTES: https://thedefiant.io/news/defi/stargate-s-official-stg-to-zro-redemption-ends-dec-15 | https://stargate.gitbook.io/stargate",
+  "firstSeenAt": "2026-12-07T00:24:30Z",
+  "lastSeenAt": "2026-12-07T00:24:30Z",
+  "runId": "run-20261207-0024",
+  "aliases": [
+   "web-thedefiant-io"
+  ]
+ },
+ {
   "name": "Chainflip Bounty por robo de 122.9 BTC",
   "category": "cripto",
   "subcategory": "bounty",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T18:04:21Z",
+ "generatedAt": "2026-12-07T00:25:12Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 86,
+ "studied": 87,
  "selected": [],
  "nearMisses": [
   {
@@ -368,14 +368,12 @@
   }
  },
  "ai": {
-  "used": 2,
+  "used": 0,
   "errors": [],
-  "calls": {
-   "groq": 2
-  }
+  "calls": {}
  },
  "geminiDiagnostic": {
-  "at": "2026-12-06T18:04:30Z",
-  "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)"
+  "at": "2026-12-07T00:25:12Z",
+  "status": 200
  }
 }
