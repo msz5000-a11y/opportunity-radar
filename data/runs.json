@@ -1,5 +1,63 @@
 [
  {
+  "id": "run-20261207-1351",
+  "startedAt": "2026-12-07T13:51:33Z",
+  "kind": "exploracion",
+  "status": "parcial",
+  "candidates": 6,
+  "newCount": 6,
+  "updatedCount": 0,
+  "alertsSent": 0,
+  "notes": "Fuentes con fallos: busqueda_ia",
+  "sources": {
+   "tipo_cambio_BCE": {
+    "ok": true,
+    "items": 1,
+    "error": null,
+    "at": "2026-12-07T13:51:33+00:00"
+   },
+   "pulso": {
+    "ok": true,
+    "items": 5,
+    "error": null,
+    "at": "2026-12-07T13:51:33+00:00"
+   },
+   "El Referente": {
+    "ok": true,
+    "items": 4,
+    "error": null,
+    "at": "2026-12-07T13:51:34+00:00"
+   },
+   "busqueda_ia": {
+    "ok": false,
+    "items": 0,
+    "error": "sin resultados: searcher/gemini: HTTP 429; searcher/gemini: búsqueda de Google sin cupo en Gemini",
+    "at": "2026-12-07T13:51:51+00:00"
+   }
+  },
+  "finishedAt": "2026-12-07T13:56:11Z",
+  "ai": {
+   "calls": {
+    "gemini": 7,
+    "groq": 6
+   },
+   "models": {
+    "gemini": "gemini-3.1-flash-lite",
+    "groq": "openai/gpt-oss-120b"
+   },
+   "errors": [
+    "gemini: búsqueda de Google sin cupo (429); se continúa sin búsqueda",
+    "searcher/gemini: HTTP 429",
+    "searcher/gemini: búsqueda de Google sin cupo en Gemini",
+    "verifier/gemini: HTTP 503",
+    "verifier/gemini: HTTP 503",
+    "verifier/gemini: HTTP 503",
+    "verifier/gemini: HTTP 503"
+   ],
+   "googleSearch": false
+  }
+ },
+ {
   "id": "run-20261207-0024",
   "startedAt": "2026-12-07T00:24:30Z",
   "kind": "exploracion",

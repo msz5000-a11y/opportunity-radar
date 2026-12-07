@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:25:12Z",
+ "generatedAt": "2026-12-07T13:56:11Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 87,
+ "studied": 93,
  "selected": [],
  "nearMisses": [
   {
@@ -98,6 +98,34 @@
    "hasManual": true
   },
   {
+   "id": "web-laterminal-zaragoza-es",
+   "name": "Take Off – VI edición",
+   "category": "startups",
+   "score": 63,
+   "adjustedScore": 63,
+   "risk": "bajo",
+   "officialUrl": "https://laterminal.zaragoza.es/",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": true
+  },
+  {
    "id": "web-uphold-com",
    "name": "Uphold tokenized securities platform (Europa)",
    "category": "cripto",
@@ -133,34 +161,6 @@
    "adjustedScore": 50,
    "risk": "bajo",
    "officialUrl": "https://chatgpt.com",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": false
-  },
-  {
-   "id": "web-near-org",
-   "name": "NEAR Post‑Quantum Key Upgrade",
-   "category": "cripto",
-   "score": 49,
-   "adjustedScore": 49,
-   "risk": "medio",
-   "officialUrl": "https://near.org",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -324,56 +324,84 @@
    "generadoEn": "2026-12-06T18:04:28Z",
    "fichaScore": 60
   },
-  "web-aliasrobotics-com": {
+  "web-laterminal-zaragoza-es": {
    "segundaOpinion": {
-    "veredicto": "rechazada",
-    "motivo": "No ofrece participación accionarial ni instrumentos financieros para inversores.",
-    "contradicciones": [
-     "El sitio web indica que se puede comprar la licencia CSI on-prem, pero la ficha indica que no hay coste de participación"
-    ]
+    "veredicto": "confirmada",
+    "motivo": "Participación gratuita y sin costes según ficha",
+    "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "No existe ningún mecanismo de beneficio económico para inversores, ya que la empresa no ofrece participación accionarial ni instrumentos de inversión."
+    "explicacion": "No hay salida financiera directa; solo posibilidad de atraer inversión tras Demo Day"
    },
-   "resumen": "Alias Robotics es una startup española que desarrolla soluciones de ciberseguridad basadas en IA y colabora con defensa europea.",
+   "resumen": "Programa intensivo de 11 semanas en La Terminal (Zaragoza) que valida ideas tecnológicas mediante mentorías y Demo Day. La participación es gratuita para 10 proyectos seleccionados.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Verificar si la empresa ofrece algún programa de inversión o participación accionarial",
-    "Confirmar que no hay costes de licencia o compra de productos"
+    "Revisar criterios de selección en la convocatoria",
+    "Preparar una presentación clara de la idea tecnológica",
+    "Rellenar el formulario oficial antes del 13‑12‑2026",
+    "Confirmar que el proyecto cumple con requisitos de equipo y ubicación"
    ],
    "pasos": [
     {
-     "titulo": "Seguir noticias",
-     "detalle": "Suscribirse a newsletters y seguir redes sociales de la empresa para estar al tanto de oportunidades de empleo o colaboraciones",
-     "tiempo": "5 min"
+     "titulo": "Revisar convocatoria",
+     "detalle": "Consultar la web oficial y los requisitos de selección",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Preparar pitch",
+     "detalle": "Elaborar presentación de problema, solución y mercado",
+     "tiempo": "2-3 días"
+    },
+    {
+     "titulo": "Completar formulario",
+     "detalle": "Rellenar el formulario de inscripción en la web oficial",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Esperar selección",
+     "detalle": "Esperar la comunicación de selección (29‑12‑2026)",
+     "tiempo": "1-2 semanas"
+    },
+    {
+     "titulo": "Participar en el programa",
+     "detalle": "Asistir a las 11 sesiones y al Demo Day",
+     "tiempo": "11 semanas"
     }
    ],
-   "planDeSalida": "No aplica, ya que no hay inversión.",
+   "planDeSalida": "La salida se produce si se consigue inversión tras el Demo Day; si no, no hay pérdidas económicas y se puede abandonar sin coste.",
    "senalesDeAlarma": [
-    "No ofrece participación accionarial",
-    "No hay retorno financiero esperado"
+    "No ser seleccionado",
+    "Falta de tiempo para dedicar 11 semanas",
+    "MVP no viable",
+    "Inversores no interesados"
    ],
    "erroresTipicos": [
-    "Invertir dinero en licencias sin retorno",
-    "Confiar en la empresa como inversión"
+    "No preparar un pitch sólido",
+    "No cumplir requisitos de equipo",
+    "No dedicar tiempo suficiente al programa",
+    "No seguir la mentoría"
    ],
-   "fiscalidad": "No se generan ingresos, por lo que no hay obligación de declarar IRPF por esta actividad. Se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "0 horas",
+   "fiscalidad": "Como no hay ingresos, no hay IRPF a declarar. Si se obtuviera inversión, se trataría como ganancia patrimonial. Recomiendo consultar con asesor fiscal.",
+   "tiempoNecesario": "11 semanas de trabajo intensivo + 2-3 días de preparación previa",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
-   "webLeida": true,
-   "generadoEn": "2026-12-06T18:04:30Z",
-   "fichaScore": 52
+   "webLeida": false,
+   "generadoEn": "2026-12-07T13:56:18Z",
+   "fichaScore": 63
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-07T00:25:12Z",
-  "status": 200
+  "at": "2026-12-07T13:56:18Z",
+  "status": 503,
+  "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "reason": []
  }
 }
