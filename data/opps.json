@@ -397,66 +397,72 @@
   "subscores": {
    "novedad": {
     "v": 7.9,
-    "why": "Evento nuevo anunciado para diciembre 2026 · Verificador: Evento formativo específico programado para diciembre de 2026.",
+    "why": "Evento nuevo anunciado para diciembre 2026",
     "evidence": true
    },
    "potencial": {
     "v": 6.2,
-    "why": "Facilita acceso a inversores y financiación aunque sin garantía de resultados · Verificador: Alto valor en networking y conocimiento técnico para startups.",
+    "why": "Facilita acceso a inversores y financiación aunque sin garantía de resultados",
     "evidence": true
    },
    "mercado": {
     "v": 6.6,
-    "why": "Refleja la demanda de financiación en startups tecnológicas en Madrid · Verificador: Alta demanda de formación en financiación para el ecosistema startup en Madrid.",
+    "why": "Refleja la demanda de financiación en startups tecnológicas en Madrid",
     "evidence": false
    },
    "equipo": {
     "v": 7.0,
-    "why": "Organizado por 28DIGITAL, entidad reconocida en el ecosistema madrileño · Verificador: 28DIGITAL es una entidad activa en el ecosistema de innovación madrileño.",
+    "why": "Organizado por 28DIGITAL, entidad reconocida en el ecosistema madrileño",
     "evidence": true
    },
    "financiacion": {
     "v": 7.6,
-    "why": "Financiado 30 % por la Comunidad de Madrid y 20 % por FEDER · Verificador: Financiación pública confirmada (Comunidad de Madrid y FEDER).",
+    "why": "Financiado 30 % por la Comunidad de Madrid y 20 % por FEDER",
     "evidence": true
    },
    "comunidad": {
     "v": 7.3,
-    "why": "Conecta startups, inversores, universidades y centros tecnológicos en la Comunidad de Madrid · Verificador: El proyecto Madrid TechConnect busca explícitamente la conexión entre actores del ecosistema.",
+    "why": "Conecta startups, inversores, universidades y centros tecnológicos en la Comunidad de Madrid",
     "evidence": true
    },
    "adopcion": {
     "v": 5.5,
-    "why": "Depende de la asistencia y participación activa de los asistentes · Verificador: La adopción depende de la asistencia presencial y el interés del tejido empresarial.",
+    "why": "Depende de la asistencia y participación activa de los asistentes",
     "evidence": false
    },
    "competencia": {
     "v": 5.1,
-    "why": "Existen otros eventos similares de formación en financiación en Madrid · Verificador: Existen múltiples eventos de formación en Madrid, aunque este cuenta con respaldo institucional.",
+    "why": "Existen otros eventos similares de formación en Madrid",
     "evidence": false
    },
    "riesgo_tecnico": {
     "v": 9.9,
-    "why": "No implica riesgo tecnológico; es una formación presencial · Verificador: No aplica riesgo técnico al ser un evento presencial.",
+    "why": "No implica riesgo tecnológico; es una formación presencial",
     "evidence": true
    },
    "riesgo_financiero": {
     "v": 9.9,
-    "why": "No hay inversión económica requerida para participar · Verificador: Evento gratuito, sin inversión de capital requerida.",
+    "why": "No hay inversión económica requerida para participar",
     "evidence": true
    },
    "entrada_espana": {
     "v": 10.0,
-    "why": "Evento se celebra en Madrid, España · Verificador: Evento presencial en Madrid, España.",
+    "why": "Evento se celebra en Madrid, España",
     "evidence": true
    },
    "salida": {
     "v": 6.4,
-    "why": "Genera contactos y conocimientos que pueden traducirse en futuras rondas de financiación · Verificador: La 'salida' es el beneficio intangible de contactos y conocimiento.",
+    "why": "Genera contactos y conocimientos que pueden traducirse en futuras rondas de financiación",
     "evidence": true
    }
   },
-  "redFlags": [],
+  "redFlags": [
+   {
+    "code": "sin_verificacion_independiente",
+    "severity": "alta",
+    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
+   }
+  ],
   "distrust": [],
   "whyInteresting": [
    "Aprender a estructurar rondas de financiación",
@@ -490,27 +496,32 @@
   "discoveredVia": "El Referente",
   "aiModels": {
    "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
+   "analyst": "groq:openai/gpt-oss-120b"
   },
   "verification": {
-   "verdict": "confirmada",
-   "reason": "El evento es una iniciativa de formación pública promovida por 28DIGITAL, financiada por la Comunidad de Madrid y fondos FEDER. La información es coherente con la fuente oficial (El Referente) y no presenta riesgos financieros al ser una actividad formativa gratuita.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
+   "verdict": "sin verificar",
+   "model": null
   },
-  "discoveredAt": "2026-12-06",
+  "discoveredAt": "2026-12-08",
   "id": "web-elreferente-es",
   "isNew": false,
-  "score": 69,
+  "score": 64,
   "rawScore": 68.7,
   "tier": "investigar",
   "tierLabel": "Interesante, necesita investigación",
   "humanReview": false,
-  "caps": [],
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
   "critical": false,
-  "risk": "bajo",
-  "flags": [],
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "sin_verificacion_independiente",
+    "severity": "alta",
+    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
+   }
+  ],
   "evidenced": 9,
   "breakdown": [
    {
@@ -519,7 +530,7 @@
     "weight": 8,
     "value": 7.9,
     "points": 6.3,
-    "why": "Evento nuevo anunciado para diciembre 2026 · Verificador: Evento formativo específico programado para diciembre de 2026.",
+    "why": "Evento nuevo anunciado para diciembre 2026",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -529,7 +540,7 @@
     "weight": 12,
     "value": 6.2,
     "points": 7.4,
-    "why": "Facilita acceso a inversores y financiación aunque sin garantía de resultados · Verificador: Alto valor en networking y conocimiento técnico para startups.",
+    "why": "Facilita acceso a inversores y financiación aunque sin garantía de resultados",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -539,7 +550,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Refleja la demanda de financiación en startups tecnológicas en Madrid · Verificador: Alta demanda de formación en financiación para el ecosistema startup en Madrid.",
+    "why": "Refleja la demanda de financiación en startups tecnológicas en Madrid",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -549,7 +560,7 @@
     "weight": 10,
     "value": 7.0,
     "points": 7.0,
-    "why": "Organizado por 28DIGITAL, entidad reconocida en el ecosistema madrileño · Verificador: 28DIGITAL es una entidad activa en el ecosistema de innovación madrileño.",
+    "why": "Organizado por 28DIGITAL, entidad reconocida en el ecosistema madrileño",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -559,7 +570,7 @@
     "weight": 7,
     "value": 7.6,
     "points": 5.3,
-    "why": "Financiado 30 % por la Comunidad de Madrid y 20 % por FEDER · Verificador: Financiación pública confirmada (Comunidad de Madrid y FEDER).",
+    "why": "Financiado 30 % por la Comunidad de Madrid y 20 % por FEDER",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -569,7 +580,7 @@
     "weight": 7,
     "value": 7.3,
     "points": 5.1,
-    "why": "Conecta startups, inversores, universidades y centros tecnológicos en la Comunidad de Madrid · Verificador: El proyecto Madrid TechConnect busca explícitamente la conexión entre actores del ecosistema.",
+    "why": "Conecta startups, inversores, universidades y centros tecnológicos en la Comunidad de Madrid",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -579,7 +590,7 @@
     "weight": 9,
     "value": 3.0,
     "points": 2.7,
-    "why": "Depende de la asistencia y participación activa de los asistentes · Verificador: La adopción depende de la asistencia presencial y el interés del tejido empresarial.",
+    "why": "Depende de la asistencia y participación activa de los asistentes",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -589,7 +600,7 @@
     "weight": 5,
     "value": 3.0,
     "points": 1.5,
-    "why": "Existen otros eventos similares de formación en financiación en Madrid · Verificador: Existen múltiples eventos de formación en Madrid, aunque este cuenta con respaldo institucional.",
+    "why": "Existen otros eventos similares de formación en Madrid",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -599,7 +610,7 @@
     "weight": 8,
     "value": 9.9,
     "points": 7.9,
-    "why": "No implica riesgo tecnológico; es una formación presencial · Verificador: No aplica riesgo técnico al ser un evento presencial.",
+    "why": "No implica riesgo tecnológico; es una formación presencial",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -609,7 +620,7 @@
     "weight": 10,
     "value": 9.9,
     "points": 9.9,
-    "why": "No hay inversión económica requerida para participar · Verificador: Evento gratuito, sin inversión de capital requerida.",
+    "why": "No hay inversión económica requerida para participar",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -619,7 +630,7 @@
     "weight": 8,
     "value": 10.0,
     "points": 8.0,
-    "why": "Evento se celebra en Madrid, España · Verificador: Evento presencial en Madrid, España.",
+    "why": "Evento se celebra en Madrid, España",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -629,7 +640,7 @@
     "weight": 8,
     "value": 6.4,
     "points": 5.1,
-    "why": "Genera contactos y conocimientos que pueden traducirse en futuras rondas de financiación · Verificador: La 'salida' es el beneficio intangible de contactos y conocimiento.",
+    "why": "Genera contactos y conocimientos que pueden traducirse en futuras rondas de financiación",
     "evidence": true,
     "cappedForNoEvidence": false
    }
@@ -716,11 +727,11 @@
    "level": "ninguna",
    "reason": ""
   },
-  "hoursLeft": 78.0,
-  "alertText": "NOMBRE: Madrid TechConnect: Funding & Investor Relations\nCATEGORÍA: startups · financiación\nFECHA DE DESCUBRIMIENTO: 2026-12-06\nWEB OFICIAL: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/\nENLACE DE PARTICIPACIÓN: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial de aprendizaje y networking para acceder a financiación privada\nPUNTUACIÓN: 69/100 · Interesante, necesita investigación\nRIESGO: bajo\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Aprender a estructurar rondas de financiación; Conocer criterios de inversores de VC, Venture Debt y CVC; Networking directo con expertos y potenciales inversores\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: Acceder al enlace de registro indicado en la página de El Referente; Rellenar el formulario de inscripción si se requiere; Asistir presencialmente el 10‑dic‑2026 de 10:00 a 13:00 en Madrid\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/",
+  "hoursLeft": 43.5,
+  "alertText": "NOMBRE: Madrid TechConnect: Funding & Investor Relations\nCATEGORÍA: startups · financiación\nFECHA DE DESCUBRIMIENTO: 2026-12-08\nWEB OFICIAL: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/\nENLACE DE PARTICIPACIÓN: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial de aprendizaje y networking para acceder a financiación privada\nPUNTUACIÓN: 64/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Aprender a estructurar rondas de financiación; Conocer criterios de inversores de VC, Venture Debt y CVC; Networking directo con expertos y potenciales inversores\nMOTIVOS PARA DESCONFIAR: Ningún segundo modelo pudo verificar esta ficha en esta ejecución.\nCÓMO PARTICIPAR: Acceder al enlace de registro indicado en la página de El Referente; Rellenar el formulario de inscripción si se requiere; Asistir presencialmente el 10‑dic‑2026 de 10:00 a 13:00 en Madrid\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/28digital-acerca-las-oportunidades-de-financiacion-privada-a-las-startups-madrilenas-a-traves-de-madrid-techconnect/",
   "firstSeenAt": "2026-11-21T02:32:23Z",
-  "lastSeenAt": "2026-12-06T18:00:13Z",
-  "runId": "run-20261206-1800",
+  "lastSeenAt": "2026-12-08T04:29:55Z",
+  "runId": "run-20261208-0429",
   "aliases": [
    "news-elreferente-es-actualidad-28digital-acerca-las-oportunidades-de-financiacion-privada",
    "news-elreferente-es-actualidad-28digital-refuerza-su-apoyo-a-las-empresas-en-la-busqueda-d",
@@ -14207,394 +14218,6 @@
   "profitPath": "Comprar acciones del ETF EZPZ y beneficiarse de la apreciación del token HYPE dentro del fondo"
  },
  {
-  "name": "tBTC",
-  "category": "cripto",
-  "subcategory": "bridge",
-  "kind": "pasiva",
-  "description": "tBTC es un puente descentralizado que permite convertir BTC en un token ERC‑20 para usarlo en DeFi de Ethereum. Genera ingresos mediante tarifas de minting y redención y mantiene un TVL de alrededor de 222 M $.",
-  "officialUrl": "https://defillama.com/protocol/tbtc",
-  "participateUrl": null,
-  "country": "desconocido",
-  "spainAvailability": "dudosa",
-  "spainNotes": "La normativa española sobre cripto‑activos y puentes cross‑chain es todavía incierta, lo que puede afectar su uso local.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "Costes de gas y tarifas de minting del puente",
-   "recommended": 2000,
-   "max": 2000
-  },
-  "canLoseAll": true,
-  "liquidity": "alta",
-  "exitNotes": "Puede vender tBTC en DEXs como Uniswap o Sushiswap, aunque con posible slippage y comisiones de gas.",
-  "horizon": "mediano",
-  "deadline": null,
-  "potential": "Alto potencial ligado a la adopción de DeFi por parte de holders de BTC.",
-  "difficulty": "media",
-  "timeNeeded": "baja",
-  "subscores": {
-   "novedad": {
-    "v": 6,
-    "why": "tBTC está activo desde 2021 (historial de TVL)",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 7,
-    "why": "TVL $222 M y generación de fees mensuales > $150 k",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 6,
-    "why": "Existen varios competidores como Fusion, Subfrost, BitSafe, etc.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 5,
-    "why": "Audits realizados, indica equipo con experiencia (Threshold Network)",
-    "evidence": true
-   },
-   "financiacion": {
-    "v": 5,
-    "why": "No se dispone de información pública sobre financiación externa",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 5,
-    "why": "Datos de holders y actividad comunitaria limitados",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 6,
-    "why": "Bridge volume 30 d $106.64 M muestra uso real",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5,
-    "why": "Lista de competidores directa en el mismo nicho",
-    "evidence": true
-   },
-   "riesgo_tecnico": {
-    "v": 4,
-    "why": "Depende de contratos inteligentes en Ethereum y Bitcoin, riesgo de bugs",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 4,
-    "why": "TVL ha caído 34.5 % en los últimos 30 días",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 3,
-    "why": "Incertidumbre regulatoria en España para puentes cross‑chain",
-    "evidence": false
-   },
-   "salida": {
-    "v": 6,
-    "why": "Token listado en DEXs con buena liquidez",
-    "evidence": true
-   }
-  },
-  "redFlags": [
-   {
-    "code": "decrecimiento_tvl",
-    "severity": "alta",
-    "detail": "TVL disminuyó 34.5 % en el último mes"
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "Falta de claridad normativa en España para puentes de cripto"
-   },
-   {
-    "code": "sin_verificacion_independiente",
-    "severity": "alta",
-    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Permite a los holders de BTC acceder a oportunidades DeFi en Ethereum",
-   "Genera ingresos indirectos mediante tarifas del protocolo"
-  ],
-  "howToParticipate": [
-   "Crear una wallet compatible con Ethereum (MetaMask, etc.)",
-   "Adquirir BTC y enviarlo al puente tBTC",
-   "Mintar tBTC y recibir el token ERC‑20",
-   "Mantener o vender tBTC en un DEX"
-  ],
-  "actionable": true,
-  "profitPath": "Comprar tBTC y venderlo cuando su precio suba o beneficiarse de la apreciación derivada de las tarifas del protocolo",
-  "lossCauses": [
-   "Caída del TVL y de la demanda",
-   "Fallos o vulnerabilidades en los contratos del puente",
-   "Cambios regulatorios adversos",
-   "Depreciación del precio de BTC"
-  ],
-  "earlySignals": [
-   "Incremento sostenido del bridge volume",
-   "Aumento de las tarifas mensuales",
-   "Lanzamiento de mejoras de seguridad"
-  ],
-  "signals": {
-   "pulseScore": 80
-  },
-  "regulatory": {
-   "checked": false,
-   "status": "desconocido",
-   "notes": "pendiente de verificación",
-   "sources": []
-  },
-  "sources": [
-   {
-    "title": "Pulso · DefiLlama",
-    "url": "https://defillama.com/protocol/tbtc"
-   }
-  ],
-  "discoveredVia": "Pulso · DefiLlama",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b"
-  },
-  "verification": {
-   "verdict": "sin verificar",
-   "model": null
-  },
-  "discoveredAt": "2026-11-25",
-  "id": "web-defillama-com",
-  "isNew": true,
-  "score": 40,
-  "rawScore": 49.5,
-  "tier": "especulativa",
-  "tierLabel": "Especulativa",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "muy alto",
-  "flags": [
-   {
-    "code": "decrecimiento_tvl",
-    "severity": "alta",
-    "detail": "TVL disminuyó 34.5 % en el último mes"
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "Falta de claridad normativa en España para puentes de cripto"
-   },
-   {
-    "code": "sin_verificacion_independiente",
-    "severity": "alta",
-    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
-   }
-  ],
-  "evidenced": 9,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 6.0,
-    "points": 4.8,
-    "why": "tBTC está activo desde 2021 (historial de TVL)",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 7.0,
-    "points": 8.4,
-    "why": "TVL $222 M y generación de fees mensuales > $150 k",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 6.0,
-    "points": 4.8,
-    "why": "Existen varios competidores como Fusion, Subfrost, BitSafe, etc.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 5.0,
-    "points": 5.0,
-    "why": "Audits realizados, indica equipo con experiencia (Threshold Network)",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "No se dispone de información pública sobre financiación externa",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Datos de holders y actividad comunitaria limitados",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 6.0,
-    "points": 5.4,
-    "why": "Bridge volume 30 d $106.64 M muestra uso real",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 5.0,
-    "points": 2.5,
-    "why": "Lista de competidores directa en el mismo nicho",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 4.0,
-    "points": 3.2,
-    "why": "Depende de contratos inteligentes en Ethereum y Bitcoin, riesgo de bugs",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 4.0,
-    "points": 4.0,
-    "why": "TVL ha caído 34.5 % en los últimos 30 días",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Incertidumbre regulatoria en España para puentes cross‑chain",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 6.0,
-    "points": 4.8,
-    "why": "Token listado en DEXs con buena liquidez",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 2000.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -2000.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 4000.0,
-     "netEur": 3960.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 10000.0,
-     "netEur": 9900.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 20000.0,
-     "netEur": 19800.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 40000.0,
-     "netEur": 39600.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 100000.0,
-     "netEur": 99000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 200000.0,
-     "netEur": 198000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 600000.0,
-     "netEur": 594000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-25T19:27:10Z",
-    "pulseScore": 80.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: tBTC\nCATEGORÍA: cripto · bridge\nFECHA DE DESCUBRIMIENTO: 2026-11-25\nWEB OFICIAL: https://defillama.com/protocol/tbtc\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: dudosa\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Alto potencial ligado a la adopción de DeFi por parte de holders de BTC.\nPUNTUACIÓN: 40/100 · Especulativa\nRIESGO: muy alto\nPLAZO: mediano\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Permite a los holders de BTC acceder a oportunidades DeFi en Ethereum; Genera ingresos indirectos mediante tarifas del protocolo\nMOTIVOS PARA DESCONFIAR: TVL disminuyó 34.5 % en el último mes; Falta de claridad normativa en España para puentes de cripto; Ningún segundo modelo pudo verificar esta ficha en esta ejecución.\nCÓMO PARTICIPAR: Crear una wallet compatible con Ethereum (MetaMask, etc.); Adquirir BTC y enviarlo al puente tBTC; Mintar tBTC y recibir el token ERC‑20; Mantener o vender tBTC en un DEX\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del TVL y de la demanda; Fallos o vulnerabilidades en los contratos del puente; Cambios regulatorios adversos; Depreciación del precio de BTC\nFUENTES: https://defillama.com/protocol/tbtc",
-  "firstSeenAt": "2026-11-25T19:27:10Z",
-  "lastSeenAt": "2026-11-25T19:27:10Z",
-  "runId": "run-20261125-1927",
-  "aliases": [
-   "web-defillama-com"
-  ]
- },
- {
   "name": "Defi Saver Asset Management",
   "category": "cripto",
   "subcategory": "cdp_manager",
@@ -18940,6 +18563,435 @@
   ]
  },
  {
+  "name": "Galaxy Curation",
+  "category": "cripto",
+  "subcategory": "risk_curators",
+  "kind": "pasiva",
+  "description": "Galaxy Curation es un protocolo de curación de riesgos que agrupa depósitos en vaults de distintas cadenas. No posee token propio y genera ingresos a partir de las fees cobradas a los activos curados. Su TVL ha crecido rápidamente, alcanzando 229,84 M $ a finales de 2026.",
+  "officialUrl": "https://defillama.com/protocol/galaxy-curation",
+  "participateUrl": "https://morpho.org/",
+  "country": "desconocido",
+  "spainAvailability": "desconocida",
+  "spainNotes": "No se indica restricción específica para España, pero la ausencia de token y la naturaleza de curación pueden limitar la exposición directa para usuarios españoles.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Comisiones de gas y posibles tarifas de retiro",
+   "recommended": 2000,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "media",
+  "exitNotes": "Retirar los fondos de los vaults curados; dependerá de la liquidez de los activos subyacentes y de las comisiones de gas.",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Alto potencial ligado al crecimiento del TVL y a la generación de fees, aunque el revenue neto es bajo.",
+  "difficulty": "baja",
+  "timeNeeded": "baja",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "TVL aumentó 96,6 % en los últimos 30 días · Verificador: Crecimiento acelerado del TVL en los últimos 30 días, superando los 200M$.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 6.5,
+    "why": "TVL $229,84 M y fees 30 d $309 k (annualizadas $2,52 M) · Verificador: Alta generación de fees, pero el revenue neto es marginal, lo que cuestiona la sostenibilidad del modelo de negocio.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Categoría Risk Curators con $7,875 B en 102 protocolos; Galaxy rank #5 por TVL · Verificador: Categoría de 'Risk Curators' en expansión, pero altamente competitiva.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 3.0,
+    "why": "Solo se menciona que Galaxy es líder en infraestructura digital, sin detalle de equipo · Verificador: La ficha original confunde a 'Galaxy' (empresa de servicios financieros) con el protocolo de curación. No hay equipo identificado para este protocolo específico.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 1.0,
+    "why": "No se dispone de información pública sobre financiación externa · Verificador: No hay información sobre rondas de financiación o respaldo institucional para este protocolo. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 3.5,
+    "why": "Datos de holders y actividad comunitaria no proporcionados · Verificador: Ausencia de canales oficiales de gobernanza o comunidad activa verificable.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 7.0,
+    "why": "Crecimiento rápido del TVL y generación de fees mensuales · Verificador: TVL creciente y uso constante de los vaults curados.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "Competidores listados: Steakhouse Financial, Gauntlet, KPK, etc. · Verificador: Compite con actores establecidos como Gauntlet o Steakhouse Financial.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 4.5,
+    "why": "Depende de contratos inteligentes de vaults curados; metodología pública en GitHub · Verificador: Dependencia total de la seguridad de los contratos de Morpho y los vaults subyacentes.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 4.0,
+    "why": "Revenue neto bajo ($2,1 k en 30 d) frente a fees, riesgo de pérdida de capital · Verificador: El revenue neto es extremadamente bajo, lo que indica que la mayor parte de las fees se diluyen o no llegan al protocolo.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 2.5,
+    "why": "No hay información específica sobre disponibilidad en España · Verificador: No hay registro en la CNMV ni cumplimiento MiCA conocido para servicios de curación de riesgos.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 5.0,
+    "why": "Los fondos pueden retirarse, aunque sin token propio el proceso depende de la liquidez subyacente · Verificador: La liquidez depende de los activos subyacentes en los vaults de Morpho.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "dependencia_vaults",
+    "severity": "media",
+    "detail": "El rendimiento depende de la seguridad y desempeño de los vaults curados por terceros"
+   },
+   {
+    "code": "baja_rentabilidad_neta",
+    "severity": "media",
+    "detail": "Revenue neto es muy bajo comparado con las fees generadas"
+   },
+   {
+    "code": "falta_transparencia_equipo",
+    "severity": "alta",
+    "detail": "No se identifica a los responsables del protocolo, ocultando posibles conflictos de interés."
+   },
+   {
+    "code": "baja_rentabilidad_neta",
+    "severity": "media",
+    "detail": "El revenue neto es desproporcionadamente bajo respecto a las fees generadas, sugiriendo ineficiencia o costes ocultos."
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "Protocolo sin registro MiCA ni supervisión en España; los servicios de curación de riesgos pueden ser considerados servicios financieros no autorizados."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El protocolo es una entidad de curación de riesgos que opera sobre vaults de Morpho. Aunque los datos de TVL en DefiLlama son públicos, no existe una entidad legal clara, registro MiCA ni supervisión financiera. La falta de transparencia sobre quién gestiona los fondos y la baja rentabilidad neta (revenue) frente a las comisiones totales sugieren un riesgo operativo elevado para un inversor minorista en España."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Permite obtener fees de una cartera diversificada de activos curados sin necesidad de gestionar tokens propios",
+   "Crecimiento rápido del TVL indica adopción creciente"
+  ],
+  "howToParticipate": [
+   "Acceder a la plataforma Galaxy Curation vía su dashboard en DefiLlama",
+   "Depositar activos compatibles (ej. USDC, ETH) en los vaults curados",
+   "Mantener la posición para percibir una parte de las fees generadas",
+   "Retirar los fondos cuando se desee"
+  ],
+  "actionable": true,
+  "profitPath": "Depositar activos en los vaults curados por Galaxy Curation y cobrar una parte de las fees generadas por la actividad del protocolo",
+  "lossCauses": [
+   "Fallos o vulnerabilidades en los contratos de los vaults curados",
+   "Disminución del TVL y de las fees",
+   "Cambios regulatorios adversos",
+   "Pérdida de valor de los activos subyacentes"
+  ],
+  "earlySignals": [
+   "Incremento sostenido del TVL",
+   "Aumento mensual de las fees",
+   "Incorporación de nuevas cadenas o vaults"
+  ],
+  "signals": {
+   "pulseScore": 80
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "No figura en los registros de la CNMV ni en el registro de proveedores de servicios de activos virtuales del Banco de España. No es una entidad regulada.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · DefiLlama",
+    "url": "https://defillama.com/protocol/galaxy-curation"
+   },
+   {
+    "title": "CNMV Registros",
+    "url": "https://www.cnmv.es"
+   }
+  ],
+  "discoveredVia": "Pulso · DefiLlama",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "El protocolo es una entidad de curación de riesgos que opera sobre vaults de Morpho. Aunque los datos de TVL en DefiLlama son públicos, no existe una entidad legal clara, registro MiCA ni supervisión financiera. La falta de transparencia sobre quién gestiona los fondos y la baja rentabilidad neta (revenue) frente a las comisiones totales sugieren un riesgo operativo elevado para un inversor minorista en España.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-08",
+  "id": "web-defillama-com",
+  "isNew": false,
+  "score": 32,
+  "rawScore": 46.9,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "dependencia_vaults",
+    "severity": "media",
+    "detail": "El rendimiento depende de la seguridad y desempeño de los vaults curados por terceros"
+   },
+   {
+    "code": "baja_rentabilidad_neta",
+    "severity": "media",
+    "detail": "Revenue neto es muy bajo comparado con las fees generadas"
+   },
+   {
+    "code": "falta_transparencia_equipo",
+    "severity": "alta",
+    "detail": "No se identifica a los responsables del protocolo, ocultando posibles conflictos de interés."
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "Protocolo sin registro MiCA ni supervisión en España; los servicios de curación de riesgos pueden ser considerados servicios financieros no autorizados."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El protocolo es una entidad de curación de riesgos que opera sobre vaults de Morpho. Aunque los datos de TVL en DefiLlama son públicos, no existe una entidad legal clara, registro MiCA ni supervisión financiera. La falta de transparencia sobre quién gestiona los fondos y la baja rentabilidad neta (revenue) frente a las comisiones totales sugieren un riesgo operativo elevado para un inversor minorista en España."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "TVL aumentó 96,6 % en los últimos 30 días · Verificador: Crecimiento acelerado del TVL en los últimos 30 días, superando los 200M$.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 6.5,
+    "points": 7.8,
+    "why": "TVL $229,84 M y fees 30 d $309 k (annualizadas $2,52 M) · Verificador: Alta generación de fees, pero el revenue neto es marginal, lo que cuestiona la sostenibilidad del modelo de negocio.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Categoría Risk Curators con $7,875 B en 102 protocolos; Galaxy rank #5 por TVL · Verificador: Categoría de 'Risk Curators' en expansión, pero altamente competitiva.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Solo se menciona que Galaxy es líder en infraestructura digital, sin detalle de equipo · Verificador: La ficha original confunde a 'Galaxy' (empresa de servicios financieros) con el protocolo de curación. No hay equipo identificado para este protocolo específico.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 1.0,
+    "points": 0.7,
+    "why": "No se dispone de información pública sobre financiación externa · Verificador: No hay información sobre rondas de financiación o respaldo institucional para este protocolo. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Datos de holders y actividad comunitaria no proporcionados · Verificador: Ausencia de canales oficiales de gobernanza o comunidad activa verificable.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 7.0,
+    "points": 6.3,
+    "why": "Crecimiento rápido del TVL y generación de fees mensuales · Verificador: TVL creciente y uso constante de los vaults curados.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 6.0,
+    "points": 3.0,
+    "why": "Competidores listados: Steakhouse Financial, Gauntlet, KPK, etc. · Verificador: Compite con actores establecidos como Gauntlet o Steakhouse Financial.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 4.5,
+    "points": 3.6,
+    "why": "Depende de contratos inteligentes de vaults curados; metodología pública en GitHub · Verificador: Dependencia total de la seguridad de los contratos de Morpho y los vaults subyacentes.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 4.0,
+    "points": 4.0,
+    "why": "Revenue neto bajo ($2,1 k en 30 d) frente a fees, riesgo de pérdida de capital · Verificador: El revenue neto es extremadamente bajo, lo que indica que la mayor parte de las fees se diluyen o no llegan al protocolo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 2.5,
+    "points": 2.0,
+    "why": "No hay información específica sobre disponibilidad en España · Verificador: No hay registro en la CNMV ni cumplimiento MiCA conocido para servicios de curación de riesgos.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "Los fondos pueden retirarse, aunque sin token propio el proceso depende de la liquidez subyacente · Verificador: La liquidez depende de los activos subyacentes en los vaults de Morpho.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -2000.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 3960.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 9900.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 19800.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 39600.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 99000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 198000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 594000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "pulseScore": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-11-25T19:27:10Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-11-25T19:27:10Z",
+    "pulseScore": 80.0
+   },
+   {
+    "t": "2026-12-08T04:29:55Z",
+    "pulseScore": 80.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Galaxy Curation\nCATEGORÍA: cripto · risk_curators\nFECHA DE DESCUBRIMIENTO: 2026-12-08\nWEB OFICIAL: https://defillama.com/protocol/galaxy-curation\nENLACE DE PARTICIPACIÓN: https://morpho.org/\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: desconocida\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Alto potencial ligado al crecimiento del TVL y a la generación de fees, aunque el revenue neto es bajo.\nPUNTUACIÓN: 32/100 · Descartar\nRIESGO: muy alto\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Permite obtener fees de una cartera diversificada de activos curados sin necesidad de gestionar tokens propios; Crecimiento rápido del TVL indica adopción creciente\nMOTIVOS PARA DESCONFIAR: El rendimiento depende de la seguridad y desempeño de los vaults curados por terceros; Revenue neto es muy bajo comparado con las fees generadas; No se identifica a los responsables del protocolo, ocultando posibles conflictos de interés.; Protocolo sin registro MiCA ni supervisión en España; los servicios de curación de riesgos pueden ser considerados servicios financieros no autorizados.; El verificador tiene dudas: El protocolo es una entidad de curación de riesgos que opera sobre vaults de Morpho. Aunque los datos de TVL en DefiLlama son públicos, no existe una entidad legal clara, registro MiCA ni supervisión financiera. La falta de transparencia sobre quién gestiona los fondos y la baja rentabilidad neta (revenue) frente a las comisiones totales sugieren un riesgo operativo elevado para un inversor minorista en España.\nCÓMO PARTICIPAR: Acceder a la plataforma Galaxy Curation vía su dashboard en DefiLlama; Depositar activos compatibles (ej. USDC, ETH) en los vaults curados; Mantener la posición para percibir una parte de las fees generadas; Retirar los fondos cuando se desee\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fallos o vulnerabilidades en los contratos de los vaults curados; Disminución del TVL y de las fees; Cambios regulatorios adversos; Pérdida de valor de los activos subyacentes\nFUENTES: https://defillama.com/protocol/galaxy-curation | https://www.cnmv.es",
+  "firstSeenAt": "2026-11-25T19:27:10Z",
+  "lastSeenAt": "2026-12-08T04:29:55Z",
+  "runId": "run-20261208-0429",
+  "aliases": [
+   "web-defillama-com"
+  ]
+ },
+ {
   "name": "Programa de apoyo al emprendimiento del Ayuntamiento de Madrid 2027",
   "category": "startups",
   "subcategory": "programas_publicos",
@@ -19477,6 +19529,11 @@
     "code": "sin_verificacion_independiente",
     "severity": "alta",
     "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
+   },
+   {
+    "code": "sin_verificacion_independiente",
+    "severity": "alta",
+    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
    }
   ],
   "distrust": [],
@@ -19515,7 +19572,7 @@
   "sources": [
    {
     "title": "Pulso · Kraken",
-    "url": "https://www.kraken.com/es/prices/xten"
+    "url": "https://www.kraken.com/es/prices/ants"
    }
   ],
   "discoveredVia": "Pulso · Kraken",
@@ -19527,9 +19584,9 @@
    "verdict": "sin verificar",
    "model": null
   },
-  "discoveredAt": "2026-11-29",
+  "discoveredAt": "2026-12-08",
   "id": "n-xten",
-  "isNew": true,
+  "isNew": false,
   "score": 31,
   "rawScore": 40.9,
   "tier": "descartar",
@@ -19739,13 +19796,20 @@
    "basis": "capital"
   },
   "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
+   "available": true,
+   "changes": {
+    "pulseScore": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-11-29T17:59:06Z"
   },
   "metrics": [
    {
     "t": "2026-11-29T17:59:06Z",
+    "pulseScore": 82.0
+   },
+   {
+    "t": "2026-12-08T04:29:55Z",
     "pulseScore": 82.0
    }
   ],
@@ -19754,10 +19818,10 @@
    "reason": ""
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: XTEN\nCATEGORÍA: lanzamientos · token\nFECHA DE DESCUBRIMIENTO: 2026-11-29\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 31/100 · Descartar\nRIESGO: muy alto\nPLAZO: corto a medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Listado en Kraken aumenta la exposición y potencial de liquidez.; PulseScore de 82 indica un interés positivo en la comunidad.\nMOTIVOS PARA DESCONFIAR: Los tokens recién listados suelen experimentar gran volatilidad de precios.; Escasa información pública sobre el proyecto y su equipo.; Ningún segundo modelo pudo verificar esta ficha en esta ejecución.\nCÓMO PARTICIPAR: Crear una cuenta en Kraken (si no tienes una).; Verificar la identidad según los requisitos de Kraken para residentes españoles.; Depositar fondos (EUR) en la cuenta.; Buscar el token XTEN en el mercado de Kraken.; Realizar una orden de compra del importe deseado (hasta 2000 €).\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio del token.; Problemas técnicos del contrato inteligente.; Baja liquidez que impida vender al precio deseado.; Hackeo o vulnerabilidad del proyecto.\nFUENTES: https://www.kraken.com/es/prices/xten",
+  "alertText": "NOMBRE: XTEN\nCATEGORÍA: lanzamientos · token\nFECHA DE DESCUBRIMIENTO: 2026-12-08\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 31/100 · Descartar\nRIESGO: muy alto\nPLAZO: corto a medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Listado en Kraken aumenta la exposición y potencial de liquidez.; PulseScore de 82 indica un interés positivo en la comunidad.\nMOTIVOS PARA DESCONFIAR: Los tokens recién listados suelen experimentar gran volatilidad de precios.; Escasa información pública sobre el proyecto y su equipo.; Ningún segundo modelo pudo verificar esta ficha en esta ejecución.\nCÓMO PARTICIPAR: Crear una cuenta en Kraken (si no tienes una).; Verificar la identidad según los requisitos de Kraken para residentes españoles.; Depositar fondos (EUR) en la cuenta.; Buscar el token XTEN en el mercado de Kraken.; Realizar una orden de compra del importe deseado (hasta 2000 €).\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio del token.; Problemas técnicos del contrato inteligente.; Baja liquidez que impida vender al precio deseado.; Hackeo o vulnerabilidad del proyecto.\nFUENTES: https://www.kraken.com/es/prices/ants",
   "firstSeenAt": "2026-11-29T17:59:06Z",
-  "lastSeenAt": "2026-11-29T17:59:06Z",
-  "runId": "run-20261129-1759",
+  "lastSeenAt": "2026-12-08T04:29:55Z",
+  "runId": "run-20261208-0429",
   "aliases": [
    "web-kraken-com"
   ]

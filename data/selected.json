@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T13:56:11Z",
+ "generatedAt": "2026-12-08T04:31:28Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -126,13 +126,13 @@
    "hasManual": true
   },
   {
-   "id": "web-uphold-com",
-   "name": "Uphold tokenized securities platform (Europa)",
-   "category": "cripto",
-   "score": 50,
-   "adjustedScore": 50,
-   "risk": "bajo",
-   "officialUrl": "https://uphold.com",
+   "id": "web-aliasrobotics-com",
+   "name": "Alias Robotics",
+   "category": "startups",
+   "score": 52,
+   "adjustedScore": 52,
+   "risk": "medio",
+   "officialUrl": "https://aliasrobotics.com/",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -154,13 +154,13 @@
    "hasManual": false
   },
   {
-   "id": "web-chatgpt-com",
-   "name": "Dot de ChatGPT para organizar el amigo invisible",
-   "category": "ia_tecnologia",
+   "id": "web-uphold-com",
+   "name": "Uphold tokenized securities platform (Europa)",
+   "category": "cripto",
    "score": 50,
    "adjustedScore": 50,
    "risk": "bajo",
-   "officialUrl": "https://chatgpt.com",
+   "officialUrl": "https://uphold.com",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -392,14 +392,12 @@
   }
  },
  "ai": {
-  "used": 1,
+  "used": 0,
   "errors": [],
-  "calls": {
-   "groq": 1
-  }
+  "calls": {}
  },
  "geminiDiagnostic": {
-  "at": "2026-12-07T13:56:18Z",
+  "at": "2026-12-08T04:31:28Z",
   "status": 503,
   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "reason": []
