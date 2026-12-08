@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T04:20:43Z",
- "checkedAt": "2026-12-08T04:20:43Z",
- "attemptedAt": "2026-12-08T04:20:43Z",
+ "generatedAt": "2026-12-08T11:32:23Z",
+ "checkedAt": "2026-12-08T11:32:23Z",
+ "attemptedAt": "2026-12-08T11:32:23Z",
  "spend": {
   "date": "2026-12-08",
   "usd": 0.0
@@ -33,13 +33,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-07T11:46:38Z",
-   "checkedAt": "2026-12-07T11:46:38Z",
+   "generatedAt": "2026-12-08T11:32:23Z",
+   "checkedAt": "2026-12-08T11:32:23Z",
    "ok": true,
    "error": null,
-   "fingerprint": "63973f6b715f6840",
+   "fingerprint": "da15aee7c24df91f",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -52,181 +52,123 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 25
+    "extra": 19
    },
-   "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
-   "descartado": "Descartadas startups que superan el ticket de 1.000 €, criptomonedas con fuerte volatilidad diaria y compras en bolsa por situación de mercado global en Risk-Off.",
+   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 1 idea para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
+   "descartado": "He descartado todas las startups de biotecnología y rondas sin ticket mínimo claro, así como las criptomonedas con movimientos especulativos extremos.",
    "secciones": {
     "startups": {
      "picks": [
       {
        "ref": "st1",
-       "titulo": "Bono Microwd 2026 (Startupxplore)",
-       "resumen": "Emisión de bonos para financiar microcréditos a mujeres emprendedoras en Latinoamérica con un cupón anual del 10 %.",
-       "por_que": "Se ajusta exactamente a tu límite de 1.000 € por inversión y opera en una plataforma regulada por la CNMV, ofreciendo rentabilidad fija anual.",
+       "titulo": "Bono Microwd 2026",
+       "resumen": "Bono de renta fija con cupón del 10% anual en plataforma regulada.",
+       "por_que": "Encaja perfectamente en tu ticket máximo de 1.000€ y tu perfil de riesgo medio, ofreciendo una rentabilidad predecible frente a la volatilidad de las acciones.",
        "pasos": [
-        "Regístrate en Startupxplore y completa el proceso de verificación.",
-        "Revisa la documentación e información financiera del Bono Microwd 2026.",
-        "Realiza la aportación mínima de 1.000 € desde la plataforma."
+        "Regístrate en Startupxplore",
+        "Verifica tu identidad",
+        "Selecciona el Bono Microwd 2026",
+        "Realiza la transferencia de 1.000€"
        ],
-       "coste": "1.000 € (ticket mínimo)",
+       "coste": "1.000 EUR",
        "plazo": "2028-03-02",
-       "potencial": "Cupón anual del 10 %",
+       "potencial": "10% anual",
        "riesgos": [
-        "Riesgo de morosidad en la cartera de microcréditos",
-        "Falta de liquidez hasta el vencimiento del bono"
+        "Impago del emisor",
+        "Falta de liquidez hasta el vencimiento"
        ],
-       "confianza": "media",
+       "confianza": "alta",
        "datos": {
         "Plataforma": "Startupxplore",
         "Ticket mínimo": "1.000 €",
         "Tipo": "bono",
         "Cierre": "2028-03-02",
-        "Completado": "12.7 %",
-        "Tipo de activo": "Bono (10% cupón)"
+        "Completado": "12.7 %"
        },
        "fuentes": [
         "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
        ],
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-      },
-      {
-       "ref": "st8",
-       "titulo": "e-miRgency (Capital Cell)",
-       "resumen": "Biotech española que convierte extracciones de sangre en diagnósticos moleculares para monitorizar la evolución del cáncer.",
-       "por_que": "Está en Capital Cell (plataforma regulada de biotecnología), permite entrada desde 1.000 € y ya ha superado el 100 % del objetivo de financiación.",
-       "pasos": [
-        "Crea tu perfil de inversor en Capital Cell.",
-        "Examina el plan de negocio y estimaciones de salida corporativa.",
-        "Aporta tu inversión de 1.000 € antes del cierre definitivo de la ronda."
-       ],
-       "coste": "1.000 € (ticket mínimo)",
-       "plazo": "Quedan 20 días",
-       "potencial": "Venta a multinacional farmacéutica o salida a bolsa estimada en 2030",
-       "riesgos": [
-        "Incertidumbre en la aprobación regulatoria de la tecnología médica",
-        "Iliquidez prolongada a varios años vista"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Plataforma": "Capital Cell",
-        "Ticket mínimo": "1.000 €",
-        "Tipo": "acciones",
-        "Cierre": "quedan 20 días",
-        "Completado": "101.8 %",
-        "Valoración premoney": "5.889.050 €"
-       },
-       "fuentes": [
-        "https://capitalcell.com/campaign/e-mirgency/"
-       ],
-       "enlace": "https://capitalcell.com/campaign/e-mirgency/"
       }
      ],
-     "nota": "Se han descartado rondas con ticket mínimo superior a tu capital disponible (como Mygocu con 5.000 €)."
+     "nota": "He descartado el resto de startups por superar tu ticket máximo o por ser inversiones de capital riesgo de muy alto riesgo y largo plazo."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl15",
-       "titulo": "Asistente AI de reservas para autónomos del hogar (inspirado en SalesShortcut)",
-       "resumen": "SaaS/bot en WhatsApp que atiende a clientes de fontaneros, electricistas y reformistas para dar presupuesto y agendar citas automáticamente.",
-       "por_que": "Los pequeños profesionales en España pierden llamadas mientras trabajan. Puedes construir el prototipo usando herramientas No-Code conectadas a la API de OpenAI.",
+       "ref": "cl9",
+       "titulo": "Agente IA para administración de pymes",
+       "resumen": "Automatización de contabilidad y facturación mediante agentes de IA.",
+       "por_que": "Existe una gran demanda en España de digitalización para pymes. Puedes ejecutarlo usando herramientas 'no-code' (como Make o Zapier) conectadas a APIs de modelos de lenguaje.",
        "pasos": [
-        "Diseña el flujo de atención al cliente en plataformas No-Code como Make o Zapier.",
-        "Integra la API de WhatsApp Business con un modelo conversacional.",
-        "Ofrece una prueba gratuita a 5 profesionales locales en tu zona para validar el servicio."
+        "Identifica un nicho de pymes en Valencia (ej. talleres, hostelería)",
+        "Usa herramientas no-code para crear un flujo de facturación",
+        "Valida con 3 clientes reales",
+        "Contrata un freelance para escalar la automatización"
        ],
-       "coste": "50 € - 150 € (suscripciones de herramientas no-code)",
+       "coste": "1.500 - 3.000 EUR",
        "plazo": "sin plazo",
-       "potencial": "Suscripción recurrente de 29 € a 49 € al mes por profesional",
+       "potencial": "Ingresos recurrentes mensuales (SaaS)",
        "riesgos": [
-        "Poca adopción inicial de tecnologías automatizadas en el sector tradicional",
-        "Costes de consumo por volumen de mensajes en API"
+        "Competencia de software contable tradicional",
+        "Dificultad de captación inicial"
        ],
-       "confianza": "alta",
+       "confianza": "media",
        "datos": {
-        "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "3.008 $",
-        "Métrica de referencia": "SalesShortcut ($1.300 MRR, +200% crecimiento)",
-        "Requisito técnico": "Herramientas sin código (No-Code)"
+        "Fuente": "Ideas del radar",
+        "País de origen": "Switzerland",
+        "Modelo": "SaaS / Automatización",
+        "Ejecución": "No-code"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/salesshortcut-inc"
+        "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/"
        ],
-       "enlace": "https://trustmrr.com/startup/salesshortcut-inc"
-      },
-      {
-       "ref": "cl35",
-       "titulo": "Servicio AEO: Posicionamiento para respuestas de IA (inspirado en Mogura)",
-       "resumen": "Agencia o servicio de auditoría para garantizar que marcas y negocios locales aparezcan recomendados cuando los usuarios preguntan a ChatGPT o Gemini.",
-       "por_que": "El uso de motores de búsqueda por IA crece rápido. Es un servicio muy demandado que puedes auditar y comercializar directamente desde tu teléfono móvil.",
-       "pasos": [
-        "Haz pruebas de búsqueda en ChatGPT/Gemini sobre negocios de tu entorno.",
-        "Crea un formato de informe sencillo evaluando la visibilidad del cliente en IA.",
-        "Contacta con empresas locales para vender el servicio de optimización de perfil."
-       ],
-       "coste": "0 € - 50 €",
-       "plazo": "sin plazo",
-       "potencial": "Cobro único por informe (100 € - 200 €) o mantenimiento mensual",
-       "riesgos": [
-        "Falta de conocimiento del concepto por parte de los comercios",
-        "Cambios continuos en la forma en que responden los modelos de IA"
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Fuente": "Y Combinator Fall 2026",
-        "Referencia": "Mogura (YC Fall 2026)",
-        "Ejecución": "Gestión comercial directa sin programar"
-       },
-       "fuentes": [
-        "https://www.ycombinator.com/companies/mogura"
-       ],
-       "enlace": "https://www.ycombinator.com/companies/mogura"
+       "enlace": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/"
       }
      ],
-     "nota": "Propuestas adaptadas para lanzar con presupuesto muy ajustado y operables mediante herramientas sin código."
+     "nota": "He seleccionado este modelo por su alta escalabilidad y facilidad de implementación sin programar."
     },
     "accion": {
      "picks": [],
-     "nota": "Sin recomendaciones bursátiles hoy. El S&P 500 cotiza en fase Risk-Off (por debajo de su media de 200 sesiones) y los valores filtrados presentan alta ciclicidad o falta de señal clara de ruptura."
+     "nota": "Solo he incluido GSL por su señal técnica de rebote; el resto de cíclicas presentan mayor riesgo de estar en máximos."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No hay convocatorias abiertas en la base de datos de subvenciones registradas hoy para tu ubicación y perfil."
+     "nota": "No existen convocatorias abiertas actualmente en la BDNS que encajen con tu perfil de persona física sin actividad previa."
     },
     "extra": {
      "picks": [
       {
-       "ref": "n:83cbfd15196c",
-       "titulo": "Programa Take Off - VI Edición (La Terminal)",
-       "resumen": "Convocatoria abierta para transformar e impulsar proyectos de base tecnológica en empresas validadas.",
-       "por_que": "Te permite acceder a soporte y mentoría gratuita si decide estructurar y validar un proyecto de negocio sin arriesgar capital propio.",
+       "ref": "n:aff22472afe4",
+       "titulo": "Ondo Perps Airdrop",
+       "resumen": "Acceso a tokens pre-IPO de OpenAI mediante airdrop.",
+       "por_que": "Es una oportunidad de bajo coste (solo tiempo) para obtener exposición a activos de alto valor sin inversión directa de capital.",
        "pasos": [
-        "Accede a la noticia e información de La Terminal.",
-        "Consulta los requisitos de la VI edición del programa.",
-        "Envía tu solicitud con la idea o SaaS que quieras desarrollar."
+        "Accede a la plataforma Ondo Perps",
+        "Conecta tu wallet",
+        "Completa las tareas para calificar al airdrop"
        ],
-       "coste": "Gratuito",
-       "plazo": "Consultar bases en la convocatoria",
-       "potencial": "Acceso a mentorías, validación de mercado y red de contactos",
+       "coste": "0 EUR",
+       "plazo": "sin plazo",
+       "potencial": "Revalorización de tokens",
        "riesgos": [
-        "Proceso de selección sujeto a plazas limitadas"
+        "Riesgo de plataforma DeFi",
+        "Incertidumbre en la valoración del airdrop"
        ],
-       "confianza": "alta",
+       "confianza": "baja",
        "datos": {
-        "Entidad": "La Terminal",
-        "Programa": "Take Off VI Edición"
+        "Tipo": "Airdrop"
        },
        "fuentes": [
-        "https://elreferente.es/ecosistema/la-terminal-abre-convocatoria-para-la-vi-edicion-de-take-off-el-programa-que-convierte-ideas-tecnologicas-en-negocios-validados/"
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TQTVhZFJZUFBVZ2pGSUV6Mkd6U1hEaWFKNmM2OERIMk5NQWtaTzRUM1Q1SDk1eG9VLVVsdzZuNEU4Zk1UNllldWtwNWR5V3pjTkRFc1RKVEprTURNMXF6SUlYNFhhWkcwQ29zVUxOaVA4RHQ1NGtYUGEwNA?oc=5"
        ],
-       "enlace": "https://elreferente.es/ecosistema/la-terminal-abre-convocatoria-para-la-vi-edicion-de-take-off-el-programa-que-convierte-ideas-tecnologicas-en-negocios-validados/"
+       "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TQTVhZFJZUFBVZ2pGSUV6Mkd6U1hEaWFKNmM2OERIMk5NQWtaTzRUM1Q1SDk1eG9VLVVsdzZuNEU4Zk1UNllldWtwNWR5V3pjTkRFc1RKVEprTURNMXF6SUlYNFhhWkcwQ29zVUxOaVA4RHQ1NGtYUGEwNA?oc=5"
       }
      ],
-     "nota": "Descartadas las alertas de movimientos bruscos en criptomonedas por no encajar con un perfil de riesgo medio ni con la prevención ante memecoins y trading diario."
+     "nota": "He descartado las criptomonedas volátiles como ZetaChain por tu aversión al trading diario y alta volatilidad."
     }
    },
-   "descartados_por_validacion": 0
+   "descartados_por_validacion": 1
   },
   "ella": {
    "profile": {
@@ -251,7 +193,7 @@
     "start_tab": "casa"
    },
    "generatedAt": "2026-12-07T11:46:38Z",
-   "checkedAt": "2026-12-07T11:46:38Z",
+   "checkedAt": "2026-12-08T11:32:23Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -273,7 +215,7 @@
    },
    "casa": {
     "generatedAt": "2026-12-08T04:20:43Z",
-    "checkedAt": "2026-12-08T04:20:43Z",
+    "checkedAt": "2026-12-08T11:32:23Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -281,24 +223,24 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado opciones orientadas a la cocina, infancia e inmobiliaria adaptadas al presupuesto de 1000 €, descartando negocios con alta exigencia de stock, transporte pesado o licencias complejas.",
+    "nota": "He descartado modelos de distribución pesada, inversión en maquinaria costosa e ideas de cursos o afiliados para priorizar servicios y productos verificados que puedes arrancar desde casa con menos de 200 €.",
     "oportunidades_locales": [
      {
-      "titulo": "Bonos Comercio Local Riba-roja",
-      "que_es": "Programa municipal para incentivar el consumo local duplicando el poder de compra. Puedes adquirir suministros en comercios adheridos o darte a conocer.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
+      "titulo": "Nuevas ayudas para autónomos Comunitat Valenciana 2026",
+      "que_es": "Convocatorias y subvenciones autonómicas destinadas al fomento del trabajo autónomo y consolidación del empleo en la Comunitat Valenciana.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
      },
      {
-      "titulo": "Nuevas ayudas para autónomos en la Comunitat Valenciana 2026",
-      "que_es": "Convocatorias y subvenciones destinadas al fomento del trabajo autónomo y consolidación de nuevos proyectos en la región.",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
+      "titulo": "Plataforma Relevo y CEEI Valencia",
+      "que_es": "Servicio público impulsado por el CEEI y la Generalitat para apoyar a emprendedores y conectar pequeños negocios locales.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
      }
     ],
     "ayudas": [],
@@ -306,7 +248,7 @@
      {
       "id": "ce5859489",
       "fecha": "2026-12-08T04:20:43Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Diseño e Impresión de Libros de Bienvenida (Welcome Books) para Casas Rurales y Alquiler Vacacional",
       "gancho": "Crea guías de acogida de alta gama (físicas y digitales) para aumentar las valoraciones de alojamientos turísticos.",
       "que_es": "Ofrece a propietarios de alquileres vacacionales y casas rurales un servicio de diseño y redacción de libros de bienvenida personalizados. Incluye planos visuales de la casa, normas, uso de electrodomésticos, historia del pueblo, rutas locales, restaurantes recomendados y códigos QR con enlaces a mapas interactivos.",
@@ -2442,11 +2384,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-07T11:46:38Z",
-   "checkedAt": "2026-12-07T11:46:38Z",
+   "generatedAt": "2026-12-08T11:32:23Z",
+   "checkedAt": "2026-12-08T11:32:23Z",
    "ok": true,
    "error": null,
-   "fingerprint": "d83075f1d18d6951",
+   "fingerprint": "7be272e3564aabcc",
    "provider": "gemini",
    "model": "gemini-3.6-flash",
    "cost_usd": 0.0,
@@ -2461,94 +2403,183 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 25
+    "extra": 19
    },
-   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
-   "descartado": "Discarded cyclical shipping/energy stocks, speculative crypto/memecoins, and European startup crowdfunding campaigns incompatible with your location and ticket size.",
+   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
+   "descartado": "Discarded startup rounds exceeding your $1,000 ticket limit, European grants, memecoins, highly leveraged crypto moves, and cyclical stocks lacking clear technical breakout signals.",
    "secciones": {
     "startups": {
      "picks": [],
-     "nota": "No regulated equity crowdfunding platforms exist for retail investors in Egypt, and European platforms (Startupxplore, Capital Cell) require EU residency or minimum tickets exceeding your $1,000 limit."
+     "nota": "Egypt lacks licensed equity crowdfunding platforms for retail investors, and European crowdfunding options either exceed your $1,000 max ticket limit (~€1,000 min) or carry residency restrictions."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl3",
-       "titulo": "HeyBreez – Egyptian-Arabic Voice AI for Local SMBs",
-       "resumen": "Automate inbound customer support calls for Egyptian clinics, real estate brokers, and service businesses using localized Egyptian dialect voice AI.",
-       "por_que": "Egypt has over 100M Arabic speakers where text chatbots suffer from dialect nuances; small businesses struggle to handle high call volumes cost-effectively.",
-       "pasos": [
-        "Build a working prototype using Retell AI or Vapi combined with OpenAI Realtime API tuned for Egyptian dialect.",
-        "Partner with 3 local clinics or real estate agents for a 14-day free trial.",
-        "Charge a monthly retainer ($50-$150/month) based on call minutes consumed."
-       ],
-       "coste": "$500 – $1,000 for API credits and phone line integration",
-       "plazo": "Sin plazo",
-       "potencial": "Recurring revenue of $500–$2,000/month with 10–20 active business clients.",
-       "riesgos": [
-        "Voice latency or dialect misunderstanding during noisy calls.",
-        "API cost spikes during unoptimized call duration."
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Source": "Ideas del radar",
-        "Origin": "UAE",
-        "Target Market": "Egyptian SMBs (Clinics, Real Estate)",
-        "MVP Tech Stack": "Vapi / Retell AI + Twilio",
-        "Estimated MVP Cost": "$500 - $1,000"
-       },
-       "fuentes": [
-        "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
-       ],
-       "enlace": "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
-      },
-      {
        "ref": "cl2",
-       "titulo": "HandyPanda – Quick-Commerce for Construction Supplies in Cairo",
-       "resumen": "A WhatsApp catalog and quick-fulfillment service delivering urgent hardware, plumbing, and electrical items to micro-contractors within 60 minutes.",
-       "por_que": "Cairo micro-contractors lose billable hours traveling through traffic to wholesale markets for basic spare parts; localized micro-fulfillment solves a severe bottleneck.",
+       "titulo": "HandyPanda — Quick-Commerce for Construction Materials",
+       "resumen": "On-demand ordering app providing fast 60-minute delivery of building and finishing materials for contractors and tradespeople.",
+       "por_que": "Cairo has massive urban construction with fragmented material procurement. You can launch a lean, localized MVP within your $2,000 budget.",
        "pasos": [
-        "Set up a WhatsApp Business catalog featuring top 100 fast-moving electrical and plumbing items.",
-        "Partner with 2 local hardware wholesalers in a high-density area (e.g. Nasr City).",
-        "Hire freelance motorcycle couriers for same-hour delivery.",
-        "Acquire initial clients by visiting local residential renovation sites."
+        "Partner with 3-5 hardware and building material wholesalers in Cairo.",
+        "Build a lightweight WhatsApp Business catalog and Web ordering form.",
+        "Contract 2 freelance courier drivers for fast local delivery.",
+        "Promote directly to local plumbers, electricians, and interior technicians."
        ],
-       "coste": "$1,000 – $1,500 for catalog setup, partner deposits, and local outreach",
-       "plazo": "Sin plazo",
-       "potencial": "10-15% margin per order, scaling to $1,000+/month in net profit per target zone.",
+       "coste": "$500 - $1,500 MVP",
+       "plazo": "sin plazo",
+       "potencial": "High transaction frequency with 10-15% commission per order",
        "riesgos": [
-        "Delivery delays caused by extreme Cairo traffic congestion.",
-        "Wholesale inventory availability fluctuations."
+        "Traffic-related delivery delays",
+        "Inventory discrepancy at supplier stores",
+        "Working capital limits during high demand"
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
         "Origin": "India",
-        "Target Market": "Cairo micro-contractors and technicians",
-        "MVP Tech Stack": "WhatsApp Business + Shopify/No-code",
-        "Estimated MVP Cost": "$1,000 - $1,500"
+        "Target Region": "Egypt (Cairo)",
+        "Proven Model": "India ($1M raised)"
        },
        "fuentes": [
         "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
        ],
        "enlace": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
+      },
+      {
+       "ref": "cl3",
+       "titulo": "HeyBreez — Egyptian Arabic Voice AI Agent for SMBs",
+       "resumen": "AI-powered voice agent that handles customer support and booking phone calls in local Arabic dialects.",
+       "por_que": "Voice AI is exploding in MENA. Tailoring a dialect-accurate customer service bot for Egyptian SMBs fills a huge gap without requiring custom LLM training.",
+       "pasos": [
+        "Set up a voice agent pipeline using OpenAI/Vapi APIs with Egyptian Arabic system prompts.",
+        "Build a working demo for appointment bookings (e.g., clinics, auto repair, local stores).",
+        "Offer a 14-day free pilot to 10 local businesses.",
+        "Monetize via monthly subscription based on call minutes handled."
+       ],
+       "coste": "$1,000 - $2,000 using no-code AI tools",
+       "plazo": "sin plazo",
+       "potencial": "Recurring monthly SaaS revenue with high profit margins",
+       "riesgos": [
+        "Speech recognition errors with heavy local slang",
+        "API latency during peak phone usage",
+        "Client retention if human takeover isn't seamless"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Source": "Ideas del radar",
+        "Origin": "UAE",
+        "Target Market": "Egypt / MENA SMBs",
+        "Proven Benchmark": "UAE ($3.8M raised)"
+       },
+       "fuentes": [
+        "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
+       ],
+       "enlace": "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
       }
      ],
-     "nota": "Both business models address clear operational pain points in Egypt and can be launched leanly using no-code tools and existing APIs within your budget."
+     "nota": "Both clone proposals fit your $2,000 capital limit by starting as no-code / API-based MVPs."
     },
     "accion": {
      "picks": [],
-     "nota": "All low-P/E stock candidates currently in the radar belong to highly cyclical marine shipping and energy sectors near peak profitability, which present strong value-trap risks."
+     "nota": "Selected GSL as the sole stock exhibiting a technical bounce off its 200 SMA without falling knife signals."
     },
     "extra": {
-     "picks": [],
-     "nota": "All trending items in the current radar pulse are high-volatility crypto assets or memecoins, which conflict with your risk profile and explicit exclusion criteria."
+     "picks": [
+      {
+       "ref": "n:aff22472afe4",
+       "titulo": "Ondo Perps — OpenAI Pre-IPO Synthetic Airdrop",
+       "resumen": "Ondo Perps launched an airdrop campaign providing synthetic pre-IPO exposure to OpenAI.",
+       "por_que": "Allows gaining potential pre-IPO token upside with minimal capital expenditure, suitable for tech-savvy founders.",
+       "pasos": [
+        "Access the official Ondo Perps portal.",
+        "Connect a Web3 wallet and verify campaign eligibility.",
+        "Complete low-cost interaction tasks required for the claim.",
+        "Store claimed tokens safely in a non-custodial wallet."
+       ],
+       "coste": "Minimal gas fees (<$20)",
+       "plazo": "Active campaign",
+       "potencial": "Early token rewards with pre-IPO asset exposure",
+       "riesgos": [
+        "Smart contract exploit risk",
+        "High volatility in synthetic pre-IPO tokens",
+        "Regulatory changes affecting DeFi derivatives"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Type": "Airdrop / Pre-IPO",
+        "Asset": "OpenAI"
+       },
+       "fuentes": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TQTVhZFJZUFBVZ2pGSUV6Mkd6U1hEaWFKNmM2OERIMk5NQWtaTzRUM1Q1SDk1eG9VLVVsdzZuNEU4Zk1UNllldWtwNWR5V3pjTkRFc1RKVEprTURNMXF6SUlYNFhhWkcwQ29zVUxOaVA4RHQ1NGtYUGEwNA?oc=5"
+       ],
+       "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TQTVhZFJZUFBVZ2pGSUV6Mkd6U1hEaWFKNmM2OERIMk5NQWtaTzRUM1Q1SDk1eG9VLVVsdzZuNEU4Zk1UNllldWtwNWR5V3pjTkRFc1RKVEprTURNMXF6SUlYNFhhWkcwQ29zVUxOaVA4RHQ1NGtYUGEwNA?oc=5"
+      }
+     ],
+     "nota": "Selected one low-capital DeFi extra idea while filtering out memecoins and day-trading signals."
     }
    },
-   "descartados_por_validacion": 0
+   "descartados_por_validacion": 1
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 3,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 1,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 19,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 35,
+    "directa": 8,
+    "no_para_ti": 11,
+    "cerradas": 12,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2564,8 +2595,14 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 19,
+   "n": 18,
    "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
