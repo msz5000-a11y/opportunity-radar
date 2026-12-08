@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T04:31:28Z",
+ "generatedAt": "2026-12-08T18:55:46Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,9 +40,36 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 93,
+ "studied": 98,
  "selected": [],
  "nearMisses": [
+  {
+   "id": "web-traderepublic-com",
+   "name": "Cuenta Conjunta Trade Republic 2,53% TAE",
+   "category": "lanzamientos",
+   "score": 68,
+   "adjustedScore": 68,
+   "risk": "medio",
+   "officialUrl": "https://traderepublic.com/es-es",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": true,
+    "vigente": true
+   },
+   "passed": 8,
+   "failed": [
+    "Nota del radar de 70/100 o más"
+   ],
+   "hasManual": true
+  },
   {
    "id": "web-adra-riojaalta-org",
    "name": "Convocatoria LEADER Rioja Alta 2026",
@@ -101,8 +128,8 @@
    "id": "web-laterminal-zaragoza-es",
    "name": "Take Off – VI edición",
    "category": "startups",
-   "score": 63,
-   "adjustedScore": 63,
+   "score": 64,
+   "adjustedScore": 64,
    "risk": "bajo",
    "officialUrl": "https://laterminal.zaragoza.es/",
    "minEntry": 0,
@@ -133,34 +160,6 @@
    "adjustedScore": 52,
    "risk": "medio",
    "officialUrl": "https://aliasrobotics.com/",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": false
-  },
-  {
-   "id": "web-uphold-com",
-   "name": "Uphold tokenized securities platform (Europa)",
-   "category": "cripto",
-   "score": 50,
-   "adjustedScore": 50,
-   "risk": "bajo",
-   "officialUrl": "https://uphold.com",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -327,79 +326,145 @@
   "web-laterminal-zaragoza-es": {
    "segundaOpinion": {
     "veredicto": "confirmada",
-    "motivo": "Participación gratuita y sin costes según ficha",
+    "motivo": "Programa gratuito con mentoría y Demo Day, sin costes ni riesgos financieros.",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "No hay salida financiera directa; solo posibilidad de atraer inversión tras Demo Day"
+    "explicacion": "No hay recompensa económica directa; el beneficio es la visibilidad ante inversores y la posibilidad de atraer financiación externa."
    },
-   "resumen": "Programa intensivo de 11 semanas en La Terminal (Zaragoza) que valida ideas tecnológicas mediante mentorías y Demo Day. La participación es gratuita para 10 proyectos seleccionados.",
+   "resumen": "Programa intensivo gratuito de 11 semanas en La Terminal (Zaragoza) que valida ideas tecnológicas mediante mentoría y formación, culminando en un Demo Day ante inversores.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Revisar criterios de selección en la convocatoria",
-    "Preparar una presentación clara de la idea tecnológica",
-    "Rellenar el formulario oficial antes del 13‑12‑2026",
-    "Confirmar que el proyecto cumple con requisitos de equipo y ubicación"
+    "Verificar la convocatoria y criterios de selección en la web oficial (https://laterminal.zaragoza.es/).",
+    "Leer los requisitos de equipo y preparación previa a la inscripción.",
+    "Preparar una presentación clara de la idea (problema, solución, mercado).",
+    "Completar el formulario de inscripción antes del 13‑12‑2026."
    ],
    "pasos": [
     {
      "titulo": "Revisar convocatoria",
-     "detalle": "Consultar la web oficial y los requisitos de selección",
-     "tiempo": "1 día"
+     "detalle": "Acceder a la web oficial y leer los criterios de selección y requisitos de equipo.",
+     "tiempo": "1 h"
     },
     {
      "titulo": "Preparar pitch",
-     "detalle": "Elaborar presentación de problema, solución y mercado",
-     "tiempo": "2-3 días"
+     "detalle": "Elaborar una presentación de 5‑10 minutos que describa problema, solución, mercado y modelo de negocio.",
+     "tiempo": "3 h"
     },
     {
      "titulo": "Completar formulario",
-     "detalle": "Rellenar el formulario de inscripción en la web oficial",
-     "tiempo": "1 día"
+     "detalle": "Rellenar el formulario de inscripción con datos del equipo y la idea.",
+     "tiempo": "1 h"
     },
     {
-     "titulo": "Esperar selección",
-     "detalle": "Esperar la comunicación de selección (29‑12‑2026)",
-     "tiempo": "1-2 semanas"
+     "titulo": "Preparar MVP",
+     "detalle": "Desarrollar un prototipo funcional o pruebas de concepto que demuestre la viabilidad de la idea.",
+     "tiempo": "variable (depende del proyecto)"
     },
     {
-     "titulo": "Participar en el programa",
-     "detalle": "Asistir a las 11 sesiones y al Demo Day",
-     "tiempo": "11 semanas"
+     "titulo": "Asistir a sesiones",
+     "detalle": "Participar en las 11 sesiones semanales de mentoría y formación.",
+     "tiempo": "11 semanas (≈ 440 h)"
     }
    ],
-   "planDeSalida": "La salida se produce si se consigue inversión tras el Demo Day; si no, no hay pérdidas económicas y se puede abandonar sin coste.",
+   "planDeSalida": "Al finalizar el programa, si se logra captar inversión en el Demo Day, se procede a la ronda de financiación; si no, se concluye el proyecto tras las 11 semanas.",
    "senalesDeAlarma": [
-    "No ser seleccionado",
-    "Falta de tiempo para dedicar 11 semanas",
-    "MVP no viable",
-    "Inversores no interesados"
+    "No ser seleccionado tras la convocatoria.",
+    "No conseguir inversores o interés en el Demo Day.",
+    "No poder dedicar el tiempo requerido a las sesiones."
    ],
    "erroresTipicos": [
-    "No preparar un pitch sólido",
-    "No cumplir requisitos de equipo",
-    "No dedicar tiempo suficiente al programa",
-    "No seguir la mentoría"
+    "No preparar un pitch sólido.",
+    "No cumplir con los requisitos de equipo (máximo 4 personas).",
+    "No dedicar tiempo suficiente a la preparación del MVP."
    ],
-   "fiscalidad": "Como no hay ingresos, no hay IRPF a declarar. Si se obtuviera inversión, se trataría como ganancia patrimonial. Recomiendo consultar con asesor fiscal.",
-   "tiempoNecesario": "11 semanas de trabajo intensivo + 2-3 días de preparación previa",
+   "fiscalidad": "Los ingresos potenciales de una inversión futura se tratarían como ganancia patrimonial y tributarían al IRPF (19‑23 % según tramo). No hay impuestos inmediatos por la participación en el programa. Se recomienda confirmar con un asesor fiscal.",
+   "tiempoNecesario": "≈ 460 h (11 semanas de 40 h + 20 h de preparación previa).",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-12-07T13:56:18Z",
-   "fichaScore": 63
+   "generadoEn": "2026-12-08T18:55:55Z",
+   "fichaScore": 64
+  },
+  "web-traderepublic-com": {
+   "segundaOpinion": {
+    "veredicto": "confirmada",
+    "motivo": "Cuenta gratuita con 2,53 % TAE y sin comisiones, regulada y disponible en España",
+    "contradicciones": []
+   },
+   "viaDeBeneficio": {
+    "existe": true,
+    "explicacion": "Depositar fondos en la cuenta conjunta y recibir el 2,53 % TAE como intereses sin costes adicionales"
+   },
+   "resumen": "Cuenta conjunta gratuita de Trade Republic con 2,53 % TAE sin comisiones. Permite ahorrar y generar intereses sin coste de apertura.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Confirmar que la cuenta está disponible en España",
+    "Verificar que la TAE es 2,53 % y que no existen comisiones ocultas",
+    "Revisar que la entidad está autorizada por BaFin y CNMV"
+   ],
+   "pasos": [
+    {
+     "titulo": "Acceder a la web",
+     "detalle": "Abrir https://traderepublic.com/es-es",
+     "tiempo": "1 min"
+    },
+    {
+     "titulo": "Registrarse",
+     "detalle": "Crear cuenta con correo y datos personales",
+     "tiempo": "3 min"
+    },
+    {
+     "titulo": "Verificar identidad",
+     "detalle": "Subir DNI y completar proceso de KYC",
+     "tiempo": "5 min"
+    },
+    {
+     "titulo": "Seleccionar cuenta conjunta",
+     "detalle": "Elegir la opción de cuenta conjunta gratuita",
+     "tiempo": "1 min"
+    },
+    {
+     "titulo": "Depositar fondos",
+     "detalle": "Transferir el importe deseado (puede ser 0 €)",
+     "tiempo": "2 min"
+    },
+    {
+     "titulo": "Confirmar intereses",
+     "detalle": "Revisar que la cuenta muestra el 2,53 % TAE",
+     "tiempo": "1 min"
+    }
+   ],
+   "planDeSalida": "Los fondos y los intereses pueden retirarse en cualquier momento sin penalización ni comisiones adicionales. Si el TAE baja o el producto se cierra, basta con retirar el dinero.",
+   "senalesDeAlarma": [
+    "Reducción del TAE a valores inferiores a 2,53 %",
+    "Aparición de comisiones no anunciadas",
+    "Cierre del producto por parte de la entidad"
+   ],
+   "erroresTipicos": [
+    "No comprobar que la cuenta es gratuita",
+    "Asumir que el 2,53 % TAE es fijo",
+    "No revisar las condiciones de retiro"
+   ],
+   "fiscalidad": "Los intereses se consideran rendimientos del capital mobiliario y tributan en la base del ahorro del IRPF. Se deben declarar en la declaración de la renta. Se recomienda confirmar con un asesor fiscal.",
+   "tiempoNecesario": "Algunas horas para registro y verificación; gestión mínima posterior",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": true,
+   "generadoEn": "2026-12-08T18:55:49Z",
+   "fichaScore": 68
   }
  },
  "ai": {
-  "used": 0,
+  "used": 2,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 2
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-08T04:31:28Z",
-  "status": 503,
-  "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "reason": []
+  "at": "2026-12-08T18:55:55Z",
+  "status": 200
  }
 }
