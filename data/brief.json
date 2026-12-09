@@ -1,10 +1,10 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T22:38:18Z",
- "checkedAt": "2026-12-08T22:38:18Z",
- "attemptedAt": "2026-12-08T22:38:18Z",
+ "generatedAt": "2026-12-09T05:40:36Z",
+ "checkedAt": "2026-12-09T05:40:36Z",
+ "attemptedAt": "2026-12-09T05:40:36Z",
  "spend": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "usd": 0.0
  },
  "profiles": {
@@ -214,8 +214,8 @@
     "extra": 25
    },
    "casa": {
-    "generatedAt": "2026-12-08T22:38:18Z",
-    "checkedAt": "2026-12-08T22:38:18Z",
+    "generatedAt": "2026-12-09T05:40:36Z",
+    "checkedAt": "2026-12-09T05:40:36Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -223,14 +223,14 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 1,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "Buscadas y descartadas ideas de revender ropa usada o franquicias con inventario alto por requerir espacio físico e inversión elevada.",
+    "nota": "He buscado opciones de baja inversión validadas internacionalmente y he descartado servicios con alta necesidad de stock o logística compleja, enfocándome en cocina artesanal bajo pedido, kits creativos infantiles y redacción B2B inmobiliaria.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
@@ -246,9 +246,59 @@
     "ayudas": [],
     "ideas": [
      {
+      "id": "ccee69ade",
+      "fecha": "2026-12-09T05:40:36Z",
+      "nueva": true,
+      "titulo": "Servicio de 'Ghostwriting' y Redacción de Contenidos Estratégicos en LinkedIn para Profesionales Inmobiliarios",
+      "gancho": "Ayuda a agentes e inmobiliarias a posicionar su marca personal y captar propietarios redactando sus publicaciones.",
+      "que_es": "Ofreces un servicio mensual de redacción de publicaciones en LinkedIn para profesionales inmobiliarios. Realizas una entrevista breve de 30 minutos a la semana para captar su experiencia y conviertes sus ideas en 3 a 5 publicaciones semanales que atraigan a propietarios y compradores.",
+      "casos": [
+       {
+        "quien": "Redak",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 33.572 $ en 30 días",
+        "url": "https://trustmrr.com/startup/redak"
+       }
+      ],
+      "por_que_tu": "Al conocer bien el sector inmobiliario y tener buen gusto por la comunicación visual, entiendes el lenguaje del mercado y lo que busca un cliente.",
+      "como_empezar": [
+       "Semana 1: Optimiza tu propio perfil de LinkedIn enfocándolo a 'Redactora de contenidos inmobiliarios'.",
+       "Semana 2: Diseña 3 plantillas de publicaciones (análisis de zona, caso de éxito de venta, consejo al propietario).",
+       "Semana 3: Contacta por mensaje directo con 20 agentes inmobiliarios locales proponiéndoles una prueba gratuita de 2 publicaciones.",
+       "Semana 4: Cierra tus dos primeros clientes con tarifa mensual fija."
+      ],
+      "coste_inicial": "0 € - 30 € (cuenta de LinkedIn y herramientas de edición gratuitas)",
+      "herramientas": [
+       "LinkedIn",
+       "ChatGPT / Claude como asistente de borradores",
+       "Canva para carruseles visuales si el cliente lo requiere"
+      ],
+      "precio": "150 € - 250 € al mes por cliente (incluye 12-16 publicaciones semanales)",
+      "primeras_clientas": [
+       "Agentes inmobiliarios independientes de Valencia y comarca",
+       "Pequeñas agencias locales que no tienen tiempo para llevar sus redes sociales profesionales"
+      ],
+      "ingresos_posibles": "Estimación prudente: 450 € a 900 € al mes gestionando 3-4 clientes a tiempo parcial",
+      "horas_semana": "8 - 12 horas",
+      "tramites": [
+       "Alta en autónomos (epígrafe servicios de redacción/publicidad)",
+       "Emisión de facturas con IVA (21%) e IRPF"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Falta de constancia del cliente al facilitar información en la entrevista semanal",
+       "Necesidad de mantener una voz auténtica para cada profesional"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "inmobiliaria",
+       "diseño"
+      ]
+     },
+     {
       "id": "c5f45a203",
       "fecha": "2026-12-08T22:38:18Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Organización de Fiestas y Talleres 'Mini Chef Creativo' a Domicilio para Cumpleaños Infantiles",
       "gancho": "Experiencia de repostería y cocina artística infantil en casa, donde los niños decoran sus propios pasteles y galletas mientras se divierten.",
       "que_es": "Llevas a cabo talleres interactivos de 1,5 a 2 horas para cumpleaños o eventos familiares. Llevas los bizcochos/galletas ya horneados, delantales, mangas pasteleras y toppings de colores para que los niños experimenten, decoren y se lleven su creación empaquetada a casa.",
@@ -303,7 +353,7 @@
      {
       "id": "c5260ba1e",
       "fecha": "2026-12-08T22:38:18Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Diseño de Códigos QR Artísticos e Ilustrados con IA para Comercio Local, Inmobiliarias y Eventos",
       "gancho": "Convierte códigos QR aburridos en obras de arte visuales integradas en la marca de negocios locales, folletos y menús.",
       "que_es": "Utilizas herramientas de generación visual con IA (como modelos de difusió o QR Code AI) para crear códigos QR totalmente escaneables pero fusionados con ilustraciones artísticas, logotipos o temas específicos (arte floral, casas para inmobiliarias, motivos gastronómicos para restaurantes). Los vendes como archivos de alta resolución para cartelería e impresiones.",
@@ -2298,55 +2348,6 @@
       "temas": [
        "cocina"
       ]
-     },
-     {
-      "id": "c9559eb2d",
-      "fecha": "2026-12-04T04:59:21Z",
-      "nueva": false,
-      "titulo": "Servicio de Diseño Visual y Creación de Packs de Contenido para Redes Sociales de Negocios Locales",
-      "gancho": "Ayuda a pequeños comercios y profesionales a destacar en redes con gráficos y carruseles visuales de alta calidad.",
-      "que_es": "Diseñas desde casa plantillas personalizadas, carruseles educativos e infografías para Instagram y LinkedIn orientados a pequeñas tiendas, inmobiliarias y profesionales independientes que no tienen tiempo para crear sus publicaciones.",
-      "casos": [
-       {
-        "quien": "Redak",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 30.141 $ en 30 días",
-        "url": "https://trustmrr.com/startup/redak"
-       }
-      ],
-      "por_que_tu": "Aprovechas tus conocimientos de diseño gráfico e inmobiliaria para ofrecer soluciones estéticas a negocios de tu entorno.",
-      "como_empezar": [
-       "Semana 1: Crea 3 plantillas de muestra (carruseles de Instagram y posts de LinkedIn) en Canva Pro.",
-       "Semana 2: Define 2 packs cerrados (ej. Pack 8 publicaciones/mes + plantillas editables).",
-       "Semana 3: Ofrece una auditoría gráfica gratuita a 5 negocios locales de tu zona.",
-       "Semana 4: Cierra tus 2 primeros clientes mensuales y programa el contenido usando herramientas gratuitas."
-      ],
-      "coste_inicial": "30 € (suscripción a herramientas de diseño y dominio web opcional).",
-      "herramientas": [
-       "Canva Pro / Figma",
-       "Metricool (para programación gratuita)",
-       "WhatsApp Business"
-      ],
-      "precio": "150 € a 300 € al mes por cliente (incluye 8 a 12 gráficos y guiones breves).",
-      "primeras_clientas": [
-       "Contacta con inmobiliarias pequeñas o comercios de Riba-roja que tengan Instagram descuidado.",
-       "Publica ejemplos de 'Antes y Después' en LinkedIn ofreciendo demostraciones sin compromiso."
-      ],
-      "ingresos_posibles": "Estimación prudente: 450 € a 900 €/mes con solo 3 a 4 clientes fijos recurrentes.",
-      "horas_semana": "10 a 15 horas a la semana desde casa.",
-      "tramites": [
-       "Alta en el IAE como diseñadora/servicios publicitarios.",
-       "Emisión de facturas con IVA (21%) e IRPF a clientes en España."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Falta de feedback rápido del cliente para validar contenidos.",
-       "Competencia de agencias grandes (mitigado con trato cercano y precios locales)."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "diseño"
-      ]
      }
     ]
    },
@@ -2536,7 +2537,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 19,
+   "n": 17,
    "err": null
   }
  },
