@@ -9491,6 +9491,382 @@
   ]
  },
  {
+  "name": "Revocación de aprobaciones USDC en Unlock DAO (Base)",
+  "category": "cripto",
+  "subcategory": "seguridad",
+  "kind": "pasiva",
+  "description": "Los usuarios con USDC en la red Base pueden revocar las aprobaciones abiertas al contrato de Unlock DAO, evitando que atacantes drenen sus fondos. La medida es recomendada tras la detección de 83 wallets vulnerables. No implica inversión, solo una acción de seguridad.",
+  "officialUrl": "https://thedefiant.io/news/hacks/unlock-dao-takeover-drained-usdc-from-eight-wallets",
+  "participateUrl": "https://revoke.cash/",
+  "country": "global",
+  "spainAvailability": "si",
+  "spainNotes": "Disponible para cualquier usuario con wallet en Base, sin restricciones específicas para España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Posibles tarifas de gas al enviar la transacción de revocación",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No aplica, no hay activo financiero que liquidar",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "Reduce el riesgo de pérdida de USDC al eliminar aprobaciones abiertas que pueden ser explotadas por atacantes.",
+  "difficulty": "baja",
+  "timeNeeded": "Unos minutos usando la interfaz de la wallet o herramientas como revoke.cash",
+  "subscores": {
+   "novedad": {
+    "v": 2.5,
+    "why": "Revocar aprobaciones de tokens es una práctica de seguridad conocida · Verificador: La revocación de permisos es una medida de higiene digital estándar en DeFi.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 6.5,
+    "why": "Puede evitar el drenaje de USDC de wallets con aprobaciones abiertas · Verificador: Previene la pérdida total de fondos en wallets comprometidas por aprobaciones excesivas.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 0.5,
+    "why": "No hay mercado financiero asociado a la acción de revocación · Verificador: No es una oportunidad de mercado, sino una medida de mitigación de riesgos.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 5.5,
+    "why": "Sandworm Labs investigó y alertó sobre las aprobaciones abiertas · Verificador: Sandworm Labs es una entidad reconocida en investigación de seguridad blockchain.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 0.5,
+    "why": "No se requiere financiación para revocar aprobaciones · Verificador: No aplica, es una acción de usuario.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 2.0,
+    "why": "La alerta se difundió en medios cripto como The Defiant · Verificador: La alerta ha sido difundida por medios especializados en el ecosistema cripto. · Discrepancia entre modelos (2 vs 5): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 4.0,
+    "why": "83 wallets aún tenían aprobaciones abiertas al 7‑dic · Verificador: Afecta a un número limitado de usuarios (83 wallets identificadas).",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 8.5,
+    "why": "Existen múltiples wallets y herramientas para revocar aprobaciones · Verificador: Existen herramientas seguras y auditadas como revoke.cash o los dashboards nativos de wallets.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 8.5,
+    "why": "Proceso simple a través de la interfaz de la wallet, bajo riesgo técnico · Verificador: El riesgo es bajo si se utilizan interfaces oficiales y verificadas.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 9.5,
+    "why": "No implica inversión de capital, riesgo financiero mínimo · Verificador: No hay inversión, solo coste de gas (mínimo).",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.5,
+    "why": "Cualquier usuario con wallet en Base puede revocar, sin restricciones para España · Verificador: Acceso global sin restricciones geográficas.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 0.0,
+    "why": "No hay activo que liquidar, por lo que no existe mecanismo de salida · Verificador: No aplica.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "phishing_risk",
+    "severity": "media",
+    "detail": "Si se usan sitios no oficiales para revocar, existe riesgo de phishing."
+   },
+   {
+    "code": "phishing_risk",
+    "severity": "alta",
+    "detail": "El uso de herramientas de revocación no oficiales puede resultar en el robo de fondos. Se recomienda usar únicamente revoke.cash o la interfaz de la propia wallet."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Protege fondos de USDC en wallets con aprobaciones abiertas",
+   "Previene posibles ataques de drenaje de fondos"
+  ],
+  "howToParticipate": [
+   "Acceder a la wallet con USDC en Base",
+   "Ir a la sección de token approvals",
+   "Revocar la aprobación al contrato de Unlock DAO",
+   "Confirmar la transacción (pago de gas)"
+  ],
+  "actionable": true,
+  "profitPath": "Ahorro al evitar la pérdida de USDC que de otro modo sería drenada",
+  "lossCauses": [
+   "No revocar y ser víctima de un ataque",
+   "Usar una herramienta fraudulenta para revocar"
+  ],
+  "earlySignals": [
+   "PulseScore 76 indica interés moderado en la alerta de seguridad"
+  ],
+  "signals": {
+   "pulseScore": 76
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "La revocación de permisos en contratos inteligentes no constituye un servicio financiero regulado bajo MiCA ni requiere autorización de la CNMV.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/hacks/unlock-dao-takeover-drained-usdc-from-eight-wallets"
+   },
+   {
+    "title": "Revoke.cash (Herramienta recomendada)",
+    "url": "https://revoke.cash/"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La acción de seguridad es legítima y necesaria para usuarios que interactuaron con el contrato afectado en la red Base. La información sobre la vulnerabilidad reportada por Sandworm Labs es coherente con los riesgos de seguridad en DeFi.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-09",
+  "id": "web-thedefiant-io",
+  "isNew": true,
+  "score": 49,
+  "rawScore": 49.2,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "phishing_risk",
+    "severity": "media",
+    "detail": "Si se usan sitios no oficiales para revocar, existe riesgo de phishing."
+   }
+  ],
+  "evidenced": 7,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 2.5,
+    "points": 2.0,
+    "why": "Revocar aprobaciones de tokens es una práctica de seguridad conocida · Verificador: La revocación de permisos es una medida de higiene digital estándar en DeFi.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 6.5,
+    "points": 7.8,
+    "why": "Puede evitar el drenaje de USDC de wallets con aprobaciones abiertas · Verificador: Previene la pérdida total de fondos en wallets comprometidas por aprobaciones excesivas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 0.5,
+    "points": 0.4,
+    "why": "No hay mercado financiero asociado a la acción de revocación · Verificador: No es una oportunidad de mercado, sino una medida de mitigación de riesgos.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 5.5,
+    "points": 5.5,
+    "why": "Sandworm Labs investigó y alertó sobre las aprobaciones abiertas · Verificador: Sandworm Labs es una entidad reconocida en investigación de seguridad blockchain.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.5,
+    "points": 0.3,
+    "why": "No se requiere financiación para revocar aprobaciones · Verificador: No aplica, es una acción de usuario.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "La alerta se difundió en medios cripto como The Defiant · Verificador: La alerta ha sido difundida por medios especializados en el ecosistema cripto. · Discrepancia entre modelos (2 vs 5): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 4.0,
+    "points": 3.6,
+    "why": "83 wallets aún tenían aprobaciones abiertas al 7‑dic · Verificador: Afecta a un número limitado de usuarios (83 wallets identificadas).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 8.5,
+    "points": 4.2,
+    "why": "Existen múltiples wallets y herramientas para revocar aprobaciones · Verificador: Existen herramientas seguras y auditadas como revoke.cash o los dashboards nativos de wallets.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Proceso simple a través de la interfaz de la wallet, bajo riesgo técnico · Verificador: El riesgo es bajo si se utilizan interfaces oficiales y verificadas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 9.5,
+    "points": 9.5,
+    "why": "No implica inversión de capital, riesgo financiero mínimo · Verificador: No hay inversión, solo coste de gas (mínimo).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "Cualquier usuario con wallet en Base puede revocar, sin restricciones para España · Verificador: Acceso global sin restricciones geográficas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay activo que liquidar, por lo que no existe mecanismo de salida · Verificador: No aplica.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-09T05:56:08Z",
+    "pulseScore": 76.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Revocación de aprobaciones USDC en Unlock DAO (Base)\nCATEGORÍA: cripto · seguridad\nFECHA DE DESCUBRIMIENTO: 2026-12-09\nWEB OFICIAL: https://thedefiant.io/news/hacks/unlock-dao-takeover-drained-usdc-from-eight-wallets\nENLACE DE PARTICIPACIÓN: https://revoke.cash/\nPAÍS: global\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Reduce el riesgo de pérdida de USDC al eliminar aprobaciones abiertas que pueden ser explotadas por atacantes.\nPUNTUACIÓN: 49/100 · Especulativa\nRIESGO: medio\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Protege fondos de USDC en wallets con aprobaciones abiertas; Previene posibles ataques de drenaje de fondos\nMOTIVOS PARA DESCONFIAR: Si se usan sitios no oficiales para revocar, existe riesgo de phishing.\nCÓMO PARTICIPAR: Acceder a la wallet con USDC en Base; Ir a la sección de token approvals; Revocar la aprobación al contrato de Unlock DAO; Confirmar la transacción (pago de gas)\nQUÉ PODRÍA HACERME PERDER EL DINERO: No revocar y ser víctima de un ataque; Usar una herramienta fraudulenta para revocar\nFUENTES: https://thedefiant.io/news/hacks/unlock-dao-takeover-drained-usdc-from-eight-wallets | https://revoke.cash/",
+  "firstSeenAt": "2026-12-09T05:56:08Z",
+  "lastSeenAt": "2026-12-09T05:56:08Z",
+  "runId": "run-20261209-0556",
+  "aliases": [
+   "web-thedefiant-io"
+  ]
+ },
+ {
   "name": "Hisense Roam View 32S6S",
   "category": "ia_tecnologia",
   "subcategory": "hardware|televisores|portátil",
@@ -20233,406 +20609,6 @@
    "at": "2026-11-29T17:59:06Z"
   },
   "notifiedAt": "2026-11-29T17:59:06Z"
- },
- {
-  "name": "XTEN",
-  "category": "lanzamientos",
-  "subcategory": "token",
-  "kind": "activa",
-  "description": "XTEN es un token que ha sido añadido a la plataforma de intercambio Kraken, lo que le brinda mayor exposición y potencial de liquidez.",
-  "officialUrl": null,
-  "participateUrl": null,
-  "country": "desconocido",
-  "spainAvailability": "si",
-  "spainNotes": "Kraken permite a residentes españoles operar con XTEN.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "Comisiones de trading y retiro de Kraken (variables).",
-   "recommended": 2000,
-   "max": 2000
-  },
-  "canLoseAll": true,
-  "liquidity": "media",
-  "exitNotes": "Se puede vender en Kraken, aunque la liquidez depende del volumen de operaciones del token.",
-  "horizon": "corto a medio plazo",
-  "deadline": null,
-  "potential": "alto",
-  "difficulty": "media",
-  "timeNeeded": "variable, depende del tiempo de investigación y ejecución de la compra.",
-  "subscores": {
-   "novedad": {
-    "v": 7,
-    "why": "Listado reciente en Kraken",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 6,
-    "why": "Acceso a más compradores y mayor visibilidad",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 4,
-    "why": "No hay datos públicos de capitalización ni volumen",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 2,
-    "why": "Información del equipo no disponible",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 2,
-    "why": "No se dispone de datos de financiación",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 3,
-    "why": "Sin información sobre comunidad activa",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 5,
-    "why": "Listada en un exchange importante (Kraken)",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5,
-    "why": "Existen tokens similares en el mercado",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 4,
-    "why": "Token poco conocido, posible vulnerabilidad del contrato",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 3,
-    "why": "Alta volatilidad típica de criptoactivos, riesgo de pérdida total",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 8,
-    "why": "Kraken opera en España y permite comprar XTEN",
-    "evidence": true
-   },
-   "salida": {
-    "v": 5,
-    "why": "Liquidez media en Kraken, venta posible pero no garantizada",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "alta_volatilidad",
-    "severity": "alta",
-    "detail": "Los tokens recién listados suelen experimentar gran volatilidad de precios."
-   },
-   {
-    "code": "informacion_limitada",
-    "severity": "media",
-    "detail": "Escasa información pública sobre el proyecto y su equipo."
-   },
-   {
-    "code": "sin_verificacion_independiente",
-    "severity": "alta",
-    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
-   },
-   {
-    "code": "sin_verificacion_independiente",
-    "severity": "alta",
-    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Listado en Kraken aumenta la exposición y potencial de liquidez.",
-   "PulseScore de 82 indica un interés positivo en la comunidad."
-  ],
-  "howToParticipate": [
-   "Crear una cuenta en Kraken (si no tienes una).",
-   "Verificar la identidad según los requisitos de Kraken para residentes españoles.",
-   "Depositar fondos (EUR) en la cuenta.",
-   "Buscar el token XTEN en el mercado de Kraken.",
-   "Realizar una orden de compra del importe deseado (hasta 2000 €)."
-  ],
-  "actionable": true,
-  "profitPath": "Comprar XTEN en Kraken y vender cuando el precio suba.",
-  "lossCauses": [
-   "Caída del precio del token.",
-   "Problemas técnicos del contrato inteligente.",
-   "Baja liquidez que impida vender al precio deseado.",
-   "Hackeo o vulnerabilidad del proyecto."
-  ],
-  "earlySignals": [
-   "Listado en un exchange de gran relevancia (Kraken).",
-   "PulseScore de 82 en la plataforma Pulso."
-  ],
-  "signals": {
-   "pulseScore": 82
-  },
-  "regulatory": {
-   "checked": false,
-   "status": "desconocido",
-   "notes": "Pendiente de verificación de cumplimiento regulatorio en la UE.",
-   "sources": []
-  },
-  "sources": [
-   {
-    "title": "Pulso · Kraken",
-    "url": "https://www.kraken.com/es/prices/ants"
-   }
-  ],
-  "discoveredVia": "Pulso · Kraken",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b"
-  },
-  "verification": {
-   "verdict": "sin verificar",
-   "model": null
-  },
-  "discoveredAt": "2026-12-08",
-  "id": "n-xten",
-  "isNew": false,
-  "score": 31,
-  "rawScore": 40.9,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "muy alto",
-  "flags": [
-   {
-    "code": "alta_volatilidad",
-    "severity": "alta",
-    "detail": "Los tokens recién listados suelen experimentar gran volatilidad de precios."
-   },
-   {
-    "code": "informacion_limitada",
-    "severity": "media",
-    "detail": "Escasa información pública sobre el proyecto y su equipo."
-   },
-   {
-    "code": "sin_verificacion_independiente",
-    "severity": "alta",
-    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
-   }
-  ],
-  "evidenced": 5,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Listado reciente en Kraken",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 6.0,
-    "points": 7.2,
-    "why": "Acceso a más compradores y mayor visibilidad",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "No hay datos públicos de capitalización ni volumen",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 2.0,
-    "points": 2.0,
-    "why": "Información del equipo no disponible",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "No se dispone de datos de financiación",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Sin información sobre comunidad activa",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 5.0,
-    "points": 4.5,
-    "why": "Listada en un exchange importante (Kraken)",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Existen tokens similares en el mercado",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Token poco conocido, posible vulnerabilidad del contrato",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Alta volatilidad típica de criptoactivos, riesgo de pérdida total",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 8.0,
-    "points": 6.4,
-    "why": "Kraken opera en España y permite comprar XTEN",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Liquidez media en Kraken, venta posible pero no garantizada",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 2000.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -2000.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 4000.0,
-     "netEur": 4000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 10000.0,
-     "netEur": 10000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 20000.0,
-     "netEur": 20000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 40000.0,
-     "netEur": 40000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 100000.0,
-     "netEur": 100000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 200000.0,
-     "netEur": 200000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 600000.0,
-     "netEur": 600000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {
-    "pulseScore": 0.0
-   },
-   "label": "Estable",
-   "since": "2026-11-29T17:59:06Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-29T17:59:06Z",
-    "pulseScore": 82.0
-   },
-   {
-    "t": "2026-12-08T04:29:55Z",
-    "pulseScore": 82.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: XTEN\nCATEGORÍA: lanzamientos · token\nFECHA DE DESCUBRIMIENTO: 2026-12-08\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 31/100 · Descartar\nRIESGO: muy alto\nPLAZO: corto a medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Listado en Kraken aumenta la exposición y potencial de liquidez.; PulseScore de 82 indica un interés positivo en la comunidad.\nMOTIVOS PARA DESCONFIAR: Los tokens recién listados suelen experimentar gran volatilidad de precios.; Escasa información pública sobre el proyecto y su equipo.; Ningún segundo modelo pudo verificar esta ficha en esta ejecución.\nCÓMO PARTICIPAR: Crear una cuenta en Kraken (si no tienes una).; Verificar la identidad según los requisitos de Kraken para residentes españoles.; Depositar fondos (EUR) en la cuenta.; Buscar el token XTEN en el mercado de Kraken.; Realizar una orden de compra del importe deseado (hasta 2000 €).\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio del token.; Problemas técnicos del contrato inteligente.; Baja liquidez que impida vender al precio deseado.; Hackeo o vulnerabilidad del proyecto.\nFUENTES: https://www.kraken.com/es/prices/ants",
-  "firstSeenAt": "2026-11-29T17:59:06Z",
-  "lastSeenAt": "2026-12-08T04:29:55Z",
-  "runId": "run-20261208-0429",
-  "aliases": [
-   "web-kraken-com"
-  ]
  },
  {
   "name": "NEURYN Robotics",
@@ -35676,6 +35652,454 @@
   ],
   "actionable": false,
   "profitPath": ""
+ },
+ {
+  "name": "XTEN",
+  "category": "lanzamientos",
+  "subcategory": "token",
+  "kind": "activa",
+  "description": "XTEN es un token añadido a la plataforma de intercambio Kraken, lo que le brinda mayor exposición y potencial de liquidez. Su listado reciente aumenta la visibilidad entre compradores.",
+  "officialUrl": null,
+  "participateUrl": null,
+  "country": "desconocido",
+  "spainAvailability": "no",
+  "spainNotes": "Kraken permite a residentes españoles operar con XTEN.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Comisiones de trading y retiro de Kraken (variables).",
+   "recommended": 2000,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "media",
+  "exitNotes": "Se puede vender en Kraken, aunque la liquidez depende del volumen de operaciones del token.",
+  "horizon": "corto a medio plazo",
+  "deadline": null,
+  "potential": "alto",
+  "difficulty": "media",
+  "timeNeeded": "variable, depende del tiempo de investigación y ejecución de la compra.",
+  "subscores": {
+   "novedad": {
+    "v": 0.0,
+    "why": "Listado reciente en Kraken · Verificador: El activo XTEN no existe en Kraken; la ficha original confunde tickers. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 0.0,
+    "why": "Acceso a más compradores y mayor visibilidad · Verificador: No hay activo real que evaluar. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 0.0,
+    "why": "No hay datos públicos de capitalización ni volumen · Verificador: Activo inexistente. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 1.0,
+    "why": "Información del equipo no disponible · Verificador: Información inexistente.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 1.0,
+    "why": "No se dispone de datos de financiación · Verificador: Información inexistente.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 0.0,
+    "why": "Sin información sobre comunidad activa · Verificador: No hay comunidad para un activo inexistente. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 0.0,
+    "why": "Listada en un exchange importante (Kraken) · Verificador: No listado en exchanges. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 0.0,
+    "why": "Existen tokens similares en el mercado · Verificador: No aplicable. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 4.0,
+    "why": "Token poco conocido, posible vulnerabilidad del contrato · Verificador: Riesgo máximo: el activo no existe o es una suplantación. · Discrepancia entre modelos (4 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 3.0,
+    "why": "Alta volatilidad típica de criptoactivos, riesgo de pérdida total · Verificador: Riesgo máximo: posible estafa o error de datos. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 0.0,
+    "why": "Kraken opera en España y permite comprar XTEN · Verificador: No disponible al no existir el activo. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 0.0,
+    "why": "Liquidez media en Kraken, venta posible pero no garantizada · Verificador: No hay mercado de salida. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "alta_volatilidad",
+    "severity": "alta",
+    "detail": "Los tokens recién listados suelen experimentar gran volatilidad de precios."
+   },
+   {
+    "code": "informacion_limitada",
+    "severity": "media",
+    "detail": "Escasa información pública sobre el proyecto y su equipo."
+   },
+   {
+    "code": "sin_verificacion_independiente",
+    "severity": "alta",
+    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
+   },
+   {
+    "code": "activo_inexistente",
+    "severity": "critica",
+    "detail": "El token XTEN no aparece en los listados oficiales de Kraken. La ficha original parece basarse en una alucinación o confusión con el ticker STRN."
+   },
+   {
+    "code": "error_404",
+    "severity": "alta",
+    "detail": "La fuente proporcionada (URL de Kraken) no existe."
+   },
+   {
+    "code": "informacion_falsa",
+    "severity": "critica",
+    "detail": "La premisa de la oportunidad es falsa."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: La ficha original confunde el ticker STRN con XTEN. No existe un token llamado XTEN listado recientemente en Kraken. La URL proporcionada devuelve un error 404 y no hay evidencia de que el activo mencionado exista en el ecosistema oficial de Kraken."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Listado en Kraken aumenta la exposición y potencial de liquidez.",
+   "PulseScore de 82 indica un interés positivo en la comunidad."
+  ],
+  "howToParticipate": [
+   "Crear una cuenta en Kraken (si no tienes una).",
+   "Verificar la identidad según los requisitos de Kraken para residentes españoles.",
+   "Depositar fondos (EUR) en la cuenta.",
+   "Buscar el token XTEN en el mercado de Kraken.",
+   "Realizar una orden de compra del importe deseado (hasta 2000 €)."
+  ],
+  "actionable": true,
+  "profitPath": "Comprar XTEN en Kraken y vender cuando el precio suba.",
+  "lossCauses": [
+   "Caída del precio del token.",
+   "Problemas técnicos del contrato inteligente.",
+   "Baja liquidez que impida vender al precio deseado.",
+   "Hackeo o vulnerabilidad del proyecto."
+  ],
+  "earlySignals": [
+   "Listado en un exchange de gran relevancia (Kraken).",
+   "PulseScore de 82 en la plataforma Pulso."
+  ],
+  "signals": {
+   "pulseScore": 82
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "Al no existir el activo, no hay registro MiCA ni supervisión posible. Se recomienda extrema precaución.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Kraken",
+    "url": "https://www.kraken.com/es/prices/strn"
+   },
+   {
+    "title": "Kraken Assets",
+    "url": "https://www.kraken.com/es-es/prices/"
+   }
+  ],
+  "discoveredVia": "Pulso · Kraken",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "falsa",
+   "reason": "La ficha original confunde el ticker STRN con XTEN. No existe un token llamado XTEN listado recientemente en Kraken. La URL proporcionada devuelve un error 404 y no hay evidencia de que el activo mencionado exista en el ecosistema oficial de Kraken.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 17
+  },
+  "discoveredAt": "2026-12-09",
+  "id": "n-xten",
+  "isNew": false,
+  "score": 0,
+  "rawScore": 7.1,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "alta_volatilidad",
+    "severity": "alta",
+    "detail": "Los tokens recién listados suelen experimentar gran volatilidad de precios."
+   },
+   {
+    "code": "informacion_limitada",
+    "severity": "media",
+    "detail": "Escasa información pública sobre el proyecto y su equipo."
+   },
+   {
+    "code": "sin_verificacion_independiente",
+    "severity": "alta",
+    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
+   },
+   {
+    "code": "activo_inexistente",
+    "severity": "critica",
+    "detail": "El token XTEN no aparece en los listados oficiales de Kraken. La ficha original parece basarse en una alucinación o confusión con el ticker STRN."
+   },
+   {
+    "code": "error_404",
+    "severity": "alta",
+    "detail": "La fuente proporcionada (URL de Kraken) no existe."
+   },
+   {
+    "code": "informacion_falsa",
+    "severity": "critica",
+    "detail": "La premisa de la oportunidad es falsa."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: La ficha original confunde el ticker STRN con XTEN. No existe un token llamado XTEN listado recientemente en Kraken. La URL proporcionada devuelve un error 404 y no hay evidencia de que el activo mencionado exista en el ecosistema oficial de Kraken."
+   }
+  ],
+  "evidenced": 0,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Listado reciente en Kraken · Verificador: El activo XTEN no existe en Kraken; la ficha original confunde tickers. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Acceso a más compradores y mayor visibilidad · Verificador: No hay activo real que evaluar. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay datos públicos de capitalización ni volumen · Verificador: Activo inexistente. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 1.0,
+    "points": 1.0,
+    "why": "Información del equipo no disponible · Verificador: Información inexistente.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 1.0,
+    "points": 0.7,
+    "why": "No se dispone de datos de financiación · Verificador: Información inexistente.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Sin información sobre comunidad activa · Verificador: No hay comunidad para un activo inexistente. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Listada en un exchange importante (Kraken) · Verificador: No listado en exchanges. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Existen tokens similares en el mercado · Verificador: No aplicable. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Token poco conocido, posible vulnerabilidad del contrato · Verificador: Riesgo máximo: el activo no existe o es una suplantación. · Discrepancia entre modelos (4 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Alta volatilidad típica de criptoactivos, riesgo de pérdida total · Verificador: Riesgo máximo: posible estafa o error de datos. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Kraken opera en España y permite comprar XTEN · Verificador: No disponible al no existir el activo. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Liquidez media en Kraken, venta posible pero no garantizada · Verificador: No hay mercado de salida. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -2000.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 4000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 10000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 20000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 40000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 100000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 200000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 600000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "pulseScore": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-12-08T04:29:55Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-11-29T17:59:06Z",
+    "pulseScore": 82.0
+   },
+   {
+    "t": "2026-12-08T04:29:55Z",
+    "pulseScore": 82.0
+   },
+   {
+    "t": "2026-12-09T05:56:08Z",
+    "pulseScore": 82.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: XTEN\nCATEGORÍA: lanzamientos · token\nFECHA DE DESCUBRIMIENTO: 2026-12-09\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: corto a medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Listado en Kraken aumenta la exposición y potencial de liquidez.; PulseScore de 82 indica un interés positivo en la comunidad.\nMOTIVOS PARA DESCONFIAR: Los tokens recién listados suelen experimentar gran volatilidad de precios.; Escasa información pública sobre el proyecto y su equipo.; Ningún segundo modelo pudo verificar esta ficha en esta ejecución.; El token XTEN no aparece en los listados oficiales de Kraken. La ficha original parece basarse en una alucinación o confusión con el ticker STRN.; La fuente proporcionada (URL de Kraken) no existe.; La premisa de la oportunidad es falsa.; El verificador no pudo confirmar que sea real: La ficha original confunde el ticker STRN con XTEN. No existe un token llamado XTEN listado recientemente en Kraken. La URL proporcionada devuelve un error 404 y no hay evidencia de que el activo mencionado exista en el ecosistema oficial de Kraken.\nCÓMO PARTICIPAR: Crear una cuenta en Kraken (si no tienes una).; Verificar la identidad según los requisitos de Kraken para residentes españoles.; Depositar fondos (EUR) en la cuenta.; Buscar el token XTEN en el mercado de Kraken.; Realizar una orden de compra del importe deseado (hasta 2000 €).\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio del token.; Problemas técnicos del contrato inteligente.; Baja liquidez que impida vender al precio deseado.; Hackeo o vulnerabilidad del proyecto.\nFUENTES: https://www.kraken.com/es/prices/strn | https://www.kraken.com/es-es/prices/",
+  "firstSeenAt": "2026-11-29T17:59:06Z",
+  "lastSeenAt": "2026-12-09T05:56:08Z",
+  "runId": "run-20261209-0556",
+  "aliases": [
+   "web-kraken-com"
+  ]
  },
  {
   "name": "Tempo Native Multisig",
