@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-09T23:09:06Z",
- "checkedAt": "2026-12-09T23:09:06Z",
- "attemptedAt": "2026-12-09T23:09:06Z",
+ "generatedAt": "2026-12-10T09:32:15Z",
+ "checkedAt": "2026-12-10T09:32:15Z",
+ "attemptedAt": "2026-12-10T09:32:15Z",
  "spend": {
   "date": "2026-12-10",
   "usd": 0.0
@@ -33,11 +33,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-09T06:33:01Z",
-   "checkedAt": "2026-12-09T06:33:01Z",
+   "generatedAt": "2026-12-10T09:32:15Z",
+   "checkedAt": "2026-12-10T09:32:15Z",
    "ok": true,
    "error": null,
-   "fingerprint": "52d55a470606695f",
+   "fingerprint": "8ae03178833596b8",
    "provider": "gemini",
    "model": "gemini-3.6-flash",
    "cost_usd": 0.0,
@@ -52,216 +52,153 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 19
+    "extra": 9
    },
-   "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 2 oportunidades más.",
-   "descartado": "Se han descartado acciones por elevado riesgo cíclico o técnico, la startup Mygocu por exceder el ticket máximo de 1.000 € y las memecoins o movimientos especulativos del pulso cripto.",
+   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
+   "descartado": "Hemos descartado startups con tickets superiores a 1.000 € y criptomonedas con alta volatilidad por no encajar en tu perfil de riesgo.",
    "secciones": {
     "startups": {
      "picks": [
       {
        "ref": "st8",
-       "titulo": "e-miRgency",
-       "resumen": "Biotech de diagnóstico molecular de cáncer mediante biopsia líquida en sangre.",
-       "por_que": "Oportunidad de cofinanciar una ronda validada (+101% completada) en Capital Cell adaptada a tu ticket máximo de 1.000 €.",
+       "titulo": "e-miRgency (Capital Cell)",
+       "resumen": "Startup de diagnóstico molecular que desarrolla análisis de sangre rápidos para la monitorización del cáncer.",
+       "por_que": "Encaja en tu ticket máximo (1.000 €) y la ronda está en una plataforma regulada por la CNMV (Capital Cell) a punto de cerrar con éxito.",
        "pasos": [
-        "Crea y verifica tu cuenta de inversor en la plataforma Capital Cell.",
-        "Acceda a la ficha de la campaña e-miRgency.",
-        "Aporta tu ticket de 1.000 € antes del cierre de la ronda.",
-        "Sigue los hitos de validación clínica desde el panel de inversor."
+        "Crear o acceder a tu cuenta en Capital Cell.",
+        "Revisar la documentación financiera y legal de e-miRgency.",
+        "Realizar la aportación mínima de 1.000 € antes del cierre de la ronda."
        ],
        "coste": "1.000 €",
-       "plazo": "Quedan 18 días",
-       "potencial": "Revalorización del capital en caso de venta estratégica a una farmacéutica hacia 2030.",
+       "plazo": "Quedan 5 días de ronda",
+       "potencial": "Rentabilidad por revalorización en caso de adquisición o salida al mercado estimada a medio/largo plazo.",
        "riesgos": [
-        "Illiquidez prolongada hasta la salida (2030)",
-        "Riesgo regulatorio y de ensayos clínicos",
-        "Pérdida total del capital"
+        "Iliquidez total del capital hasta evento de salida",
+        "Riesgo de desarrollo clínico y regulatorio",
+        "Pérdida potencial del 100% de la inversión"
        ],
        "confianza": "media",
        "datos": {
         "Plataforma": "Capital Cell",
         "Ticket mínimo": "1.000 €",
         "Tipo": "acciones",
-        "Cierre": "quedan 18 días",
-        "Completado": "101.7 %",
-        "Valoración pre-money": "5,89 M€"
+        "Cierre": "quedan 5 días",
+        "Completado": "101.2 %",
+        "Valoración premoney": "5,88 M€"
        },
        "fuentes": [
         "https://capitalcell.com/campaign/e-mirgency/"
        ],
        "enlace": "https://capitalcell.com/campaign/e-mirgency/"
-      },
-      {
-       "ref": "st5",
-       "titulo": "Bono Microwd 2026",
-       "resumen": "Emisión de bono corporativo al 10 % de interés enfocado en microcréditos de impacto social.",
-       "por_que": "Permite obtener rentabilidad periódica en renta fija ajustándose exactamente a tu máximo de 1.000 € por inversión.",
-       "pasos": [
-        "Regístrate en Startupxplore y completa la acreditación.",
-        "Selecciona la oportunidad Bono Microwd 2026.",
-        "Suscribe el bono con la aportación de 1.000 €.",
-        "Recibe el pago de cupones estipulado."
-       ],
-       "coste": "1.000 €",
-       "plazo": "02/03/2028",
-       "potencial": "Rentabilidad fija del 10 % anual hasta el vencimiento del bono.",
-       "riesgos": [
-        "Riesgo de crédito e impago de la entidad emisora",
-        "Falta de mercado secundario para liquidar antes de plazo",
-        "Pérdida parcial o total del principal"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Plataforma": "Startupxplore",
-        "Ticket mínimo": "1.000 €",
-        "Tipo": "bono",
-        "Cierre": "2028-03-02",
-        "Completado": "12.9 %",
-        "Cupón": "10 %"
-       },
-       "fuentes": [
-        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-       ],
-       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
       }
      ],
-     "nota": "Se han descartado rondas con tickets mínimos superiores a tu límite (como Mygocu de 5.000 €) o con plataformas no especificadas."
+     "nota": "Descartadas las startups con tickets superiores a 1.000 € (como Mygocu con 5.000 €) o rondas no reguladas."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl18",
-       "titulo": "Agencia de AEO (Answer Engine Optimization)",
-       "resumen": "Servicio de auditoría y posicionamiento para que marcas locales aparezcan recomendadas en ChatGPT, Perplexity y Claude.",
-       "por_que": "Modelo con más de 190 k$ de MRR en EE. UU. En España es un mercado virgen y no requiere programar: se ofrece como servicio usando herramientas de IA desde el móvil.",
+       "ref": "cl3",
+       "titulo": "Calculadora de Coste de Combustible para VTC / Repartidores",
+       "resumen": "App web sencilla que calcula el gasto real de combustible por trayecto antes de aceptar un pedido o viaje.",
+       "por_que": "Idea probada en Kenia que en España encaja con miles de conductores de Uber, Cabify y repartidores. Se puede crear con herramientas no-code desde el móvil o contratando un freelance.",
        "pasos": [
-        "Diseña una propuesta comercial sencilla para pymes centrada en visibilidad en IA.",
-        "Crea informes de prueba comparando respuestas de ChatGPT sobre negocios de tu zona.",
-        "Ofrece el servicio a las primeras pymes a cambio de cuota mensual.",
-        "Subcontrata soporte en plataformas freelance si aumenta la carga de trabajo."
+        "Validar la necesidad entrevistando a conductores locales de VTC o reparto.",
+        "Crear un MVP web interactivo usando Softr, Glide o Bubble sin programar.",
+        "Lanzar en comunidades online y grupos de conductores para captar primeros usuarios."
        ],
-       "coste": "100 € - 300 € (suscripciones de software)",
+       "coste": "500 € - 1.000 € (MVP no-code o freelance básico)",
        "plazo": "sin plazo",
-       "potencial": "Ingresos recurrentes de 300 € a 1.000 €/mes por cliente.",
+       "potencial": "Monetización mediante suscripción mensual o publicidad de talleres y seguros.",
        "riesgos": [
-        "Cambios rápidos en el comportamiento de los modelos de IA",
-        "Bajo conocimiento inicial del producto por parte de pymes tradicionales",
-        "Entrada de agencias SEO tradicionales"
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "207.117 $",
-        "Facturación origen (MRR)": "190.516 $",
-        "Ejecución sin código": "Alta (servicios + prompts de IA)"
-       },
-       "fuentes": [
-        "https://trustmrr.com/startup/aeo-engine"
-       ],
-       "enlace": "https://trustmrr.com/startup/aeo-engine"
-      },
-      {
-       "ref": "cl1",
-       "titulo": "Estudio de Avatares e Influencers de IA",
-       "resumen": "Creación de personajes virtuales y vídeos cortos animados para marcas en TikTok e Instagram.",
-       "por_que": "El referente en Brasil ha levantado 10 M$. Es 100 % ejecutable desde aplicaciones móviles de generación de vídeo y voz con IA sin saber programar.",
-       "pasos": [
-        "Crea 2 o 3 avatares de muestra usando apps de IA generativa de vídeo en el móvil.",
-        "Prepara un catálogo de contenidos de prueba para comercios o marcas online.",
-        "Contacta con marcas por mensaje directo ofreciendo un paquete mensual de Reels/TikToks.",
-        "Reinvierte ingresos en contratar freelancers para escalar la producción."
-       ],
-       "coste": "50 € - 200 € (licencias de aplicaciones móviles de IA)",
-       "plazo": "sin plazo",
-       "potencial": "Cuotas de mantenimiento de 400 € a 1.200 € al mes por marca.",
-       "riesgos": [
-        "Saturación de contenido sintético en redes",
-        "Cambios de algoritmos en plataformas sociales",
-        "Dependencia de las apps generativas de terceros"
+        "Baja disposición a pagar si no ofrece un ahorro claro",
+        "Competencia directa de calculadoras genéricas de rutas"
        ],
        "confianza": "media",
        "datos": {
         "Fuente": "Ideas del radar",
-        "País de origen": "Brasil",
-        "Financiación origen": "10 M$",
-        "Requisito técnico": "Muy bajo (herramientas IA móviles)"
+        "País de origen": "Kenya",
+        "Modelo de origen": "Calculate Fuel (Kenia)",
+        "Perfil técnico necesario": "No-code / Freelance"
        },
        "fuentes": [
-        "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
+        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
        ],
-       "enlace": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
+       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+      },
+      {
+       "ref": "cl16",
+       "titulo": "SalesShortcut: Automatización de citas para autónomos del hogar",
+       "resumen": "Asistente inteligente vía WhatsApp que ayuda a pequeños fontaneros, electricistas y reformas a captar clientes y cerrar citas automáticamente.",
+       "por_que": "Un modelo SaaS con ingresos verificados ($1.3k MRR) aplicable al mercado de profesionales autónomos en España, ejecutable integrando herramientas no-code (Make + WhatsApp Business API).",
+       "pasos": [
+        "Diseñar un flujo básico de preguntas y presupuestos en WhatsApp usando Make/Zapier.",
+        "Ofrecer una prueba gratuita a 5 profesionales de reformas en tu zona.",
+        "Cobrar una tarifa mensual por mantenimiento y gestión de citas."
+       ],
+       "coste": "300 € - 800 €",
+       "plazo": "sin plazo",
+       "potencial": "Suscripción recurrente mensual (SaaS) por autónomo suscrito.",
+       "riesgos": [
+        "Resistencia tecnológica de los profesionales tradicionales",
+        "Costes operativos de mensajería API si no se ajusta la tarifa"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Fuente": "TrustMRR (ingresos verificados)",
+        "Ingresos 30 días": "3.008 $",
+        "MRR origen": "1.300 USD",
+        "Complejidad técnica": "Baja (No-code / Automatizaciones)"
+       },
+       "fuentes": [
+        "https://trustmrr.com/startup/salesshortcut-inc"
+       ],
+       "enlace": "https://trustmrr.com/startup/salesshortcut-inc"
       }
      ],
-     "nota": "Propuestas seleccionadas por su viabilidad operativa sin conocimientos de programación y posibilidad de gestión móvil."
+     "nota": "Se han seleccionado proyectos de bajo coste y alta viabilidad no-code adaptables a España."
     },
     "accion": {
      "picks": [],
-     "nota": "No se recomienda ninguna acción hoy. Los candidatos del radar se concentran en sectores altamente cíclicos (navieras, petroleras y minería) cercanos a máximos de ciclo, o bien presentan stops con riesgos superiores al 20 %."
+     "nota": "Priorizamos STNG sobre otras cíclicas por su sólida señal técnica de rebote en la media de 200 y una relación riesgo/beneficio equilibrada."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No consta ninguna convocatoria abierta en el radar de hoy."
+     "nota": "No constan convocatorias abiertas activas registradas en la BDNS para tu perfil o región en el radar de hoy."
     },
     "extra": {
      "picks": [
       {
-       "ref": "eb:AVAV:2026-12-08",
-       "titulo": "Resultados de AeroVironment (AVAV)",
-       "resumen": "La empresa de tecnología y defensa superó las previsiones con un BPA de 0,89 $ frente a 0,3975 $ esperados (+123,9 %).",
-       "por_que": "Señales de catalizador positivo por resultados para seguimiento en bolsa.",
+       "ref": "eb:CHWY:2026-12-09",
+       "titulo": "Resultados de Chewy (CHWY): +106% sobre previsiones",
+       "resumen": "La plataforma de e-commerce de productos para mascotas superó holgadamente las estimaciones de beneficio por acción (0.39$ frente a 0.1893$).",
+       "por_que": "Un batacazo positivo en resultados suele generar impulso alcista de corto/medio plazo en bolsa para seguimiento de volumen.",
        "pasos": [
-        "Añade la acción AVAV a tu lista de seguimiento en tu aplicación de bolsa.",
-        "Observa la consolidación de precio en las próximas sesiones."
+        "Revisar el gráfico diario de CHWY para comprobar si abre con hueco al alza o consolidación.",
+        "Evaluar una entrada si confirma ruptura con volumen en los días posteriores."
        ],
-       "coste": "Sin coste (seguimiento)",
+       "coste": "Según cotización en mercado",
        "plazo": "sin plazo",
-       "potencial": "Impulso por revisión al alza de estimaciones de analistas.",
+       "potencial": "Aprovechar el impulso alcista tras la sorpresa positiva en resultados.",
        "riesgos": [
-        "Volatilidad tras presentación de resultados",
-        "Posible toma de beneficios a corto plazo"
+        "Cierre de hueco (gap) en el mercado tras la apertura",
+        "Volatilidad en los días posteriores al anuncio"
        ],
        "confianza": "media",
        "datos": {
-        "Ticker": "AVAV",
-        "Sorpresa BPA": "+123,9 %"
+        "BPA Reportado": "0.39 USD",
+        "BPA Esperado": "0.1893 USD",
+        "Sorpresa": "+106,0 %"
        },
        "fuentes": [
-        "https://finance.yahoo.com/quote/AVAV"
+        "https://finance.yahoo.com/quote/CHWY"
        ],
-       "enlace": "https://finance.yahoo.com/quote/AVAV"
-      },
-      {
-       "ref": "n:7a9305091ee4",
-       "titulo": "Alerta de Seguridad Cripto: Unlock DAO",
-       "resumen": "Se han detectado vulnerabilidades activas en 83 billeteras con permisos abiertos de USDC en Unlock DAO.",
-       "por_que": "Relevante para prevenir pérdidas si operas con wallets descentralizadas en el ecosistema cripto.",
-       "pasos": [
-        "Accede a Revoke.cash desde tu navegador móvil.",
-        "Conecta tu billetera para comprobar aprobaciones activas.",
-        "Revoca el acceso a Unlock DAO si aparece listado."
-       ],
-       "coste": "Comisión marginal de red (gas)",
-       "plazo": "Inmediato",
-       "potencial": "Protección y salvaguarda directa de fondos cripto.",
-       "riesgos": [
-        "Coste de transacción de red"
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Categoría": "Seguridad DeFi",
-        "Acción": "Revocar permisos"
-       },
-       "fuentes": [
-        "https://thedefiant.io/news/hacks/unlock-dao-takeover-drained-usdc-from-eight-wallets"
-       ],
-       "enlace": "https://thedefiant.io/news/hacks/unlock-dao-takeover-drained-usdc-from-eight-wallets"
+       "enlace": "https://finance.yahoo.com/quote/CHWY"
       }
      ],
-     "nota": "Selección del pulso orientada a seguimiento bursátil por resultados y protección de capital cripto."
+     "nota": "Seleccionado el evento de bolsa con mayor impacto fundamental de las últimas horas."
     }
    },
-   "descartados_por_validacion": 0
+   "descartados_por_validacion": 1
   },
   "ella": {
    "profile": {
@@ -285,8 +222,8 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-09T06:33:01Z",
-   "checkedAt": "2026-12-09T06:33:01Z",
+   "generatedAt": "2026-12-10T09:32:15Z",
+   "checkedAt": "2026-12-10T09:32:15Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -304,11 +241,11 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 19
+    "extra": 9
    },
    "casa": {
-    "generatedAt": "2026-12-09T23:09:06Z",
-    "checkedAt": "2026-12-09T23:09:06Z",
+    "generatedAt": "2026-12-10T09:32:15Z",
+    "checkedAt": "2026-12-10T09:32:15Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -323,7 +260,7 @@
      "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He buscado modelos de negocio probados en el sector artesanal, didáctico e impreso, descartando revendedoras de terceros o servicios con stock voluminoso para no comprometer el presupuesto de 1.000 €.",
+    "nota": "He buscado opciones de bajo coste que combinen cocina, ropa/niños y diseño/inmobiliaria, descartando negocios que requieren espacio físico propio o licencias complejas.",
     "oportunidades_locales": [
      {
       "titulo": "Mercados de Navidad y Ferias Artesanales en Valencia",
@@ -334,9 +271,60 @@
     "ayudas": [],
     "ideas": [
      {
+      "id": "c74b9f46a",
+      "fecha": "2026-12-10T09:32:15Z",
+      "nueva": true,
+      "titulo": "Servicio de Diseño y Programación de Contenido Visual para Instagram y LinkedIn de Negocios Locales",
+      "gancho": "Diseña plantillas, carruseles y publicaciones semanales profesionales para pequeños comercios e inmobiliarias de tu zona.",
+      "que_es": "Ofreces un paquete mensual donde diseñas y creas las imágenes, carruseles educativos y textos para las redes sociales de profesionales e inmobiliarias que no tienen tiempo de gestionarlas.",
+      "casos": [
+       {
+        "quien": "Redak",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 33.146 $ en 30 días",
+        "url": "https://trustmrr.com/startup/redak"
+       }
+      ],
+      "por_que_tu": "Une tu experiencia en el sector inmobiliario y tu ojo para el diseño para ofrecer un servicio muy demandado.",
+      "como_empezar": [
+       "Semana 1: Crea 3 paquetes de diseño en Canva con plantillas para inmobiliarias y comercios.",
+       "Semana 2: Monta tu propio perfil demostrativo con casos ficticios de transformación visual.",
+       "Semana 3: Contacta por email y teléfono con 15 pequeñas inmobiliarias y negocios de Valencia y Riba-roja.",
+       "Semana 4: Cierra tu primer cliente con una prueba inicial mensual con pago por adelantado."
+      ],
+      "coste_inicial": "30 € (suscripción a Canva Pro y herramientas de programación)",
+      "herramientas": [
+       "Canva Pro",
+       "Metricool",
+       "ChatGPT / Claude para textos"
+      ],
+      "precio": "Suscripción mensual de 190 € a 350 € por cliente (incluye 8 a 12 publicaciones mensuales)",
+      "primeras_clientas": [
+       "Contacto directo a agencias inmobiliarias locales",
+       "Networking en eventos de emprendimiento en Valencia"
+      ],
+      "ingresos_posibles": "Estimación prudente de 500 € a 1.200 €/mes gestionando entre 3 y 5 clientes habituales.",
+      "horas_semana": "10 - 15 horas",
+      "tramites": [
+       "Alta de autónoma en epígrafe de servicios publicitarios/diseño",
+       "Facturación con IVA (21%) y retención IRPF",
+       "Cumplimiento de RGPD para datos de clientes"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Revisiones excesivas por parte del cliente si no se acorta el alcance",
+       "Dependencia del tiempo dedicado por cliente"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "diseño",
+       "inmobiliaria"
+      ]
+     },
+     {
       "id": "cd9b0c7c1",
       "fecha": "2026-12-09T23:09:06Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Creación de Plantillas e Ilustraciones Vectoriales con IA para Rotulación y Vinilos Decorativos",
       "gancho": "Transforma imágenes y conceptos en plantillas digitales y vinilos de diseño listos para decorar comercios y viviendas.",
       "que_es": "Ofrece un servicio digital B2B y B2C donde conviertes fotos, bocetos o ideas en archivos vectoriales limpios y plantillas de diseño listos para corte en vinilo (estarcido, escaparates, vinilos de pared). Permite a comercios locales y propietarios decorar sus espacios con diseños exclusivos a bajo coste.",
@@ -2384,70 +2372,18 @@
        "diseño",
        "inmobiliaria"
       ]
-     },
-     {
-      "id": "cec99f21b",
-      "fecha": "2026-12-04T08:12:51Z",
-      "nueva": false,
-      "titulo": "Taller Artesanal de Velas Aromáticas Escultóricas y Personalizadas para Eventos y Regalos",
-      "gancho": "Crea piezas de decoración aromáticas hechas a mano para hogares, bodas y regalos corporativos con gran margen de beneficio.",
-      "que_es": "Creación y venta online de velas decorativas con formas geométricas, vegetales o escultóricas fabricadas con cera de soja ecológica y aceites esenciales. Se venden directamente a clientes finales o en lotes para regalos de eventos y tiendas locales.",
-      "casos": [
-       {
-        "quien": "Business Insider",
-        "pais": "",
-        "resultado": "An exec wanted to better understand entrepreneurs, so he launched a candle company from his kitchen. Here's what he learned.",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGlneDFWaEhKcExJaFMxYzRwUGZVZ2trM2xXT2U2UDZtN0xQUG9pOHlNRUljTFpWbEFlY0hLQmZjaGUzQjl4UVhvb3NGUXNwbENSbVRhYkJ6Tk5vdUlxdVJaa2J4UE43VG43bHRXSkc1R01qSmlwQi1GWm5KMUVtelRXZG5hNjBlNWVHWWdEaFIydlBzZ05YWHhEOEc1QQ?oc=5",
-        "resultado_es": "Un ejecutivo lanzó una empresa de velas desde su cocina para entender a emprendedores"
-       }
-      ],
-      "por_que_tu": "Combina tu pasión por el arte y el diseño de interiores fabricando un producto de bajo coste y alta demanda estética.",
-      "como_empezar": [
-       "Semana 1: Adquiere cera de soja, moldes de silicona de tendencia e hilos de algodón; haz pruebas de quemado y fragancia.",
-       "Semana 2: Fotografía tus velas en ambientes decorativos cuidados.",
-       "Semana 3: Crea tu catálogo para regalos de bodas, bautizos y detalles de empresas.",
-       "Semana 4: Presenta tus muestras a boutiques decorativas y floristerías en Riba-roja de Túria y Valencia."
-      ],
-      "coste_inicial": "160 € (cera vegetal, aceites aromáticos, moldes de silicona, mechas y embalaje ecológico).",
-      "herramientas": [
-       "Jarra para fundir cera al baño maría",
-       "Termómetro de cocina",
-       "Moldes de silicona",
-       "Instagram / Shopify / Etsy"
-      ],
-      "precio": "Velas escultóricas individuales a 12 € - 25 €; mini-velas para eventos desde 3.50 €/unidad.",
-      "primeras_clientas": [
-       "Venta directa a través de perfil estilizado de Instagram y tiendas de decoración en Valencia.",
-       "Participación en mercadillos artesanales y navideños locales."
-      ],
-      "ingresos_posibles": "Estimación prudente de 300 € a 750 €/mes vendiendo entre 30 y 60 piezas o varios lotes pequeños de eventos, con margen bruto del 70-80%.",
-      "horas_semana": "8-12 horas a la semana",
-      "tramites": [
-       "Etiquetado conforme al reglamento europeo CLP/REACH sobre mezclas aromáticas y seguridad.",
-       "Alta en régimen de autónomos (con tarifa plana/cuota cero) e IVA (21%)."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Ajuste técnico preciso de temperaturas para evitar burbujas o imperfecciones en la cera.",
-       "Costes de embalaje protector para envíos por correo."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "arte",
-       "diseño"
-      ]
      }
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "No constan hoy nuevas convocatorias específicas publicadas en el boletín municipal de Riba-roja de Túria.",
+   "descartado": "Se han descartado las secciones no seleccionadas y no se proponen ayudas no verificadas para garantizar la máxima calidad.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "La convocatoria estatal del Kit Digital está totalmente activa para autónomos y personas que inician su actividad online."
+     "nota": "No constan convocatorias abiertas en el radar de hoy en la Comunitat Valenciana o a nivel estatal que se adapten a tu perfil."
     }
    },
-   "descartados_por_validacion": 1
+   "descartados_por_validacion": 0
   },
   "eg": {
    "profile": {
@@ -2472,13 +2408,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-09T06:33:01Z",
-   "checkedAt": "2026-12-09T06:33:01Z",
+   "generatedAt": "2026-12-10T09:32:15Z",
+   "checkedAt": "2026-12-10T09:32:15Z",
    "ok": true,
    "error": null,
-   "fingerprint": "9865a4c33019765f",
-   "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "fingerprint": "13afd20a55d77d83",
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -2491,120 +2427,149 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 19
+    "extra": 9
    },
-   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
-   "descartado": "Discarded high-volatility crypto swings (Ethena, Starknet) to align with your medium risk tolerance, as well as European startups exceeding your $1,000 ticket limit.",
+   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
+   "descartado": "Startups descartadas por falta de plataformas reguladas en Egipto; oportunidades extra descartadas por ser cripto/DeFi y no alinearse con intereses.",
    "secciones": {
     "startups": {
      "picks": [],
-     "nota": "No regulated equity crowdfunding platforms currently operate in Egypt for retail investors, and foreign platforms in the radar require minimum tickets of €1,000 (~$1,080 USD), which exceed your $1,000 limit."
+     "nota": "No hay plataformas de crowdfunding reguladas en Egipto para particulares; por tanto no se pueden recomendar rondas abiertas."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl2",
-       "titulo": "Calculate Fuel for Egyptian Gig Drivers",
-       "resumen": "A lightweight app/tool that estimates fuel cost and net earnings for ride-hailing and delivery drivers before they accept rides.",
-       "por_que": "Egypt's recurring petrol price hikes make real-time trip margin calculation crucial for hundreds of thousands of Uber, InDrive, and Swvl drivers. Can be launched with low capital.",
+       "ref": "cl5",
+       "titulo": "HeyBreez – Voice AI bilingual (Arabic‑English) for call‑centers",
+       "resumen": "Plataforma SaaS que automatiza la atención telefónica con IA que entiende y habla árabe e inglés.",
+       "por_que": "Alta demanda en Egipto de centros de atención multilingüe y poca oferta local de IA de voz bilingüe.",
        "pasos": [
-        "Build a simple web application or WhatsApp/Telegram bot using FlutterFlow or Bubble with Mapbox API.",
-        "Pre-program Egyptian vehicle fuel efficiency data and localized petrol prices (80, 92, 95 octane).",
-        "Distribute directly through Egyptian ride-hailing Facebook groups and driver channels.",
-        "Monetize via a small monthly subscription for premium features or local automotive ad placements."
+        "Validar necesidad con encuestas a 5‑10 call‑centers egipcios",
+        "Crear MVP usando APIs de Azure Speech + Twilio (contratar freelance)",
+        "Piloto con 1‑2 clientes y ajustar modelo",
+        "Lanzar suscripción mensual y buscar inversión semilla"
        ],
-       "coste": "$300 - $800",
-       "plazo": "sin plazo",
-       "potencial": "$500 - $2,000/month from driver subscriptions and maintenance partner ads",
+       "coste": "≈$800 (licencias API + freelance)",
+       "plazo": "sin plazo (MVP en 2‑3 meses)",
+       "potencial": "Ingresos $2‑5 k/mes tras 6 meses si se adquieren 50 clientes",
        "riesgos": [
-        "Low driver willingness to pay unless value is proven upfront",
-        "Competitors easily copying basic fuel formulas"
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Source": "Ideas del radar",
-        "Origin": "Kenya",
-        "MVP Cost": "$300 - $800",
-        "Target Audience": "Egypt ride-hailing & logistics drivers"
-       },
-       "fuentes": [
-        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
-       ],
-       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
-      },
-      {
-       "ref": "cl36",
-       "titulo": "Mogura AI — Arabic Answer Engine Optimization (AEO)",
-       "resumen": "A service that audits and optimizes how AI assistants (ChatGPT, Claude, Gemini) mention Egyptian e-commerce brands and local businesses.",
-       "por_que": "As consumer search habits shift from Google to AI assistants, Egyptian businesses need guidance to ensure AI models recommend their products accurately.",
-       "pasos": [
-        "Create automated audit scripts that prompt leading AI models for recommendations across Egyptian product niches.",
-        "Offer free AI visibility reports to local e-commerce stores to show missing or incorrect brand mentions.",
-        "Sell optimization packages (schema data, Arabic PR placement, unstructured content indexing).",
-        "Transition clients into a monthly recurring monitoring dashboard."
-       ],
-       "coste": "$200 - $500",
-       "plazo": "sin plazo",
-       "potencial": "High-margin B2B SaaS/agency revenue in the MENA region",
-       "riesgos": [
-        "Rapid shifts in LLM recommendation algorithms",
-        "Need to educate traditional businesses on AEO importance"
+        "Regulación de datos en Egipto",
+        "Competencia de proveedores internacionales",
+        "Integración técnica"
        ],
        "confianza": "media",
        "datos": {
-        "Source": "Y Combinator Fall 2026",
-        "MVP Cost": "$200 - $500",
-        "Business Model": "B2B SaaS / Managed Service"
+        "Source": "Ideas del radar",
+        "Origin": "UAE",
+        "Ticket mínimo": "$500",
+        "Tiempo desarrollo": "2‑3 meses"
        },
-       "fuentes": [
-        "https://www.ycombinator.com/companies/mogura"
+       "fuentes": [],
+       "enlace": "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
+      },
+      {
+       "ref": "cl1",
+       "titulo": "Fly Media – AI video creation for social platforms",
+       "resumen": "Servicio SaaS que genera videos animados con personajes usando IA, dirigido a marcas y creadores de contenido.",
+       "por_que": "Creciente demanda de contenido video en TikTok/YouTube en Egipto y ausencia de soluciones locales de IA para animación.",
+       "pasos": [
+        "Investigar precios y funcionalidades de competidores (Synthesia, Runway)",
+        "Desarrollar prototipo con API de Runway + plantilla de personajes (freelance)",
+        "Ofrecer prueba gratuita a 5 influencers locales",
+        "Convertir a modelo de suscripción mensual"
        ],
-       "enlace": "https://www.ycombinator.com/companies/mogura"
+       "coste": "≈$900 (API + freelance)",
+       "plazo": "sin plazo (MVP en 3 meses)",
+       "potencial": "$1‑3 k/mes con 30‑50 suscriptores a $30/mes",
+       "riesgos": [
+        "Licencias de contenido visual",
+        "Competencia internacional rápida",
+        "Necesidad de contenido local atractivo"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Source": "Ideas del radar",
+        "Origin": "Brasil",
+        "Ticket mínimo": "$600",
+        "Tiempo desarrollo": "3 meses"
+       },
+       "fuentes": [],
+       "enlace": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
       }
      ],
-     "nota": "Selected business ideas with low MVP cost suitable for a small team in Egypt."
+     "nota": "Ambas ideas tienen alta puntuación para Egipto y poca competencia local; requieren inversión inicial ≤$1000 y pueden ejecutarse con equipo pequeño y freelancers."
     },
     "accion": {
      "picks": [],
-     "nota": "Only 1 stock selected due to strict breakout signal and valuation criteria."
+     "nota": "STNG muestra la mejor combinación de valoración atractiva y señal de ruptura entre las acciones del radar."
     },
     "extra": {
-     "picks": [
-      {
-       "ref": "eb:AVAV:2026-12-08",
-       "titulo": "AeroVironment (AVAV) Q2 Earnings Beat (+123.9%)",
-       "resumen": "Defense technology manufacturer AeroVironment reported EPS of $0.89 vs $0.3975 expected, beating market expectations significantly.",
-       "por_que": "Strong fundamental catalyst driven by rising global demand for autonomous systems and defense hardware.",
-       "pasos": [
-        "Monitor post-market price reaction and consolidation before considering any entry.",
-        "Review full backlog and revenue guidance figures."
-       ],
-       "coste": "no consta",
-       "plazo": "sin plazo",
-       "potencial": "Institutional re-rating and upward momentum following guidance beat",
-       "riesgos": [
-        "Defense sector policy and government contract timing risks",
-        "Post-earnings profit taking volatility"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Reported EPS": "$0.89",
-        "Expected EPS": "$0.3975",
-        "Surprise": "+123.9%"
-       },
-       "fuentes": [
-        "https://finance.yahoo.com/quote/AVAV"
-       ],
-       "enlace": "https://finance.yahoo.com/quote/AVAV"
-      }
-     ],
-     "nota": "Selected top earnings beat catalyst from PULSO radar while avoiding high-risk crypto assets."
+     "picks": [],
+     "nota": "Los ítems del pulso son mayormente relacionados con criptomonedas o DeFi, que no encajan con el perfil (evita memecoins y plataformas no reguladas)."
     }
    },
    "descartados_por_validacion": 1
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 3,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 1,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 9,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 34,
+    "directa": 9,
+    "no_para_ti": 11,
+    "cerradas": 12,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2620,8 +2585,14 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 19,
+   "n": 20,
    "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
