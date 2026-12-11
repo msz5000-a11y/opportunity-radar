@@ -1,10 +1,10 @@
 {
  "version": 2,
- "generatedAt": "2026-12-11T20:41:46Z",
- "checkedAt": "2026-12-11T20:41:46Z",
- "attemptedAt": "2026-12-11T20:41:46Z",
+ "generatedAt": "2026-12-11T23:23:10Z",
+ "checkedAt": "2026-12-11T23:23:10Z",
+ "attemptedAt": "2026-12-11T23:23:10Z",
  "spend": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "usd": 0.0
  },
  "profiles": {
@@ -213,8 +213,8 @@
     "extra": 9
    },
    "casa": {
-    "generatedAt": "2026-12-11T20:41:46Z",
-    "checkedAt": "2026-12-11T20:41:46Z",
+    "generatedAt": "2026-12-11T23:23:10Z",
+    "checkedAt": "2026-12-11T23:23:10Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -222,14 +222,14 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 2,
+    "descartadas": 1,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 1,
      "vacia": 0
     },
-    "nota": "He filtrado opciones que requerían locales comerciales o gran stock para proponerte negocios validados que puedas activar esta semana desde casa con menos de 200 €.",
+    "nota": "Se han revisado los casos verificados e historias de éxito para seleccionar negocios compatibles con 1.000 € de capital, descartando ideas de alta inversión como obradores físicos o desarrollo de software complejo.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de Comercio Local en Riba-roja de Túria",
@@ -245,9 +245,118 @@
     "ayudas": [],
     "ideas": [
      {
+      "id": "ce00ce407",
+      "fecha": "2026-12-11T23:23:10Z",
+      "nueva": true,
+      "titulo": "Servicio de Diseño y Maquetación Digital de Cuentos Ilustrados Personalizados para Niños",
+      "gancho": "Crea cuentos únicos donde el niño es el protagonista de la historia con bonitas ilustraciones creadas por ordenador.",
+      "que_es": "Consiste en redactar y maquetar cuentos infantiles personalizados (con el nombre del niño, sus mascotas, amigos y gustos) ilustrados con la ayuda de herramientas digitales e IA. Se entregan en archivo PDF HD preparado para imprimir en papelería o como cuento digital interactivo.",
+      "casos": [
+       {
+        "quien": "Laper",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 46.064 $ en 30 días",
+        "url": "https://trustmrr.com/startup/laper"
+       }
+      ],
+      "por_que_tu": "Combina tu sensibilidad por los niños y el arte con tus aptitudes para el diseño visual, trabajando 100% online desde casa.",
+      "como_empezar": [
+       "Semana 1: Diseña 3 plantillas de historias (ej: aventura espacial, bosque mágico, superhéroe del reciclaje).",
+       "Semana 2: Configura las herramientas de diseño e IA para mantener la consistencia estética de los personajes.",
+       "Semana 3: Crea un perfil en Etsy y una página de Instagram mostrando ejemplos del resultado impreso y digital.",
+       "Semana 4: Lanza una oferta de apertura para los 5 primeros pedidos con descuento a cambio de valoraciones reales."
+      ],
+      "coste_inicial": "30 € a 60 € (suscripción a herramientas de diseño/IA e impresiones de muestra para fotografía).",
+      "herramientas": [
+       "Canva o Adobe InDesign",
+       "Generador de imagen IA (Midjourney/ChatGPT)",
+       "Etsy",
+       "Instagram"
+      ],
+      "precio": "Cuento en PDF listo para imprimir por 25 €; versión impresa encuadernada enviada por correo por 45 €.",
+      "primeras_clientas": [
+       "Madres y familias de colegios de Riba-roja mediante grupos de WhatsApp.",
+       "Tienda online propia en Etsy dirigida a regalos de cumpleaños, bautizos y comuniones.",
+       "Anuncios dirigidos en Instagram para abuelos y padrinos que buscan regalos creativos."
+      ],
+      "ingresos_posibles": "Estimación prudente: 350 € a 700 €/mes vendiendo entre 15 y 25 cuentos digitales al mes.",
+      "horas_semana": "8 a 12 horas.",
+      "tramites": [
+       "Alta en IAE (servicios de diseño e ilustración)",
+       "Cumplimiento de RGPD para la gestión de nombres e imágenes de menores",
+       "Registro de marca o derechos de propiedad intelectual si usas textos propios"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Mantener la consistencia del rostro del niño en las distintas ilustraciones.",
+       "Tiempos de retoque visual mayores en los primeros pedidos.",
+       "Dependencia del tiempo de respuesta del cliente para aprobar borradores."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "niños",
+       "diseño",
+       "arte"
+      ]
+     },
+     {
+      "id": "c6184d6f0",
+      "fecha": "2026-12-11T23:23:10Z",
+      "nueva": true,
+      "titulo": "Servicio Express de Minisites y Dossieres Digitales Interactivos para la Venta de Inmuebles",
+      "gancho": "Ayuda a agencias e inmobiliarios independientes a vender más rápido con páginas de propiedad sencillas y espectaculares.",
+      "que_es": "Ofrece la creación en 24-48h de una web de una sola página (landing page) y un dossier interactivo PDF por cada vivienda en venta. Incluye retocado de fotos, organización de planos decorativos, ubicación destacada y formulario directo de contacto para compradores.",
+      "casos": [
+       {
+        "quien": "Jiro Build",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 8.593 $ en 30 días",
+        "url": "https://trustmrr.com/startup/jiro-build"
+       }
+      ],
+      "por_que_tu": "Aprovecha al máximo tus conocimientos del sector inmobiliario combinados con tu ojo para el diseño visual.",
+      "como_empezar": [
+       "Semana 1: Crea una plantilla web responsiva en Carrd o Framer optimizada para propiedades inmobiliarias.",
+       "Semana 2: Monta un caso de demostración ficticio o real de un inmueble de la zona para mostrar el resultado.",
+       "Semana 3: Contacta por email o LinkedIn con 20 agentes inmobiliarios independientes de Valencia y Camp de Túria.",
+       "Semana 4: Ofrece la primera web con un 50% de descuento para cerrar tus primeras opiniones positivas."
+      ],
+      "coste_inicial": "40 € a 90 € (dominio propio, suscripción básica a plataforma no-code y hosting).",
+      "herramientas": [
+       "Carrd.co o Framer",
+       "Canva Pro",
+       "Figma",
+       "WhatsApp / Email"
+      ],
+      "precio": "60 € a 120 € por cada web/dossier de inmueble entregado en 48 horas.",
+      "primeras_clientas": [
+       "Agentes inmobiliarios autónomos en Valencia que no tienen departamento propio de marketing.",
+       "Propietarios particulares que intentan vender viviendas de elevado valor sin agencia.",
+       "Redes de contactos del sector en LinkedIn."
+      ],
+      "ingresos_posibles": "Estimación prudente: 500 € a 1.000 €/mes creando entre 6 y 10 webs de inmuebles al mes.",
+      "horas_semana": "10 a 15 horas.",
+      "tramites": [
+       "Alta en autónomos (servicios de diseño web / publicidad)",
+       "Facturación con IVA (21%) y retención IRPF a profesionales",
+       "Aviso legal y política de privacidad (RGPD) en los sitios web creados"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Retrasos si la agencia tarda en enviar fotos o datos de la vivienda.",
+       "Necesidad de mantener actualizada la disponibilidad si la casa se vende.",
+       "Competencia de portales inmobiliarios tradicionales si no se aporta un diseño diferencial."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "inmobiliaria",
+       "diseño"
+      ]
+     },
+     {
       "id": "c18e68f86",
       "fecha": "2026-12-11T20:41:46Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Diseño Vectorial y Preparación de Stencils para Estudios de Tatuaje",
       "gancho": "Ofrece un servicio remoto de digitalización, limpieza e ilustración vectorial de plantillas para tatuadores.",
       "que_es": "Muchos tatuadores pierden horas adaptando bocetos de clientes a plantillas limpias listas para imprimir o calcar. Ofreces un servicio online donde conviertes bocetos a mano o ideas de clientes en stencils e ilustraciones vectoriales nítidas y listas para transferir.",
@@ -2238,110 +2347,6 @@
       "confianza": "alta",
       "temas": [
        "cocina"
-      ]
-     },
-     {
-      "id": "c2f5aa0ca",
-      "fecha": "2026-12-05T06:03:15Z",
-      "nueva": false,
-      "titulo": "Agencia Visual de Contenidos y Portadas LinkedIn para Profesionales e Inmobiliarias",
-      "gancho": "Crea diseños visuales impactantes y redacta publicaciones para ejecutivos y agentes inmobiliarios en LinkedIn.",
-      "que_es": "Ofreces un pack mensual de diseño de carruseles visuales, banners de perfil y maquetación de posts en LinkedIn para agentes inmobiliarios y profesionales que quieren destacar sin dedicar horas a diseñar.",
-      "casos": [
-       {
-        "quien": "Redak",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 31.275 $ en 30 días",
-        "url": "https://trustmrr.com/startup/redak"
-       }
-      ],
-      "por_que_tu": "Tu experiencia previa en el sector inmobiliario combinada con tu gusto por el diseño gráfico te permite entender exactamente lo que necesita comunicar un agente para captar clientes.",
-      "como_empezar": [
-       "Semana 1: Prepara 3 plantillas de carruseles de LinkedIn en Canva adaptadas al sector inmobiliario.",
-       "Semana 2: Diseña un dossier de presentación PDF o Landing page sencilla explicando el servicio y tarifas.",
-       "Semana 3: Contacta por LinkedIn con 20 agentes e inmobiliarias locales de Valencia ofreciendo un carrusel de muestra gratis.",
-       "Semana 4: Cierra tus primeros 2 clientes con suscripción mensual de creación de contenido."
-      ],
-      "coste_inicial": "30 € (suscripción mensual Canva Pro y dominio básico web/dossier).",
-      "herramientas": [
-       "Canva Pro",
-       "ChatGPT / Claude para agilizar borradores",
-       "LinkedIn"
-      ],
-      "precio": "Pack mensual de 8 carruseles diseñados + copys por 250 € a 400 € al mes por cliente.",
-      "primeras_clientas": [
-       "Contacto directo por mensaje privado en LinkedIn a asesores e inmobiliarias de Valencia.",
-       "Red de contactos del sector inmobiliario donde ya has trabajado."
-      ],
-      "ingresos_posibles": "Estimación prudente de 500 € a 1.200 €/mes manteniendo entre 2 y 4 clientes fijos.",
-      "horas_semana": "6 - 10 horas.",
-      "tramites": [
-       "Alta en Autónomos (Tarifa Plana) e IAE de diseño y servicios de comunicación",
-       "Cumplimiento del RGPD en la gestión de datos de clientes"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Cambios en los algoritmos de redes sociales",
-       "Dependencia del tiempo de aprobación del cliente",
-       "Competencia de freelancers internacionales"
-      ],
-      "confianza": "alta",
-      "temas": [
-       "inmobiliaria",
-       "diseño"
-      ]
-     },
-     {
-      "id": "c45afa86b",
-      "fecha": "2026-12-05T02:53:33Z",
-      "nueva": false,
-      "titulo": "Galería Fotográfica Express con Acceso QR para Fiestas y Eventos Infantiles",
-      "gancho": "Haz fotos con encanto en cumpleaños o eventos infantiles y permite a los padres comprarlas al instante desde su móvil con un código QR.",
-      "que_es": "Acudes a celebraciones infantiles (cumpleaños, comuniones, fiestas de colegios o clubes) como fotógrafa invitada. Creas una galería privada digital donde cada padre escanea un QR, ve las fotos de su hijo procesadas al momento y compra las digitales o impresas de forma automatizada.",
-      "casos": [
-       {
-        "quien": "ZebraSnap",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 142.809 $ en 30 días",
-        "url": "https://trustmrr.com/startup/zebrasnap"
-       }
-      ],
-      "por_que_tu": "Combina tu ojo para el arte y el diseño con el interés por el sector infantil, ofreciendo un servicio innovador a familias de tu zona.",
-      "como_empezar": [
-       "Semana 1: Configura una cuenta en una plataforma de galerías con pago por QR y crea tarjetas con tu QR impreso.",
-       "Semana 2: Ofrece cubrir de forma gratuita el cumpleaños de un conocido para crear tu portfolio visual y probar la plataforma.",
-       "Semana 3: Contacta con organizadores de eventos infantiles, parques de ocio y locales de fiestas en Riba-roja y Valencia.",
-       "Semana 4: Empieza a ofrecer la tarifa base por evento + comisión de fotos vendidas."
-      ],
-      "coste_inicial": "70 € (impresión de material promocional con QR, soporte para cartel y suscripción mensual a plataforma de galerías).",
-      "herramientas": [
-       "Cámara de fotos o smartphone de alta gama",
-       "Plataforma de galerías QR (estilo ZebraSnap o Pixieset)",
-       "Canva"
-      ],
-      "precio": "Tarifa fija al organizador (40 € - 60 € por acudir 2h) + venta de fotos digitales a 3 € - 5 € la unidad a los padres.",
-      "primeras_clientas": [
-       "Contacto directo con salas de cumpleaños y parques infantiles locales.",
-       "Anuncios en grupos de madres y padres en WhatsApp o redes sociales."
-      ],
-      "ingresos_posibles": "Estimación prudente: 300 € a 700 €/mes cubriendo 2 o 3 eventos por fin de semana (basado en cobro por evento + 10-15 descargas por fiesta).",
-      "horas_semana": "6 - 10 horas (concentradas durante los fines de semana).",
-      "tramites": [
-       "Cumplimiento del RGPD (consentimiento expreso de tutores para fotografiar menores)",
-       "Alta en RETA (Autónomos) epígrafe de fotografía",
-       "Facturación con IVA (21%)"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Negativa de algunos padres a firmar la autorización de imagen",
-       "Estacionalidad de eventos infantiles",
-       "Fallos de cobertura de red durante la fiesta"
-      ],
-      "confianza": "alta",
-      "temas": [
-       "niños",
-       "diseño",
-       "arte"
       ]
      }
     ]
