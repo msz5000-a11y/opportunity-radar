@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T14:41:51Z",
+ "generatedAt": "2026-12-11T07:44:00Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 110,
+ "studied": 113,
  "selected": [],
  "nearMisses": [
   {
@@ -51,33 +51,6 @@
    "adjustedScore": 68,
    "risk": "medio",
    "officialUrl": "https://traderepublic.com/es-es",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": true,
-    "vigente": true
-   },
-   "passed": 8,
-   "failed": [
-    "Nota del radar de 70/100 o más"
-   ],
-   "hasManual": true
-  },
-  {
-   "id": "web-adra-riojaalta-org",
-   "name": "Convocatoria LEADER Rioja Alta 2026",
-   "category": "startups",
-   "score": 60,
-   "adjustedScore": 60,
-   "risk": "medio",
-   "officialUrl": "https://www.adra-riojaalta.org/",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -153,13 +126,41 @@
    "hasManual": true
   },
   {
-   "id": "web-aliasrobotics-com",
-   "name": "Alias Robotics",
-   "category": "startups",
-   "score": 52,
-   "adjustedScore": 52,
-   "risk": "medio",
-   "officialUrl": "https://aliasrobotics.com/",
+   "id": "web-uphold-com",
+   "name": "Uphold tokenized securities platform (Europa)",
+   "category": "cripto",
+   "score": 50,
+   "adjustedScore": 50,
+   "risk": "bajo",
+   "officialUrl": "https://uphold.com",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": false
+  },
+  {
+   "id": "web-chatgpt-com",
+   "name": "Dot de ChatGPT para organizar el amigo invisible",
+   "category": "ia_tecnologia",
+   "score": 50,
+   "adjustedScore": 50,
+   "risk": "bajo",
+   "officialUrl": "https://chatgpt.com",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -182,75 +183,6 @@
   }
  ],
  "manuals": {
-  "web-adra-riojaalta-org": {
-   "segundaOpinion": {
-    "veredicto": "confirmada",
-    "motivo": "La convocatoria es pública, disponible para residentes de Rioja Alta y ofrece una subvención sin devolución de hasta 80.000 €",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": true,
-    "explicacion": "Se concede una ayuda pública sin devolución que puede cubrir gran parte del presupuesto del proyecto"
-   },
-   "resumen": "Financiación pública sin devolución para proyectos innovadores en Rioja Alta. Se puede solicitar una subvención de hasta 80.000 €",
-   "cuantoPoner": "2000 €",
-   "antesDeEmpezar": [
-    "Verificar requisitos de la convocatoria LEADER para Rioja Alta",
-    "Confirmar que la empresa o proyecto está dentro de la comarca de Rioja Alta",
-    "Revisar que el proyecto sea innovador y contribuya al desarrollo económico local",
-    "Consultar la fecha límite de presentación de la solicitud",
-    "Confirmar que no haya requisitos de cofinanciación"
-   ],
-   "pasos": [
-    {
-     "titulo": "Consultar requisitos",
-     "detalle": "Acceder a la web oficial de ADRA y revisar los criterios de elegibilidad",
-     "tiempo": "1 día"
-    },
-    {
-     "titulo": "Preparar documentación",
-     "detalle": "Reunir plan de negocio, presupuesto y documentación legal del proyecto",
-     "tiempo": "1-2 semanas"
-    },
-    {
-     "titulo": "Rellenar formulario",
-     "detalle": "Acceder al portal de la entidad gestora y completar el formulario de solicitud",
-     "tiempo": "1 día"
-    },
-    {
-     "titulo": "Adjuntar documentos",
-     "detalle": "Subir los archivos requeridos y verificar que no falte nada",
-     "tiempo": "1 día"
-    },
-    {
-     "titulo": "Enviar solicitud",
-     "detalle": "Confirmar envío y guardar copia de la confirmación",
-     "tiempo": "1 día"
-    },
-    {
-     "titulo": "Esperar resolución",
-     "detalle": "Seguir el estado de la solicitud y responder a posibles requerimientos",
-     "tiempo": "2-4 semanas"
-    }
-   ],
-   "planDeSalida": "Una vez aprobada, la subvención se desembolsa y se puede usar para financiar el proyecto; no hay salida de inversión ya que es no reembolsable",
-   "senalesDeAlarma": [
-    "Rechazo de la solicitud por no cumplir requisitos",
-    "Incumplimiento de condiciones y posible devolución"
-   ],
-   "erroresTipicos": [
-    "No cumplir requisitos de la convocatoria",
-    "No presentar documentación completa",
-    "No cumplir con la normativa de la zona"
-   ],
-   "fiscalidad": "La subvención se considera ingreso exento de IRPF si se destina a gastos de inversión, pero debe declararse en la declaración de la renta. Se recomienda confirmar con un asesor fiscal",
-   "tiempoNecesario": "Preparar documentación y presentar la solicitud: estimado 2-4 semanas de trabajo",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": false,
-   "generadoEn": "2026-12-04T04:39:07Z",
-   "fichaScore": 60
-  },
   "web-bfbiotrack-com": {
    "segundaOpinion": {
     "veredicto": "confirmada",
@@ -454,15 +386,121 @@
    "webLeida": true,
    "generadoEn": "2026-12-08T18:55:49Z",
    "fichaScore": 68
+  },
+  "web-spri-eus": {
+   "segundaOpinion": {
+    "veredicto": "rechazada",
+    "motivo": "No hay mecanismo de retorno financiero directo",
+    "contradicciones": []
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "El ecosistema no ofrece inversión ni recompensas monetarias; solo apoyo institucional"
+   },
+   "resumen": "Ecosistema de startups deep‑tech industriales en Euskadi con apoyo público y programas de incubación.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar que el proyecto cumple con los requisitos de los BIC y programas de incubación",
+    "Confirmar disponibilidad de tiempo para networking y eventos",
+    "Consultar la página oficial para fechas y requisitos de BIND y BIND 4.0"
+   ],
+   "pasos": [
+    {
+     "titulo": "Contactar BIC",
+     "detalle": "Enviar correo a los Business Innovation Centers de Euskadi solicitando información",
+     "tiempo": "1–2 días"
+    },
+    {
+     "titulo": "Explorar incubaciones",
+     "detalle": "Revisar programas de Basque Tek Ventures, BIND y BIND 4.0",
+     "tiempo": "1 semana"
+    },
+    {
+     "titulo": "Asistir a eventos",
+     "detalle": "Registrarse en eventos del Creative Destruction Lab y la sede europea del programa ESA BIC",
+     "tiempo": "varios días por evento"
+    },
+    {
+     "titulo": "Presentar proyecto",
+     "detalle": "Preparar pitch y enviar a los programas seleccionados",
+     "tiempo": "2–3 semanas"
+    }
+   ],
+   "planDeSalida": "No aplica; la participación es a largo plazo sin salida financiera directa",
+   "senalesDeAlarma": [
+    "Falta de apoyo institucional o cierre de programas",
+    "No se logra acceso a incubación o networking",
+    "Cambios drásticos en políticas públicas que reducen fondos"
+   ],
+   "erroresTipicos": [
+    "Interpretar la participación como inversión monetaria",
+    "Ignorar la necesidad de tiempo y esfuerzo",
+    "No validar requisitos de los programas"
+   ],
+   "fiscalidad": "La actividad no genera ingresos; los gastos de networking pueden deducirse como gastos de actividad si se generan ingresos en el futuro. Consulte con un asesor fiscal.",
+   "tiempoNecesario": "Alto compromiso de networking y seguimiento de programas; estimado 10–15 horas semanales",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": true,
+   "generadoEn": "2026-12-11T07:44:06Z",
+   "fichaScore": 66
+  },
+  "web-aliasrobotics-com": {
+   "segundaOpinion": {
+    "veredicto": "rechazada",
+    "motivo": "No ofrece participación accionarial ni instrumentos financieros para inversores minoristas.",
+    "contradicciones": [
+     "El fichado indica alto potencial, pero no hay mecanismo de inversión"
+    ]
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "No existe ningún mecanismo de retorno económico para inversores"
+   },
+   "resumen": "Alias Robotics es una startup española que desarrolla soluciones de ciberseguridad basadas en IA y colabora con la defensa europea.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar en la web oficial que no existe programa de inversión",
+    "Consultar las fuentes citadas para confirmar la ausencia de oportunidades de participación"
+   ],
+   "pasos": [
+    {
+     "titulo": "Seguir noticias",
+     "detalle": "Revisar periódicamente la web oficial y las fuentes para detectar cualquier anuncio de programa de inversión o colaboración",
+     "tiempo": "1 hora"
+    },
+    {
+     "titulo": "Buscar oportunidades de empleo",
+     "detalle": "Consultar la sección de empleo de la web oficial para posibles roles que permitan colaborar con la empresa",
+     "tiempo": "1 hora"
+    }
+   ],
+   "planDeSalida": "No aplica, ya que no se requiere inversión ni se espera retorno",
+   "senalesDeAlarma": [
+    "No se anuncia ningún mecanismo de retorno",
+    "No se ofrece participación accionarial"
+   ],
+   "erroresTipicos": [
+    "Invertir dinero en una empresa sin mecanismo de retorno"
+   ],
+   "fiscalidad": "No hay ingresos, por lo que no se generará IRPF. Se recomienda confirmar con un asesor fiscal si se realizan otras actividades económicas",
+   "tiempoNecesario": "poco, solo tiempo de seguimiento",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": true,
+   "generadoEn": "2026-12-11T07:44:08Z",
+   "fichaScore": 52
   }
  },
  "ai": {
-  "used": 0,
+  "used": 2,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 2
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-10T14:41:51Z",
+  "at": "2026-12-11T07:44:08Z",
   "status": 503,
   "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "reason": []
