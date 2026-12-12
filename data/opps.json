@@ -27319,6 +27319,424 @@
   ]
  },
  {
+  "name": "AUMdrive",
+  "category": "startups",
+  "subcategory": "ia_tecnologia",
+  "kind": "activa",
+  "description": "Plataforma de IA que predice flujos de capital en fondos de inversión y ETFs, ofreciendo señales de liquidez y captación a gestoras. Actualmente monitoriza más de 25.500 fondos en EE.UU. y Europa.",
+  "officialUrl": "https://aumdrive.com/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no disponible para particulares",
+  "spainNotes": "La startup está basada en Madrid, pero la ronda pre‑seed fue a inversores institucionales; no se indica acceso para inversores particulares.",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "No hay información pública sobre inversión mínima para particulares.",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": true,
+  "liquidity": "nula",
+  "exitNotes": "Posible salida vía adquisición o ronda futura, pero sin mercado secundario inmediato.",
+  "horizon": "mediano plazo (3‑5 años)",
+  "deadline": null,
+  "potential": "Alto potencial por la escasez de herramientas predictivas de flujo de capital y el gran tamaño del mercado de activos gestionados.",
+  "difficulty": "alta",
+  "timeNeeded": "alto (requiere seguimiento de rondas de financiación y contactos con la empresa)",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Primeras soluciones de IA enfocadas a predicción de flujos de capital a corto plazo · Verificador: Uso de modelos predictivos de ML para flujos de capital en fondos, superando métodos tradicionales.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 8.0,
+    "why": "Predice >90% del patrimonio con error <3% y cubre 67 billones USD de activos · Verificador: Mercado B2B de gran escala, aunque la eficacia real del modelo predictivo está por demostrar en entornos reales.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 8.5,
+    "why": "Monitorea 25.500 fondos y ETFs, representando 67 billones USD de patrimonio · Verificador: Cubre 25.500 fondos y ETFs, un mercado masivo de gestión de activos.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.5,
+    "why": "Co‑founders Álvaro Salazar (Head of Product) y Richard Parkins (CEO) con experiencia en fintech · Verificador: Fundadores identificados con experiencia en fintech, aunque no hay historial público de éxitos previos masivos.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.0,
+    "why": "Ronda pre‑seed de 890.000 € liderada por Next Tier GVC Gaesco · Verificador: Ronda pre-seed de 890.000€ confirmada con inversores institucionales (Next Tier GVC Gaesco).",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 3.0,
+    "why": "No se menciona comunidad de usuarios o ecosistema abierto · Verificador: Producto B2B sin comunidad de usuarios minoristas.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 4.0,
+    "why": "No se indican clientes actuales ni tasas de adopción · Verificador: No se han hecho públicos clientes corporativos específicos.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.5,
+    "why": "Supera a métodos tradicionales como regresión lineal y extrapolación · Verificador: Compiten contra proveedores de datos financieros establecidos y modelos internos de las propias gestoras.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 5.5,
+    "why": "Dependencia de modelos de IA que pueden fallar en condiciones de mercado no vistas · Verificador: Dependencia de la calidad de datos de terceros y sesgos en modelos de IA.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 3.0,
+    "why": "Startup en fase pre‑seed, alta incertidumbre de ejecución y salida · Verificador: Startup en fase pre-seed con alta tasa de mortalidad y sin liquidez para inversores. · Discrepancia entre modelos (3 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 1.0,
+    "why": "Base en Madrid pero sin mecanismo de inversión para particulares · Verificador: No existe canal de entrada para inversores minoristas. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 2.5,
+    "why": "No hay mercado secundario ni plan de salida claro para inversores minoristas · Verificador: Sin mercado secundario; la salida depende exclusivamente de una adquisición corporativa.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "dependencia_datos_externos",
+    "severity": "media",
+    "detail": "Los modelos requieren datos de mercado que pueden volverse inaccesibles o costosos."
+   },
+   {
+    "code": "regulacion_ia_financiera",
+    "severity": "alta",
+    "detail": "La normativa europea sobre IA en servicios financieros aún está en desarrollo y podría limitar el producto."
+   },
+   {
+    "code": "no_inversion_minorista",
+    "severity": "alta",
+    "detail": "La empresa no ofrece participación a inversores particulares."
+   },
+   {
+    "code": "riesgo_regulatorio_ia",
+    "severity": "media",
+    "detail": "La normativa sobre IA en finanzas (AI Act) podría afectar la comercialización de sus modelos predictivos."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La empresa existe y ha cerrado una ronda de financiación, pero no es un producto de inversión para particulares. No hay mecanismos de participación minorista y la naturaleza del servicio es B2B para gestoras de activos."
+   }
+  ],
+  "distrust": [
+   "Modelo predictivo no probado a gran escala fuera de backtests",
+   "Riesgo de sobreoptimismo en métricas de error <3%"
+  ],
+  "whyInteresting": [
+   "Aporta visibilidad anticipada de flujos de capital, un factor crítico para gestoras",
+   "Mercado de activos gestionados supera los 60 billones USD, ofreciendo gran escala potencial"
+  ],
+  "howToParticipate": [
+   "1. Seguir noticias de AUMdrive y sus próximas rondas de financiación",
+   "2. Registrarse en plataformas de equity crowdfunding que puedan listar la startup",
+   "3. Contactar directamente a la empresa para explorar oportunidades de inversión privada"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Fallo del modelo de IA",
+   "Baja adopción por parte de gestoras",
+   "Competidores con mayor capital",
+   "Cambios regulatorios restrictivos"
+  ],
+  "earlySignals": [
+   "Anuncio de nuevas rondas de financiación",
+   "Alianzas con gestoras europeas o estadounidenses"
+  ],
+  "signals": {
+   "funding_rounds": 1
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser una empresa de software B2B (SaaS) y no un vehículo de inversión, no requiere registro en la CNMV como entidad financiera, aunque sus clientes (gestoras) sí están regulados.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/inversiones/aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar-con-ia-los-flujos-de-capital-en-fondos-de-inversion/"
+   },
+   {
+    "title": "CNMV - Registro de entidades",
+    "url": "https://www.cnmv.es"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La empresa existe y ha cerrado una ronda de financiación, pero no es un producto de inversión para particulares. No hay mecanismos de participación minorista y la naturaleza del servicio es B2B para gestoras de activos.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 83
+  },
+  "discoveredAt": "2026-12-12",
+  "id": "web-aumdrive-com",
+  "isNew": true,
+  "score": 25,
+  "rawScore": 40.4,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "dependencia_datos_externos",
+    "severity": "media",
+    "detail": "Los modelos requieren datos de mercado que pueden volverse inaccesibles o costosos."
+   },
+   {
+    "code": "regulacion_ia_financiera",
+    "severity": "alta",
+    "detail": "La normativa europea sobre IA en servicios financieros aún está en desarrollo y podría limitar el producto."
+   },
+   {
+    "code": "no_inversion_minorista",
+    "severity": "alta",
+    "detail": "La empresa no ofrece participación a inversores particulares."
+   },
+   {
+    "code": "riesgo_regulatorio_ia",
+    "severity": "media",
+    "detail": "La normativa sobre IA en finanzas (AI Act) podría afectar la comercialización de sus modelos predictivos."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La empresa existe y ha cerrado una ronda de financiación, pero no es un producto de inversión para particulares. No hay mecanismos de participación minorista y la naturaleza del servicio es B2B para gestoras de activos."
+   }
+  ],
+  "evidenced": 3,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Primeras soluciones de IA enfocadas a predicción de flujos de capital a corto plazo · Verificador: Uso de modelos predictivos de ML para flujos de capital en fondos, superando métodos tradicionales.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Predice >90% del patrimonio con error <3% y cubre 67 billones USD de activos · Verificador: Mercado B2B de gran escala, aunque la eficacia real del modelo predictivo está por demostrar en entornos reales.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Monitorea 25.500 fondos y ETFs, representando 67 billones USD de patrimonio · Verificador: Cubre 25.500 fondos y ETFs, un mercado masivo de gestión de activos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.5,
+    "points": 7.5,
+    "why": "Co‑founders Álvaro Salazar (Head of Product) y Richard Parkins (CEO) con experiencia en fintech · Verificador: Fundadores identificados con experiencia en fintech, aunque no hay historial público de éxitos previos masivos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "Ronda pre‑seed de 890.000 € liderada por Next Tier GVC Gaesco · Verificador: Ronda pre-seed de 890.000€ confirmada con inversores institucionales (Next Tier GVC Gaesco).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se menciona comunidad de usuarios o ecosistema abierto · Verificador: Producto B2B sin comunidad de usuarios minoristas.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "No se indican clientes actuales ni tasas de adopción · Verificador: No se han hecho públicos clientes corporativos específicos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Supera a métodos tradicionales como regresión lineal y extrapolación · Verificador: Compiten contra proveedores de datos financieros establecidos y modelos internos de las propias gestoras.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Dependencia de modelos de IA que pueden fallar en condiciones de mercado no vistas · Verificador: Dependencia de la calidad de datos de terceros y sesgos en modelos de IA.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Startup en fase pre‑seed, alta incertidumbre de ejecución y salida · Verificador: Startup en fase pre-seed con alta tasa de mortalidad y sin liquidez para inversores. · Discrepancia entre modelos (3 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Base en Madrid pero sin mecanismo de inversión para particulares · Verificador: No existe canal de entrada para inversores minoristas. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 2.5,
+    "points": 2.0,
+    "why": "No hay mercado secundario ni plan de salida claro para inversores minoristas · Verificador: Sin mercado secundario; la salida depende exclusivamente de una adquisición corporativa.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-12T18:34:46Z",
+    "funding_rounds": 1.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: AUMdrive\nCATEGORÍA: startups · ia_tecnologia\nFECHA DE DESCUBRIMIENTO: 2026-12-12\nWEB OFICIAL: https://aumdrive.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no disponible para particulares\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial por la escasez de herramientas predictivas de flujo de capital y el gran tamaño del mercado de activos gestionados.\nPUNTUACIÓN: 25/100 · Descartar\nRIESGO: muy alto\nPLAZO: mediano plazo (3‑5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Aporta visibilidad anticipada de flujos de capital, un factor crítico para gestoras; Mercado de activos gestionados supera los 60 billones USD, ofreciendo gran escala potencial\nMOTIVOS PARA DESCONFIAR: Los modelos requieren datos de mercado que pueden volverse inaccesibles o costosos.; La normativa europea sobre IA en servicios financieros aún está en desarrollo y podría limitar el producto.; La empresa no ofrece participación a inversores particulares.; La normativa sobre IA en finanzas (AI Act) podría afectar la comercialización de sus modelos predictivos.; El verificador tiene dudas: La empresa existe y ha cerrado una ronda de financiación, pero no es un producto de inversión para particulares. No hay mecanismos de participación minorista y la naturaleza del servicio es B2B para gestoras de activos.; Modelo predictivo no probado a gran escala fuera de backtests; Riesgo de sobreoptimismo en métricas de error <3%\nCÓMO PARTICIPAR: 1. Seguir noticias de AUMdrive y sus próximas rondas de financiación; 2. Registrarse en plataformas de equity crowdfunding que puedan listar la startup; 3. Contactar directamente a la empresa para explorar oportunidades de inversión privada\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fallo del modelo de IA; Baja adopción por parte de gestoras; Competidores con mayor capital; Cambios regulatorios restrictivos\nFUENTES: https://elreferente.es/inversiones/aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar-con-ia-los-flujos-de-capital-en-fondos-de-inversion/ | https://www.cnmv.es",
+  "firstSeenAt": "2026-12-12T18:34:46Z",
+  "lastSeenAt": "2026-12-12T18:34:46Z",
+  "runId": "run-20261212-1834",
+  "aliases": [
+   "news-elreferente-es-inversiones-aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar"
+  ]
+ },
+ {
   "name": "Allez Labs",
   "category": "lanzamientos",
   "subcategory": "risk_curators",
@@ -34691,6 +35109,425 @@
   ]
  },
  {
+  "name": "Ayudas Zaragoza a Autónomos y PYMES",
+  "category": "negocio",
+  "subcategory": "grant",
+  "kind": "activa",
+  "description": "El Ayuntamiento de Zaragoza destinará 2,6 M € a subvenciones para autónomos y pymes locales. La ayuda cubre parte de los gastos operativos o de inversión y se garantiza una nueva edición del programa Volveremos.",
+  "officialUrl": "https://www.zaragoza.es",
+  "participateUrl": "https://www.zaragoza.es/sede/portal/ayudas-subvenciones/",
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Ayudas gestionadas por el Ayuntamiento de Zaragoza para autónomos y pymes residentes en la ciudad.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No hay coste de solicitud",
+   "recommended": 0,
+   "max": 2000
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No hay liquidez financiera; la ayuda es una subvención no reembolsable.",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Financiación que puede cubrir parte de los gastos operativos o de inversión, mejorando la viabilidad económica del negocio.",
+  "difficulty": "media",
+  "timeNeeded": "Preparar la documentación requerida (plan de negocio, justificantes, presupuesto) y presentar la solicitud en el portal del Ayuntamiento de Zaragoza.",
+  "subscores": {
+   "novedad": {
+    "v": 4.0,
+    "why": "Ayudas municipales a autónomos son habituales, pero la asignación de 2,6 M € es significativa · Verificador: La noticia carece de fecha de publicación clara y contexto temporal, dificultando saber si es una convocatoria actual o histórica.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 5.5,
+    "why": "Puede reducir costes y facilitar la puesta en marcha o expansión de la empresa · Verificador: Las subvenciones municipales son útiles, pero el impacto real depende de las bases reguladoras no encontradas.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Apoya al tejido empresarial local de Zaragoza, sector en crecimiento · Verificador: El tejido empresarial de Zaragoza es relevante, pero la ayuda no está confirmada.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 2.0,
+    "why": "No se dispone de información sobre el equipo gestor de la convocatoria · Verificador: No se identifica el órgano gestor específico ni el departamento responsable.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 2.0,
+    "why": "Subvención sin coste para el solicitante · Verificador: No hay enlace a la partida presupuestaria oficial ni al boletín oficial (BOPZ). · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 3.0,
+    "why": "No se menciona una comunidad asociada a la convocatoria · Verificador: No hay comunidad de usuarios o beneficiarios verificable.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 4.0,
+    "why": "Facilita la adopción de proyectos al reducir la barrera financiera inicial · Verificador: Sin bases, la adopción es teórica.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Existen otras ayudas similares a nivel municipal y autonómico · Verificador: La competencia por fondos públicos municipales es alta.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 9.0,
+    "why": "No implica inversión tecnológica directa; riesgo técnico bajo · Verificador: No hay riesgo tecnológico al ser una gestión administrativa.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 8.5,
+    "why": "No hay inversión de capital propio, riesgo financiero prácticamente nulo · Verificador: El riesgo es bajo al no requerir inversión previa, pero existe el riesgo de pérdida de tiempo.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.5,
+    "why": "La ayuda está destinada a proyectos en España, sin barreras regulatorias evidentes · Verificador: Es una entidad pública española.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 1.5,
+    "why": "No hay mecanismo de salida financiero; la ayuda es una subvención no reembolsable · Verificador: No aplica mecanismo de salida al ser una subvención.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "falta_detalle_criterios",
+    "severity": "media",
+    "detail": "No se especifican criterios de elegibilidad ni montos máximos por proyecto"
+   },
+   {
+    "code": "fecha_limite_desconocida",
+    "severity": "baja",
+    "detail": "No se indica una fecha límite para la presentación de solicitudes"
+   },
+   {
+    "code": "falta_fuente_oficial",
+    "severity": "critica",
+    "detail": "No se ha encontrado la convocatoria en la sede electrónica del Ayuntamiento de Zaragoza (zaragoza.es)."
+   },
+   {
+    "code": "informacion_obsoleta",
+    "severity": "alta",
+    "detail": "La noticia no especifica el año de la convocatoria, pudiendo ser una noticia antigua reutilizada."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información proviene de una noticia genérica sin enlace directo a la sede electrónica del Ayuntamiento de Zaragoza. No existe una convocatoria abierta con ese importe específico en la fecha actual (diciembre 2026) que pueda ser verificada como vigente."
+   }
+  ],
+  "distrust": [
+   "Información limitada sobre requisitos y plazos",
+   "Falta de detalle de montos por beneficiario"
+  ],
+  "whyInteresting": [
+   "Financiación sin coste para autónomos y pymes",
+   "Impulso a la economía local de Zaragoza"
+  ],
+  "howToParticipate": [
+   "Acceder al anuncio en Pulso · El Español",
+   "Consultar la convocatoria en la web del Ayuntamiento de Zaragoza",
+   "Reunir la documentación requerida (plan de negocio, justificantes, presupuesto)",
+   "Presentar la solicitud mediante el formulario online indicado"
+  ],
+  "actionable": true,
+  "profitPath": "Obtener la subvención y destinarla a gastos del negocio, reduciendo la inversión propia y mejorando la rentabilidad",
+  "lossCauses": [
+   "No cumplir los criterios de elegibilidad",
+   "No ser seleccionado en el proceso de evaluación",
+   "Montos insuficientes para cubrir todas las necesidades del proyecto"
+  ],
+  "earlySignals": [
+   "Publicación del anuncio en Pulso · El Español",
+   "PulseScore 82"
+  ],
+  "signals": {
+   "pulseScore": 82
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Las subvenciones municipales no requieren registro en CNMV ni MiCA, pero deben publicarse en el BOPZ para ser legales.",
+   "sources": [
+    "https://www.zaragoza.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · El Español",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxORVo5Wi1lTDNvUV9rVlFmUjg4Uld1MDZuOENzRUNkWUNnT1RZLXRha3ItVlZ3eWJnUml1djhvd2tzRnRhcUJwc3hReC1ZT0szQ3RDWTEwZkVfR1g0ZGJMYkFNbW10b2xxVnVkZWFPZGhfRy1wRG1pT1JwVUFpVndSWkFKODNXVXc1a1RjMmpTc2t0NXd6b2dldGFBb2RORVROaDJ0MkIzRzdaendnSEdpbkgzbnBIQzRwdHZ6NDFCbGlUN3ZsS1ZsUk5aWjhSQXZmNlFDWUM4VFNHaTM2TmVBYTNwVE5fLW5jY1BNa3A1NjZjZDdJYl9TR2F6UmpDT20xWEd4a9IBigJBVV95cUxOZXZNTC1LNlhoRFY4SnRhQjI5VldDQ2lWTkpoVW5OZlpoVnQzTUMxTXVCSVh2QmRBamtrQnB5eGsyU0xMd1BTWVJaRVN5WS1vUDFNeVlzNTBDRWN5a2xURTNKZHBXa0QxQW1uVXdTUDJxUk1lMHpvWlg5UmJ5Y1EtSUxyRjFKWGF0bmJ4a2EzSzZXN1N4d3FoeS0yT1dBbzNMMDExTWFXSjRJNzd4bVNJaFN2YWdwVWhuWFk1aWZxeUs3LVNsczhHRFhacTZCazhSYjZkM3VqdnpMUERWODZ1TFV0YzY4SmZJQXFuWWtwMnZBX2xJa1hGTDV4VUZkV0c2SjdrcGZiTHNpQQ?oc=5"
+   },
+   {
+    "title": "Sede Electrónica Ayuntamiento de Zaragoza",
+    "url": "https://www.zaragoza.es/sede/portal/ayudas-subvenciones/"
+   }
+  ],
+  "discoveredVia": "Pulso · El Español",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La información proviene de una noticia genérica sin enlace directo a la sede electrónica del Ayuntamiento de Zaragoza. No existe una convocatoria abierta con ese importe específico en la fecha actual (diciembre 2026) que pueda ser verificada como vigente.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-12",
+  "id": "web-zaragoza-es",
+  "isNew": true,
+  "score": 20,
+  "rawScore": 46.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)",
+   "Tope 20: riesgo crítico (falta_fuente_oficial)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "falta_detalle_criterios",
+    "severity": "media",
+    "detail": "No se especifican criterios de elegibilidad ni montos máximos por proyecto"
+   },
+   {
+    "code": "fecha_limite_desconocida",
+    "severity": "baja",
+    "detail": "No se indica una fecha límite para la presentación de solicitudes"
+   },
+   {
+    "code": "falta_fuente_oficial",
+    "severity": "critica",
+    "detail": "No se ha encontrado la convocatoria en la sede electrónica del Ayuntamiento de Zaragoza (zaragoza.es)."
+   },
+   {
+    "code": "informacion_obsoleta",
+    "severity": "alta",
+    "detail": "La noticia no especifica el año de la convocatoria, pudiendo ser una noticia antigua reutilizada."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información proviene de una noticia genérica sin enlace directo a la sede electrónica del Ayuntamiento de Zaragoza. No existe una convocatoria abierta con ese importe específico en la fecha actual (diciembre 2026) que pueda ser verificada como vigente."
+   }
+  ],
+  "evidenced": 6,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Ayudas municipales a autónomos son habituales, pero la asignación de 2,6 M € es significativa · Verificador: La noticia carece de fecha de publicación clara y contexto temporal, dificultando saber si es una convocatoria actual o histórica.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Puede reducir costes y facilitar la puesta en marcha o expansión de la empresa · Verificador: Las subvenciones municipales son útiles, pero el impacto real depende de las bases reguladoras no encontradas.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Apoya al tejido empresarial local de Zaragoza, sector en crecimiento · Verificador: El tejido empresarial de Zaragoza es relevante, pero la ayuda no está confirmada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 2.0,
+    "points": 2.0,
+    "why": "No se dispone de información sobre el equipo gestor de la convocatoria · Verificador: No se identifica el órgano gestor específico ni el departamento responsable.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "Subvención sin coste para el solicitante · Verificador: No hay enlace a la partida presupuestaria oficial ni al boletín oficial (BOPZ). · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se menciona una comunidad asociada a la convocatoria · Verificador: No hay comunidad de usuarios o beneficiarios verificable.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Facilita la adopción de proyectos al reducir la barrera financiera inicial · Verificador: Sin bases, la adopción es teórica.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.0,
+    "points": 2.5,
+    "why": "Existen otras ayudas similares a nivel municipal y autonómico · Verificador: La competencia por fondos públicos municipales es alta.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "No implica inversión tecnológica directa; riesgo técnico bajo · Verificador: No hay riesgo tecnológico al ser una gestión administrativa.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 8.5,
+    "points": 8.5,
+    "why": "No hay inversión de capital propio, riesgo financiero prácticamente nulo · Verificador: El riesgo es bajo al no requerir inversión previa, pero existe el riesgo de pérdida de tiempo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "La ayuda está destinada a proyectos en España, sin barreras regulatorias evidentes · Verificador: Es una entidad pública española.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.5,
+    "points": 1.2,
+    "why": "No hay mecanismo de salida financiero; la ayuda es una subvención no reembolsable · Verificador: No aplica mecanismo de salida al ser una subvención.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-12T18:34:46Z",
+    "pulseScore": 82.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Ayudas Zaragoza a Autónomos y PYMES\nCATEGORÍA: negocio · grant\nFECHA DE DESCUBRIMIENTO: 2026-12-12\nWEB OFICIAL: https://www.zaragoza.es\nENLACE DE PARTICIPACIÓN: https://www.zaragoza.es/sede/portal/ayudas-subvenciones/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Financiación que puede cubrir parte de los gastos operativos o de inversión, mejorando la viabilidad económica del negocio.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Financiación sin coste para autónomos y pymes; Impulso a la economía local de Zaragoza\nMOTIVOS PARA DESCONFIAR: No se especifican criterios de elegibilidad ni montos máximos por proyecto; No se indica una fecha límite para la presentación de solicitudes; No se ha encontrado la convocatoria en la sede electrónica del Ayuntamiento de Zaragoza (zaragoza.es).; La noticia no especifica el año de la convocatoria, pudiendo ser una noticia antigua reutilizada.; El verificador tiene dudas: La información proviene de una noticia genérica sin enlace directo a la sede electrónica del Ayuntamiento de Zaragoza. No existe una convocatoria abierta con ese importe específico en la fecha actual (diciembre 2026) que pueda ser verificada como vigente.; Información limitada sobre requisitos y plazos; Falta de detalle de montos por beneficiario\nCÓMO PARTICIPAR: Acceder al anuncio en Pulso · El Español; Consultar la convocatoria en la web del Ayuntamiento de Zaragoza; Reunir la documentación requerida (plan de negocio, justificantes, presupuesto); Presentar la solicitud mediante el formulario online indicado\nQUÉ PODRÍA HACERME PERDER EL DINERO: No cumplir los criterios de elegibilidad; No ser seleccionado en el proceso de evaluación; Montos insuficientes para cubrir todas las necesidades del proyecto\nFUENTES: https://news.google.com/rss/articles/CBMihAJBVV95cUxORVo5Wi1lTDNvUV9rVlFmUjg4Uld1MDZuOENzRUNkWUNnT1RZLXRha3ItVlZ3eWJnUml1djhvd2tzRnRhcUJwc3hReC1ZT0szQ3RDWTEwZkVfR1g0ZGJMYkFNbW10b2xxVnVkZWFPZGhfRy1wRG1pT1JwVUFpVndSWkFKODNXVXc1a1RjMmpTc2t0NXd6b2dldGFBb2RORVROaDJ0MkIzRzdaendnSEdpbkgzbnBIQzRwdHZ6NDFCbGlUN3ZsS1ZsUk5aWjhSQXZmNlFDWUM4VFNHaTM2TmVBYTNwVE5fLW5jY1BNa3A1NjZjZDdJYl9TR2F6UmpDT20xWEd4a9IBigJBVV95cUxOZXZNTC1LNlhoRFY4SnRhQjI5VldDQ2lWTkpoVW5OZlpoVnQzTUMxTXVCSVh2QmRBamtrQnB5eGsyU0xMd1BTWVJaRVN5WS1vUDFNeVlzNTBDRWN5a2xURTNKZHBXa0QxQW1uVXdTUDJxUk1lMHpvWlg5UmJ5Y1EtSUxyRjFKWGF0bmJ4a2EzSzZXN1N4d3FoeS0yT1dBbzNMMDExTWFXSjRJNzd4bVNJaFN2YWdwVWhuWFk1aWZxeUs3LVNsczhHRFhacTZCazhSYjZkM3VqdnpMUERWODZ1TFV0YzY4SmZJQXFuWWtwMnZBX2xJa1hGTDV4VUZkV0c2SjdrcGZiTHNpQQ?oc=5 | https://www.zaragoza.es/sede/portal/ayudas-subvenciones/",
+  "firstSeenAt": "2026-12-12T18:34:46Z",
+  "lastSeenAt": "2026-12-12T18:34:46Z",
+  "runId": "run-20261212-1834",
+  "aliases": [
+   "web-news-google-com"
+  ]
+ },
+ {
   "name": "GateToken Launchpool",
   "category": "lanzamientos",
   "subcategory": "cripto",
@@ -39127,437 +39964,6 @@
   ]
  },
  {
-  "name": "PONS (token)",
-  "category": "cripto",
-  "subcategory": "lanzamientos",
-  "kind": "activa",
-  "description": "Robinhood ha añadido el token PONS, lanzado en su propia cadena, permitiendo comprar y vender sin necesidad de wallet externa. La inclusión abre la puerta a usuarios de Robinhood para acceder a este activo emergente.",
-  "officialUrl": "https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain",
-  "participateUrl": "https://robinhood.com",
-  "country": "EEUU",
-  "spainAvailability": "no",
-  "spainNotes": "Robinhood no ha anunciado disponibilidad oficial en España; se desconoce si los residentes pueden abrir cuenta.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "Posibles comisiones de Robinhood (generalmente cero) y spreads de mercado.",
-   "recommended": 100,
-   "max": 2000
-  },
-  "canLoseAll": true,
-  "liquidity": "alta",
-  "exitNotes": "Se puede vender el token directamente en la app de Robinhood en cualquier momento.",
-  "horizon": "corto plazo",
-  "deadline": null,
-  "potential": "Posible revalorización si el proyecto gana tracción y la comunidad adopta la cadena propia del token.",
-  "difficulty": "baja",
-  "timeNeeded": "Unos minutos para crear la cuenta y ejecutar la compra.",
-  "subscores": {
-   "novedad": {
-    "v": 0.0,
-    "why": "Token lanzado en su propia cadena y listado en Robinhood, novedad reportada por The Defiant. · Verificador: El token no existe en el ecosistema de Robinhood. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
-    "evidence": false
-   },
-   "potencial": {
-    "v": 0.0,
-    "why": "Interés moderado (PulseScore 81) sugiere potencial de movimiento de precio, pero sin datos de fundamentals. · Verificador: Al ser un activo inexistente en la plataforma citada, no tiene potencial. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 0.0,
-    "why": "No se dispone de datos de capitalización ni volumen de trading fuera de Robinhood. · Verificador: No hay datos de mercado verificables. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 1.0,
-    "why": "No se ha publicado información sobre el equipo del proyecto en la fuente consultada. · Verificador: No hay información pública verificable sobre el equipo.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 1.0,
-    "why": "No hay información pública sobre rondas de financiación o inversores. · Verificador: No hay información sobre financiación.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 0.0,
-    "why": "Poca evidencia de comunidad activa; la noticia se limita a un artículo de The Defiant. · Verificador: No existe comunidad activa verificable. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 0.0,
-    "why": "Listado en Robinhood permite acceso a millones de usuarios de la plataforma. · Verificador: No está listado en ninguna plataforma de corretaje masiva. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 0.0,
-    "why": "Existen muchos tokens listados en plataformas similares; la competencia es alta. · Verificador: No aplica al ser un activo inexistente. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 9.5,
-    "why": "Compra y venta se realizan dentro de la app sin necesidad de wallet externa, proceso sencillo. · Verificador: Riesgo máximo: el activo parece ser una estafa o inexistente.",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 3.0,
-    "why": "Alta volatilidad típica de tokens recién lanzados; riesgo de pérdida total es real. · Verificador: Riesgo de pérdida total del capital invertido. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 1.0,
-    "why": "No se ha confirmado la disponibilidad de Robinhood para residentes españoles. · Verificador: Robinhood no ofrece servicios de criptoactivos en España.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 0.0,
-    "why": "El token puede venderse en Robinhood en cualquier momento; salida directa disponible. · Verificador: No hay mercado real para vender el activo. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "El token opera en una cadena propia y su estatus regulatorio bajo MiCA no está claro."
-   },
-   {
-    "code": "liquidity_risk",
-    "severity": "media",
-    "detail": "Aunque listado en Robinhood, el mercado interno del token puede ser poco profundo."
-   },
-   {
-    "code": "scam_alert",
-    "severity": "critica",
-    "detail": "El activo no existe en la plataforma mencionada. Posible intento de phishing o estafa."
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "critica",
-    "detail": "Robinhood no está registrado en la CNMV para prestar servicios de criptoactivos en España."
-   },
-   {
-    "code": "misinformation",
-    "severity": "alta",
-    "detail": "La fuente citada no respalda la información proporcionada."
-   },
-   {
-    "code": "verificacion_fallida",
-    "severity": "critica",
-    "detail": "El verificador no pudo confirmar que sea real: La información sobre el listado del token 'PONS' en Robinhood es falsa. No existe registro oficial de dicho token en la plataforma Robinhood ni en fuentes financieras fiables. La URL proporcionada (The Defiant) no contiene tal noticia y parece ser una alucinación o un intento de suplantación de marca. Robinhood no opera actualmente servicios de criptoactivos para residentes en España."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Listado en una plataforma de corretaje masiva",
-   "Token con su propia cadena que podría atraer a desarrolladores",
-   "Posible movimiento de precio tras la incorporación en Robinhood"
-  ],
-  "howToParticipate": [
-   "Crear o acceder a una cuenta en Robinhood",
-   "Buscar el token \"PONS\" en la sección de criptomonedas",
-   "Seleccionar la cantidad a comprar y confirmar la operación"
-  ],
-  "actionable": true,
-  "profitPath": "Compra PONS en Robinhood y vende cuando el precio haya subido.",
-  "lossCauses": [
-   "Caída del precio del token",
-   "Falta de adopción del proyecto",
-   "Posibles restricciones regulatorias en España o UE"
-  ],
-  "earlySignals": [
-   "PulseScore 81 indica interés moderado en la noticia"
-  ],
-  "signals": {
-   "pulseScore": 81
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_autorizada",
-   "notes": "Robinhood no figura en el registro de proveedores de servicios de activos virtuales de la CNMV. El token PONS no tiene estatus regulatorio.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · The Defiant",
-    "url": "https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain"
-   },
-   {
-    "title": "Registro de proveedores de servicios de activos virtuales CNMV",
-    "url": "https://www.cnmv.es/portal/verdoc/verdoc.aspx?t={7d507119-7436-4074-814a-589547196023}"
-   }
-  ],
-  "discoveredVia": "Pulso · The Defiant",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "falsa",
-   "reason": "La información sobre el listado del token 'PONS' en Robinhood es falsa. No existe registro oficial de dicho token en la plataforma Robinhood ni en fuentes financieras fiables. La URL proporcionada (The Defiant) no contiene tal noticia y parece ser una alucinación o un intento de suplantación de marca. Robinhood no opera actualmente servicios de criptoactivos para residentes en España.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 33
-  },
-  "discoveredAt": "2026-12-11",
-  "id": "web-thedefiant-io",
-  "isNew": false,
-  "score": 8,
-  "rawScore": 13.1,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-5 por 1 riesgo(s) alto(s)"
-  ],
-  "critical": true,
-  "risk": "crítico",
-  "flags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "El token opera en una cadena propia y su estatus regulatorio bajo MiCA no está claro."
-   },
-   {
-    "code": "liquidity_risk",
-    "severity": "media",
-    "detail": "Aunque listado en Robinhood, el mercado interno del token puede ser poco profundo."
-   },
-   {
-    "code": "scam_alert",
-    "severity": "critica",
-    "detail": "El activo no existe en la plataforma mencionada. Posible intento de phishing o estafa."
-   },
-   {
-    "code": "misinformation",
-    "severity": "alta",
-    "detail": "La fuente citada no respalda la información proporcionada."
-   },
-   {
-    "code": "verificacion_fallida",
-    "severity": "critica",
-    "detail": "El verificador no pudo confirmar que sea real: La información sobre el listado del token 'PONS' en Robinhood es falsa. No existe registro oficial de dicho token en la plataforma Robinhood ni en fuentes financieras fiables. La URL proporcionada (The Defiant) no contiene tal noticia y parece ser una alucinación o un intento de suplantación de marca. Robinhood no opera actualmente servicios de criptoactivos para residentes en España."
-   },
-   {
-    "code": "regulatorio",
-    "severity": "critica",
-    "detail": "Robinhood no figura en el registro de proveedores de servicios de activos virtuales de la CNMV. El token PONS no tiene estatus regulatorio."
-   }
-  ],
-  "evidenced": 1,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Token lanzado en su propia cadena y listado en Robinhood, novedad reportada por The Defiant. · Verificador: El token no existe en el ecosistema de Robinhood. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Interés moderado (PulseScore 81) sugiere potencial de movimiento de precio, pero sin datos de fundamentals. · Verificador: Al ser un activo inexistente en la plataforma citada, no tiene potencial. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No se dispone de datos de capitalización ni volumen de trading fuera de Robinhood. · Verificador: No hay datos de mercado verificables. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 1.0,
-    "points": 1.0,
-    "why": "No se ha publicado información sobre el equipo del proyecto en la fuente consultada. · Verificador: No hay información pública verificable sobre el equipo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 1.0,
-    "points": 0.7,
-    "why": "No hay información pública sobre rondas de financiación o inversores. · Verificador: No hay información sobre financiación.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Poca evidencia de comunidad activa; la noticia se limita a un artículo de The Defiant. · Verificador: No existe comunidad activa verificable. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Listado en Robinhood permite acceso a millones de usuarios de la plataforma. · Verificador: No está listado en ninguna plataforma de corretaje masiva. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Existen muchos tokens listados en plataformas similares; la competencia es alta. · Verificador: No aplica al ser un activo inexistente. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 9.5,
-    "points": 7.6,
-    "why": "Compra y venta se realizan dentro de la app sin necesidad de wallet externa, proceso sencillo. · Verificador: Riesgo máximo: el activo parece ser una estafa o inexistente.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Alta volatilidad típica de tokens recién lanzados; riesgo de pérdida total es real. · Verificador: Riesgo de pérdida total del capital invertido. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 1.0,
-    "points": 0.8,
-    "why": "No se ha confirmado la disponibilidad de Robinhood para residentes españoles. · Verificador: Robinhood no ofrece servicios de criptoactivos en España.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "El token puede venderse en Robinhood en cualquier momento; salida directa disponible. · Verificador: No hay mercado real para vender el activo. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 100.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -100.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 200.0,
-     "netEur": 198.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 500.0,
-     "netEur": 495.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 1000.0,
-     "netEur": 990.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 2000.0,
-     "netEur": 1980.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 5000.0,
-     "netEur": 4950.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 10000.0,
-     "netEur": 9900.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 30000.0,
-     "netEur": 29700.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {
-    "pulseScore": 6.6
-   },
-   "label": "Estable",
-   "since": "2026-12-09T05:56:08Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-12-09T05:56:08Z",
-    "pulseScore": 76.0
-   },
-   {
-    "t": "2026-12-11T07:41:27Z",
-    "pulseScore": 81.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": "Riesgo crítico: no se notifica como oportunidad"
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: PONS (token)\nCATEGORÍA: cripto · lanzamientos\nFECHA DE DESCUBRIMIENTO: 2026-12-11\nWEB OFICIAL: https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain\nENLACE DE PARTICIPACIÓN: https://robinhood.com\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 100,00 €\nPOTENCIAL: Posible revalorización si el proyecto gana tracción y la comunidad adopta la cadena propia del token.\nPUNTUACIÓN: 8/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Listado en una plataforma de corretaje masiva; Token con su propia cadena que podría atraer a desarrolladores; Posible movimiento de precio tras la incorporación en Robinhood\nMOTIVOS PARA DESCONFIAR: El token opera en una cadena propia y su estatus regulatorio bajo MiCA no está claro.; Aunque listado en Robinhood, el mercado interno del token puede ser poco profundo.; El activo no existe en la plataforma mencionada. Posible intento de phishing o estafa.; La fuente citada no respalda la información proporcionada.; El verificador no pudo confirmar que sea real: La información sobre el listado del token 'PONS' en Robinhood es falsa. No existe registro oficial de dicho token en la plataforma Robinhood ni en fuentes financieras fiables. La URL proporcionada (The Defiant) no contiene tal noticia y parece ser una alucinación o un intento de suplantación de marca. Robinhood no opera actualmente servicios de criptoactivos para residentes en España.; Robinhood no figura en el registro de proveedores de servicios de activos virtuales de la CNMV. El token PONS no tiene estatus regulatorio.\nCÓMO PARTICIPAR: Crear o acceder a una cuenta en Robinhood; Buscar el token \"PONS\" en la sección de criptomonedas; Seleccionar la cantidad a comprar y confirmar la operación\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio del token; Falta de adopción del proyecto; Posibles restricciones regulatorias en España o UE\nFUENTES: https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain | https://www.cnmv.es/portal/verdoc/verdoc.aspx?t={7d507119-7436-4074-814a-589547196023}",
-  "firstSeenAt": "2026-12-09T05:56:08Z",
-  "lastSeenAt": "2026-12-11T07:41:27Z",
-  "runId": "run-20261211-0741",
-  "aliases": [
-   "web-thedefiant-io"
-  ]
- },
- {
   "name": "ETF ARKK y similares expuestos a Anthropic",
   "category": "lanzamientos",
   "subcategory": "ETF IA",
@@ -42475,6 +42881,462 @@
   ],
   "actionable": false,
   "profitPath": ""
+ },
+ {
+  "name": "PONS (token)",
+  "category": "cripto",
+  "subcategory": "lanzamientos",
+  "kind": "activa",
+  "description": "Token supuestamente listado en Robinhood, con su propia cadena, pero la información es falsa y no existe registro oficial.",
+  "officialUrl": "https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain",
+  "participateUrl": "https://robinhood.com",
+  "country": "EEUU",
+  "spainAvailability": "no",
+  "spainNotes": "Robinhood no ofrece servicios de cripto en España y el token no está disponible.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Posibles comisiones de Robinhood (cero) pero el activo parece inexistente.",
+   "recommended": 0,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "nula",
+  "exitNotes": "No hay mercado real para vender el token.",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "Nulo, dado que el token no parece existir.",
+  "difficulty": "baja",
+  "timeNeeded": "Unos minutos, aunque la inversión sería inútil.",
+  "subscores": {
+   "novedad": {
+    "v": 0.0,
+    "why": "Token inexistente; la noticia es falsa. · Verificador: El activo no existe.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 0.0,
+    "why": "Sin datos de fundamentals y token no verificado. · Verificador: Al ser inexistente, no tiene potencial.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 0.0,
+    "why": "No hay datos de capitalización ni volumen de trading. · Verificador: No existe mercado ni liquidez.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 0.0,
+    "why": "No hay información pública sobre el equipo. · Verificador: No hay equipo verificable.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No se dispone de información sobre financiación. · Verificador: No hay financiación.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 0.0,
+    "why": "No existe comunidad verificable. · Verificador: No hay comunidad real.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 0.0,
+    "why": "No está listado en ninguna plataforma real. · Verificador: No hay adopción posible.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 0.0,
+    "why": "No aplica al ser un activo inexistente. · Verificador: No aplica.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 0.0,
+    "why": "El activo parece una estafa; riesgo máximo. · Verificador: Riesgo máximo: el activo es inexistente. · Discrepancia entre modelos (0 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 0.0,
+    "why": "Alta probabilidad de pérdida total. · Verificador: Pérdida total garantizada al no existir el activo. · Discrepancia entre modelos (0 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 0.0,
+    "why": "Robinhood no opera en España y el token no existe. · Verificador: Robinhood no opera en España.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 0.0,
+    "why": "No hay mercado real para vender. · Verificador: No hay mercado para vender.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "media",
+    "detail": "El token opera en una cadena propia y su estatus regulatorio bajo MiCA no está claro."
+   },
+   {
+    "code": "liquidity_risk",
+    "severity": "media",
+    "detail": "Aunque listado en Robinhood, el mercado interno del token puede ser poco profundo."
+   },
+   {
+    "code": "scam_alert",
+    "severity": "critica",
+    "detail": "El activo no existe en la plataforma mencionada. Posible intento de phishing o estafa."
+   },
+   {
+    "code": "misinformation",
+    "severity": "alta",
+    "detail": "La fuente citada no respalda la información proporcionada."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: La información sobre el listado del token 'PONS' en Robinhood es falsa."
+   },
+   {
+    "code": "regulatorio",
+    "severity": "critica",
+    "detail": "Robinhood no figura en el registro de proveedores de servicios de activos virtuales de la CNMV. El token PONS no tiene estatus regulatorio."
+   },
+   {
+    "code": "scam_alert",
+    "severity": "critica",
+    "detail": "El activo es inexistente. La información es un fraude."
+   },
+   {
+    "code": "misinformation",
+    "severity": "critica",
+    "detail": "La fuente citada no menciona el token PONS."
+   },
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "alta",
+    "detail": "Robinhood no está registrado en la CNMV para servicios de criptoactivos en España."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: El token 'PONS' no existe y no hay registro alguno de su listado en Robinhood. La ficha original se basa en una noticia falsa o malinterpretada. La fuente proporcionada en la ficha original (The Defiant) trata sobre MetaMask, no sobre un token llamado PONS."
+   }
+  ],
+  "distrust": [
+   "Información no verificable; posible fraude."
+  ],
+  "whyInteresting": [
+   "Listado supuestamente en una plataforma masiva",
+   "Token con cadena propia (teóricamente)"
+  ],
+  "howToParticipate": [
+   "Crear cuenta en Robinhood (no disponible en España)",
+   "Buscar token PONS (no existe)",
+   "Intentar comprar (imposible)"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Pérdida total por token inexistente",
+   "Falta de regulación",
+   "Imposibilidad de venta"
+  ],
+  "earlySignals": [
+   "PulseScore 81 indica interés moderado, pero la noticia es falsa"
+  ],
+  "signals": {
+   "pulseScore": 81
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_autorizada",
+   "notes": "Robinhood no figura en el registro de proveedores de servicios de activos virtuales de la CNMV.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31"
+   },
+   {
+    "title": "CNMV - Registro de proveedores de servicios de activos virtuales",
+    "url": "https://www.cnmv.es/portal/verdoc/verdoc.aspx?t={7d551609-3549-4309-8803-124996942945}"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "falsa",
+   "reason": "El token 'PONS' no existe y no hay registro alguno de su listado en Robinhood. La ficha original se basa en una noticia falsa o malinterpretada. La fuente proporcionada en la ficha original (The Defiant) trata sobre MetaMask, no sobre un token llamado PONS.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 83
+  },
+  "discoveredAt": "2026-12-12",
+  "id": "web-thedefiant-io",
+  "isNew": false,
+  "score": 0,
+  "rawScore": 0.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "media",
+    "detail": "El token opera en una cadena propia y su estatus regulatorio bajo MiCA no está claro."
+   },
+   {
+    "code": "liquidity_risk",
+    "severity": "media",
+    "detail": "Aunque listado en Robinhood, el mercado interno del token puede ser poco profundo."
+   },
+   {
+    "code": "scam_alert",
+    "severity": "critica",
+    "detail": "El activo no existe en la plataforma mencionada. Posible intento de phishing o estafa."
+   },
+   {
+    "code": "misinformation",
+    "severity": "alta",
+    "detail": "La fuente citada no respalda la información proporcionada."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: La información sobre el listado del token 'PONS' en Robinhood es falsa."
+   },
+   {
+    "code": "regulatorio",
+    "severity": "critica",
+    "detail": "Robinhood no figura en el registro de proveedores de servicios de activos virtuales de la CNMV. El token PONS no tiene estatus regulatorio."
+   }
+  ],
+  "evidenced": 0,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Token inexistente; la noticia es falsa. · Verificador: El activo no existe.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Sin datos de fundamentals y token no verificado. · Verificador: Al ser inexistente, no tiene potencial.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay datos de capitalización ni volumen de trading. · Verificador: No existe mercado ni liquidez.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay información pública sobre el equipo. · Verificador: No hay equipo verificable.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se dispone de información sobre financiación. · Verificador: No hay financiación.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No existe comunidad verificable. · Verificador: No hay comunidad real.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No está listado en ninguna plataforma real. · Verificador: No hay adopción posible.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No aplica al ser un activo inexistente. · Verificador: No aplica.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "El activo parece una estafa; riesgo máximo. · Verificador: Riesgo máximo: el activo es inexistente. · Discrepancia entre modelos (0 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Alta probabilidad de pérdida total. · Verificador: Pérdida total garantizada al no existir el activo. · Discrepancia entre modelos (0 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Robinhood no opera en España y el token no existe. · Verificador: Robinhood no opera en España.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay mercado real para vender. · Verificador: No hay mercado para vender.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "pulseScore": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-12-11T07:41:27Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-09T05:56:08Z",
+    "pulseScore": 76.0
+   },
+   {
+    "t": "2026-12-11T07:41:27Z",
+    "pulseScore": 81.0
+   },
+   {
+    "t": "2026-12-12T18:34:46Z",
+    "pulseScore": 81.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: PONS (token)\nCATEGORÍA: cripto · lanzamientos\nFECHA DE DESCUBRIMIENTO: 2026-12-12\nWEB OFICIAL: https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain\nENLACE DE PARTICIPACIÓN: https://robinhood.com\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Nulo, dado que el token no parece existir.\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Listado supuestamente en una plataforma masiva; Token con cadena propia (teóricamente)\nMOTIVOS PARA DESCONFIAR: El token opera en una cadena propia y su estatus regulatorio bajo MiCA no está claro.; Aunque listado en Robinhood, el mercado interno del token puede ser poco profundo.; El activo no existe en la plataforma mencionada. Posible intento de phishing o estafa.; La fuente citada no respalda la información proporcionada.; El verificador no pudo confirmar que sea real: La información sobre el listado del token 'PONS' en Robinhood es falsa.; Robinhood no figura en el registro de proveedores de servicios de activos virtuales de la CNMV. El token PONS no tiene estatus regulatorio.; Información no verificable; posible fraude.\nCÓMO PARTICIPAR: Crear cuenta en Robinhood (no disponible en España); Buscar token PONS (no existe); Intentar comprar (imposible)\nQUÉ PODRÍA HACERME PERDER EL DINERO: Pérdida total por token inexistente; Falta de regulación; Imposibilidad de venta\nFUENTES: https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31 | https://www.cnmv.es/portal/verdoc/verdoc.aspx?t={7d551609-3549-4309-8803-124996942945}",
+  "firstSeenAt": "2026-12-09T05:56:08Z",
+  "lastSeenAt": "2026-12-12T18:34:46Z",
+  "runId": "run-20261212-1834",
+  "aliases": [
+   "web-thedefiant-io"
+  ]
  },
  {
   "name": "XTEN",

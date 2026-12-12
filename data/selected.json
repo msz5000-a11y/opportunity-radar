@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:41:12Z",
+ "generatedAt": "2026-12-12T18:36:10Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 117,
+ "studied": 119,
  "selected": [],
  "nearMisses": [
   {
@@ -154,13 +154,13 @@
    "hasManual": true
   },
   {
-   "id": "web-uphold-com",
-   "name": "Uphold tokenized securities platform (Europa)",
-   "category": "cripto",
-   "score": 50,
-   "adjustedScore": 50,
-   "risk": "bajo",
-   "officialUrl": "https://uphold.com",
+   "id": "web-aliasrobotics-com",
+   "name": "Alias Robotics",
+   "category": "startups",
+   "score": 52,
+   "adjustedScore": 52,
+   "risk": "medio",
+   "officialUrl": "https://aliasrobotics.com/",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -586,14 +586,12 @@
   }
  },
  "ai": {
-  "used": 2,
+  "used": 0,
   "errors": [],
-  "calls": {
-   "groq": 2
-  }
+  "calls": {}
  },
  "geminiDiagnostic": {
-  "at": "2026-12-12T02:41:21Z",
+  "at": "2026-12-12T18:36:10Z",
   "status": 200
  }
 }
