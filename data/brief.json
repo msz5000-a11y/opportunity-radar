@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-13T02:26:21Z",
- "checkedAt": "2026-12-13T05:56:43Z",
- "attemptedAt": "2026-12-13T05:56:43Z",
+ "generatedAt": "2026-12-13T06:43:30Z",
+ "checkedAt": "2026-12-13T06:43:30Z",
+ "attemptedAt": "2026-12-13T06:43:30Z",
  "spend": {
   "date": "2026-12-13",
   "usd": 0.0
@@ -33,11 +33,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-12T10:47:30Z",
-   "checkedAt": "2026-12-12T10:47:30Z",
+   "generatedAt": "2026-12-13T06:43:30Z",
+   "checkedAt": "2026-12-13T06:43:30Z",
    "ok": true,
    "error": null,
-   "fingerprint": "60c0ab3a4e94e287",
+   "fingerprint": "2857c8427811711d",
    "provider": "gemini",
    "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
@@ -48,35 +48,34 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 11,
+    "startups": 7,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 15
+    "extra": 20
    },
    "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
-   "descartado": "Descartadas todas las acciones del radar por falta de señales de ruptura en mercado correctivo, criptomonedas especulativas del pulso y startups con tickets inaccesibles como Mygocu (5.000 €).",
+   "descartado": "Descartadas todas las acciones por entorno correctivo sin señal de ruptura, las criptomonedas especulativas del pulso por riesgo excesivo y las rondas con tickets mínimos fuera de tu alcance.",
    "secciones": {
     "startups": {
      "picks": [
       {
        "ref": "st2",
-       "titulo": "Bono Microwd 2026 (Startupxplore)",
-       "resumen": "Emisión de bonos para financiar microcréditos a mujeres emprendedoras en Latinoamérica, ofreciendo un cupón anual fijo.",
-       "por_que": "Encaja exactamente con tu límite de 1.000 € y tu perfil de riesgo medio al ser deuda con cupón predecible en plataforma regulada por la CNMV.",
+       "titulo": "Bono Microwd 2026 en Startupxplore",
+       "resumen": "Bono corporativo con cupón del 10 % anual destinado a financiar microcréditos para mujeres emprendedoras en comunidades de impacto.",
+       "por_que": "Encaja exactamente con tu límite de 1.000 € por operación, en una plataforma española supervisada por la CNMV y con un rendimiento pactado sin la incertidumbre del equity tradicional.",
        "pasos": [
-        "Crear o acceder a tu cuenta en Startupxplore desde el móvil",
-        "Completar el test de idoneidad y verificación de identidad",
-        "Revisar el folleto de emisión y condiciones del bono",
-        "Suscribir el ticket mínimo de 1.000 €"
+        "Regístrate y completa el test de conveniencia en Startupxplore desde el navegador de tu móvil.",
+        "Revisa las condiciones del folleto de emisión y la solvencia de la entidad emisora.",
+        "Suscribe el bono por el importe mínimo de 1.000 € antes de que se cubra el objetivo."
        ],
-       "coste": "1.000 €",
-       "plazo": "Abierta hasta completar objetivo (cierre previsto 2028-03-02)",
-       "potencial": "Cupón anual fijo del 10 %",
+       "coste": "1.000 € (ticket mínimo)",
+       "plazo": "2 de marzo de 2028 (o hasta completar emisión)",
+       "potencial": "Cupón fijo del 10 % anual",
        "riesgos": [
-        "Riesgo de impago o quiebra del emisor",
-        "Iliquidez hasta la fecha de vencimiento",
-        "Riesgo operativo y macroeconómico en los países de destino"
+        "Riesgo de insolvencia o impago del emisor (pérdida total del capital)",
+        "Iliquidez total de la inversión hasta su vencimiento",
+        "No está cubierto por el Fondo de Garantía de Inversiones (FOGAIN)"
        ],
        "confianza": "media",
        "datos": {
@@ -85,7 +84,7 @@
         "Tipo": "bono",
         "Cierre": "2028-03-02",
         "Completado": "17.8 %",
-        "Cupón": "10 % anual"
+        "Cupón anual": "10 %"
        },
        "fuentes": [
         "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
@@ -93,36 +92,36 @@
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
       }
      ],
-     "nota": "Se descartan rondas de capital riesgo puro en biotecnología por requerir horizonte a 10 años y alto riesgo de pérdida total, así como rondas con tickets superiores a 1.000 €."
+     "nota": "Se descartan rondas de equity con tickets superiores a tu capacidad (como Mygocu a 5.000 €) o con bajo avance de financiación a pocos días de cerrar."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl15",
-       "titulo": "SalesShortcut: Automatización de reservas para fontaneros y reformas",
-       "resumen": "Asistente que capta llamadas y gestiona reservas automáticamente para autónomos que trabajan solos y no pueden atender el móvil en obra.",
-       "por_que": "En España los gremios pierden clientes a diario por estar trabajando; puedes montarlo contratando a un freelance o configurando herramientas sin código desde el móvil.",
+       "ref": "cl16",
+       "titulo": "Asistente IA de llamadas y reservas para autónomos de servicios",
+       "resumen": "Servicio de contestador inteligente con IA que atiende clientes, da presupuesto estimado y agenda visitas para fontaneros, electricistas y cerrajeros.",
+       "por_que": "Muchos autónomos en Valencia pierden trabajos por estar ocupados con las manos en faena. Puedes montarlo y gestionarlo desde el móvil usando herramientas sin código y WhatsApp.",
        "pasos": [
-        "Definir el flujo de captación y WhatsApp para autónomos de Valencia",
-        "Contratar a un freelance para montar la automatización (Make + WhatsApp Business API)",
-        "Hacer prueba piloto gratuita con 3-5 profesionales locales de reformas",
-        "Cobrar una suscripción mensual de 30-50 € por profesional activo"
+        "Configura un agente de voz y mensajería en plataformas no-code (como Retell o Vapi enlazadas por Make).",
+        "Diseña una propuesta de valor sencilla con desvío de llamadas y recordatorios por WhatsApp.",
+        "Contacta con pequeños autónomos de reformas locales ofreciéndoles una prueba gratuita de 14 días.",
+        "Cobra una cuota mensual recurrente por el mantenimiento y soporte."
        ],
-       "coste": "1.000 € - 2.500 € (desarrollo con freelance)",
+       "coste": "100 € - 300 € para licencias de herramientas y pruebas de llamadas",
        "plazo": "sin plazo",
-       "potencial": "Ingresos recurrentes mensuales estables y escalables provincia a provincia",
+       "potencial": "Ingresos recurrentes cobrando 50 € a 120 € mensuales por cada profesional activo",
        "riesgos": [
-        "Resistencia al cambio tecnológico en profesionales tradicionales",
-        "Costes por uso de la API oficial de WhatsApp",
-        "Cancelación si no perciben volumen rápido de clientes"
+        "Resistencia inicial de profesionales tradicionales a digitalizar sus llamadas",
+        "Riesgo de alucinación del modelo en consultas técnicas complejas de clientes",
+        "Cancelación si el autónomo percibe que no le genera presupuestos reales"
        ],
-       "confianza": "alta",
+       "confianza": "media",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
         "Ingresos 30 días": "3.258 $",
-        "MRR negocio original": "1.550 $ (+383% en 30 días)",
-        "Modelo": "SaaS / Servicio recurrente B2B",
-        "Dificultad técnica": "Baja (delegable a freelance)"
+        "Modelo original": "SalesShortcut Inc. ($1.550 MRR verificado)",
+        "Tipo": "SaaS / Servicio asistido",
+        "Dificultad técnica": "Baja (herramientas sin código)"
        },
        "fuentes": [
         "https://trustmrr.com/startup/salesshortcut-inc"
@@ -130,51 +129,51 @@
        "enlace": "https://trustmrr.com/startup/salesshortcut-inc"
       },
       {
-       "ref": "cl3",
-       "titulo": "Calculate Fuel: Calculadora de margen real para repartidores y VTC",
-       "resumen": "Herramienta móvil que calcula el consumo de combustible y desgaste antes de aceptar un trayecto o pedido de reparto.",
-       "por_que": "La logística de última milla y el sector VTC en España sufren márgenes estrechos; es una aplicación de cálculo sencilla que un programador freelance puede crear con bajo presupuesto.",
+       "ref": "cl19",
+       "titulo": "Agencia de AEO (posicionamiento de marcas en motores de IA)",
+       "resumen": "Servicio especializado en auditar y colocar negocios locales en las respuestas que dan ChatGPT, Claude, Gemini y Perplexity a los usuarios.",
+       "por_que": "Es un modelo de agencia con ingresos verificados ($192k MRR fuera) que no requiere programar: se basa en consultoría, gestión de menciones y auditorías que puedes coordinar desde el móvil.",
        "pasos": [
-        "Definir las fórmulas de consumo según vehículo y precio actual del carburante",
-        "Encargar el desarrollo de una web móvil sencilla a un programador freelance",
-        "Publicitar la herramienta en comunidades locales de repartidores y conductores",
-        "Monetizar con versión premium sin anuncios o acuerdos con gasolineras/talleres"
+        "Prueba consultas reales de compra local en los principales modelos de lenguaje para ver qué negocios no aparecen.",
+        "Prepara informes de auditoría sencillos demostrando a clínicas o negocios locales su invisibilidad en la IA.",
+        "Ofrece optimizar sus fuentes citadas, fichas públicas y menciones digitales mediante tarifa mensual.",
+        "Automatiza los informes de seguimiento mediante plantillas."
        ],
-       "coste": "500 € - 1.500 € (MVP delegado)",
+       "coste": "50 € - 150 € para suscripciones a modelos de IA y presencia web básica",
        "plazo": "sin plazo",
-       "potencial": "Crear una base amplia de usuarios para derivar servicios de mantenimiento o seguros",
+       "potencial": "Contratos mensuales de 200 € a 500 € por negocio asesorado",
        "riesgos": [
-        "Baja disposición de pago individual por parte de repartidores",
-        "Facilidad de réplica por competidores",
-        "Monetización publicitaria limitada sin gran volumen"
+        "Mercado aún poco educado sobre el valor del posicionamiento en IA",
+        "Variabilidad y falta de transparencia en cómo cada IA indexa fuentes",
+        "Entrada rápida de agencias de marketing digital tradicionales al nicho"
        ],
        "confianza": "media",
        "datos": {
-        "Fuente": "Ideas del radar",
-        "País de origen": "Kenya",
-        "Coste MVP": "500 € - 5.000 €",
-        "Sector": "Transporte / Gig Economy",
-        "Complejidad": "Muy baja"
+        "Fuente": "TrustMRR (ingresos verificados)",
+        "Ingresos 30 días": "207.613 $",
+        "Modelo original": "AEO Engine ($192.113 MRR verificado)",
+        "Tipo": "Servicio B2B / Consultoría",
+        "Dificultad técnica": "Baja (consultoría y gestión)"
        },
        "fuentes": [
-        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+        "https://trustmrr.com/startup/aeo-engine"
        ],
-       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+       "enlace": "https://trustmrr.com/startup/aeo-engine"
       }
      ],
-     "nota": "Se han seleccionado negocios con operativa simple donde no necesitas programar y puedes gestionar la captación y validación directamente desde el móvil."
+     "nota": "Se han priorizado modelos con ingresos demostrados y viables para ejecutar sin ordenador ni conocimientos de programación."
     },
     "accion": {
      "picks": [],
-     "nota": "El S&P 500 cotiza por debajo de su media de 200 sesiones (mercado en corrección / Risk-Off). Además, las acciones filtradas son cíclicas de transporte marítimo y energía con PER engañosamente bajo y sin señal técnica de ruptura alcista. Cero compras por ahora."
+     "nota": "No se recomienda entrar en bolsa hoy: el índice general cotiza bajo su media móvil de 200 días (régimen Risk-Off), no hay señales técnicas de ruptura activas y los candidatos del radar son casi en su totalidad empresas cíclicas de transporte marítimo y energía con riesgo de trampa de valor."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No constan hoy en la BDNS convocatorias abiertas de concurrencia competitiva aplicables a tu perfil en la Comunitat Valenciana."
+     "nota": "No constan hoy en la BDNS convocatorias estatales o de la Comunitat Valenciana abiertas en concurrencia competitiva que encajen con tu perfil de persona física o emprendedor."
     },
     "extra": {
      "picks": [],
-     "nota": "El pulso del mercado está concentrado en movimientos violentos de criptoactivos altamente especulativos (Bitway, Kite, Cap) que vulneran tu criterio de evitar trading diario y memecoins."
+     "nota": "El radar de pulso solo ha detectado movimientos extremos en criptomonedas muy volátiles (Bitway, Pons, Cap), los cuales se descartan íntegramente por tu perfil de riesgo medio y la pauta expresa de evitar memecoins o trading intradiario."
     }
    },
    "descartados_por_validacion": 0
@@ -202,7 +201,7 @@
     "start_tab": "casa"
    },
    "generatedAt": "2026-12-12T10:47:30Z",
-   "checkedAt": "2026-12-12T10:47:30Z",
+   "checkedAt": "2026-12-13T06:43:30Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -2379,11 +2378,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-12T10:47:30Z",
-   "checkedAt": "2026-12-12T10:47:30Z",
+   "generatedAt": "2026-12-13T06:43:30Z",
+   "checkedAt": "2026-12-13T06:43:30Z",
    "ok": true,
    "error": null,
-   "fingerprint": "d2dd5db857aad269",
+   "fingerprint": "c6b712ddfdb44ca7",
    "provider": "gemini",
    "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
@@ -2394,47 +2393,47 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 11,
+    "startups": 7,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 15
+    "extra": 20
    },
    "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
-   "descartado": "Discarded speculative crypto momentum tokens, heavy logistics clones requiring large operational capital, and cyclical shipping stocks trading without valid breakout confirmations.",
+   "descartado": "Discarded speculative microcap cryptocurrencies, Spanish regional public grants, out-of-budget European crowdfunding campaigns, and cyclical shipping stocks lacking technical breakout signals.",
    "secciones": {
     "startups": {
      "picks": [],
-     "nota": "Egypt lacks licensed retail equity crowdfunding platforms, and cross-border platforms in Europe (like Startupxplore or Capital Cell) require EUR 1,000 minimum tickets (exceeding your $1,000 limit) alongside complex foreign exchange and legal hurdles."
+     "nota": "Retail equity crowdfunding platforms are virtually non-existent under Egyptian FRA regulations, and current European rounds either exceed your $1,000 maximum ticket (e.g., Mygocu at €5,000) or carry severe FX and cross-border frictions."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl3",
-       "titulo": "Calculate Fuel — Trip Profit & Fuel Calculator for Ride-Hailing",
-       "resumen": "A mobile and WhatsApp-based utility that calculates real-time fuel expenditure and net profit for drivers before accepting trips.",
-       "por_que": "Egypt's recurring fuel price hikes and massive ride-hailing workforce (Uber, Careem, InDrive, DiDi) create acute daily demand for instant trip profitability calculations.",
+       "ref": "cl4",
+       "titulo": "Calculate Fuel — Pre-Trip Fuel & Profit Calculator for Ride-Hailing",
+       "resumen": "A lightweight mobile tool that calculates accurate fuel consumption and net trip margins for ride-hailing and delivery drivers before accepting orders.",
+       "por_que": "Egypt's successive fuel price hikes directly impact over 500,000 ride-hailing drivers (inDrive, Uber, DiDi) whose fares adjust slowly, creating high demand for margin visibility.",
        "pasos": [
-        "Build an MVP using FlutterFlow or a WhatsApp chatbot with preset Egyptian car fuel consumption rates.",
-        "Test with local driver communities on Facebook and Telegram groups in Cairo.",
-        "Introduce local fuel grade pricing (80, 92, 95 octane) and CNG conversion metrics.",
-        "Monetize via a small monthly subscription or lead generation for auto maintenance services."
+        "Compile consumption metrics for standard Egyptian fleet cars (Nissan Sunny, BYD F3, Hyundai Verna) across fuel octanes 80, 92, and 95.",
+        "Build a lightweight mobile web app or Flutter calculator requiring minimal mobile data.",
+        "Distribute through Egyptian ride-hailing driver groups on Telegram and Facebook.",
+        "Monetize via local automotive service ads or a freemium model via InstaPay/Vodafone Cash."
        ],
-       "coste": "$500 – $1,500 for MVP development and initial community outreach",
+       "coste": "$500 – $1,500 using no-code or a freelance Flutter developer",
        "plazo": "sin plazo",
-       "potencial": "High organic adoption among hundreds of thousands of local drivers; low initial overhead.",
+       "potencial": "Modest subscription (e.g., 50–100 EGP/month) or ad-supported revenue across a large, price-sensitive driver base.",
        "riesgos": [
-        "Low willingness of individual drivers to pay for digital apps",
-        "Frequent changes in local fuel prices requiring constant data updates",
-        "Platform risk if ride-hailing apps build integrated net-profit estimators"
+        "Low willingness to pay among drivers, necessitating an ad-supported model.",
+        "Ride-hailing apps potentially adding integrated trip cost calculators.",
+        "Frequent maintenance and spare-part inflation distorting baseline estimates."
        ],
-       "confianza": "alta",
+       "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
         "Origin": "Kenya",
         "Original Market": "Kenya",
-        "Target Users": "Ride-hailing and courier drivers",
-        "Estimated MVP Cost": "€500 – €5,000"
+        "MVP Cost Estimate": "$500 – $5,000",
+        "Target Audience": "Ride-hailing and courier drivers"
        },
        "fuentes": [
         "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
@@ -2442,53 +2441,111 @@
        "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
       },
       {
-       "ref": "cl15",
-       "titulo": "SalesShortcut — AI Booking & Dispatch for Solo Home Contractors",
-       "resumen": "Lightweight AI agent that automates inbound inquiries, quotes, and booking for independent home service technicians.",
-       "por_que": "Egypt has a vast fragmented market of independent technicians (plumbers, electricians, HVAC) who lose leads due to delayed WhatsApp responses while working on jobs.",
+       "ref": "cl1",
+       "titulo": "Class54 — Offline-First National Exam Practice Platform",
+       "resumen": "An edtech test-prep app offering past papers, mock exams, and revision notes built to work entirely offline after an initial download.",
+       "por_que": "Egypt has a massive private tutoring and exam-prep market (Thanaweya Amma), but students outside major urban hubs face unstable mobile data connections and data quota limits.",
        "pasos": [
-        "Create an automated WhatsApp business bot connected to a simplified Google Calendar / web agenda.",
-        "Equip it with Egyptian Arabic voice-note and text processing via OpenAI or local speech models.",
-        "Onboard 10-20 local freelance technicians directly in a specific Cairo district.",
-        "Charge a fixed monthly software fee of EGP 300–500 per technician."
+        "Curate and digitize past Thanaweya Amma and prep-school exam questions with detailed explanations.",
+        "Develop a mobile app with local SQLite storage that downloads exam packs once and tests offline.",
+        "Partner with local private tutoring centers ('sanater') in Delta or Upper Egypt governorates for pilot testing.",
+        "Accept micro-payments per subject pack via Vodafone Cash, Fawry, or InstaPay."
        ],
-       "coste": "$600 – $1,500 using no-code automation tools (Make, Supabase, WhatsApp Business API)",
+       "coste": "$1,000 – $2,500 for content digitization and a Flutter offline app",
        "plazo": "sin plazo",
-       "potencial": "Demonstrated traction abroad ($1,550 MRR, +383% monthly growth); solves a massive local communication bottleneck.",
+       "potencial": "High seasonal volume sales per exam pack during mid-year and end-of-year testing windows.",
        "riesgos": [
-        "Local reliance on cash payments and unstructured informal scheduling",
-        "Dialect nuances in Egyptian colloquial Arabic voice-to-text",
-        "Initial friction convincing non-tech-savvy workers to adopt an automated workflow"
+        "Severe revenue seasonality concentrated around national exam dates.",
+        "Competition from established online portals (Nagwa, local tutoring platforms).",
+        "Content IP considerations regarding official Ministry of Education materials."
        ],
        "confianza": "media",
        "datos": {
-        "Source": "TrustMRR (ingresos verificados)",
-        "Revenue 30 days": "3.258 $",
-        "Verified 30d Revenue": "$3,258 USD",
-        "Verified MRR": "$1,550 USD",
-        "30d Growth": "+383%"
+        "Source": "Ideas del radar",
+        "Origin": "Nigeria",
+        "Original Market": "Nigeria",
+        "MVP Cost Estimate": "$500 – $5,000",
+        "Target Audience": "Egyptian secondary school students"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/salesshortcut-inc"
+        "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
        ],
-       "enlace": "https://trustmrr.com/startup/salesshortcut-inc"
+       "enlace": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
       }
      ],
-     "nota": "Selected ideas solve immediate operational pain points in Egypt with minimal development costs and viable bootstrapped unit economics."
+     "nota": "Selected ideas solve acute pain points in Egypt (fuel inflation for gig workers and data costs in test preparation) within your $2,000 budget."
     },
     "accion": {
      "picks": [],
-     "nota": "No clean breakout signals exist in today's radar. The broader index is below its 200-day moving average (SPY 703.5 vs SMA200 735.26, risk-off), and listed candidates are cyclical shipping/energy equities where depressed P/E ratios frequently reflect peak-cycle earnings."
+     "nota": "None of the candidate stocks exhibit a confirmed breakout signal ('ruptura'), and the broader market benchmark (SPY at 705.29) is trading below its 200-day moving average (735.34). Furthermore, most low-PE candidates are highly cyclical maritime shipping and oil tankers operating near cyclical peak…"
     },
     "extra": {
      "picks": [],
-     "nota": "Recent pulse events consist strictly of high-volatility microcap crypto surges, airdrops, and meme-stock fluctuations that breach your medium risk profile and explicit exclusion of speculative day trading."
+     "nota": "The pulse feed was exclusively populated by speculative microcap tokens and Spanish local grants, neither of which match your profile constraints."
     }
    },
    "descartados_por_validacion": 0
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 0,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 2,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 35,
+    "directa": 9,
+    "no_para_ti": 11,
+    "cerradas": 11,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2502,10 +2559,11 @@
     "abiertas": 0
    }
   },
-  "casa_historias_ella": {
+  "ayudas_eg": {
    "ok": true,
-   "n": 26,
-   "err": null
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
