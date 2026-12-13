@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:36:10Z",
+ "generatedAt": "2026-12-13T09:14:08Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -98,34 +98,6 @@
    "hasManual": true
   },
   {
-   "id": "web-laterminal-zaragoza-es",
-   "name": "Take Off – VI edición",
-   "category": "startups",
-   "score": 64,
-   "adjustedScore": 64,
-   "risk": "bajo",
-   "officialUrl": "https://laterminal.zaragoza.es/",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": true
-  },
-  {
    "id": "web-sodercan-es",
    "name": "Xtela – Programa de retos tecnológicos para startups de Cantabria",
    "category": "startups",
@@ -154,13 +126,41 @@
    "hasManual": true
   },
   {
-   "id": "web-aliasrobotics-com",
-   "name": "Alias Robotics",
-   "category": "startups",
-   "score": 52,
-   "adjustedScore": 52,
-   "risk": "medio",
-   "officialUrl": "https://aliasrobotics.com/",
+   "id": "web-uphold-com",
+   "name": "Uphold tokenized securities platform (Europa)",
+   "category": "cripto",
+   "score": 50,
+   "adjustedScore": 50,
+   "risk": "bajo",
+   "officialUrl": "https://uphold.com",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": false
+  },
+  {
+   "id": "web-chatgpt-com",
+   "name": "Dot de ChatGPT para organizar el amigo invisible",
+   "category": "ia_tecnologia",
+   "score": 50,
+   "adjustedScore": 50,
+   "risk": "bajo",
+   "officialUrl": "https://chatgpt.com",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -254,70 +254,6 @@
    "webLeida": true,
    "generadoEn": "2026-12-06T18:04:28Z",
    "fichaScore": 60
-  },
-  "web-laterminal-zaragoza-es": {
-   "segundaOpinion": {
-    "veredicto": "confirmada",
-    "motivo": "Programa gratuito con mentoría y Demo Day, sin costes ni riesgos financieros.",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "No hay recompensa económica directa; el beneficio es la visibilidad ante inversores y la posibilidad de atraer financiación externa."
-   },
-   "resumen": "Programa intensivo gratuito de 11 semanas en La Terminal (Zaragoza) que valida ideas tecnológicas mediante mentoría y formación, culminando en un Demo Day ante inversores.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar la convocatoria y criterios de selección en la web oficial (https://laterminal.zaragoza.es/).",
-    "Leer los requisitos de equipo y preparación previa a la inscripción.",
-    "Preparar una presentación clara de la idea (problema, solución, mercado).",
-    "Completar el formulario de inscripción antes del 13‑12‑2026."
-   ],
-   "pasos": [
-    {
-     "titulo": "Revisar convocatoria",
-     "detalle": "Acceder a la web oficial y leer los criterios de selección y requisitos de equipo.",
-     "tiempo": "1 h"
-    },
-    {
-     "titulo": "Preparar pitch",
-     "detalle": "Elaborar una presentación de 5‑10 minutos que describa problema, solución, mercado y modelo de negocio.",
-     "tiempo": "3 h"
-    },
-    {
-     "titulo": "Completar formulario",
-     "detalle": "Rellenar el formulario de inscripción con datos del equipo y la idea.",
-     "tiempo": "1 h"
-    },
-    {
-     "titulo": "Preparar MVP",
-     "detalle": "Desarrollar un prototipo funcional o pruebas de concepto que demuestre la viabilidad de la idea.",
-     "tiempo": "variable (depende del proyecto)"
-    },
-    {
-     "titulo": "Asistir a sesiones",
-     "detalle": "Participar en las 11 sesiones semanales de mentoría y formación.",
-     "tiempo": "11 semanas (≈ 440 h)"
-    }
-   ],
-   "planDeSalida": "Al finalizar el programa, si se logra captar inversión en el Demo Day, se procede a la ronda de financiación; si no, se concluye el proyecto tras las 11 semanas.",
-   "senalesDeAlarma": [
-    "No ser seleccionado tras la convocatoria.",
-    "No conseguir inversores o interés en el Demo Day.",
-    "No poder dedicar el tiempo requerido a las sesiones."
-   ],
-   "erroresTipicos": [
-    "No preparar un pitch sólido.",
-    "No cumplir con los requisitos de equipo (máximo 4 personas).",
-    "No dedicar tiempo suficiente a la preparación del MVP."
-   ],
-   "fiscalidad": "Los ingresos potenciales de una inversión futura se tratarían como ganancia patrimonial y tributarían al IRPF (19‑23 % según tramo). No hay impuestos inmediatos por la participación en el programa. Se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "≈ 460 h (11 semanas de 40 h + 20 h de preparación previa).",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": false,
-   "generadoEn": "2026-12-08T18:55:55Z",
-   "fichaScore": 64
   },
   "web-traderepublic-com": {
    "segundaOpinion": {
@@ -583,15 +519,63 @@
    "webLeida": true,
    "generadoEn": "2026-12-12T02:41:21Z",
    "fichaScore": 57
+  },
+  "web-aliasrobotics-com": {
+   "segundaOpinion": {
+    "veredicto": "rechazada",
+    "motivo": "No ofrece participación accionarial ni instrumentos financieros, por lo que no hay retorno económico",
+    "contradicciones": []
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "No existe mecanismo de beneficio económico para inversores"
+   },
+   "resumen": "Alias Robotics es una startup española de ciberseguridad IA que colabora con defensa europea y no ofrece oportunidades de inversión",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar en la web oficial si aparece algún programa de inversión o participación",
+    "Consultar la página de CNMV para confirmar que no está registrada como entidad financiera",
+    "Revisar comunicados oficiales o prensa reciente para detectar cambios en la política de participación"
+   ],
+   "pasos": [
+    {
+     "titulo": "Seguir noticias",
+     "detalle": "Suscribirse a boletines y seguir la página oficial y medios especializados para detectar nuevas oportunidades",
+     "tiempo": "1 hora/mes"
+    },
+    {
+     "titulo": "Aplicar a empleo",
+     "detalle": "Buscar ofertas de empleo en la empresa para participar indirectamente en sus proyectos",
+     "tiempo": "2-3 horas"
+    }
+   ],
+   "planDeSalida": "No aplica, ya que no hay beneficio económico ni inversión",
+   "senalesDeAlarma": [
+    "Anuncio de programa de inversión o participación accionarial",
+    "Cambios en la política de participación de la empresa"
+   ],
+   "erroresTipicos": [
+    "Invertir dinero en programas no anunciados",
+    "Compartir datos sensibles o claves con terceros no oficiales"
+   ],
+   "fiscalidad": "No hay ingresos, por lo que no hay implicaciones fiscales. Se recomienda confirmar con un asesor fiscal en caso de recibir algún beneficio inesperado",
+   "tiempoNecesario": "1-2 horas al mes",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": true,
+   "generadoEn": "2026-12-13T09:14:11Z",
+   "fichaScore": 52
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-12T18:36:10Z",
+  "at": "2026-12-13T09:14:11Z",
   "status": 200
  }
 }
