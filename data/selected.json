@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:14:08Z",
+ "generatedAt": "2026-12-14T01:09:06Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -186,73 +186,64 @@
   "web-bfbiotrack-com": {
    "segundaOpinion": {
     "veredicto": "confirmada",
-    "motivo": "Programa sin coste, con financiación a fondo perdido y mentoría especializada, aunque la competencia es alta.",
+    "motivo": "Programa gratuito con financiación sin dilución y mentorización especializada",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": true,
-    "explicacion": "Se obtiene mediante la financiación a fondo perdido que la aceleradora otorga a las startups seleccionadas, sin requerir pago de capital ni dilución."
+    "explicacion": "El beneficio económico proviene de la financiación a fondo perdido y co‑inversión que el programa ofrece, sin requerir aportes de la startup."
    },
-   "resumen": "Programa de aceleración en biotecnología en Galicia que ofrece mentoría, acceso a laboratorios y financiación sin dilución a startups seleccionadas. La convocatoria es competitiva, con solo ocho plazas disponibles.",
+   "resumen": "Programa de aceleración en biotecnología en Galicia que ofrece mentorización, acceso a laboratorios y financiación sin dilución.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Confirmar que la startup cumple los criterios de elegibilidad (sector biotecnológico, española o europea).",
-    "Verificar la fecha de convocatoria de la próxima edición y los plazos de presentación.",
-    "Reunir la documentación requerida (pitch, plan de negocio, datos financieros).",
-    "Asegurarse de que la financiación es a fondo perdido y no implica obligaciones de devolución. ",
-    "Consultar si existen costes ocultos o requisitos adicionales tras la selección."
+    "Verificar la disponibilidad de plazas y la fecha de convocatoria de la segunda edición",
+    "Revisar requisitos de elegibilidad y preparar pitch/documentación",
+    "Confirmar que la startup cumple con los criterios de sector y tamaño"
    ],
    "pasos": [
     {
      "titulo": "Monitorizar convocatoria",
-     "detalle": "Revisar la web oficial y redes sociales de BF BioTrack para conocer la fecha de apertura de la segunda edición.",
+     "detalle": "Revisar la web oficial y redes sociales para conocer la fecha de apertura de la segunda edición",
      "tiempo": "1-2 semanas"
     },
     {
-     "titulo": "Preparar pitch y documentación",
-     "detalle": "Elaborar un pitch claro y conciso, junto con el plan de negocio y los estados financieros solicitados.",
-     "tiempo": "2-4 semanas"
+     "titulo": "Preparar pitch",
+     "detalle": "Elaborar presentación y documentación requerida (plan de negocio, hoja de ruta, datos financieros)",
+     "tiempo": "2-3 semanas"
     },
     {
      "titulo": "Presentar solicitud",
-     "detalle": "Completar el formulario de inscripción en la web oficial y enviar la documentación requerida.",
-     "tiempo": "1 semana"
+     "detalle": "Completar el formulario de inscripción en la web oficial y enviar la documentación",
+     "tiempo": "1 día"
     },
     {
      "titulo": "Entrevistas y selección",
-     "detalle": "Participar en las entrevistas y dinámicas de selección organizadas por el programa.",
+     "detalle": "Participar en las entrevistas y dinámicas de selección que realiza el comité",
      "tiempo": "1-2 semanas"
     },
     {
-     "titulo": "Firmar acuerdo",
-     "detalle": "Si se es seleccionada, firmar el convenio de participación y aceptar los términos del programa.",
-     "tiempo": "1 semana"
-    },
-    {
-     "titulo": "Participar en el programa",
-     "detalle": "Asistir a las sesiones de mentoría, acceder a laboratorios y participar en eventos de networking durante los 12 meses.",
-     "tiempo": "12 meses"
+     "titulo": "Aceptar oferta y comenzar",
+     "detalle": "Firmar el acuerdo de participación y acceder a los recursos del programa",
+     "tiempo": "1 día"
     }
    ],
-   "planDeSalida": "Al finalizar el programa, la startup puede acceder a la financiación recibida y a la red de contactos sin obligación de devolución si es a fondo perdido; la co‑inversión puede implicar aportaciones adicionales según el acuerdo.",
+   "planDeSalida": "Al finalizar el programa, la startup puede acceder a la financiación y a la red de contactos; el beneficio monetario se materializa en la eventual exit de la empresa, no en pagos directos al individuo.",
    "senalesDeAlarma": [
-    "No ser seleccionada tras la convocatoria. ",
-    "No recibir la financiación prometida. ",
-    "No cumplir con los requisitos de la convocatoria. ",
-    "No poder acceder a los recursos ofrecidos (laboratorios, mentoría)."
+    "No recibir respuesta tras la solicitud",
+    "Rechazo en la entrevista",
+    "Cambios inesperados en la financiación ofrecida"
    ],
    "erroresTipicos": [
-    "No preparar la documentación completa y de calidad. ",
-    "Subestimar el tiempo necesario para la preparación del pitch. ",
-    "No aprovechar la red de contactos durante el programa. ",
-    "Ignorar los requisitos de la convocatoria y presentar una solicitud incompleta."
+    "No preparar documentación completa",
+    "No cumplir con los requisitos de sector",
+    "No aprovechar las oportunidades de networking"
    ],
-   "fiscalidad": "Los fondos a fondo perdido pueden considerarse ingresos y tributar en el IRPF como rendimientos del capital empresarial. La co‑inversión puede implicar obligaciones fiscales adicionales. Se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "Preparación previa: 4-6 semanas. Programa intensivo: 12 meses con reuniones semanales de mentoría y actividades de networking. Post‑programa: 1-2 meses para consolidar acuerdos y aprovechar la financiación.",
+   "fiscalidad": "Los ingresos de la financiación a fondo perdido suelen considerarse subvención y no son gravables, pero la co‑inversión puede generar ganancias de capital; se recomienda confirmar con un asesor fiscal.",
+   "tiempoNecesario": "12 meses de programa intensivo, con dedicación diaria de 4-6 horas para actividades y networking",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": true,
-   "generadoEn": "2026-12-06T18:04:28Z",
+   "generadoEn": "2026-12-14T01:09:11Z",
    "fichaScore": 60
   },
   "web-traderepublic-com": {
@@ -575,7 +566,7 @@
   }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-13T09:14:11Z",
+  "at": "2026-12-14T01:09:11Z",
   "status": 200
  }
 }

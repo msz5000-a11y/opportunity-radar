@@ -24972,6 +24972,442 @@
   ]
  },
  {
+  "name": "AUMdrive",
+  "category": "startups",
+  "subcategory": "ia_tecnologia",
+  "kind": "activa",
+  "description": "Plataforma SaaS que usa IA para predecir flujos de capital en fondos de inversión y ETFs, ofreciendo señales de liquidez y captación a gestoras. Monitoriza más de 25.500 fondos en EE.UU. y Europa.",
+  "officialUrl": "https://aumdrive.com/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no",
+  "spainNotes": "La startup está basada en Madrid pero la ronda pre‑seed fue a inversores institucionales; no existe canal de inversión para particulares.",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "No hay información pública sobre inversión mínima para particulares.",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": true,
+  "liquidity": "nula",
+  "exitNotes": "Posible salida vía adquisición o ronda futura; no hay mercado secundario inmediato para inversores particulares.",
+  "horizon": "mediano plazo (3‑5 años)",
+  "deadline": null,
+  "potential": "Alto potencial por la escasez de herramientas predictivas de flujo de capital y el gran tamaño del mercado de activos gestionados.",
+  "difficulty": "alta",
+  "timeNeeded": "alto (requiere seguimiento de rondas de financiación y contactos con la empresa)",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Primera solución de IA enfocada a predicción de flujos de capital a corto plazo · Verificador: Solución SaaS de IA predictiva para flujos de capital en fondos, un nicho poco explotado.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 8.2,
+    "why": "Predice >90% del patrimonio con error <3% y cubre 67 billones USD de activos · Verificador: Mercado masivo de gestión de activos (67 billones USD) con alta demanda de eficiencia.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 8.2,
+    "why": "Monitorea 25.500 fondos y ETFs, representando 67 billones USD de patrimonio · Verificador: Monitoriza 25.500 fondos y ETFs en EE.UU. y Europa.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.2,
+    "why": "Co‑founders Álvaro Salazar (Head of Product) y Richard Parkins (CEO) con experiencia fintech · Verificador: Fundadores identificados (Álvaro Salazar y Richard Parkins) con perfil fintech.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.0,
+    "why": "Ronda pre‑seed de 890.000 € liderada por Next Tier GVC Gaesco · Verificador: Ronda pre-seed de 890.000 euros confirmada con Next Tier GVC Gaesco.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 2.5,
+    "why": "Producto B2B sin comunidad de usuarios minoristas · Verificador: Producto B2B sin comunidad minorista.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 3.5,
+    "why": "No se indican clientes actuales ni tasas de adopción públicas · Verificador: Startup en fase inicial, sin datos públicos de clientes recurrentes.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.2,
+    "why": "Supera a métodos tradicionales como regresión lineal y extrapolación · Verificador: Compite contra modelos estadísticos tradicionales y proveedores de datos históricos.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 5.0,
+    "why": "Dependencia de modelos de IA y de datos externos que pueden volverse inaccesibles o sesgados · Verificador: Dependencia de la precisión de modelos de ML y calidad de datos externos.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 3.5,
+    "why": "Startup en fase pre‑seed con alta incertidumbre de ejecución y sin liquidez para inversores · Verificador: Startup en fase pre-seed; alta tasa de mortalidad empresarial.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 1.0,
+    "why": "No existe mecanismo de inversión para particulares en España · Verificador: No existe mecanismo de inversión para particulares.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 2.2,
+    "why": "Sin mercado secundario; la salida depende de una posible adquisición o ronda futura · Verificador: Sin mercado secundario; salida supeditada a M&A o rondas futuras.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "dependencia_datos_externos",
+    "severity": "media",
+    "detail": "Los modelos requieren datos de mercado que pueden volverse inaccesibles o costosos."
+   },
+   {
+    "code": "regulacion_ia_financiera",
+    "severity": "alta",
+    "detail": "La normativa europea sobre IA en servicios financieros aún está en desarrollo y podría limitar el producto."
+   },
+   {
+    "code": "no_inversion_minorista",
+    "severity": "alta",
+    "detail": "La empresa no ofrece participación a inversores particulares."
+   },
+   {
+    "code": "riesgo_regulatorio_ia",
+    "severity": "media",
+    "detail": "El AI Act podría afectar la comercialización de sus modelos predictivos."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "Existe la empresa y la ronda, pero no es un producto de inversión para particulares; la naturaleza es B2B."
+   },
+   {
+    "code": "no_inversion_minorista",
+    "severity": "alta",
+    "detail": "La empresa no ofrece participación a inversores particulares."
+   },
+   {
+    "code": "riesgo_regulatorio_ia",
+    "severity": "media",
+    "detail": "El cumplimiento con el AI Act europeo podría incrementar costes operativos."
+   },
+   {
+    "code": "dependencia_datos_externos",
+    "severity": "media",
+    "detail": "La calidad del servicio depende de la disponibilidad y coste de datos de mercado de terceros."
+   }
+  ],
+  "distrust": [
+   "Modelo predictivo no probado a gran escala fuera de backtests",
+   "Riesgo de sobreoptimismo en métricas de error <3%"
+  ],
+  "whyInteresting": [
+   "Aporta visibilidad anticipada de flujos de capital, crítico para gestoras",
+   "Mercado de activos gestionados supera los 60 billones USD, ofreciendo gran escala potencial"
+  ],
+  "howToParticipate": [
+   "1. Seguir noticias de AUMdrive y sus próximas rondas de financiación",
+   "2. Registrarse en plataformas de equity crowdfunding que puedan listar la startup",
+   "3. Contactar directamente a la empresa para explorar oportunidades de inversión privada"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Fallo del modelo de IA",
+   "Baja adopción por parte de gestoras",
+   "Competidores con mayor capital",
+   "Cambios regulatorios restrictivos"
+  ],
+  "earlySignals": [
+   "Anuncio de nuevas rondas de financiación",
+   "Alianzas con gestoras europeas o estadounidenses"
+  ],
+  "signals": {
+   "funding_rounds": 1
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser una empresa de software B2B (SaaS) y no un vehículo de inversión, no requiere registro en la CNMV como entidad financiera.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/inversiones/aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar-con-ia-los-flujos-de-capital-en-fondos-de-inversion/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La empresa AUMdrive existe y ha cerrado una ronda pre-seed de 890.000 euros, según fuentes fiables (El Referente). Es una startup B2B de software predictivo para gestoras de activos. No es un producto de inversión para particulares, por lo que no existe canal de participación ni disponibilidad para inversores minoristas.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-14",
+  "id": "web-aumdrive-com",
+  "isNew": false,
+  "score": 32,
+  "rawScore": 47.1,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "dependencia_datos_externos",
+    "severity": "media",
+    "detail": "Los modelos requieren datos de mercado que pueden volverse inaccesibles o costosos."
+   },
+   {
+    "code": "regulacion_ia_financiera",
+    "severity": "alta",
+    "detail": "La normativa europea sobre IA en servicios financieros aún está en desarrollo y podría limitar el producto."
+   },
+   {
+    "code": "no_inversion_minorista",
+    "severity": "alta",
+    "detail": "La empresa no ofrece participación a inversores particulares."
+   },
+   {
+    "code": "riesgo_regulatorio_ia",
+    "severity": "media",
+    "detail": "El AI Act podría afectar la comercialización de sus modelos predictivos."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "Existe la empresa y la ronda, pero no es un producto de inversión para particulares; la naturaleza es B2B."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Primera solución de IA enfocada a predicción de flujos de capital a corto plazo · Verificador: Solución SaaS de IA predictiva para flujos de capital en fondos, un nicho poco explotado.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 8.2,
+    "points": 9.8,
+    "why": "Predice >90% del patrimonio con error <3% y cubre 67 billones USD de activos · Verificador: Mercado masivo de gestión de activos (67 billones USD) con alta demanda de eficiencia.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 8.2,
+    "points": 6.6,
+    "why": "Monitorea 25.500 fondos y ETFs, representando 67 billones USD de patrimonio · Verificador: Monitoriza 25.500 fondos y ETFs en EE.UU. y Europa.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.2,
+    "points": 7.2,
+    "why": "Co‑founders Álvaro Salazar (Head of Product) y Richard Parkins (CEO) con experiencia fintech · Verificador: Fundadores identificados (Álvaro Salazar y Richard Parkins) con perfil fintech.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "Ronda pre‑seed de 890.000 € liderada por Next Tier GVC Gaesco · Verificador: Ronda pre-seed de 890.000 euros confirmada con Next Tier GVC Gaesco.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 2.5,
+    "points": 1.8,
+    "why": "Producto B2B sin comunidad de usuarios minoristas · Verificador: Producto B2B sin comunidad minorista.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "No se indican clientes actuales ni tasas de adopción públicas · Verificador: Startup en fase inicial, sin datos públicos de clientes recurrentes.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.2,
+    "points": 2.6,
+    "why": "Supera a métodos tradicionales como regresión lineal y extrapolación · Verificador: Compite contra modelos estadísticos tradicionales y proveedores de datos históricos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Dependencia de modelos de IA y de datos externos que pueden volverse inaccesibles o sesgados · Verificador: Dependencia de la precisión de modelos de ML y calidad de datos externos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.5,
+    "points": 3.5,
+    "why": "Startup en fase pre‑seed con alta incertidumbre de ejecución y sin liquidez para inversores · Verificador: Startup en fase pre-seed; alta tasa de mortalidad empresarial.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "No existe mecanismo de inversión para particulares en España · Verificador: No existe mecanismo de inversión para particulares.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 2.2,
+    "points": 1.8,
+    "why": "Sin mercado secundario; la salida depende de una posible adquisición o ronda futura · Verificador: Sin mercado secundario; salida supeditada a M&A o rondas futuras.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "funding_rounds": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-12-12T18:34:46Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-12T18:34:46Z",
+    "funding_rounds": 1.0
+   },
+   {
+    "t": "2026-12-14T01:08:38Z",
+    "funding_rounds": 1.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: AUMdrive\nCATEGORÍA: startups · ia_tecnologia\nFECHA DE DESCUBRIMIENTO: 2026-12-14\nWEB OFICIAL: https://aumdrive.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial por la escasez de herramientas predictivas de flujo de capital y el gran tamaño del mercado de activos gestionados.\nPUNTUACIÓN: 32/100 · Descartar\nRIESGO: muy alto\nPLAZO: mediano plazo (3‑5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Aporta visibilidad anticipada de flujos de capital, crítico para gestoras; Mercado de activos gestionados supera los 60 billones USD, ofreciendo gran escala potencial\nMOTIVOS PARA DESCONFIAR: Los modelos requieren datos de mercado que pueden volverse inaccesibles o costosos.; La normativa europea sobre IA en servicios financieros aún está en desarrollo y podría limitar el producto.; La empresa no ofrece participación a inversores particulares.; El AI Act podría afectar la comercialización de sus modelos predictivos.; Existe la empresa y la ronda, pero no es un producto de inversión para particulares; la naturaleza es B2B.; Modelo predictivo no probado a gran escala fuera de backtests; Riesgo de sobreoptimismo en métricas de error <3%\nCÓMO PARTICIPAR: 1. Seguir noticias de AUMdrive y sus próximas rondas de financiación; 2. Registrarse en plataformas de equity crowdfunding que puedan listar la startup; 3. Contactar directamente a la empresa para explorar oportunidades de inversión privada\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fallo del modelo de IA; Baja adopción por parte de gestoras; Competidores con mayor capital; Cambios regulatorios restrictivos\nFUENTES: https://elreferente.es/inversiones/aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar-con-ia-los-flujos-de-capital-en-fondos-de-inversion/",
+  "firstSeenAt": "2026-12-12T18:34:46Z",
+  "lastSeenAt": "2026-12-14T01:08:38Z",
+  "runId": "run-20261214-0108",
+  "aliases": [
+   "news-elreferente-es-inversiones-aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar"
+  ]
+ },
+ {
   "name": "NEURYN Robotics",
   "category": "startups",
   "subcategory": "robotics",
@@ -27419,424 +27855,6 @@
   "runId": "run-20261125-1927",
   "aliases": [
    "web-seekingalpha-com"
-  ]
- },
- {
-  "name": "AUMdrive",
-  "category": "startups",
-  "subcategory": "ia_tecnologia",
-  "kind": "activa",
-  "description": "Plataforma de IA que predice flujos de capital en fondos de inversión y ETFs, ofreciendo señales de liquidez y captación a gestoras. Actualmente monitoriza más de 25.500 fondos en EE.UU. y Europa.",
-  "officialUrl": "https://aumdrive.com/",
-  "participateUrl": null,
-  "country": "España",
-  "spainAvailability": "no disponible para particulares",
-  "spainNotes": "La startup está basada en Madrid, pero la ronda pre‑seed fue a inversores institucionales; no se indica acceso para inversores particulares.",
-  "costs": {
-   "minEntry": null,
-   "extra": null,
-   "extraNotes": "No hay información pública sobre inversión mínima para particulares.",
-   "recommended": null,
-   "max": null
-  },
-  "canLoseAll": true,
-  "liquidity": "nula",
-  "exitNotes": "Posible salida vía adquisición o ronda futura, pero sin mercado secundario inmediato.",
-  "horizon": "mediano plazo (3‑5 años)",
-  "deadline": null,
-  "potential": "Alto potencial por la escasez de herramientas predictivas de flujo de capital y el gran tamaño del mercado de activos gestionados.",
-  "difficulty": "alta",
-  "timeNeeded": "alto (requiere seguimiento de rondas de financiación y contactos con la empresa)",
-  "subscores": {
-   "novedad": {
-    "v": 7.0,
-    "why": "Primeras soluciones de IA enfocadas a predicción de flujos de capital a corto plazo · Verificador: Uso de modelos predictivos de ML para flujos de capital en fondos, superando métodos tradicionales.",
-    "evidence": false
-   },
-   "potencial": {
-    "v": 8.0,
-    "why": "Predice >90% del patrimonio con error <3% y cubre 67 billones USD de activos · Verificador: Mercado B2B de gran escala, aunque la eficacia real del modelo predictivo está por demostrar en entornos reales.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 8.5,
-    "why": "Monitorea 25.500 fondos y ETFs, representando 67 billones USD de patrimonio · Verificador: Cubre 25.500 fondos y ETFs, un mercado masivo de gestión de activos.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 7.5,
-    "why": "Co‑founders Álvaro Salazar (Head of Product) y Richard Parkins (CEO) con experiencia en fintech · Verificador: Fundadores identificados con experiencia en fintech, aunque no hay historial público de éxitos previos masivos.",
-    "evidence": true
-   },
-   "financiacion": {
-    "v": 8.0,
-    "why": "Ronda pre‑seed de 890.000 € liderada por Next Tier GVC Gaesco · Verificador: Ronda pre-seed de 890.000€ confirmada con inversores institucionales (Next Tier GVC Gaesco).",
-    "evidence": true
-   },
-   "comunidad": {
-    "v": 3.0,
-    "why": "No se menciona comunidad de usuarios o ecosistema abierto · Verificador: Producto B2B sin comunidad de usuarios minoristas.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 4.0,
-    "why": "No se indican clientes actuales ni tasas de adopción · Verificador: No se han hecho públicos clientes corporativos específicos.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 5.5,
-    "why": "Supera a métodos tradicionales como regresión lineal y extrapolación · Verificador: Compiten contra proveedores de datos financieros establecidos y modelos internos de las propias gestoras.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 5.5,
-    "why": "Dependencia de modelos de IA que pueden fallar en condiciones de mercado no vistas · Verificador: Dependencia de la calidad de datos de terceros y sesgos en modelos de IA.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 3.0,
-    "why": "Startup en fase pre‑seed, alta incertidumbre de ejecución y salida · Verificador: Startup en fase pre-seed con alta tasa de mortalidad y sin liquidez para inversores. · Discrepancia entre modelos (3 vs 8): se toma el valor bajo.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 1.0,
-    "why": "Base en Madrid pero sin mecanismo de inversión para particulares · Verificador: No existe canal de entrada para inversores minoristas. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 2.5,
-    "why": "No hay mercado secundario ni plan de salida claro para inversores minoristas · Verificador: Sin mercado secundario; la salida depende exclusivamente de una adquisición corporativa.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "dependencia_datos_externos",
-    "severity": "media",
-    "detail": "Los modelos requieren datos de mercado que pueden volverse inaccesibles o costosos."
-   },
-   {
-    "code": "regulacion_ia_financiera",
-    "severity": "alta",
-    "detail": "La normativa europea sobre IA en servicios financieros aún está en desarrollo y podría limitar el producto."
-   },
-   {
-    "code": "no_inversion_minorista",
-    "severity": "alta",
-    "detail": "La empresa no ofrece participación a inversores particulares."
-   },
-   {
-    "code": "riesgo_regulatorio_ia",
-    "severity": "media",
-    "detail": "La normativa sobre IA en finanzas (AI Act) podría afectar la comercialización de sus modelos predictivos."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La empresa existe y ha cerrado una ronda de financiación, pero no es un producto de inversión para particulares. No hay mecanismos de participación minorista y la naturaleza del servicio es B2B para gestoras de activos."
-   }
-  ],
-  "distrust": [
-   "Modelo predictivo no probado a gran escala fuera de backtests",
-   "Riesgo de sobreoptimismo en métricas de error <3%"
-  ],
-  "whyInteresting": [
-   "Aporta visibilidad anticipada de flujos de capital, un factor crítico para gestoras",
-   "Mercado de activos gestionados supera los 60 billones USD, ofreciendo gran escala potencial"
-  ],
-  "howToParticipate": [
-   "1. Seguir noticias de AUMdrive y sus próximas rondas de financiación",
-   "2. Registrarse en plataformas de equity crowdfunding que puedan listar la startup",
-   "3. Contactar directamente a la empresa para explorar oportunidades de inversión privada"
-  ],
-  "actionable": false,
-  "profitPath": "",
-  "lossCauses": [
-   "Fallo del modelo de IA",
-   "Baja adopción por parte de gestoras",
-   "Competidores con mayor capital",
-   "Cambios regulatorios restrictivos"
-  ],
-  "earlySignals": [
-   "Anuncio de nuevas rondas de financiación",
-   "Alianzas con gestoras europeas o estadounidenses"
-  ],
-  "signals": {
-   "funding_rounds": 1
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "Al ser una empresa de software B2B (SaaS) y no un vehículo de inversión, no requiere registro en la CNMV como entidad financiera, aunque sus clientes (gestoras) sí están regulados.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "El Referente",
-    "url": "https://elreferente.es/inversiones/aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar-con-ia-los-flujos-de-capital-en-fondos-de-inversion/"
-   },
-   {
-    "title": "CNMV - Registro de entidades",
-    "url": "https://www.cnmv.es"
-   }
-  ],
-  "discoveredVia": "El Referente",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La empresa existe y ha cerrado una ronda de financiación, pero no es un producto de inversión para particulares. No hay mecanismos de participación minorista y la naturaleza del servicio es B2B para gestoras de activos.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 83
-  },
-  "discoveredAt": "2026-12-12",
-  "id": "web-aumdrive-com",
-  "isNew": true,
-  "score": 25,
-  "rawScore": 40.4,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-15 por 3 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "muy alto",
-  "flags": [
-   {
-    "code": "dependencia_datos_externos",
-    "severity": "media",
-    "detail": "Los modelos requieren datos de mercado que pueden volverse inaccesibles o costosos."
-   },
-   {
-    "code": "regulacion_ia_financiera",
-    "severity": "alta",
-    "detail": "La normativa europea sobre IA en servicios financieros aún está en desarrollo y podría limitar el producto."
-   },
-   {
-    "code": "no_inversion_minorista",
-    "severity": "alta",
-    "detail": "La empresa no ofrece participación a inversores particulares."
-   },
-   {
-    "code": "riesgo_regulatorio_ia",
-    "severity": "media",
-    "detail": "La normativa sobre IA en finanzas (AI Act) podría afectar la comercialización de sus modelos predictivos."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La empresa existe y ha cerrado una ronda de financiación, pero no es un producto de inversión para particulares. No hay mecanismos de participación minorista y la naturaleza del servicio es B2B para gestoras de activos."
-   }
-  ],
-  "evidenced": 3,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Primeras soluciones de IA enfocadas a predicción de flujos de capital a corto plazo · Verificador: Uso de modelos predictivos de ML para flujos de capital en fondos, superando métodos tradicionales.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 3.0,
-    "points": 3.6,
-    "why": "Predice >90% del patrimonio con error <3% y cubre 67 billones USD de activos · Verificador: Mercado B2B de gran escala, aunque la eficacia real del modelo predictivo está por demostrar en entornos reales.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 8.5,
-    "points": 6.8,
-    "why": "Monitorea 25.500 fondos y ETFs, representando 67 billones USD de patrimonio · Verificador: Cubre 25.500 fondos y ETFs, un mercado masivo de gestión de activos.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 7.5,
-    "points": 7.5,
-    "why": "Co‑founders Álvaro Salazar (Head of Product) y Richard Parkins (CEO) con experiencia en fintech · Verificador: Fundadores identificados con experiencia en fintech, aunque no hay historial público de éxitos previos masivos.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 8.0,
-    "points": 5.6,
-    "why": "Ronda pre‑seed de 890.000 € liderada por Next Tier GVC Gaesco · Verificador: Ronda pre-seed de 890.000€ confirmada con inversores institucionales (Next Tier GVC Gaesco).",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "No se menciona comunidad de usuarios o ecosistema abierto · Verificador: Producto B2B sin comunidad de usuarios minoristas.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 3.0,
-    "points": 2.7,
-    "why": "No se indican clientes actuales ni tasas de adopción · Verificador: No se han hecho públicos clientes corporativos específicos.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Supera a métodos tradicionales como regresión lineal y extrapolación · Verificador: Compiten contra proveedores de datos financieros establecidos y modelos internos de las propias gestoras.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Dependencia de modelos de IA que pueden fallar en condiciones de mercado no vistas · Verificador: Dependencia de la calidad de datos de terceros y sesgos en modelos de IA.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Startup en fase pre‑seed, alta incertidumbre de ejecución y salida · Verificador: Startup en fase pre-seed con alta tasa de mortalidad y sin liquidez para inversores. · Discrepancia entre modelos (3 vs 8): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 1.0,
-    "points": 0.8,
-    "why": "Base en Madrid pero sin mecanismo de inversión para particulares · Verificador: No existe canal de entrada para inversores minoristas. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 2.5,
-    "points": 2.0,
-    "why": "No hay mercado secundario ni plan de salida claro para inversores minoristas · Verificador: Sin mercado secundario; la salida depende exclusivamente de una adquisición corporativa.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -0.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-12-12T18:34:46Z",
-    "funding_rounds": 1.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: AUMdrive\nCATEGORÍA: startups · ia_tecnologia\nFECHA DE DESCUBRIMIENTO: 2026-12-12\nWEB OFICIAL: https://aumdrive.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no disponible para particulares\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial por la escasez de herramientas predictivas de flujo de capital y el gran tamaño del mercado de activos gestionados.\nPUNTUACIÓN: 25/100 · Descartar\nRIESGO: muy alto\nPLAZO: mediano plazo (3‑5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Aporta visibilidad anticipada de flujos de capital, un factor crítico para gestoras; Mercado de activos gestionados supera los 60 billones USD, ofreciendo gran escala potencial\nMOTIVOS PARA DESCONFIAR: Los modelos requieren datos de mercado que pueden volverse inaccesibles o costosos.; La normativa europea sobre IA en servicios financieros aún está en desarrollo y podría limitar el producto.; La empresa no ofrece participación a inversores particulares.; La normativa sobre IA en finanzas (AI Act) podría afectar la comercialización de sus modelos predictivos.; El verificador tiene dudas: La empresa existe y ha cerrado una ronda de financiación, pero no es un producto de inversión para particulares. No hay mecanismos de participación minorista y la naturaleza del servicio es B2B para gestoras de activos.; Modelo predictivo no probado a gran escala fuera de backtests; Riesgo de sobreoptimismo en métricas de error <3%\nCÓMO PARTICIPAR: 1. Seguir noticias de AUMdrive y sus próximas rondas de financiación; 2. Registrarse en plataformas de equity crowdfunding que puedan listar la startup; 3. Contactar directamente a la empresa para explorar oportunidades de inversión privada\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fallo del modelo de IA; Baja adopción por parte de gestoras; Competidores con mayor capital; Cambios regulatorios restrictivos\nFUENTES: https://elreferente.es/inversiones/aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar-con-ia-los-flujos-de-capital-en-fondos-de-inversion/ | https://www.cnmv.es",
-  "firstSeenAt": "2026-12-12T18:34:46Z",
-  "lastSeenAt": "2026-12-12T18:34:46Z",
-  "runId": "run-20261212-1834",
-  "aliases": [
-   "news-elreferente-es-inversiones-aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar"
   ]
  },
  {
