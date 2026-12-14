@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T01:09:06Z",
+ "generatedAt": "2026-12-14T19:46:08Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 119,
+ "studied": 126,
  "selected": [],
  "nearMisses": [
   {
@@ -51,33 +51,6 @@
    "adjustedScore": 68,
    "risk": "medio",
    "officialUrl": "https://traderepublic.com/es-es",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": true,
-    "vigente": true
-   },
-   "passed": 8,
-   "failed": [
-    "Nota del radar de 70/100 o más"
-   ],
-   "hasManual": true
-  },
-  {
-   "id": "web-bfbiotrack-com",
-   "name": "BFBioTrack Accelerator Program",
-   "category": "startups",
-   "score": 60,
-   "adjustedScore": 60,
-   "risk": "medio",
-   "officialUrl": "https://bfbiotrack.com/",
    "minEntry": 0,
    "canLoseAll": false,
    "checks": {
@@ -180,72 +153,37 @@
     "Vía clara y legal para ganar dinero"
    ],
    "hasManual": false
+  },
+  {
+   "id": "web-near-org",
+   "name": "NEAR Post‑Quantum Key Upgrade",
+   "category": "cripto",
+   "score": 49,
+   "adjustedScore": 49,
+   "risk": "medio",
+   "officialUrl": "https://near.org",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": false
   }
  ],
  "manuals": {
-  "web-bfbiotrack-com": {
-   "segundaOpinion": {
-    "veredicto": "confirmada",
-    "motivo": "Programa gratuito con financiación sin dilución y mentorización especializada",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": true,
-    "explicacion": "El beneficio económico proviene de la financiación a fondo perdido y co‑inversión que el programa ofrece, sin requerir aportes de la startup."
-   },
-   "resumen": "Programa de aceleración en biotecnología en Galicia que ofrece mentorización, acceso a laboratorios y financiación sin dilución.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar la disponibilidad de plazas y la fecha de convocatoria de la segunda edición",
-    "Revisar requisitos de elegibilidad y preparar pitch/documentación",
-    "Confirmar que la startup cumple con los criterios de sector y tamaño"
-   ],
-   "pasos": [
-    {
-     "titulo": "Monitorizar convocatoria",
-     "detalle": "Revisar la web oficial y redes sociales para conocer la fecha de apertura de la segunda edición",
-     "tiempo": "1-2 semanas"
-    },
-    {
-     "titulo": "Preparar pitch",
-     "detalle": "Elaborar presentación y documentación requerida (plan de negocio, hoja de ruta, datos financieros)",
-     "tiempo": "2-3 semanas"
-    },
-    {
-     "titulo": "Presentar solicitud",
-     "detalle": "Completar el formulario de inscripción en la web oficial y enviar la documentación",
-     "tiempo": "1 día"
-    },
-    {
-     "titulo": "Entrevistas y selección",
-     "detalle": "Participar en las entrevistas y dinámicas de selección que realiza el comité",
-     "tiempo": "1-2 semanas"
-    },
-    {
-     "titulo": "Aceptar oferta y comenzar",
-     "detalle": "Firmar el acuerdo de participación y acceder a los recursos del programa",
-     "tiempo": "1 día"
-    }
-   ],
-   "planDeSalida": "Al finalizar el programa, la startup puede acceder a la financiación y a la red de contactos; el beneficio monetario se materializa en la eventual exit de la empresa, no en pagos directos al individuo.",
-   "senalesDeAlarma": [
-    "No recibir respuesta tras la solicitud",
-    "Rechazo en la entrevista",
-    "Cambios inesperados en la financiación ofrecida"
-   ],
-   "erroresTipicos": [
-    "No preparar documentación completa",
-    "No cumplir con los requisitos de sector",
-    "No aprovechar las oportunidades de networking"
-   ],
-   "fiscalidad": "Los ingresos de la financiación a fondo perdido suelen considerarse subvención y no son gravables, pero la co‑inversión puede generar ganancias de capital; se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "12 meses de programa intensivo, con dedicación diaria de 4-6 horas para actividades y networking",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": true,
-   "generadoEn": "2026-12-14T01:09:11Z",
-   "fichaScore": 60
-  },
   "web-traderepublic-com": {
    "segundaOpinion": {
     "veredicto": "confirmada",
@@ -566,7 +504,7 @@
   }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-14T01:09:11Z",
+  "at": "2026-12-14T19:46:14Z",
   "status": 200
  }
 }
