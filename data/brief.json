@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-14T06:45:30Z",
- "checkedAt": "2026-12-14T06:45:30Z",
- "attemptedAt": "2026-12-14T06:45:30Z",
+ "generatedAt": "2026-12-14T13:58:05Z",
+ "checkedAt": "2026-12-14T13:58:05Z",
+ "attemptedAt": "2026-12-14T13:58:05Z",
  "spend": {
   "date": "2026-12-14",
   "usd": 0.0
@@ -217,46 +217,192 @@
     "extra": 8
    },
    "casa": {
-    "generatedAt": "2026-12-14T06:45:30Z",
-    "checkedAt": "2026-12-14T06:45:30Z",
+    "generatedAt": "2026-12-14T13:58:05Z",
+    "checkedAt": "2026-12-14T13:58:05Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 3,
+    "descartadas": 0,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 0,
      "vacia": 0
     },
-    "nota": "He buscado ideas adaptadas a los intereses de Ella, priorizando la viabilidad desde casa y seleccionando casos reales verificados de comida casera, alquiler de decoración infantil y arte/diseño para eventos.",
+    "nota": "He buscado opciones que aprovechen tu ubicación en Riba-roja y tus intereses, descartando modelos de reventa de productos físicos complejos por el riesgo de stock.",
     "oportunidades_locales": [
      {
-      "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
-      "que_es": "Iniciativa municipal del Ayuntamiento de Riba-roja que duplica el poder de compra local y activa el consumo en pymes y emprendedores del municipio.",
+      "titulo": "Bonos de Comercio Local Riba-roja",
+      "que_es": "Programa municipal que duplica el poder de compra, ideal para adquirir ingredientes o materiales con descuento.",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      },
      {
-      "titulo": "Nuevas Ayudas para Autónomos y Emprendedores en la Comunitat Valenciana 2026",
-      "que_es": "Convocatorias públicas y programas de apoyo económico para la constitución de nuevos autónomos y consolidación de proyectos de autoempleo.",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
-     },
-     {
-      "titulo": "Mercados Artesanales y Ferias de Comercio en la provincia de Valencia",
-      "que_es": "Mercados y encuentros locales como los celebrados en la Ciudad de las Artes y Parc Central de Valencia, ideales para dar a conocer productos artesanales y conectar con clientes locales.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREVUeXpTSXNPOFNjZ3JaT1ZLZHR4N2FDUEhzQnU1aHZFc3JVUElncGs0TXFMLVpMU2p2anJPc1JvQ3ZHSFJobXU2bG9sVFRnSjRpNmZJV0x5VXZzMHNvRExseVZSX3RreTRkX1hqTDNiTUFONzZrRmphNEswcHFoRFFpWklNYlZ2?oc=5"
+      "titulo": "Plataforma Relevo (CEEI Valencia)",
+      "que_es": "Conecta a emprendedores con negocios que buscan traspaso, útil si quieres adquirir un local o base de clientes ya funcionando.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "c61e45436",
+      "fecha": "2026-12-14T13:58:05Z",
+      "nueva": true,
+      "titulo": "Consultoría de 'Home Staging' para Alquileres Vacacionales",
+      "gancho": "Ayuda a propietarios a revalorizar sus viviendas con diseño estratégico para fotos.",
+      "que_es": "Asesoramiento remoto o presencial para optimizar la estética de pisos turísticos. Creas guías de estilo, compras elementos decorativos clave y diriges la sesión de fotos para que el anuncio destaque en plataformas como Airbnb.",
+      "casos": [
+       {
+        "quien": "Yahoo Finance Australia",
+        "pais": "",
+        "resultado": "Mum turns spare bedroom into base for $2,000 side hustle as Aussies search for extra income",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWHhqVE40V3NSMk9SVjhfUk1QMDJqeUUyX253RGo2a3cwcXJxaUtrX2pPWHlKeW42VGY2OW5XNEtQa1JicWJtajlBWU9KV2J5c2pnX2Q0YWl2aXRZaVRLaFBXSUdnSXc3cHZ0NEhPLTZCZF9VaUtQMG55Qms5R1pIdDlZT3NoazRiNmNUMDZ0bkNacE1ZWkdBaFByYWthZmhZWVhzUkFadjI4T0NXSW1SWHVRU3Q3SGx4SnB5bmMyMFJ4MkxMdlhGbGxjNnNXbTdyREpQcg?oc=5"
+       }
+      ],
+      "por_que_tu": "Combina tu experiencia en inmobiliaria con tu talento para el diseño y el arte.",
+      "como_empezar": [
+       "Semana 1: Crea un porfolio digital con fotos de tu propia casa o de amigos.",
+       "Semana 2: Diseña un dossier de servicios (básico, intermedio, premium).",
+       "Semana 3: Contacta con gestores de pisos turísticos en Riba-roja y Valencia.",
+       "Semana 4: Ofrece una auditoría gratuita a un propietario local para obtener un testimonio."
+      ],
+      "coste_inicial": "50-100 EUR (dominio web, tarjetas de visita y material de marketing).",
+      "herramientas": [
+       "Canva (diseño de dossiers)",
+       "Instagram (escaparate)",
+       "Cámara de móvil de alta calidad"
+      ],
+      "precio": "150-300 EUR por proyecto, dependiendo del tamaño de la vivienda.",
+      "primeras_clientas": [
+       "Grupos de Facebook de propietarios de alquiler vacacional en Valencia",
+       "Contactos directos en agencias inmobiliarias locales"
+      ],
+      "ingresos_posibles": "Estimación de 600-1.200 EUR/mes (basado en 4 proyectos mensuales).",
+      "horas_semana": "10-15 horas",
+      "tramites": [
+       "Alta en el RETA (autónomos) si los ingresos son recurrentes",
+       "Cumplimiento RGPD para fotos de clientes"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Dependencia de la estacionalidad turística",
+       "Necesidad de desplazamiento a los inmuebles"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "inmobiliaria",
+       "diseño"
+      ]
+     },
+     {
+      "id": "c15f2c0e0",
+      "fecha": "2026-12-14T13:58:05Z",
+      "nueva": true,
+      "titulo": "Kits de 'Arte Sensorial' para Fiestas Infantiles",
+      "gancho": "Cajas temáticas con materiales artísticos para que los niños creen en eventos.",
+      "que_es": "Diseñas y ensamblas kits de manualidades (pintura, modelado, collage) que se entregan en cumpleaños o eventos. Incluye todo lo necesario para que los niños se entretengan de forma creativa.",
+      "casos": [
+       {
+        "quien": "The Economic Times",
+        "pais": "",
+        "resultado": "She worked at TCS and Accenture, then started a business from home with ₹11,000. Now the Gurugram woman ea",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPa2RWQjA5SDJ4WGVnZmNWRGM4eDN6OVc5akZETFZ1Z0ZBTGk5dGhreVZqSkJnMmp2bzBsbGY3NGpXdk8wTWVOT3EwZy03NVBLSVZYMWw4SkRCcm1yMjVBMHByVU0wbWRmWnEwVTd1aS1ISy0weTNHLWJ4akpUTnVWYi0yT3Z1UGlNZ2VkeS1tX043Q0RUMEFMdTJFMS1LNnd6cmJYZWxtUnAzZDkwb1lTTmpnd2V1SU9xMjVoYmJpbXdYdnFlVy1LSVNsbjBtdUplWUNBVFgwd2NKcVlmVlhZRUJnVWhZNEdvZFZ3Q1IyQ3NnVEQ0dkwxdTVXbEkwS01OWV8yQjdMelBXSzNUMzQ1NUhCRDJVd0drMGpmLWFJUdIBpAJBVV95cUxNeG05dWI1REloczUtNUx2eU4walJnMXVQUFgtT19LQlB4RlVXTE9nWVdZWktIb1BvRWZTQWl2YVdPa19tbFMxOFVyTXV5VFdLT2ZrVHktWUdSOXg0c09laFRUVHVLb0VMSkR4dlJzMzlWaWFxSFh0UWZsOFVmVFM0M2xBdVFyaVMtVWJzeXVON0tHdDVWSkE0V1JPdUhNeXpNRlRCWW1QWHNYc1Y1c3pGd2puMm5IZ3dTajE3cm10UERFb2piNDJiODlCLTNIYl9BdTQtQVZ5RkNOMXBhcDRBeHNCMlMzc19JLXZFS3VGTllfc1ZBU3gwZE8tQk1WLWJJQnZQb2RlM1pjYzV1WENBRWtxMnAzMTlWMURFelJnSEhmUHpV?oc=5"
+       }
+      ],
+      "por_que_tu": "Une tu interés por los niños y el arte con una demanda constante de entretenimiento infantil.",
+      "como_empezar": [
+       "Semana 1: Define 3 temáticas (ej. espacio, selva, arte abstracto).",
+       "Semana 2: Compra materiales al por mayor y crea prototipos.",
+       "Semana 3: Haz fotos profesionales de los kits y súbelas a redes sociales.",
+       "Semana 4: Ofrece los kits a madres de tu entorno y en grupos de WhatsApp de padres."
+      ],
+      "coste_inicial": "150-200 EUR (materiales, packaging, etiquetas).",
+      "herramientas": [
+       "Instagram/TikTok (vídeos de los kits)",
+       "WhatsApp Business (pedidos)"
+      ],
+      "precio": "25-45 EUR por kit, según complejidad.",
+      "primeras_clientas": [
+       "Madres en grupos de colegio",
+       "Organizadores de eventos infantiles locales"
+      ],
+      "ingresos_posibles": "Estimación de 400-800 EUR/mes (basado en 20 kits mensuales).",
+      "horas_semana": "8-10 horas",
+      "tramites": [
+       "Alta en el censo de empresarios (Hacienda)",
+       "Seguridad de los materiales (marcado CE)"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Gestión de stock de materiales",
+       "Competencia de productos baratos de bazar"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "niños",
+       "arte"
+      ]
+     },
+     {
+      "id": "c469bb294",
+      "fecha": "2026-12-14T13:58:05Z",
+      "nueva": true,
+      "titulo": "Elaboración de 'Batch Cooking' Saludable para Familias",
+      "gancho": "Cocina menús semanales saludables para familias sin tiempo en Riba-roja.",
+      "que_es": "Cocinas en tu casa menús completos para toda la semana (batch cooking) que entregas a domicilio. Te enfocas en familias ocupadas que quieren comer sano pero no tienen tiempo para cocinar a diario.",
+      "casos": [
+       {
+        "quien": "The Times of India",
+        "pais": "",
+        "resultado": "At 48, Kashmir's Ruksana Begum left teaching after 19 years and started selling home-cooked meals from he",
+        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQOUl4U19KOS1qNUQzU3ItMUNBbVotSXhfQ1JUM2R5Z24xc1hLMHBkYWEzMld2WjJtd2ZkVU1ROHlwSkdjbTZHaWJTaDc1OGlZWUtOT0tCMU54dW9LcmFWb2lCWHlsandkVzI1OUM3V0VCYS1BRDdHZlpMcE1MVW0yRWtLdXAxUEFmY1dZWU1maFd2LUNsUlNHamh5T2ZkWW5GWHNjZDZWbzkyaHA1MElWNmlsN0YweWtKREN5YmVEMVItd2NmV2JJZXNuRS1mS1gwZWEyV0p5N2ZRdEk3NktSVE84UWtNTFRyRTZKSnpHUkdoaWFBUjdnWVlWTjJZeFp1MUFqelhTRXNEVkpjZ3VibWt3VlJkTHlEa0EwZEhWUk0xcHZUUzRNblh2OW9CV3FJWlBRUGJ3UzZWQ002ay1USnRqX0V4QVM4M1hzWENVVkdyLUx5cVNUWjRDUkVLaHNHaUZpdURMNkVQblh5RFlNYVJfMDZQejFDaDVncjBKY1p4VDVxMzlLY3Z3Sy3SAZIDQVVfeXFMTkl6QVFBY2p4TVYwNEZUNnFFYXV6TDRtdTh6OWllWmhHNnBvS0o1aEZaa0JsdzdHQ0pSQUxKVHB0dnZTNkdES2MxRzhaY2otMU1IWFl2amRMcjJpV205R2k5RXIza1BjTnlSSXRnV3Q5Z1pSZkkxanFDNkpHLXVlTll2QjBESTdlTHUyRHg0RnBCYXo1NEVuSWNoTW5GOFF5Ulhka08tTFk4Q3A0cmI5YUVEZVFOQ2NQS2hBYk41Z2ZMUzlkbVVHUlo3Q1pOby1YTlJ2Y0g1bW5lbXpvZ3BHd0wxbGRCTHhkQm9sdWZaNEVScXBFTTV5b2JCb0FuYXMzQWQyLTFEbXFlSk1od3JmaS0yOG5XcW82Y05JMVprRmZqd2ROcFYxck1PRzVJY3ROQjBmMFVBbmVCX2JQazR4aVVrWHdPM2ZkZWZpUlhRSlJPaERWaFZZLTBQUkFteUw5SnFaU3Z6Y0x4QTk3MDdwWUtDQ3B0T0t5aXpPNFNLTnV5TV9wR08teFFXbV9Wb3VxOWtR?oc=5",
+        "resultado_es": "A los 48, Ruksana Begum, de Cachemira, dejó la docencia tras 19 años y empezó a vender comidas caseras"
+       }
+      ],
+      "por_que_tu": "Aprovechas tu pasión por la cocina y tu conocimiento del entorno local en Riba-roja.",
+      "como_empezar": [
+       "Semana 1: Diseña un menú semanal equilibrado y calcula costes.",
+       "Semana 2: Prepara muestras para amigos y pide feedback.",
+       "Semana 3: Crea un perfil en Instagram mostrando tus platos y el proceso de higiene.",
+       "Semana 4: Lanza una promoción de 'primer menú semanal' para captar 3 familias."
+      ],
+      "coste_inicial": "200-300 EUR (envases biodegradables, ingredientes iniciales, registro sanitario).",
+      "herramientas": [
+       "Instagram (fotos de comida)",
+       "WhatsApp (gestión de pedidos)",
+       "Envases de calidad"
+      ],
+      "precio": "60-90 EUR por menú semanal (para 2-3 personas).",
+      "primeras_clientas": [
+       "Vecinos de tu urbanización o barrio",
+       "Padres del colegio de tus hijos"
+      ],
+      "ingresos_posibles": "Estimación de 500-1.000 EUR/mes (basado en 4-6 familias semanales).",
+      "horas_semana": "12-16 horas",
+      "tramites": [
+       "Carnet de manipulador de alimentos",
+       "Registro sanitario (consulta en el Ayuntamiento de Riba-roja)",
+       "Alta en autónomos"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Normativa sanitaria estricta",
+       "Gestión de alérgenos",
+       "Logística de entrega"
+      ],
+      "confianza": "media",
+      "temas": [
+       "cocina"
+      ]
+     },
+     {
       "id": "c1bf0658e",
       "fecha": "2026-12-14T06:45:30Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Diseño y Confección de Cartelería Artística e Ilustrada para Bodas y Celebraciones",
       "gancho": "Crea carteles de bienvenida, seating plans y minutas artesanales en madera o metacrilato para eventos y bodas.",
       "que_es": "Un estudio artesanal desde casa donde diseñas y pintas a mano piezas de señalética personalizada (carteles de bienvenida, meseros, seating charts y minutas) combinando pintura acrílica, caligrafía e ilustración para parejas y organizadores de eventos en Valencia.",
@@ -2192,166 +2338,6 @@
       "temas": [
        "inmobiliaria"
       ]
-     },
-     {
-      "id": "ca3ed255a",
-      "fecha": "2026-12-06T21:14:38Z",
-      "nueva": false,
-      "titulo": "Gestión de Armarios Digitales y Fotografía de Estilismo para Venta en Moda Circular",
-      "gancho": "Ayuda a particulares a monetizar la ropa que no usan encargándote del estilismo, fotos y venta en Vinted a comisión.",
-      "que_es": "Ofreces un servicio cómodo para vecinas de tu zona: recoges la ropa de segunda mano que quieren vender, la preparas y planchas, realizas fotos de catálogo atractivas con buena iluminación y gestionas la publicación, negociación y envíos en plataformas como Vinted o Wallapop.",
-      "casos": [
-       {
-        "quien": "Il Messaggero",
-        "pais": "",
-        "resultado": "«Ho lasciato il lavoro per vendere vestiti usati su Vinted: ora guadagno quasi 10 mila euro al mese». La storia della 25enne Chloe Lovett",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQThJWHktNGN3eWZ2LVR2WVlQRXkxTUpGWUhXV2pzWHpULS12UWJMM2NnRElVZWN0TWQ1cGFYbE5wNDhtdWtlMXVqNnRYS2g0aGxUMXJtMTRuR2lCQzRzUXhfMjNqQmZLbkloNmtXUlk4V1ZDSWRneUU0VUJFYlR5cDdRWmRvbjhoeVBBTnh1QnhQdFdSeHhxaDQwWm1kVVFic0dNLWtlSWdjZEpZbXVZQnV0N2ZzWU9qdDVNNVp6dURWNGRCTmpERGc5dWHSAdIBQVVfeXFMT0xrb3lJel9sRVBGWGZ0MUZ5T09sdFpGQWVhRFo4bFJRWW1WTzNLYlhpZ29vejlMM09KOHF5TDdScGoycTY4aFpTNmgxUUg0QUdRQy1XRGhkT09Ta3lKZ2x2NGtNdDJub0VpX2dtTWlVc0dvVHRaTDBUaXNSUVlSbFJEZmQ1VkgxaEt3R0JQbkczWDVEVUYzSjk4RzVUYmlRc1l0bGxJbVdLLTVjNFNIYW56SkMxU0E3dmdtaDNkZDlGUUtMV1RncG1TcmJzZ3k5Y3ln?oc=5"
-       }
-      ],
-      "por_que_tu": "Tu buen ojo para el arte y la combinación estética te permite presentar las prendas con estilo profesional para venderlas rápido.",
-      "como_empezar": [
-       "Semana 1: Define las condiciones del servicio y porcentaje de comisión (ej. 35% de la venta).",
-       "Semana 2: Monta un pequeño rincón fotográfico en casa con luz natural, un perchero estético y vaporizador.",
-       "Semana 3: Realiza un proyecto piloto con prendas de tu armario o de amigas cercanas para crear tu catálogo de muestra.",
-       "Semana 4: Anúnciate en grupos locales de Facebook y WhatsApp en Riba-roja de Túria como organizadora de armarios."
-      ],
-      "coste_inicial": "75 € (aro de luz, perchero estético, vaporizador manual de ropa y bolsas de embalaje).",
-      "herramientas": [
-       "Aplicación Vinted y Wallapop",
-       "Lightroom Mobile para retoque",
-       "Canva para tarifas",
-       "WhatsApp Business"
-      ],
-      "precio": "Comisión del 30% al 40% sobre el precio final de cada prenda vendida, o tarifa plana por pack de 15 prendas.",
-      "primeras_clientas": [
-       "Vecinas y conocidas en Riba-roja de Túria que no tienen tiempo de fotografiar e ir a correos",
-       "Publicaciones en grupos de compraventa locales y boca a boca"
-      ],
-      "ingresos_posibles": "Estimación prudente de 300 € a 750 €/mes gestionando entre 3 y 5 lotes de armarios al mes.",
-      "horas_semana": "10-15 horas",
-      "tramites": [
-       "Alta en autónomos",
-       "Hoja de contrato simple de depósito de bienes con el cliente",
-       "Cumplimiento de la normativa básica de protección de datos (RGPD)"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Prendas que tardan en venderse y ocupan espacio en casa (solucionable con límite de tiempo de depósito)",
-       "Falta de acuerdo en la fijación inicial de precios con el cliente"
-      ],
-      "confianza": "media",
-      "temas": [
-       "arte",
-       "diseño"
-      ]
-     },
-     {
-      "id": "ca8a3ccd3",
-      "fecha": "2026-12-06T15:56:30Z",
-      "nueva": false,
-      "titulo": "Diseño y Venta de Tableros Visuales de Rutinas y Autonomía Infantil",
-      "gancho": "Crea y vende tableros ilustrados con rutinas diarias para ayudar a los niños a ganar autonomía en casa.",
-      "que_es": "Diseño de esquemas visuales personalizados (mañanas, deberes, hábitos nocturnos) impresos en cartón pluma, madera fina o imán, acompañados de fichas ilustradas intercambiables. Se venden online en formato PDF descargable o kit físico preparado desde casa.",
-      "casos": [
-       {
-        "quien": "www.techtimes.co.uk",
-        "pais": "",
-        "resultado": "NASA Engineer Started $200 Side Hustle From Her Bedroom, Now Earns More Than Her Six-Figure Salary",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSkRPV3pxMWFPZlVNYnpVLVUtUHl6MVRnWGgxWDg5OU5zZTVUdWVpTHZ2dU1sRUxpRFNzNGZZaDdwaGdxTGZxdm9FTHdIekFNdGFTSEZQMllEZmhFTGJ4RXdSUnZBX2dTN09mSV9yc0RwTkEzdGhiUUJoWFNrd2R3aDJQbHZ2bG8?oc=5",
-        "resultado_es": "Ingeniera de la NASA empezó un negocio de $200 desde su habitación y ahora gana más que su sueldo de seis cifras"
-       }
-      ],
-      "por_que_tu": "Combina tu talento para el diseño y el arte con tu afinidad por el público infantil, creando una solución práctica que buscan muchos padres.",
-      "como_empezar": [
-       "Semana 1: Diseña 3 plantillas base de rutinas (mañana, tarde, noche) en Canva o Illustrator con ilustraciones sencillas.",
-       "Semana 2: Abre una tienda en Etsy y un perfil de Instagram/TikTok mostrando cómo usar el tablero con niños.",
-       "Semana 3: Imprime 5 muestras físicas en una imprenta local de Valencia para hacer fotos y vídeos de calidad.",
-       "Semana 4: Contacta con grupos de madres/padres de Riba-roja y ofrece los primeros 5 kits digitales a precio promocional."
-      ],
-      "coste_inicial": "80 € (dominio web, primeras impresiones de muestra, materiales de plastificado/imanes)",
-      "herramientas": [
-       "Canva Pro o Adobe Illustrator",
-       "Etsy / Shopify",
-       "Instagram / TikTok",
-       "Imprenta local o plastificadora doméstica"
-      ],
-      "precio": "12 € por kit digital imprimible; 29 € - 45 € por kit físico montado y personalizado con envío.",
-      "primeras_clientas": [
-       "Grupos de crianza y ampas en Riba-roja de Túria y Camp de Túria.",
-       "Venta directa online en Etsy buscando palabras clave como 'tablero rutinas niños'.",
-       "Muestras enviadas a perfiles locales de maternidad en Instagram."
-      ],
-      "ingresos_posibles": "Estimación prudente: 300 € a 700 €/mes vendiendo de 15 a 25 kits físicos y varios descargables (basado en ventas medias en Etsy).",
-      "horas_semana": "10 - 12 horas a la semana",
-      "tramites": [
-       "Alta en IAEC (epígrafe de diseño/comercio minorista).",
-       "Registro en RETA (Autónomos) aprovechando la Tarifa Plana.",
-       "Cumplimiento del RGPD para pedidos online y LSSI."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Bajo volumen inicial si no se promociona activamente en redes.",
-       "Costes de envío si no se optimiza el empaquetado."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "niños",
-       "diseño",
-       "arte"
-      ]
-     },
-     {
-      "id": "cde132be7",
-      "fecha": "2026-12-06T11:49:06Z",
-      "nueva": false,
-      "titulo": "Servicio de Auditoría Visual y Retoque Digital de Anuncios Inmobiliarios",
-      "gancho": "Optimiza las fotos y la presentación visual de viviendas en venta o alquiler para que las agencias y propietarios capten más visitas.",
-      "que_es": "Ofreces un servicio remoto donde agentes inmobiliarios o propietarios te envían las fotografías de sus inmuebles. Tú corriges la iluminación, encuadre, perspectivas verticales y organizas el orden narrativo del anuncio visual antes de subirlo a portales como Idealista o Fotocasa.",
-      "casos": [
-       {
-        "quien": "Jiro Build",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 8.633 $ en 30 días",
-        "url": "https://trustmrr.com/startup/jiro-build"
-       }
-      ],
-      "por_que_tu": "Tu bagaje en el sector inmobiliario y tus habilidades en diseño gráfico te permiten saber exactamente qué busca un comprador al ver las fotos de una vivienda.",
-      "como_empezar": [
-       "Semana 1: Crea un portfolio 'Antes y Después' retocando 3 anuncios reales con fotos defectuosas tomadas de portales inmobiliarios.",
-       "Semana 2: Diseña una propuesta de servicio de 1 página en PDF destacando el aumento de llamadas al mejorar el impacto visual.",
-       "Semana 3: Contacta por email y teléfono con 20 agentes inmobiliarios independientes de la provincia de Valencia ofreciendo una prueba gratuita.",
-       "Semana 4: Entrega el primer trabajo optimizado y cierra un bono mensual recurrente con la agencias captadas."
-      ],
-      "coste_inicial": "40 € (licencia de software de retoque fotográfico rápido o herramientas de mejora de imagen por IA)",
-      "herramientas": [
-       "Lightroom / Photoshop o Canva Pro",
-       "Herramientas de IA para corrección de perspectiva y luz",
-       "Google Drive / WeTransfer",
-       "Email / WhatsApp"
-      ],
-      "precio": "35 € por paquete de 15 fotos de una vivienda. Plan mensual para agencias de 150 €/mes (hasta 5 inmuebles).",
-      "primeras_clientas": [
-       "Contacta directamente a agentes inmobiliarios autónomos de Riba-roja, Manises, Paterna y Valencia capital.",
-       "Muestra comparativas 'Antes y Después' en LinkedIn y grupos de profesionales inmobiliarios."
-      ],
-      "ingresos_posibles": "Estimación prudente: 450 € a 900 €/mes atendiendo de 3 a 5 agencias locales o gestionando 15-25 inmuebles al mes.",
-      "horas_semana": "10 - 15 horas a la semana",
-      "tramites": [
-       "Alta en el censo de autónomos (IAE epígrafe de servicios de diseño/fotografía).",
-       "Facturación con el 21% de IVA y retención aplicable de IRPF.",
-       "Cumplimiento del RGPD al tratar archivos entregados por clientes."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Fotos originales con muy baja resolución enviadas por los clientes.",
-       "Negociación a la baja por parte de pequeñas agencias si no ven el valor directo.",
-       "Dependencia del flujo de captaciones del mercado inmobiliario local."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "inmobiliaria",
-       "diseño"
-      ]
      }
     ]
    },
@@ -2498,64 +2484,6 @@
   }
  },
  "sources": {
-  "startupxplore": {
-   "ok": true,
-   "n": 5,
-   "err": null
-  },
-  "capitalcell": {
-   "ok": true,
-   "n": 3,
-   "err": null
-  },
-  "dozen": {
-   "ok": true,
-   "n": 1,
-   "err": null
-  },
-  "ideas": {
-   "ok": true,
-   "n": 14,
-   "err": null
-  },
-  "trustmrr": {
-   "ok": true,
-   "n": 20,
-   "err": null
-  },
-  "ycombinator": {
-   "ok": true,
-   "n": 25,
-   "err": null
-  },
-  "producthunt": {
-   "ok": true,
-   "n": 10,
-   "err": null
-  },
-  "acciones": {
-   "ok": true,
-   "n": 12,
-   "err": null
-  },
-  "pulso": {
-   "ok": true,
-   "n": 8,
-   "err": null
-  },
-  "ayudas_es": {
-   "ok": true,
-   "n": 0,
-   "err": null,
-   "filtro": {
-    "encontradas": 66,
-    "sin_relacion": 35,
-    "directa": 9,
-    "no_para_ti": 11,
-    "cerradas": 11,
-    "abiertas": 0
-   }
-  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2571,14 +2499,8 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 26,
+   "n": 29,
    "err": null
-  },
-  "ayudas_eg": {
-   "ok": true,
-   "n": 0,
-   "err": null,
-   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
