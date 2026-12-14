@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-14T01:27:06Z",
- "checkedAt": "2026-12-14T01:27:06Z",
- "attemptedAt": "2026-12-14T01:27:06Z",
+ "generatedAt": "2026-12-14T06:45:30Z",
+ "checkedAt": "2026-12-14T06:45:30Z",
+ "attemptedAt": "2026-12-14T06:45:30Z",
  "spend": {
   "date": "2026-12-14",
   "usd": 0.0
@@ -33,11 +33,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-13T06:43:30Z",
-   "checkedAt": "2026-12-13T06:43:30Z",
+   "generatedAt": "2026-12-14T06:45:30Z",
+   "checkedAt": "2026-12-14T06:45:30Z",
    "ok": true,
    "error": null,
-   "fingerprint": "2857c8427811711d",
+   "fingerprint": "5c5baa56312f7f8d",
    "provider": "gemini",
    "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
@@ -48,132 +48,127 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 7,
+    "startups": 9,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 20
+    "extra": 8
    },
    "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
-   "descartado": "Descartadas todas las acciones por entorno correctivo sin señal de ruptura, las criptomonedas especulativas del pulso por riesgo excesivo y las rondas con tickets mínimos fuera de tu alcance.",
+   "descartado": "Descartadas todas las acciones del radar por falta de ruptura técnica y las criptomonedas del pulso por tratarse de especulación pura contraria a tu perfil.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st2",
-       "titulo": "Bono Microwd 2026 en Startupxplore",
-       "resumen": "Bono corporativo con cupón del 10 % anual destinado a financiar microcréditos para mujeres emprendedoras en comunidades de impacto.",
-       "por_que": "Encaja exactamente con tu límite de 1.000 € por operación, en una plataforma española supervisada por la CNMV y con un rendimiento pactado sin la incertidumbre del equity tradicional.",
+       "ref": "st6",
+       "titulo": "MSInsight en Capital Cell",
+       "resumen": "Plataforma diagnóstica para identificar pacientes oncológicos candidatos a inmunoterapia eficaz.",
+       "por_que": "Plataforma regulada en España, ronda avanzada (62% financiado) y ticket de 1.000 € que entra dentro de tu límite fijado.",
        "pasos": [
-        "Regístrate y completa el test de conveniencia en Startupxplore desde el navegador de tu móvil.",
-        "Revisa las condiciones del folleto de emisión y la solvencia de la entidad emisora.",
-        "Suscribe el bono por el importe mínimo de 1.000 € antes de que se cubra el objetivo."
+        "Revisar el dosier clínico y métricas de valoración en Capital Cell.",
+        "Evaluar si comprometer el 50 % de tu liquidez actual encaja con tu planificación.",
+        "Completar el registro y test de idoneidad en la plataforma antes del cierre."
        ],
-       "coste": "1.000 € (ticket mínimo)",
-       "plazo": "2 de marzo de 2028 (o hasta completar emisión)",
-       "potencial": "Cupón fijo del 10 % anual",
+       "coste": "1.000 €",
+       "plazo": "Quedan aprox. 61 días",
+       "potencial": "Salida prevista para 2029 vía venta estratégica a farmacéutica si valida clínicamente.",
        "riesgos": [
-        "Riesgo de insolvencia o impago del emisor (pérdida total del capital)",
-        "Iliquidez total de la inversión hasta su vencimiento",
-        "No está cubierto por el Fondo de Garantía de Inversiones (FOGAIN)"
+        "Pérdida total del capital invertido si no supera las fases clínicas.",
+        "Iliquidez absoluta hasta un hipotético evento de compra o salida a bolsa.",
+        "Alta concentración al suponer la mitad de tu capital total."
        ],
        "confianza": "media",
        "datos": {
-        "Plataforma": "Startupxplore",
+        "Plataforma": "Capital Cell",
         "Ticket mínimo": "1.000 €",
-        "Tipo": "bono",
-        "Cierre": "2028-03-02",
-        "Completado": "17.8 %",
-        "Cupón anual": "10 %"
+        "Tipo": "acciones",
+        "Cierre": "quedan 61 días",
+        "Completado": "62.6 %",
+        "Valoración pre-money": "4.600.000 €",
+        "Salida estimada": "2029"
        },
        "fuentes": [
-        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+        "https://capitalcell.com/campaign/msinsight/"
        ],
-       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+       "enlace": "https://capitalcell.com/campaign/msinsight/"
       }
      ],
-     "nota": "Se descartan rondas de equity con tickets superiores a tu capacidad (como Mygocu a 5.000 €) o con bajo avance de financiación a pocos días de cerrar."
+     "nota": "Se filtra con prudencia: un ticket de 1.000 € agota la mitad de tu saldo disponible, por lo que solo se selecciona el proyecto regulado con mejor validación."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl16",
-       "titulo": "Asistente IA de llamadas y reservas para autónomos de servicios",
-       "resumen": "Servicio de contestador inteligente con IA que atiende clientes, da presupuesto estimado y agenda visitas para fontaneros, electricistas y cerrajeros.",
-       "por_que": "Muchos autónomos en Valencia pierden trabajos por estar ocupados con las manos en faena. Puedes montarlo y gestionarlo desde el móvil usando herramientas sin código y WhatsApp.",
+       "ref": "cl20",
+       "titulo": "Agencia / Auditoría AEO (Optimización para respuestas de IA)",
+       "resumen": "Servicio para que comercios y marcas locales aparezcan recomendados cuando los usuarios preguntan en ChatGPT o Perplexity.",
+       "por_que": "Modelo con tracción demostrada fuera (209.000 $/mes), coste casi nulo y gestión 100 % realizable desde el móvil sin programar.",
        "pasos": [
-        "Configura un agente de voz y mensajería en plataformas no-code (como Retell o Vapi enlazadas por Make).",
-        "Diseña una propuesta de valor sencilla con desvío de llamadas y recordatorios por WhatsApp.",
-        "Contacta con pequeños autónomos de reformas locales ofreciéndoles una prueba gratuita de 14 días.",
-        "Cobra una cuota mensual recurrente por el mantenimiento y soporte."
+        "Hacer pruebas desde el móvil buscando proveedores locales en ChatGPT para ver qué negocios omite.",
+        "Preparar un informe tipo de 1 página con mejoras de fichas web y menciones.",
+        "Contactar por WhatsApp o email a pymes de la zona ofreciendo la primera auditoría."
        ],
-       "coste": "100 € - 300 € para licencias de herramientas y pruebas de llamadas",
+       "coste": "0 € - 100 € iniciales",
        "plazo": "sin plazo",
-       "potencial": "Ingresos recurrentes cobrando 50 € a 120 € mensuales por cada profesional activo",
+       "potencial": "Cuotas mensuales recurrentes de 150 € a 500 € por cliente en retención y presencia digital.",
        "riesgos": [
-        "Resistencia inicial de profesionales tradicionales a digitalizar sus llamadas",
-        "Riesgo de alucinación del modelo en consultas técnicas complejas de clientes",
-        "Cancelación si el autónomo percibe que no le genera presupuestos reales"
+        "Algoritmos de IA en constante cambio que exigen ajustar métodos.",
+        "Educación comercial necesaria para que la pyme entienda qué es AEO."
        ],
-       "confianza": "media",
+       "confianza": "alta",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "3.258 $",
-        "Modelo original": "SalesShortcut Inc. ($1.550 MRR verificado)",
-        "Tipo": "SaaS / Servicio asistido",
-        "Dificultad técnica": "Baja (herramientas sin código)"
-       },
-       "fuentes": [
-        "https://trustmrr.com/startup/salesshortcut-inc"
-       ],
-       "enlace": "https://trustmrr.com/startup/salesshortcut-inc"
-      },
-      {
-       "ref": "cl19",
-       "titulo": "Agencia de AEO (posicionamiento de marcas en motores de IA)",
-       "resumen": "Servicio especializado en auditar y colocar negocios locales en las respuestas que dan ChatGPT, Claude, Gemini y Perplexity a los usuarios.",
-       "por_que": "Es un modelo de agencia con ingresos verificados ($192k MRR fuera) que no requiere programar: se basa en consultoría, gestión de menciones y auditorías que puedes coordinar desde el móvil.",
-       "pasos": [
-        "Prueba consultas reales de compra local en los principales modelos de lenguaje para ver qué negocios no aparecen.",
-        "Prepara informes de auditoría sencillos demostrando a clínicas o negocios locales su invisibilidad en la IA.",
-        "Ofrece optimizar sus fuentes citadas, fichas públicas y menciones digitales mediante tarifa mensual.",
-        "Automatiza los informes de seguimiento mediante plantillas."
-       ],
-       "coste": "50 € - 150 € para suscripciones a modelos de IA y presencia web básica",
-       "plazo": "sin plazo",
-       "potencial": "Contratos mensuales de 200 € a 500 € por negocio asesorado",
-       "riesgos": [
-        "Mercado aún poco educado sobre el valor del posicionamiento en IA",
-        "Variabilidad y falta de transparencia en cómo cada IA indexa fuentes",
-        "Entrada rápida de agencias de marketing digital tradicionales al nicho"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "207.613 $",
-        "Modelo original": "AEO Engine ($192.113 MRR verificado)",
-        "Tipo": "Servicio B2B / Consultoría",
-        "Dificultad técnica": "Baja (consultoría y gestión)"
+        "Ingresos 30 días": "209.210 $",
+        "Ingresos del referente": "209.210 $/mes",
+        "Modelo": "Suscripción / Servicio B2B"
        },
        "fuentes": [
         "https://trustmrr.com/startup/aeo-engine"
        ],
        "enlace": "https://trustmrr.com/startup/aeo-engine"
+      },
+      {
+       "ref": "cl4",
+       "titulo": "Calculadora de rentabilidad neta por trayecto para repartidores",
+       "resumen": "Herramienta sencilla para autónomos de última milla y VTC que calcula el gasto real de combustible y margen antes de aceptar un porte.",
+       "por_que": "Idea validada en Kenia (Calculate Fuel) con nicho claro en España; se puede montar con herramientas no-code móviles como Glide o Bubble encargando el montaje inicial a un freelance económico.",
+       "pasos": [
+        "Consultar en grupos de repartidores y conductores qué datos necesitan calcular al instante.",
+        "Definir los campos básicos (precio litro, consumo medio, tarifa cobrada).",
+        "Encargar un prototipo no-code en plataformas freelance por menos de 400 €."
+       ],
+       "coste": "200 € - 500 €",
+       "plazo": "sin plazo",
+       "potencial": "Monetización mediante suscripción mensual reducida (3-5 €/mes) o publicidad de recambios.",
+       "riesgos": [
+        "Dificultad de cobro recurrente a colectivos con márgenes ajustados.",
+        "Alternativas manuales en hojas de cálculo gratuitas."
+       ],
+       "confianza": "media",
+       "datos": {
+        "Fuente": "Ideas del radar",
+        "País de origen": "Kenya",
+        "Coste estimado MVP": "500 €",
+        "Público objetivo": "Repartidores y transportistas ligeros"
+       },
+       "fuentes": [
+        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+       ],
+       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
       }
      ],
-     "nota": "Se han priorizado modelos con ingresos demostrados y viables para ejecutar sin ordenador ni conocimientos de programación."
+     "nota": "Se priorizan modelos de bajo coste inicial que no requieren ordenador ni desarrollo de software propio."
     },
     "accion": {
      "picks": [],
-     "nota": "No se recomienda entrar en bolsa hoy: el índice general cotiza bajo su media móvil de 200 días (régimen Risk-Off), no hay señales técnicas de ruptura activas y los candidatos del radar son casi en su totalidad empresas cíclicas de transporte marítimo y energía con riesgo de trampa de valor."
+     "nota": "El mercado general está en modo defensivo (SPY cotiza bajo su media de 200 sesiones) y ninguna acción del radar presenta señal de ruptura alcista activa; además, predominan empresas de transporte marítimo en pico de ciclo cuyos múltiplos bajos pueden resultar engañosos."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No constan hoy en la BDNS convocatorias estatales o de la Comunitat Valenciana abiertas en concurrencia competitiva que encajen con tu perfil de persona física o emprendedor."
+     "nota": "No constan hoy convocatorias abiertas en concurrencia competitiva dentro del radar para emprendimiento individual en tu ámbito geográfico."
     },
     "extra": {
      "picks": [],
-     "nota": "El radar de pulso solo ha detectado movimientos extremos en criptomonedas muy volátiles (Bitway, Pons, Cap), los cuales se descartan íntegramente por tu perfil de riesgo medio y la pauta expresa de evitar memecoins o trading intradiario."
+     "nota": "Los movimientos destacados del radar corresponden a criptomonedas especulativas de alta volatilidad y rebotes rápidos, descartadas para proteger tu capital y ajustarse a un perfil de riesgo medio."
     }
    },
    "descartados_por_validacion": 0
@@ -200,8 +195,8 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-12T10:47:30Z",
-   "checkedAt": "2026-12-13T06:43:30Z",
+   "generatedAt": "2026-12-14T06:45:30Z",
+   "checkedAt": "2026-12-14T06:45:30Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -215,15 +210,15 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 11,
+    "startups": 9,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 15
+    "extra": 8
    },
    "casa": {
-    "generatedAt": "2026-12-14T01:27:06Z",
-    "checkedAt": "2026-12-14T01:27:06Z",
+    "generatedAt": "2026-12-14T06:45:30Z",
+    "checkedAt": "2026-12-14T06:45:30Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -238,20 +233,82 @@
      "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "Se descartaron opciones de reventa genérica y franquicias por exigir inventario alto o local físico, priorizando modelos creativos de baja inversión basados en cocina, artesanía textil infantil e ilustración decorativa.",
+    "nota": "He buscado ideas adaptadas a los intereses de Ella, priorizando la viabilidad desde casa y seleccionando casos reales verificados de comida casera, alquiler de decoración infantil y arte/diseño para eventos.",
     "oportunidades_locales": [
      {
-      "titulo": "Mercados Artesanales y Ferias Navideñas de la Provincia de Valencia",
-      "que_es": "Espacios y ferias donde presentar y vender productos hechos a mano (repostería artesanal, juguetes sensoriales y cerámica de autor) directamente al consumidor local.",
+      "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
+      "que_es": "Iniciativa municipal del Ayuntamiento de Riba-roja que duplica el poder de compra local y activa el consumo en pymes y emprendedores del municipio.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
+     },
+     {
+      "titulo": "Nuevas Ayudas para Autónomos y Emprendedores en la Comunitat Valenciana 2026",
+      "que_es": "Convocatorias públicas y programas de apoyo económico para la constitución de nuevos autónomos y consolidación de proyectos de autoempleo.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzY5WU5LR2RNYWNiYmRwVnVTeGpuRXFwbEZVbGt1aUhIQkNwaW5QMFdvWk9Wb0hIZnpGMFZQUHBPMkZ3UGtVSUNWOG4wU25LTmMzS2lKQ3hjZUFtZ0JZTmlRRGlrYjJpSkpnSHFreUdiZDZ6dWVxNE1Qb2VYVVlBQ1FlS2draGlWZ0dibW9yUTluZWE1eU82ZnpWTTNmd1E5aHZMYVZYRjRCdERFdkh2VTZJVDkzR2RZUnp4RGhlWFI2bWpPc0dEWW9XSGF5Nnpyc1NRbzZhQjl4MzZE?oc=5"
+     },
+     {
+      "titulo": "Mercados Artesanales y Ferias de Comercio en la provincia de Valencia",
+      "que_es": "Mercados y encuentros locales como los celebrados en la Ciudad de las Artes y Parc Central de Valencia, ideales para dar a conocer productos artesanales y conectar con clientes locales.",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREVUeXpTSXNPOFNjZ3JaT1ZLZHR4N2FDUEhzQnU1aHZFc3JVUElncGs0TXFMLVpMU2p2anJPc1JvQ3ZHSFJobXU2bG9sVFRnSjRpNmZJV0x5VXZzMHNvRExseVZSX3RreTRkX1hqTDNiTUFONzZrRmphNEswcHFoRFFpWklNYlZ2?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "c1bf0658e",
+      "fecha": "2026-12-14T06:45:30Z",
+      "nueva": true,
+      "titulo": "Diseño y Confección de Cartelería Artística e Ilustrada para Bodas y Celebraciones",
+      "gancho": "Crea carteles de bienvenida, seating plans y minutas artesanales en madera o metacrilato para eventos y bodas.",
+      "que_es": "Un estudio artesanal desde casa donde diseñas y pintas a mano piezas de señalética personalizada (carteles de bienvenida, meseros, seating charts y minutas) combinando pintura acrílica, caligrafía e ilustración para parejas y organizadores de eventos en Valencia.",
+      "casos": [
+       {
+        "quien": "CNBC",
+        "pais": "",
+        "resultado": "NASA engineer spent $200 to start a side hustle from her closet—now it brings in over $32,000 a month",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcjkzM3hqSWJGLVk4YVU4eWNPNnJMbGxEZTZ5Wm1GWkppRjNzSXFjVUdwV05XS3MzdFlXZzU5RVdWNmpEWGQxOEM5TThNQjRPRVUtdm1ZM2RyYUJuQkVsdkItNEd0TGJDNURMU2N4c0RqXy1JTWp4SVZmYVFHZmZhWnVVRzg0TnI3cGdlZ3AxME9UcU83OEZZMWs5dXBKSVd5M2VzdG9Ya2p4dG_SAbABQVVfeXFMTmJ5UW5sdEFxZ2JvZ0lmb0s4OERjd0RIaGpCdHpEMWVRNkdLLVJJd3ZCNnlEVEpPb3M3aGw0QkhkdHQ0djJUYVlzd21iaTF0QUNCNHpSUHFzQ3U2WUpONndjckZqN1kzdERFNW96cFhQZC00QTFwLXJiVlhMQ2ZJanZkWDNMRTM1QVkxcURkbW0tanFxTVpFT2sybWZZNk1ucXdyZ3pZVGFXT2xuNjhrWVc?oc=5"
+       }
+      ],
+      "por_que_tu": "Aprovechas tu faceta artística y tu sensibilidad en diseño gráfico, conectando con el próspero sector de bodas y banquetes en las masías de la provincia de Valencia.",
+      "como_empezar": [
+       "Semana 1: Adquiere soportes de metacrilato transparente y madera de pino, junto con rotuladores acrílicos y pinceles de precisión.",
+       "Semana 2: Diseña y pinta 3 muestras reales (cartel de bienvenida de boda, seating chart e ilustración de minutas) y realiza una sesión fotográfica cuidada.",
+       "Semana 3: Crea un portfolio visual en Instagram y regístrate como proveedora en plataformas de bodas (Bodas.net).",
+       "Semana 4: Contacta directamente con wedding planners y fincas de eventos en Camp de Túria enviándoles tu catálogo visual."
+      ],
+      "coste_inicial": "120 € - 200 € (soportes de acrílico y madera, rotuladores Posca/One4All y creación de portfolio)",
+      "herramientas": [
+       "Instagram / Pinterest",
+       "Canva / Procreate o Illustrator",
+       "Bodas.net (perfil gratuito)"
+      ],
+      "precio": "Entre 40 € y 160 € por cartel o conjunto de señalética personalizada.",
+      "primeras_clientas": [
+       "Contactar con organizadores de bodas (wedding planners) y masías/fincas para eventos de Riba-roja, Chiva y el Camp de Túria ofreciendo comisión por recomendación.",
+       "Publicar en grupos de novias y eventos en redes sociales."
+      ],
+      "ingresos_posibles": "500 € a 1.200 €/mes realizando de 5 a 10 encargos mensuales en temporada de eventos.",
+      "horas_semana": "10-15 horas",
+      "tramites": [
+       "Alta en el censo de Autónomos",
+       "Aplicación del IVA (21%) y retenciones IRPF en facturas a empresas",
+       "Cumplimiento de propiedad intelectual si usas tipografías con licencia comercial"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Daños en el transporte de materiales frágiles como el acrílico",
+       "Concentración de la demanda en primavera y verano",
+       "Errores tipográficos si no se aprueba previamente el boceto digital con el cliente"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "arte",
+       "diseño"
+      ]
+     },
+     {
       "id": "cb27f8ad6",
       "fecha": "2026-12-14T01:27:06Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Catering de Desayunos Artesanales y Coffeebreaks Gourmet para Reuniones de Empresa y Coworkings",
       "gancho": "Prepara e instala de forma cuidada cajas y bandejas de repostería artesanal dulces y saladas para eventos corporativos y desayunos de trabajo.",
       "que_es": "Consiste en elaborar bajo pedido menúes de desayuno y merienda (mini tartas, bollos artesanales, empanadillas de autor y zumos naturales) con una presentación muy estética y cuidada. Se vende directamente a despachos profesionales, pequeñas empresas, agencias e inmobiliarias de la zona para sus reuniones con clientes e inauguraciones.",
@@ -2295,68 +2352,15 @@
        "inmobiliaria",
        "diseño"
       ]
-     },
-     {
-      "id": "cd2e5ff09",
-      "fecha": "2026-12-06T08:09:19Z",
-      "nueva": false,
-      "titulo": "Catering de Desserts en Tarro (Jar Desserts) y Mesas Dulces para Celebraciones",
-      "gancho": "Elabora postres artesanales individuales en tarros de cristal decorados, un formato higiénico, vistoso y rentable para eventos familiares en Valencia.",
-      "que_es": "Diseñas y preparas postres individuales en tarros de cristal reutilizables (tiramisú, tartas de queso con frutos locales, mousse de chocolate, carrot cake) presentados en cajas de madera o bandejas temáticas. Es un formato elegante, fácil de transportar y sin desperdicio, ideal para cumpleaños, comuniones y reuniones de empresa.",
-      "casos": [
-       {
-        "quien": "Diario Tiempo de Honduras",
-        "pais": "",
-        "resultado": "Pour Coffee, el sueño que Paola Orellana comenzó en casa y convirtió en un negocio en SPS",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUNqYW1KTC1VSkxLd2ZjTW9sdXNWSC1qTDZrZndKbjE3RHVMV0NTR1FVWDdsdGhTVjNWMUhvWm5YWWw1RW4xeHl3OUVHamp1a0YwZE1WU0I3aG1KWE9vLXA5N252OVdIMG5ScWIwM2w0QW5pLS1idHVDOHNSbEFub2tZWGJQS3c?oc=5"
-       }
-      ],
-      "por_que_tu": "Combina tu pasión por la cocina y el diseño visual para crear una presentación apetecible que destaca en fotos e Instagram.",
-      "como_empezar": [
-       "Semana 1: Diseña un catálogo de 5 recetas estrella de postres en tarro y calcula costes e ingredientes exactos.",
-       "Semana 2: Compra un lote inicial de 50 tarros de cristal, crea etiquetas adhesivas con Canva e imprime los logos.",
-       "Semana 3: Prepara muestras de fotos profesionales de las mesas dulces y regala un lote a un evento de conocidos para fotos reales.",
-       "Semana 4: Lanza ofertas para eventos de fin de semana publicando en grupos de vecinos de Riba-roja y Camp de Túria."
-      ],
-      "coste_inicial": "170 € (tarros de cristal, etiquetas personalizadas, materia prima para pruebas y cajas de transporte de madera).",
-      "herramientas": [
-       "Canva (diseño de etiquetas)",
-       "WhatsApp Business",
-       "Instagram / Facebook Marketplace",
-       "Batidora y utensilios de repostería domésticos"
-      ],
-      "precio": "3,50 € - 4,50 € por tarro individual (pedido mínimo 12 uds). Mesas dulces completas (40 tarros + soportes decorativos) a partir de 150 €.",
-      "primeras_clientas": [
-       "Publica las fotos de las combinaciones en grupos locales de Facebook e Instagram etiquetando a organizadores de eventos de la zona.",
-       "Contacta con empresas de animación infantil o locales de fiestas en Riba-roja para ofrecerles ser su proveedora de postres."
-      ],
-      "ingresos_posibles": "Estimación prudente: 400 € a 900 €/mes vendiendo entre 3 y 5 pedidos o pequeñas mesas dulces cada fin de semana.",
-      "horas_semana": "8-12 horas a la semana (concentradas en compras jueves, elaboración viernes y e…",
-      "tramites": [
-       "Registro sanitario autonómico/notificación previa para elaboración de comida en vivienda particular en la Comunitat Valenciana.",
-       "Carnet / Certificado de Manipuladora de Alimentos.",
-       "Alta en Régimen de Autónomos (Tarifa Plana de 80 €/mes)."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Caducidad de los productos frescos si no se ajustan bien las compras.",
-       "Cumplimiento riguroso del etiquetado obligatorio de alérgenos (Reglamento UE 1169/2011).",
-       "Limitación de espacio de refrigeración en el hogar."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "cocina",
-       "diseño"
-      ]
      }
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "Se han omitido todas las secciones no solicitadas (startups, acciones, clonar e ideas extra) al haber pedido únicamente ayudas públicas activas.",
+   "descartado": "Se han omitido startups, ideas de clonación, bolsa y pulso al haber seleccionado exclusivamente la sección de ayudas.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "No constan hoy convocatorias abiertas en concurrencia competitiva dirigidas a personas físicas o microemprendimiento en tu zona dentro de la BDNS."
+     "nota": "El radar no ha registrado hoy convocatorias abiertas en concurrencia competitiva específicas para tu zona (Comunitat Valenciana / Riba-roja de Túria) con tu perfil de autoempleo o microemprendimiento."
     }
    },
    "descartados_por_validacion": 0
@@ -2384,11 +2388,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-13T06:43:30Z",
-   "checkedAt": "2026-12-13T06:43:30Z",
+   "generatedAt": "2026-12-14T06:45:30Z",
+   "checkedAt": "2026-12-14T06:45:30Z",
    "ok": true,
    "error": null,
-   "fingerprint": "c6b712ddfdb44ca7",
+   "fingerprint": "f5b515a021dad0c0",
    "provider": "gemini",
    "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
@@ -2399,101 +2403,159 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 7,
+    "startups": 9,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 20
+    "extra": 8
    },
    "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
-   "descartado": "Discarded speculative microcap cryptocurrencies, Spanish regional public grants, out-of-budget European crowdfunding campaigns, and cyclical shipping stocks lacking technical breakout signals.",
+   "descartado": "Discarded speculative crypto tokens from the Pulse and all shipping/tanker equities due to lack of technical breakout signals and peak-cycle value traps.",
    "secciones": {
     "startups": {
      "picks": [],
-     "nota": "Retail equity crowdfunding platforms are virtually non-existent under Egyptian FRA regulations, and current European rounds either exceed your $1,000 maximum ticket (e.g., Mygocu at €5,000) or carry severe FX and cross-border frictions."
+     "nota": "No regulated equity crowdfunding platforms for retail investors are currently licensed and operational in Egypt under FRA rules, and foreign platforms present currency exchange friction for a $1,000 ticket."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl4",
-       "titulo": "Calculate Fuel — Pre-Trip Fuel & Profit Calculator for Ride-Hailing",
-       "resumen": "A lightweight mobile tool that calculates accurate fuel consumption and net trip margins for ride-hailing and delivery drivers before accepting orders.",
-       "por_que": "Egypt's successive fuel price hikes directly impact over 500,000 ride-hailing drivers (inDrive, Uber, DiDi) whose fares adjust slowly, creating high demand for margin visibility.",
-       "pasos": [
-        "Compile consumption metrics for standard Egyptian fleet cars (Nissan Sunny, BYD F3, Hyundai Verna) across fuel octanes 80, 92, and 95.",
-        "Build a lightweight mobile web app or Flutter calculator requiring minimal mobile data.",
-        "Distribute through Egyptian ride-hailing driver groups on Telegram and Facebook.",
-        "Monetize via local automotive service ads or a freemium model via InstaPay/Vodafone Cash."
-       ],
-       "coste": "$500 – $1,500 using no-code or a freelance Flutter developer",
-       "plazo": "sin plazo",
-       "potencial": "Modest subscription (e.g., 50–100 EGP/month) or ad-supported revenue across a large, price-sensitive driver base.",
-       "riesgos": [
-        "Low willingness to pay among drivers, necessitating an ad-supported model.",
-        "Ride-hailing apps potentially adding integrated trip cost calculators.",
-        "Frequent maintenance and spare-part inflation distorting baseline estimates."
-       ],
-       "confianza": "media",
-       "datos": {
-        "Source": "Ideas del radar",
-        "Origin": "Kenya",
-        "Original Market": "Kenya",
-        "MVP Cost Estimate": "$500 – $5,000",
-        "Target Audience": "Ride-hailing and courier drivers"
-       },
-       "fuentes": [
-        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
-       ],
-       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
-      },
-      {
        "ref": "cl1",
-       "titulo": "Class54 — Offline-First National Exam Practice Platform",
-       "resumen": "An edtech test-prep app offering past papers, mock exams, and revision notes built to work entirely offline after an initial download.",
-       "por_que": "Egypt has a massive private tutoring and exam-prep market (Thanaweya Amma), but students outside major urban hubs face unstable mobile data connections and data quota limits.",
+       "titulo": "Class54 — Offline-First Exam Prep App",
+       "resumen": "A mobile exam prep app providing simulated past papers and revision notes designed to function offline to minimize mobile data consumption.",
+       "por_que": "Egypt's Thanaweya Amma and university exams drive massive prep spending, while mobile data costs remain a constraint. An offline-first test simulator has immediate product-market fit.",
        "pasos": [
-        "Curate and digitize past Thanaweya Amma and prep-school exam questions with detailed explanations.",
-        "Develop a mobile app with local SQLite storage that downloads exam packs once and tests offline.",
-        "Partner with local private tutoring centers ('sanater') in Delta or Upper Egypt governorates for pilot testing.",
-        "Accept micro-payments per subject pack via Vodafone Cash, Fawry, or InstaPay."
+        "Digitize past official Egyptian national exams into a structured question bank.",
+        "Build an offline-capable hybrid mobile app using Flutter or React Native with local SQLite caching.",
+        "Integrate local payment gateways (Fawry, InstaPay, or mobile wallets) for one-time subject unlocks.",
+        "Distribute via Telegram study groups and TikTok teacher networks."
        ],
-       "coste": "$1,000 – $2,500 for content digitization and a Flutter offline app",
+       "coste": "$500 – $2,000 for content digitization and initial mobile build",
        "plazo": "sin plazo",
-       "potencial": "High seasonal volume sales per exam pack during mid-year and end-of-year testing windows.",
+       "potencial": "Recurring seasonal subscription or pay-per-test-pack revenue with minimal server overhead.",
        "riesgos": [
-        "Severe revenue seasonality concentrated around national exam dates.",
-        "Competition from established online portals (Nagwa, local tutoring platforms).",
-        "Content IP considerations regarding official Ministry of Education materials."
+        "Content curation accuracy and alignment with official curriculum",
+        "Piracy of static question banks via screenshots",
+        "High seasonality tied to national exam cycles"
        ],
-       "confianza": "media",
+       "confianza": "alta",
        "datos": {
         "Source": "Ideas del radar",
         "Origin": "Nigeria",
-        "Original Market": "Nigeria",
-        "MVP Cost Estimate": "$500 – $5,000",
-        "Target Audience": "Egyptian secondary school students"
+        "Estimated MVP cost": "$500 – $5,000",
+        "Target sector": "EdTech",
+        "Origin country": "Nigeria"
        },
        "fuentes": [
         "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
        ],
        "enlace": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
+      },
+      {
+       "ref": "cl4",
+       "titulo": "Calculate Fuel — Trip Profit & Fuel Calculator for Drivers",
+       "resumen": "A lightweight utility calculating estimated fuel consumption and vehicle cost before a ride-hailing or delivery driver accepts a trip.",
+       "por_que": "With frequent fuel price adjustments and inflation in Egypt, thousands of InDrive, Uber, and DiDi drivers struggle to calculate net profit per ride.",
+       "pasos": [
+        "Map standard vehicle models in Egypt (e.g., Hyundai Elantra, Nissan Sunny) and current fuel tariffs (80, 92, 95 octanes, CNG).",
+        "Launch a PWA or simple Android app with a quick-input widget (distance, fare offered, car model).",
+        "Test among local driver Facebook and WhatsApp groups in Cairo and Giza.",
+        "Monetize via a small monthly fee via Vodafone Cash or ads for local mechanics/spare parts."
+       ],
+       "coste": "$300 – $1,000 using Flutter or no-code mobile wrappers",
+       "plazo": "sin plazo",
+       "potencial": "High viral organic adoption among gig economy drivers, monetizable via micro-subscriptions or affiliate auto services.",
+       "riesgos": [
+        "Low willingness to pay among drivers if free alternatives exist",
+        "Platform API limitations requiring manual input from drivers",
+        "Fluctuating operating costs that require ongoing model maintenance"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Source": "Ideas del radar",
+        "Origin": "Kenya",
+        "Estimated MVP cost": "$500 – $5,000",
+        "Target sector": "Logistics / Gig Economy",
+        "Origin country": "Kenya"
+       },
+       "fuentes": [
+        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+       ],
+       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
       }
      ],
-     "nota": "Selected ideas solve acute pain points in Egypt (fuel inflation for gig workers and data costs in test preparation) within your $2,000 budget."
+     "nota": "Selected lean utility models with MVPs compatible with your $2,000 capital and tailored to acute Egyptian economic dynamics."
     },
     "accion": {
      "picks": [],
-     "nota": "None of the candidate stocks exhibit a confirmed breakout signal ('ruptura'), and the broader market benchmark (SPY at 705.29) is trading below its 200-day moving average (735.34). Furthermore, most low-PE candidates are highly cyclical maritime shipping and oil tankers operating near cyclical peak…"
+     "nota": "No stocks in the radar show a confirmed breakout signal ('señal de ruptura'). The broad market is in a risk-off regime (SPY below 200 SMA), and the candidate list is heavily skewed toward cyclical tanker companies near peak earnings."
     },
     "extra": {
      "picks": [],
-     "nota": "The pulse feed was exclusively populated by speculative microcap tokens and Spanish local grants, neither of which match your profile constraints."
+     "nota": "Pulse signals in the last 36 hours consist entirely of speculative crypto momentum (PONS, BTW, PI) and DeFi spikes, which conflict with your explicit avoidance of memecoins and day-trading volatility."
     }
    },
    "descartados_por_validacion": 0
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 3,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 1,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 8,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 35,
+    "directa": 9,
+    "no_para_ti": 11,
+    "cerradas": 11,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2511,6 +2573,12 @@
    "ok": true,
    "n": 26,
    "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
