@@ -3711,6 +3711,365 @@
   ]
  },
  {
+  "name": "BUSUP",
+  "category": "startups",
+  "subcategory": "ia_tecnologia",
+  "kind": "activa",
+  "description": "Startup española que gestiona la movilidad corporativa con rutas de autobús flexibles y comparte IA para optimizar el transporte de empleados. Ha recibido 3,5 M€ de BBVA Spark para expandirse en EE. UU.",
+  "officialUrl": "https://www.busup.com",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Empresa con sede en Barcelona y operaciones actuales en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "N/A",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "N/A",
+  "horizon": "mediano plazo (2‑5 años)",
+  "deadline": null,
+  "potential": "alto potencial de crecimiento en movilidad corporativa con IA",
+  "difficulty": "media",
+  "timeNeeded": "alto compromiso de seguimiento de startup",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Combina IA con gestión de movilidad corporativa · Verificador: Uso de IA para optimización de rutas corporativas compartidas.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.5,
+    "why": "Financiación de 3,5 M€ y apoyo de BBVA Spark indican alto potencial · Verificador: La inyección de capital permite escalar en EE.UU., mercado de alto valor.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.0,
+    "why": "Mercado de movilidad corporativa en expansión, especialmente en EE. UU. · Verificador: Movilidad corporativa sostenible es un sector en crecimiento.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 6.5,
+    "why": "Equipo liderado por Víctor de Parga Soto (CFO) y Jan de Dreu (BBVA) · Verificador: Estructura directiva clara con CFO identificado.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.0,
+    "why": "Recibe 3,5 M€ de BBVA Spark y apoyo de la UE · Verificador: Financiación confirmada vía deuda de crecimiento (Growth Lending) de BBVA Spark.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Base de clientes corporativos aún limitada · Verificador: B2B, por lo que la comunidad de usuarios finales es corporativa.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 5.5,
+    "why": "En fase de expansión internacional · Verificador: Operativa en varios países, en fase de expansión.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Sector con varios jugadores de movilidad y plataformas · Verificador: Sector con competencia directa e indirecta (transporte público/privado).",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 5.5,
+    "why": "Dependencia de IA y desarrollo tecnológico continuo · Verificador: La IA requiere mantenimiento y mejora constante.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 6.0,
+    "why": "Startup en fase de escala, riesgo de quemar capital · Verificador: Es deuda de crecimiento, implica obligaciones de devolución.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 8.5,
+    "why": "Ya opera en España · Verificador: Empresa española con sede en Barcelona.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 5.5,
+    "why": "Posible salida vía adquisición o IPO en futuro · Verificador: Posible adquisición por grandes players de movilidad o logística.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "NO_INVERSION_DIRECTA",
+    "severity": "media",
+    "detail": "La financiación es deuda (Growth Lending) de BBVA, no una ronda de capital abierto a inversores minoristas."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Financiación significativa de BBVA Spark",
+   "Enfoque IA en movilidad corporativa",
+   "Expansión a EE. UU."
+  ],
+  "howToParticipate": [
+   "Seguir la evolución de BUSUP a través de sus comunicados oficiales",
+   "Monitorizar futuras rondas de inversión anunciadas en plataformas de venture capital",
+   "Contactar fondos de inversión que participen en su próxima financiación"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser una startup que recibe financiación bancaria (deuda), no requiere registro en CNMV como plataforma de inversión ni está sujeta a MiCA, ya que no emite activos financieros ni criptoactivos.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/inversiones/bbva-spark-financia-con-35-millones-de-euros-a-busup/"
+   },
+   {
+    "title": "Web oficial BUSUP",
+    "url": "https://www.busup.com"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La información sobre la financiación de 3,5M€ de BBVA Spark a BUSUP es coherente con el ecosistema de startups español y el rol de BBVA Spark como prestamista de deuda de crecimiento (Growth Lending). La empresa es una entidad real con sede en Barcelona.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-15",
+  "id": "web-busup-com",
+  "isNew": true,
+  "score": 60,
+  "rawScore": 60.4,
+  "tier": "investigar",
+  "tierLabel": "Interesante, necesita investigación",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "bajo",
+  "flags": [
+   {
+    "code": "NO_INVERSION_DIRECTA",
+    "severity": "media",
+    "detail": "La financiación es deuda (Growth Lending) de BBVA, no una ronda de capital abierto a inversores minoristas."
+   }
+  ],
+  "evidenced": 9,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Combina IA con gestión de movilidad corporativa · Verificador: Uso de IA para optimización de rutas corporativas compartidas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.5,
+    "points": 9.0,
+    "why": "Financiación de 3,5 M€ y apoyo de BBVA Spark indican alto potencial · Verificador: La inyección de capital permite escalar en EE.UU., mercado de alto valor.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Mercado de movilidad corporativa en expansión, especialmente en EE. UU. · Verificador: Movilidad corporativa sostenible es un sector en crecimiento.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 6.5,
+    "points": 6.5,
+    "why": "Equipo liderado por Víctor de Parga Soto (CFO) y Jan de Dreu (BBVA) · Verificador: Estructura directiva clara con CFO identificado.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "Recibe 3,5 M€ de BBVA Spark y apoyo de la UE · Verificador: Financiación confirmada vía deuda de crecimiento (Growth Lending) de BBVA Spark.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Base de clientes corporativos aún limitada · Verificador: B2B, por lo que la comunidad de usuarios finales es corporativa.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 5.5,
+    "points": 5.0,
+    "why": "En fase de expansión internacional · Verificador: Operativa en varios países, en fase de expansión.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Sector con varios jugadores de movilidad y plataformas · Verificador: Sector con competencia directa e indirecta (transporte público/privado).",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 5.5,
+    "points": 4.4,
+    "why": "Dependencia de IA y desarrollo tecnológico continuo · Verificador: La IA requiere mantenimiento y mejora constante.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 6.0,
+    "points": 6.0,
+    "why": "Startup en fase de escala, riesgo de quemar capital · Verificador: Es deuda de crecimiento, implica obligaciones de devolución.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Ya opera en España · Verificador: Empresa española con sede en Barcelona.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Posible salida vía adquisición o IPO en futuro · Verificador: Posible adquisición por grandes players de movilidad o logística.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: BUSUP\nCATEGORÍA: startups · ia_tecnologia\nFECHA DE DESCUBRIMIENTO: 2026-12-15\nWEB OFICIAL: https://www.busup.com\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de crecimiento en movilidad corporativa con IA\nPUNTUACIÓN: 60/100 · Interesante, necesita investigación\nRIESGO: bajo\nPLAZO: mediano plazo (2‑5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Financiación significativa de BBVA Spark; Enfoque IA en movilidad corporativa; Expansión a EE. UU.\nMOTIVOS PARA DESCONFIAR: La financiación es deuda (Growth Lending) de BBVA, no una ronda de capital abierto a inversores minoristas.\nCÓMO PARTICIPAR: Seguir la evolución de BUSUP a través de sus comunicados oficiales; Monitorizar futuras rondas de inversión anunciadas en plataformas de venture capital; Contactar fondos de inversión que participen en su próxima financiación\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/inversiones/bbva-spark-financia-con-35-millones-de-euros-a-busup/ | https://www.busup.com",
+  "firstSeenAt": "2026-12-15T15:29:55Z",
+  "lastSeenAt": "2026-12-15T15:29:55Z",
+  "runId": "run-20261215-1529",
+  "aliases": [
+   "news-elreferente-es-inversiones-bbva-spark-financia-con-35-millones-de-euros-a-busup"
+  ]
+ },
+ {
   "name": "Tenerife Accelera Fund (gestión Archipélago Next)",
   "category": "startups",
   "subcategory": "venture_capital",
@@ -10332,6 +10691,394 @@
   "runId": "run-20261209-2124",
   "aliases": [
    "news-elreferente-es-venture-capital-eoniq-fund-lanza-un-nuevo-fondo-de-hasta-50-millones-p"
+  ]
+ },
+ {
+  "name": "Zinco",
+  "category": "startups",
+  "subcategory": "Fintech / Servicios Profesionales IA",
+  "kind": "pasiva",
+  "description": "Plataforma de servicios profesionales (fiscalidad, contabilidad, nóminas) para pymes que utiliza IA para automatizar tareas rutinarias. Opera mediante la adquisición e integración de asesorías locales tradicionales.",
+  "officialUrl": "https://zinco.es",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "La empresa tiene su sede y operaciones principales en España, con planes de expansión europea.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No existe mecanismo de inversión minorista directa en la ronda Serie A.",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "Al ser una startup privada, la liquidez para inversores minoristas es inexistente. La salida sería mediante una futura adquisición o salida a bolsa (IPO) a largo plazo.",
+  "horizon": "5-10 años",
+  "deadline": null,
+  "potential": "Alto en el sector de automatización de servicios contables para pymes.",
+  "difficulty": "alta",
+  "timeNeeded": "no aplica",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Integración de IA en un sector tradicionalmente fragmentado y analógico. · Verificador: Integración de IA en un sector tradicionalmente fragmentado y analógico, confirmado por la noticia.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Mercado objetivo de 16.000 millones de dólares en España. · Verificador: Se menciona un mercado de 16.000 millones de dólares en España, pero la fuente no lo cuantifica explícitamente.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 8.0,
+    "why": "Alta demanda de digitalización en pymes españolas. · Verificador: Alta demanda de digitalización en pymes españolas, respaldada por el artículo.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 9.0,
+    "why": "Fundadores con respaldo de inversores institucionales como Left Lane Capital. · Verificador: Fundadores respaldados por Left Lane Capital, confirmado en la noticia.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 9.0,
+    "why": "Ronda Serie A de 23 millones de euros confirmada. · Verificador: Ronda Serie A de 23 M€ liderada por Left Lane Capital, verificado.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Enfoque B2B, no depende de comunidad minorista. · Verificador: Modelo B2B sin dependencia de una comunidad de usuarios minoristas.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 7.0,
+    "why": "15.000 pymes ya utilizan sus servicios. · Verificador: 15.000 pymes clientes según la publicación.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 4.0,
+    "why": "Sector muy fragmentado con miles de asesorías tradicionales compitiendo. · Verificador: Sector muy fragmentado con miles de asesorías tradicionales, mencionado en la fuente.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 6.5,
+    "why": "Dependencia de la eficacia de la IA en tareas contables críticas. · Verificador: Dependencia de la eficacia de la IA en tareas contables críticas, sin evidencia concreta.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 6.0,
+    "why": "Modelo intensivo en capital por la estrategia de adquisiciones. · Verificador: Modelo intensivo en capital por la estrategia de adquisiciones, respaldado por la información de la ronda.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 10.0,
+    "why": "Empresa española con operaciones locales. · Verificador: Empresa española con sede y operaciones en España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 3.0,
+    "why": "Sin mecanismos de salida para inversores minoristas. · Verificador: No existen mecanismos de salida para inversores minoristas.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "no_retail_access",
+    "severity": "alta",
+    "detail": "La oportunidad de inversión está restringida a fondos de capital riesgo (VC); no hay forma de participar con el presupuesto del usuario."
+   },
+   {
+    "code": "no_retail_access",
+    "severity": "alta",
+    "detail": "La ronda Serie A está reservada a fondos de capital riesgo; no hay forma de participar con el presupuesto de 2.000 € del usuario."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: Los datos principales de la ficha son correctos y están respaldados por la fuente citada, pero la oportunidad no es accesible para inversores minoristas con el presupuesto indicado (no hay mecanismo de inversión) y algunos valores (tamaño de mercado, riesgo técnico) carecen de evidencia verificable."
+   }
+  ],
+  "distrust": [
+   "La valoración de la empresa no es pública",
+   "Dependencia de la integración exitosa de múltiples empresas adquiridas"
+  ],
+  "whyInteresting": [
+   "Crecimiento rápido (x5 ingresos en un año)",
+   "Respaldo de inversores de primer nivel",
+   "Mercado masivo de servicios contables para pymes"
+  ],
+  "howToParticipate": [
+   "No es posible participar como inversor minorista en esta ronda de financiación."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Fracaso en la integración de las asesorías adquiridas",
+   "Competencia de grandes firmas contables digitalizándose"
+  ],
+  "earlySignals": [
+   "12 adquisiciones completadas en menos de 2 años",
+   "15.000 pymes clientes"
+  ],
+  "signals": {
+   "clientes": 15000,
+   "ronda_eur": 23000000
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Zinco presta servicios contables y de IA; no es una plataforma de inversión ni está sujeta a registro en la CNMV. Debe cumplir con la normativa contable española y con el RGPD para el tratamiento de datos.",
+   "sources": [
+    "https://elreferente.es/inversiones/zinco-levanta-23-me-en-una-ronda-liderada-por-left-lane-capital/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/inversiones/zinco-levanta-23-me-en-una-ronda-liderada-por-left-lane-capital/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "gemini:gemini-3.1-flash-lite",
+   "verifier": "groq:openai/gpt-oss-120b"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "Los datos principales de la ficha son correctos y están respaldados por la fuente citada, pero la oportunidad no es accesible para inversores minoristas con el presupuesto indicado (no hay mecanismo de inversión) y algunos valores (tamaño de mercado, riesgo técnico) carecen de evidencia verificable.",
+   "model": "groq:openai/gpt-oss-120b",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-15",
+  "id": "web-zinco-es",
+  "isNew": true,
+  "score": 50,
+  "rawScore": 60.1,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "no_retail_access",
+    "severity": "alta",
+    "detail": "La oportunidad de inversión está restringida a fondos de capital riesgo (VC); no hay forma de participar con el presupuesto del usuario."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: Los datos principales de la ficha son correctos y están respaldados por la fuente citada, pero la oportunidad no es accesible para inversores minoristas con el presupuesto indicado (no hay mecanismo de inversión) y algunos valores (tamaño de mercado, riesgo técnico) carecen de evidencia verificable."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Integración de IA en un sector tradicionalmente fragmentado y analógico. · Verificador: Integración de IA en un sector tradicionalmente fragmentado y analógico, confirmado por la noticia.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Mercado objetivo de 16.000 millones de dólares en España. · Verificador: Se menciona un mercado de 16.000 millones de dólares en España, pero la fuente no lo cuantifica explícitamente.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Alta demanda de digitalización en pymes españolas. · Verificador: Alta demanda de digitalización en pymes españolas, respaldada por el artículo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 9.0,
+    "points": 9.0,
+    "why": "Fundadores con respaldo de inversores institucionales como Left Lane Capital. · Verificador: Fundadores respaldados por Left Lane Capital, confirmado en la noticia.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 9.0,
+    "points": 6.3,
+    "why": "Ronda Serie A de 23 millones de euros confirmada. · Verificador: Ronda Serie A de 23 M€ liderada por Left Lane Capital, verificado.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Enfoque B2B, no depende de comunidad minorista. · Verificador: Modelo B2B sin dependencia de una comunidad de usuarios minoristas.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 7.0,
+    "points": 6.3,
+    "why": "15.000 pymes ya utilizan sus servicios. · Verificador: 15.000 pymes clientes según la publicación.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 4.0,
+    "points": 2.0,
+    "why": "Sector muy fragmentado con miles de asesorías tradicionales compitiendo. · Verificador: Sector muy fragmentado con miles de asesorías tradicionales, mencionado en la fuente.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Dependencia de la eficacia de la IA en tareas contables críticas. · Verificador: Dependencia de la eficacia de la IA en tareas contables críticas, sin evidencia concreta.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 6.0,
+    "points": 6.0,
+    "why": "Modelo intensivo en capital por la estrategia de adquisiciones. · Verificador: Modelo intensivo en capital por la estrategia de adquisiciones, respaldado por la información de la ronda.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 10.0,
+    "points": 8.0,
+    "why": "Empresa española con operaciones locales. · Verificador: Empresa española con sede y operaciones en España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Sin mecanismos de salida para inversores minoristas. · Verificador: No existen mecanismos de salida para inversores minoristas.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-15T15:29:55Z",
+    "clientes": 15000.0,
+    "ronda_eur": 23000000.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Zinco\nCATEGORÍA: startups · Fintech / Servicios Profesionales IA\nFECHA DE DESCUBRIMIENTO: 2026-12-15\nWEB OFICIAL: https://zinco.es\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto en el sector de automatización de servicios contables para pymes.\nPUNTUACIÓN: 50/100 · Especulativa\nRIESGO: medio\nPLAZO: 5-10 años\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Crecimiento rápido (x5 ingresos en un año); Respaldo de inversores de primer nivel; Mercado masivo de servicios contables para pymes\nMOTIVOS PARA DESCONFIAR: La oportunidad de inversión está restringida a fondos de capital riesgo (VC); no hay forma de participar con el presupuesto del usuario.; El verificador tiene dudas: Los datos principales de la ficha son correctos y están respaldados por la fuente citada, pero la oportunidad no es accesible para inversores minoristas con el presupuesto indicado (no hay mecanismo de inversión) y algunos valores (tamaño de mercado, riesgo técnico) carecen de evidencia verificable.; La valoración de la empresa no es pública; Dependencia de la integración exitosa de múltiples empresas adquiridas\nCÓMO PARTICIPAR: No es posible participar como inversor minorista en esta ronda de financiación.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso en la integración de las asesorías adquiridas; Competencia de grandes firmas contables digitalizándose\nFUENTES: https://elreferente.es/inversiones/zinco-levanta-23-me-en-una-ronda-liderada-por-left-lane-capital/",
+  "firstSeenAt": "2026-12-15T15:29:55Z",
+  "lastSeenAt": "2026-12-15T15:29:55Z",
+  "runId": "run-20261215-1529",
+  "aliases": [
+   "news-elreferente-es-inversiones-zinco-levanta-23-me-en-una-ronda-liderada-por-left-lane-ca"
   ]
  },
  {
@@ -19408,6 +20155,412 @@
   ]
  },
  {
+  "name": "NGL",
+  "category": "startups",
+  "subcategory": "biotecnologia_materiales",
+  "kind": "pasiva",
+  "description": "Startup madrileña que desarrolla NGL®, un biomaterial premium de nanocelulosa bacteriana para la marroquinería y otros productos de lujo, sin animales ni químicos tóxicos.",
+  "officialUrl": "https://ngl.bio/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Planta piloto en Rivas‑Vaciamadrid; producto dirigido al mercado de lujo español y global.",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "No hay ronda pública abierta; inversión solo vía fondos o socios estratégicos.",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": true,
+  "liquidity": "baja",
+  "exitNotes": "Posible adquisición por casas de lujo o salida a bolsa en futuro lejano.",
+  "horizon": "medio‑largo plazo (2025‑2030)",
+  "deadline": null,
+  "potential": "Alto potencial en un mercado de lujo que busca materiales sostenibles y premium.",
+  "difficulty": "alta",
+  "timeNeeded": "meses‑años de seguimiento de rondas privadas y desarrollo industrial.",
+  "subscores": {
+   "novedad": {
+    "v": 8.0,
+    "why": "Biomaterial de nanocelulosa bacteriana con proceso patentado y sin químicos tóxicos · Verificador: Uso de nanocelulosa bacteriana con microorganismos GRAS, un enfoque innovador en materiales sostenibles.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Crecimiento anual estimado del 5,4% del mercado de cuero de lujo hasta 2030 · Verificador: Alineación con la demanda de materiales de nueva generación en el sector lujo (crecimiento proyectado al 8% del mercado de fibras).",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Mercado mundial de artículos de cuero de lujo estimado en €129,59 M y expansión de materiales de nueva generación al 8% del sector fibras · Verificador: Mercado de lujo en expansión, aunque la adopción masiva por grandes casas de moda es un reto a largo plazo.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.0,
+    "why": "Fundada por la bióloga Concha García; equipo de microbiólogos, químicos y biólogos moleculares · Verificador: Respaldado por BeAble Capital, fondo especializado en Deep Science, lo que aporta rigor técnico.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 5.5,
+    "why": "Ronda cerrada de €2,6 M liderada por BeAble Capital y CDTI, pero sigue en fase early‑stage · Verificador: Ronda de 2,6M€ cerrada con apoyo de CDTI y BeAble Capital, validando el modelo inicial.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 3.5,
+    "why": "No se menciona comunidad de usuarios o adopción masiva · Verificador: No es una startup orientada a comunidad B2C, sino a B2B industrial.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 4.5,
+    "why": "Interés de marcas de lujo, pero sin contratos firmados publicados · Verificador: Fase piloto; aún no hay despliegue comercial a gran escala con marcas de lujo confirmadas.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Existen otros materiales sostenibles, pero no se detallan competidores directos · Verificador: Existe competencia en biomateriales (micelio, cuero de cactus, etc.), pero NGL se diferencia por su tecnología patentada.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 4.5,
+    "why": "Escalado de proceso biotecnológico y construcción de planta industrial son desafíos críticos · Verificador: El escalado industrial de procesos biotecnológicos es complejo y costoso.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 4.5,
+    "why": "Startup en fase temprana, alta dependencia de financiación futura · Verificador: Dependencia de rondas de capital riesgo sucesivas para financiar la planta industrial.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 8.5,
+    "why": "Startup española con planta piloto en la Comunidad de Madrid · Verificador: Empresa española con sede y planta piloto en la Comunidad de Madrid.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 4.5,
+    "why": "Posible salida vía adquisición por marcas de lujo; sin hoja de ruta clara · Verificador: Escenario de salida típico (M&A) pero sin horizonte temporal definido.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "early_stage",
+    "severity": "alta",
+    "detail": "Empresa en fase early‑stage con producto aún en fase piloto."
+   },
+   {
+    "code": "scaling_risk",
+    "severity": "alta",
+    "detail": "Necesidad de construir planta industrial para producción a escala."
+   },
+   {
+    "code": "regulatory_unknown",
+    "severity": "media",
+    "detail": "No se especifican aprobaciones regulatorias para uso en productos de consumo."
+   },
+   {
+    "code": "early_stage",
+    "severity": "alta",
+    "detail": "Empresa en fase de escalado industrial; alto riesgo de ejecución."
+   },
+   {
+    "code": "illiquidity",
+    "severity": "alta",
+    "detail": "Inversión privada en startup sin mercado secundario; capital bloqueado a largo plazo."
+   },
+   {
+    "code": "regulatory_unknown",
+    "severity": "media",
+    "detail": "Pendiente de certificaciones industriales finales para producción masiva."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Tecnología biotecnológica disruptiva alineada con la demanda de sostenibilidad del lujo",
+   "Mercado de lujo en crecimiento y con disposición a pagar más por materiales premium"
+  ],
+  "howToParticipate": [
+   "Monitorizar futuras rondas de financiación anunciadas por BeAble Capital o CDTI",
+   "Contactar directamente con NGL para explorar oportunidades de inversión privada o co‑desarrollo"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Fracaso en escalar la producción",
+   "Falta de adopción por marcas de lujo",
+   "Problemas regulatorios o de certificación"
+  ],
+  "earlySignals": [
+   "Anuncios de acuerdos piloto con casas de moda",
+   "Publicaciones de resultados de pruebas de durabilidad del biomaterial"
+  ],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser una startup de biotecnología (Deep Science) y no un servicio financiero, no requiere registro en CNMV ni MiCA. La inversión en capital riesgo está regulada por la Ley de Startups y normativa mercantil general.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/inversiones/ngl-cierra-una-ronda-de-26-millones-de-euros-para-llevar-su-biomaterial-premium-a-la-marroquineria-de-la-industria-del-lujo/"
+   },
+   {
+    "title": "NGL Official Website",
+    "url": "https://ngl.bio/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La startup NGL existe y ha cerrado una ronda de financiación de 2,6 millones de euros liderada por BeAble Capital, según fuentes fiables del ecosistema emprendedor español. La información es coherente con el desarrollo de biotecnología industrial en España.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-15",
+  "id": "web-ngl-bio",
+  "isNew": true,
+  "score": 40,
+  "rawScore": 55.4,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "early_stage",
+    "severity": "alta",
+    "detail": "Empresa en fase early‑stage con producto aún en fase piloto."
+   },
+   {
+    "code": "scaling_risk",
+    "severity": "alta",
+    "detail": "Necesidad de construir planta industrial para producción a escala."
+   },
+   {
+    "code": "regulatory_unknown",
+    "severity": "media",
+    "detail": "No se especifican aprobaciones regulatorias para uso en productos de consumo."
+   },
+   {
+    "code": "illiquidity",
+    "severity": "alta",
+    "detail": "Inversión privada en startup sin mercado secundario; capital bloqueado a largo plazo."
+   }
+  ],
+  "evidenced": 9,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Biomaterial de nanocelulosa bacteriana con proceso patentado y sin químicos tóxicos · Verificador: Uso de nanocelulosa bacteriana con microorganismos GRAS, un enfoque innovador en materiales sostenibles.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Crecimiento anual estimado del 5,4% del mercado de cuero de lujo hasta 2030 · Verificador: Alineación con la demanda de materiales de nueva generación en el sector lujo (crecimiento proyectado al 8% del mercado de fibras).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Mercado mundial de artículos de cuero de lujo estimado en €129,59 M y expansión de materiales de nueva generación al 8% del sector fibras · Verificador: Mercado de lujo en expansión, aunque la adopción masiva por grandes casas de moda es un reto a largo plazo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.0,
+    "points": 7.0,
+    "why": "Fundada por la bióloga Concha García; equipo de microbiólogos, químicos y biólogos moleculares · Verificador: Respaldado por BeAble Capital, fondo especializado en Deep Science, lo que aporta rigor técnico.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 5.5,
+    "points": 3.9,
+    "why": "Ronda cerrada de €2,6 M liderada por BeAble Capital y CDTI, pero sigue en fase early‑stage · Verificador: Ronda de 2,6M€ cerrada con apoyo de CDTI y BeAble Capital, validando el modelo inicial.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se menciona comunidad de usuarios o adopción masiva · Verificador: No es una startup orientada a comunidad B2C, sino a B2B industrial.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 4.5,
+    "points": 4.0,
+    "why": "Interés de marcas de lujo, pero sin contratos firmados publicados · Verificador: Fase piloto; aún no hay despliegue comercial a gran escala con marcas de lujo confirmadas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Existen otros materiales sostenibles, pero no se detallan competidores directos · Verificador: Existe competencia en biomateriales (micelio, cuero de cactus, etc.), pero NGL se diferencia por su tecnología patentada.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 4.5,
+    "points": 3.6,
+    "why": "Escalado de proceso biotecnológico y construcción de planta industrial son desafíos críticos · Verificador: El escalado industrial de procesos biotecnológicos es complejo y costoso.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 4.5,
+    "points": 4.5,
+    "why": "Startup en fase temprana, alta dependencia de financiación futura · Verificador: Dependencia de rondas de capital riesgo sucesivas para financiar la planta industrial.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Startup española con planta piloto en la Comunidad de Madrid · Verificador: Empresa española con sede y planta piloto en la Comunidad de Madrid.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Posible salida vía adquisición por marcas de lujo; sin hoja de ruta clara · Verificador: Escenario de salida típico (M&A) pero sin horizonte temporal definido.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: NGL\nCATEGORÍA: startups · biotecnologia_materiales\nFECHA DE DESCUBRIMIENTO: 2026-12-15\nWEB OFICIAL: https://ngl.bio/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial en un mercado de lujo que busca materiales sostenibles y premium.\nPUNTUACIÓN: 40/100 · Especulativa\nRIESGO: muy alto\nPLAZO: medio‑largo plazo (2025‑2030)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Tecnología biotecnológica disruptiva alineada con la demanda de sostenibilidad del lujo; Mercado de lujo en crecimiento y con disposición a pagar más por materiales premium\nMOTIVOS PARA DESCONFIAR: Empresa en fase early‑stage con producto aún en fase piloto.; Necesidad de construir planta industrial para producción a escala.; No se especifican aprobaciones regulatorias para uso en productos de consumo.; Inversión privada en startup sin mercado secundario; capital bloqueado a largo plazo.\nCÓMO PARTICIPAR: Monitorizar futuras rondas de financiación anunciadas por BeAble Capital o CDTI; Contactar directamente con NGL para explorar oportunidades de inversión privada o co‑desarrollo\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso en escalar la producción; Falta de adopción por marcas de lujo; Problemas regulatorios o de certificación\nFUENTES: https://elreferente.es/inversiones/ngl-cierra-una-ronda-de-26-millones-de-euros-para-llevar-su-biomaterial-premium-a-la-marroquineria-de-la-industria-del-lujo/ | https://ngl.bio/",
+  "firstSeenAt": "2026-12-15T15:29:55Z",
+  "lastSeenAt": "2026-12-15T15:29:55Z",
+  "runId": "run-20261215-1529",
+  "aliases": [
+   "news-elreferente-es-inversiones-ngl-cierra-una-ronda-de-26-millones-de-euros-para-llevar-s"
+  ]
+ },
+ {
   "name": "STRN (Saturn) – Token de gobernanza disponible en Kraken",
   "category": "cripto",
   "subcategory": "token",
@@ -24516,6 +25669,409 @@
   "runId": "run-20261204-0435",
   "aliases": [
    "web-infosubvenciones-es"
+  ]
+ },
+ {
+  "name": "ExpertGrain",
+  "category": "startups",
+  "subcategory": "agritech|ia",
+  "kind": "activa",
+  "description": "Plataforma de inteligencia de mercado basada en IA para cereales y oleaginosas que centraliza precios, datos de oferta‑demanda, noticias y alertas, distribuyéndolos proactivamente a profesionales del sector.",
+  "officialUrl": "https://expertgrain.com/",
+  "participateUrl": null,
+  "country": "Portugal",
+  "spainAvailability": "no confirmada",
+  "spainNotes": "No se menciona presencia comercial o disponibilidad del servicio en España; la empresa tiene clientes internacionales pero no se confirma operación local.",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "No se indica mecanismo de inversión (equity crowdfunding, SAFE, etc.) ni importe mínimo.",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": true,
+  "liquidity": "nula",
+  "exitNotes": "Salida dependerá de una futura venta de la compañía o ronda de liquidez; no existe mercado secundario para participaciones actuales.",
+  "horizon": "medio plazo (3‑5 años)",
+  "deadline": null,
+  "potential": "alto",
+  "difficulty": "alta",
+  "timeNeeded": "alto (requiere seguimiento continuo del ecosistema de inversión early‑stage)",
+  "subscores": {
+   "novedad": {
+    "v": 8.0,
+    "why": "Plataforma IA que distribuye información de forma proactiva a través de web, app y WhatsApp · Verificador: Plataforma de inteligencia de mercado con distribución proactiva vía WhatsApp/App.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 6.5,
+    "why": "Sector agrícola con alta volatilidad y necesidad de datos precisos · Verificador: Sector nicho con alta volatilidad, pero escalabilidad dependiente de la adopción en mercados fragmentados.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.5,
+    "why": "Más de 30 empresas clientes y presencia en 12 países · Verificador: 30 clientes en 12 países; mercado B2B agroalimentario con barreras de entrada técnicas.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 6.0,
+    "why": "Co‑fundadora y CEO Mariana Chaves citada; resto del equipo no detallado · Verificador: CEO Mariana Chaves identificada; equipo técnico no detallado.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 7.0,
+    "why": "Ronda pre‑seed de 450.000 € liderada por Transatlantic Highway Ventures · Verificador: Ronda pre-seed de 450.000€ confirmada con inversores institucionales (Transatlantic Highway Ventures, COREangels).",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 2.0,
+    "why": "No se describen comunidades de usuarios o programadores · Verificador: No existe comunidad de inversores o usuarios abierta. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 5.5,
+    "why": "30 clientes activos, pero sin datos de crecimiento mensual · Verificador: 30 clientes activos es una cifra modesta para una startup tecnológica.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 4.0,
+    "why": "No se menciona competencia directa ni barreras de entrada · Verificador: Mercado con competidores establecidos de datos agrícolas (Bloomberg, Reuters, plataformas especializadas).",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 4.5,
+    "why": "Dependencia de IA y de integración de múltiples fuentes de datos; sin pruebas públicas de robustez · Verificador: Dependencia crítica de la calidad de los datos de terceros y precisión de la IA.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 3.0,
+    "why": "Startup en fase pre‑seed, alta probabilidad de dilución o fracaso · Verificador: Startup en fase pre-seed; alta tasa de mortalidad y falta de flujo de caja positivo.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 2.5,
+    "why": "No hay información sobre disponibilidad o estrategia de entrada al mercado español · Verificador: Sin mención de operaciones, oficina o clientes en España en la fuente oficial.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 3.5,
+    "why": "Falta de información sobre planes de salida o liquidez para inversores · Verificador: Inexistencia de mercado secundario; salida supeditada a M&A futuro.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "alta_dependencia_de_inversiones_privadas",
+    "severity": "alta",
+    "detail": "El crecimiento futuro depende de rondas de financiación adicionales no garantizadas."
+   },
+   {
+    "code": "falta_de_transparencia_financiera",
+    "severity": "media",
+    "detail": "No se publican métricas financieras detalladas ni valoración actual."
+   },
+   {
+    "code": "falta_de_acceso_inversion",
+    "severity": "alta",
+    "detail": "No existe canal para inversión minorista; es una ronda privada de capital riesgo."
+   },
+   {
+    "code": "alta_dependencia_de_inversiones_privadas",
+    "severity": "alta",
+    "detail": "El modelo de negocio depende de rondas de capital riesgo para escalar."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La empresa existe y ha cerrado una ronda pre-seed, pero no es una oportunidad de inversión abierta al público minorista. No existe mecanismo de participación para inversores particulares ni presencia comercial confirmada en España."
+   }
+  ],
+  "distrust": [
+   "escasa información sobre modelo de negocio exacto y precios de suscripción",
+   "ausencia de datos de retención de clientes"
+  ],
+  "whyInteresting": [
+   "aplicación de IA a un sector tradicionalmente poco digitalizado",
+   "potencial de crear un punto de referencia de datos para traders y productores agrícolas"
+  ],
+  "howToParticipate": [
+   "1. Monitorizar plataformas de equity‑crowdfunding españolas y europeas (ex. Crowdcube, Seedrs).",
+   "2. Contactar directamente a ExpertGrain para preguntar por rondas privadas o SAFEs.",
+   "3. Evaluar documentación legal y valorar la inversión dentro del límite de 2.000 €."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "fallo tecnológico de la IA",
+   "baja adopción por parte de los profesionales agrícolas",
+   "competidores con mayor financiación",
+   "incapacidad de levantar rondas futuras"
+  ],
+  "earlySignals": [
+   "captación de 450.000 € en pre‑seed",
+   "30 clientes ya activos",
+   "presencia comercial en 12 países"
+  ],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "No es una oferta pública de valores ni un servicio financiero regulado bajo MiCA; es una startup tecnológica captando capital privado.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/portugal/inversiones/expertgrain-capta-450-000-euros-para-impulsar-su-plataforma-de-inteligencia-de-mercado-para-cereales-y-oleaginosas/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La empresa existe y ha cerrado una ronda pre-seed, pero no es una oportunidad de inversión abierta al público minorista. No existe mecanismo de participación para inversores particulares ni presencia comercial confirmada en España.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-15",
+  "id": "web-expertgrain-com",
+  "isNew": true,
+  "score": 33,
+  "rawScore": 47.9,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "alta_dependencia_de_inversiones_privadas",
+    "severity": "alta",
+    "detail": "El crecimiento futuro depende de rondas de financiación adicionales no garantizadas."
+   },
+   {
+    "code": "falta_de_transparencia_financiera",
+    "severity": "media",
+    "detail": "No se publican métricas financieras detalladas ni valoración actual."
+   },
+   {
+    "code": "falta_de_acceso_inversion",
+    "severity": "alta",
+    "detail": "No existe canal para inversión minorista; es una ronda privada de capital riesgo."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La empresa existe y ha cerrado una ronda pre-seed, pero no es una oportunidad de inversión abierta al público minorista. No existe mecanismo de participación para inversores particulares ni presencia comercial confirmada en España."
+   }
+  ],
+  "evidenced": 7,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Plataforma IA que distribuye información de forma proactiva a través de web, app y WhatsApp · Verificador: Plataforma de inteligencia de mercado con distribución proactiva vía WhatsApp/App.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 6.5,
+    "points": 7.8,
+    "why": "Sector agrícola con alta volatilidad y necesidad de datos precisos · Verificador: Sector nicho con alta volatilidad, pero escalabilidad dependiente de la adopción en mercados fragmentados.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.5,
+    "points": 5.2,
+    "why": "Más de 30 empresas clientes y presencia en 12 países · Verificador: 30 clientes en 12 países; mercado B2B agroalimentario con barreras de entrada técnicas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 6.0,
+    "points": 6.0,
+    "why": "Co‑fundadora y CEO Mariana Chaves citada; resto del equipo no detallado · Verificador: CEO Mariana Chaves identificada; equipo técnico no detallado.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 7.0,
+    "points": 4.9,
+    "why": "Ronda pre‑seed de 450.000 € liderada por Transatlantic Highway Ventures · Verificador: Ronda pre-seed de 450.000€ confirmada con inversores institucionales (Transatlantic Highway Ventures, COREangels).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "No se describen comunidades de usuarios o programadores · Verificador: No existe comunidad de inversores o usuarios abierta. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 5.5,
+    "points": 5.0,
+    "why": "30 clientes activos, pero sin datos de crecimiento mensual · Verificador: 30 clientes activos es una cifra modesta para una startup tecnológica.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "No se menciona competencia directa ni barreras de entrada · Verificador: Mercado con competidores establecidos de datos agrícolas (Bloomberg, Reuters, plataformas especializadas).",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Dependencia de IA y de integración de múltiples fuentes de datos; sin pruebas públicas de robustez · Verificador: Dependencia crítica de la calidad de los datos de terceros y precisión de la IA.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Startup en fase pre‑seed, alta probabilidad de dilución o fracaso · Verificador: Startup en fase pre-seed; alta tasa de mortalidad y falta de flujo de caja positivo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 2.5,
+    "points": 2.0,
+    "why": "No hay información sobre disponibilidad o estrategia de entrada al mercado español · Verificador: Sin mención de operaciones, oficina o clientes en España en la fuente oficial.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Falta de información sobre planes de salida o liquidez para inversores · Verificador: Inexistencia de mercado secundario; salida supeditada a M&A futuro.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: ExpertGrain\nCATEGORÍA: startups · agritech|ia\nFECHA DE DESCUBRIMIENTO: 2026-12-15\nWEB OFICIAL: https://expertgrain.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: Portugal\nDISPONIBILIDAD EN ESPAÑA: no confirmada\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 33/100 · Descartar\nRIESGO: muy alto\nPLAZO: medio plazo (3‑5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: aplicación de IA a un sector tradicionalmente poco digitalizado; potencial de crear un punto de referencia de datos para traders y productores agrícolas\nMOTIVOS PARA DESCONFIAR: El crecimiento futuro depende de rondas de financiación adicionales no garantizadas.; No se publican métricas financieras detalladas ni valoración actual.; No existe canal para inversión minorista; es una ronda privada de capital riesgo.; El verificador tiene dudas: La empresa existe y ha cerrado una ronda pre-seed, pero no es una oportunidad de inversión abierta al público minorista. No existe mecanismo de participación para inversores particulares ni presencia comercial confirmada en España.; escasa información sobre modelo de negocio exacto y precios de suscripción; ausencia de datos de retención de clientes\nCÓMO PARTICIPAR: 1. Monitorizar plataformas de equity‑crowdfunding españolas y europeas (ex. Crowdcube, Seedrs).; 2. Contactar directamente a ExpertGrain para preguntar por rondas privadas o SAFEs.; 3. Evaluar documentación legal y valorar la inversión dentro del límite de 2.000 €.\nQUÉ PODRÍA HACERME PERDER EL DINERO: fallo tecnológico de la IA; baja adopción por parte de los profesionales agrícolas; competidores con mayor financiación; incapacidad de levantar rondas futuras\nFUENTES: https://elreferente.es/portugal/inversiones/expertgrain-capta-450-000-euros-para-impulsar-su-plataforma-de-inteligencia-de-mercado-para-cereales-y-oleaginosas/",
+  "firstSeenAt": "2026-12-15T15:29:55Z",
+  "lastSeenAt": "2026-12-15T15:29:55Z",
+  "runId": "run-20261215-1529",
+  "aliases": [
+   "news-elreferente-es-portugal-inversiones-expertgrain-capta-450-000-euros-para-impulsar-su"
   ]
  },
  {
@@ -39612,6 +41168,447 @@
   ]
  },
  {
+  "name": "Ayudas para autónomos en Andalucía",
+  "category": "startups",
+  "subcategory": "grant",
+  "kind": "activa",
+  "description": "La Junta de Andalucía amplía fondos para autónomos, beneficiando a 8.400 nuevos solicitantes. La ayuda se concede sin coste inicial y está dirigida a trabajadores por cuenta propia en la región.",
+  "officialUrl": "https://www.juntadeandalucia.es/empleoempresaytrabajoautonomo/ocp/convocatorias",
+  "participateUrl": "https://www.juntadeandalucia.es/empleoempresaytrabajoautonomo/ocp/convocatorias",
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Subvención gestionada por la Junta de Andalucía para autónomos.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se requiere inversión inicial para solicitar la ayuda",
+   "recommended": 0,
+   "max": 2000
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No hay mecanismo de salida financiero; la ayuda es una subvención no reembolsable.",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Financiación que puede cubrir parte de los gastos operativos de los autónomos, mejorando su liquidez y capacidad de inversión.",
+  "difficulty": "media",
+  "timeNeeded": "Recopilar documentación fiscal y laboral, elaborar proyecto o plan de uso de la ayuda y presentar la solicitud a través del portal de la Junta de Andalucía.",
+  "subscores": {
+   "novedad": {
+    "v": 4.0,
+    "why": "La ampliación de fondos para autónomos es una medida reciente pero sin datos de novedad específica · Verificador: La noticia carece de fecha de publicación clara y contexto administrativo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 5.5,
+    "why": "Puede aportar recursos económicos a cientos de autónomos, aunque el importe por beneficiario no está especificado · Verificador: Las ayudas a autónomos son beneficiosas, pero el impacto real depende de la cuantía, que es desconocida.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 5.0,
+    "why": "Apunta al amplio mercado de autónomos en Andalucía, sin datos de impacto concreto · Verificador: El mercado objetivo es amplio, pero la falta de detalles técnicos limita la evaluación.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 2.0,
+    "why": "No se dispone de información sobre el organismo gestor concreto ni su equipo · Verificador: No se identifica el organismo gestor específico ni el programa concreto.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 2.5,
+    "why": "Se trata de una ayuda sin coste para el solicitante, pero no se conocen los importes máximos por proyecto · Verificador: No hay datos sobre el presupuesto individual por beneficiario.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Dirigida a autónomos residentes en Andalucía, sin detalle de comunidades específicas · Verificador: Geográficamente limitada a Andalucía, pero sin acceso a la convocatoria.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 4.5,
+    "why": "Objetivo explícito de apoyar a autónomos, aunque no hay datos de proceso de adopción · Verificador: La demanda de ayudas es alta, pero el proceso de solicitud es opaco en esta ficha.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Se prevé alta competencia dado el número de solicitantes (8.400) y la falta de criterios de selección claros · Verificador: Alta competencia por fondos públicos limitados.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 9.0,
+    "why": "No implica inversión tecnológica directa; riesgo técnico bajo para el solicitante · Verificador: No hay riesgo técnico al ser una gestión administrativa.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 9.0,
+    "why": "No requiere inversión propia, riesgo financiero prácticamente nulo · Verificador: No requiere inversión, por lo que el riesgo de pérdida de capital es nulo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 9.0,
+    "why": "La ayuda está destinada a proyectos en España (Andalucía) · Verificador: La ayuda se enmarca en el territorio español.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 1.2,
+    "why": "No hay mecanismo de salida financiero; la ayuda es una subvención no reembolsable · Verificador: No aplica mecanismo de salida al ser una subvención.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "falta_detalle_montos",
+    "severity": "media",
+    "detail": "No se especifican los importes máximos por proyecto ni los criterios de elegibilidad detallados"
+   },
+   {
+    "code": "falta_deadline",
+    "severity": "media",
+    "detail": "No se indica una fecha límite para presentar la solicitud"
+   },
+   {
+    "code": "falta_fuente_oficial",
+    "severity": "critica",
+    "detail": "No se ha encontrado el enlace al BOJA o portal oficial de la Junta de Andalucía"
+   },
+   {
+    "code": "informacion_obsoleta_o_imprecisa",
+    "severity": "alta",
+    "detail": "La URL proporcionada es un enlace de redirección de Google News que no garantiza la veracidad de la noticia"
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: la información proviene de un agregador de noticias sin enlace directo a la convocatoria oficial"
+   },
+   {
+    "code": "falta_fuente_oficial",
+    "severity": "critica",
+    "detail": "No se ha proporcionado enlace al BOJA o al portal oficial de la Junta de Andalucía."
+   },
+   {
+    "code": "informacion_imprecisa",
+    "severity": "alta",
+    "detail": "La noticia citada es un agregador sin fecha ni detalles de la convocatoria."
+   },
+   {
+    "code": "falta_deadline",
+    "severity": "media",
+    "detail": "No se especifica si la convocatoria está abierta actualmente."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información carece de una fuente oficial directa (BOJA o portal de la Junta de Andalucía). La noticia parece referirse a una ampliación de crédito de convocatorias pasadas (como la tarifa plana o ayudas a la consolidación), pero sin una URL de convocatoria vigente, no es posible verificar su disponibilidad actual ni los plazos."
+   }
+  ],
+  "distrust": [
+   "Información limitada sobre criterios de selección, montos y plazos"
+  ],
+  "whyInteresting": [
+   "Apoyo económico a autónomos en Andalucía",
+   "Posible mejora de flujo de caja sin inversión propia"
+  ],
+  "howToParticipate": [
+   "Acceder al anuncio oficial en la página de la Junta de Andalucía",
+   "Revisar requisitos de elegibilidad y documentación requerida",
+   "Preparar la documentación fiscal y el plan de uso de la ayuda",
+   "Enviar la solicitud mediante el formulario indicado en el portal"
+  ],
+  "actionable": true,
+  "profitPath": "Obtener la ayuda y destinarla a cubrir gastos operativos, reduciendo la inversión propia del autónomo",
+  "lossCauses": [
+   "No cumplir los criterios de elegibilidad",
+   "No ser seleccionado en el proceso de evaluación",
+   "Los fondos asignados son insuficientes para cubrir todas las necesidades"
+  ],
+  "earlySignals": [
+   "Publicación del anuncio en Pulso · El Correo de Andalucía"
+  ],
+  "signals": {
+   "pulseScore": 70
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "No se ha verificado ninguna convocatoria activa específica con los datos proporcionados en el BOJA.",
+   "sources": [
+    "https://www.juntadeandalucia.es/boja/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · El Correo de Andalucía",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVZBUE9CejloNGtkZnZyV3NNSXQxOG93UUoySlIwQ1FRbmhZOFFXNXlGeGo4cWZKR0pFd1QzQ2VLMVV5eThETEQ4c2NHRm44YXdwM3BwWXl5UENEU3FydnNCdV9Kbm5JcE9JY0NLbFJNT2Ftd1hEOURKYXM0NmdmQzlVc1FERHVHYXVXRkNhajVDVGdRX2NESWdIQk03M0tLZFZ3d1d5Q0FSRXRuZzJJYtIBtgFBVV95cUxNV1A1blpIeFphWVc0bWo3Rko2d0w3V0NFTGpUaXhRc2VpOU1QSmVPMHF2MmRvSGFFNWpkRllFTmFnMlhic3VvQ1V0eUM0LWZ6VWhXNS0zanZjZERHam9QX2dYUnFUbzlGUDRhbWFXTmtnMjc5M005NjVRamZuMUdLTUJZdXpUcHFxc2dsY2FHZC0xcm9rcVFoMWsxTDFpNFBjRkU1bm03MEg0ZlRLcnZxTDQwZkJUZw?oc=5"
+   },
+   {
+    "title": "Portal de la Junta de Andalucía - Empleo y Trabajo Autónomo",
+    "url": "https://www.juntadeandalucia.es/empleoempresaytrabajoautonomo/ocp/convocatorias"
+   }
+  ],
+  "discoveredVia": "Pulso · El Correo de Andalucía",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La información carece de una fuente oficial directa (BOJA o portal de la Junta de Andalucía). La noticia parece referirse a una ampliación de crédito de convocatorias pasadas (como la tarifa plana o ayudas a la consolidación), pero sin una URL de convocatoria vigente, no es posible verificar su disponibilidad actual ni los plazos.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-15",
+  "id": "web-juntadeandalucia-es",
+  "isNew": true,
+  "score": 17,
+  "rawScore": 32.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "falta_detalle_montos",
+    "severity": "media",
+    "detail": "No se especifican los importes máximos por proyecto ni los criterios de elegibilidad detallados"
+   },
+   {
+    "code": "falta_deadline",
+    "severity": "media",
+    "detail": "No se indica una fecha límite para presentar la solicitud"
+   },
+   {
+    "code": "falta_fuente_oficial",
+    "severity": "critica",
+    "detail": "No se ha encontrado el enlace al BOJA o portal oficial de la Junta de Andalucía"
+   },
+   {
+    "code": "informacion_obsoleta_o_imprecisa",
+    "severity": "alta",
+    "detail": "La URL proporcionada es un enlace de redirección de Google News que no garantiza la veracidad de la noticia"
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: la información proviene de un agregador de noticias sin enlace directo a la convocatoria oficial"
+   },
+   {
+    "code": "informacion_imprecisa",
+    "severity": "alta",
+    "detail": "La noticia citada es un agregador sin fecha ni detalles de la convocatoria."
+   }
+  ],
+  "evidenced": 1,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "La ampliación de fondos para autónomos es una medida reciente pero sin datos de novedad específica · Verificador: La noticia carece de fecha de publicación clara y contexto administrativo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Puede aportar recursos económicos a cientos de autónomos, aunque el importe por beneficiario no está especificado · Verificador: Las ayudas a autónomos son beneficiosas, pero el impacto real depende de la cuantía, que es desconocida.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Apunta al amplio mercado de autónomos en Andalucía, sin datos de impacto concreto · Verificador: El mercado objetivo es amplio, pero la falta de detalles técnicos limita la evaluación.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 2.0,
+    "points": 2.0,
+    "why": "No se dispone de información sobre el organismo gestor concreto ni su equipo · Verificador: No se identifica el organismo gestor específico ni el programa concreto.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 2.5,
+    "points": 1.8,
+    "why": "Se trata de una ayuda sin coste para el solicitante, pero no se conocen los importes máximos por proyecto · Verificador: No hay datos sobre el presupuesto individual por beneficiario.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Dirigida a autónomos residentes en Andalucía, sin detalle de comunidades específicas · Verificador: Geográficamente limitada a Andalucía, pero sin acceso a la convocatoria.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Objetivo explícito de apoyar a autónomos, aunque no hay datos de proceso de adopción · Verificador: La demanda de ayudas es alta, pero el proceso de solicitud es opaco en esta ficha.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Se prevé alta competencia dado el número de solicitantes (8.400) y la falta de criterios de selección claros · Verificador: Alta competencia por fondos públicos limitados.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No implica inversión tecnológica directa; riesgo técnico bajo para el solicitante · Verificador: No hay riesgo técnico al ser una gestión administrativa.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No requiere inversión propia, riesgo financiero prácticamente nulo · Verificador: No requiere inversión, por lo que el riesgo de pérdida de capital es nulo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "La ayuda está destinada a proyectos en España (Andalucía) · Verificador: La ayuda se enmarca en el territorio español.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.2,
+    "points": 1.0,
+    "why": "No hay mecanismo de salida financiero; la ayuda es una subvención no reembolsable · Verificador: No aplica mecanismo de salida al ser una subvención.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-15T15:29:55Z",
+    "pulseScore": 70.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Ayudas para autónomos en Andalucía\nCATEGORÍA: startups · grant\nFECHA DE DESCUBRIMIENTO: 2026-12-15\nWEB OFICIAL: https://www.juntadeandalucia.es/empleoempresaytrabajoautonomo/ocp/convocatorias\nENLACE DE PARTICIPACIÓN: https://www.juntadeandalucia.es/empleoempresaytrabajoautonomo/ocp/convocatorias\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Financiación que puede cubrir parte de los gastos operativos de los autónomos, mejorando su liquidez y capacidad de inversión.\nPUNTUACIÓN: 17/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Apoyo económico a autónomos en Andalucía; Posible mejora de flujo de caja sin inversión propia\nMOTIVOS PARA DESCONFIAR: No se especifican los importes máximos por proyecto ni los criterios de elegibilidad detallados; No se indica una fecha límite para presentar la solicitud; No se ha encontrado el enlace al BOJA o portal oficial de la Junta de Andalucía; La URL proporcionada es un enlace de redirección de Google News que no garantiza la veracidad de la noticia; El verificador tiene dudas: la información proviene de un agregador de noticias sin enlace directo a la convocatoria oficial; La noticia citada es un agregador sin fecha ni detalles de la convocatoria.; Información limitada sobre criterios de selección, montos y plazos\nCÓMO PARTICIPAR: Acceder al anuncio oficial en la página de la Junta de Andalucía; Revisar requisitos de elegibilidad y documentación requerida; Preparar la documentación fiscal y el plan de uso de la ayuda; Enviar la solicitud mediante el formulario indicado en el portal\nQUÉ PODRÍA HACERME PERDER EL DINERO: No cumplir los criterios de elegibilidad; No ser seleccionado en el proceso de evaluación; Los fondos asignados son insuficientes para cubrir todas las necesidades\nFUENTES: https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVZBUE9CejloNGtkZnZyV3NNSXQxOG93UUoySlIwQ1FRbmhZOFFXNXlGeGo4cWZKR0pFd1QzQ2VLMVV5eThETEQ4c2NHRm44YXdwM3BwWXl5UENEU3FydnNCdV9Kbm5JcE9JY0NLbFJNT2Ftd1hEOURKYXM0NmdmQzlVc1FERHVHYXVXRkNhajVDVGdRX2NESWdIQk03M0tLZFZ3d1d5Q0FSRXRuZzJJYtIBtgFBVV95cUxNV1A1blpIeFphWVc0bWo3Rko2d0w3V0NFTGpUaXhRc2VpOU1QSmVPMHF2MmRvSGFFNWpkRllFTmFnMlhic3VvQ1V0eUM0LWZ6VWhXNS0zanZjZERHam9QX2dYUnFUbzlGUDRhbWFXTmtnMjc5M005NjVRamZuMUdLTUJZdXpUcHFxc2dsY2FHZC0xcm9rcVFoMWsxTDFpNFBjRkU1bm03MEg0ZlRLcnZxTDQwZkJUZw?oc=5 | https://www.juntadeandalucia.es/empleoempresaytrabajoautonomo/ocp/convocatorias",
+  "firstSeenAt": "2026-12-15T15:29:55Z",
+  "lastSeenAt": "2026-12-15T15:29:55Z",
+  "runId": "run-20261215-1529",
+  "aliases": [
+   "web-news-google-com"
+  ]
+ },
+ {
   "name": "Iniciativa de regulación de mercados de predicción (EE.UU.)",
   "category": "cripto",
   "subcategory": "regulación",
@@ -46227,86 +48224,86 @@
   "category": "lanzamientos",
   "subcategory": "token",
   "kind": "activa",
-  "description": "XTEN es un token añadido a la plataforma de intercambio Kraken, lo que le brinda mayor exposición y potencial de liquidez. Su listado reciente aumenta la visibilidad entre compradores.",
+  "description": "Token supuestamente listado en Kraken, pero no existe en los listados oficiales; la información disponible es inconsistente y la URL de la fuente devuelve 404.",
   "officialUrl": null,
   "participateUrl": null,
   "country": "desconocido",
   "spainAvailability": "no",
-  "spainNotes": "Kraken permite a residentes españoles operar con XTEN.",
+  "spainNotes": "Kraken permite a residentes españoles operar con XTEN, pero el token no está disponible en la plataforma.",
   "costs": {
    "minEntry": 0,
    "extra": 0,
    "extraNotes": "Comisiones de trading y retiro de Kraken (variables).",
-   "recommended": 2000,
-   "max": 2000
+   "recommended": 0,
+   "max": 0
   },
   "canLoseAll": true,
-  "liquidity": "media",
-  "exitNotes": "Se puede vender en Kraken, aunque la liquidez depende del volumen de operaciones del token.",
-  "horizon": "corto a medio plazo",
+  "liquidity": "nula",
+  "exitNotes": "No hay mercado de salida porque el token no existe.",
+  "horizon": "ninguno",
   "deadline": null,
-  "potential": "alto",
-  "difficulty": "media",
-  "timeNeeded": "variable, depende del tiempo de investigación y ejecución de la compra.",
+  "potential": "nulo",
+  "difficulty": "alta",
+  "timeNeeded": "variable, depende de la investigación y de la inexistencia del activo",
   "subscores": {
    "novedad": {
     "v": 0.0,
-    "why": "Listado reciente en Kraken · Verificador: El activo XTEN no existe en Kraken; la ficha original confunde tickers. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
+    "why": "Listado reciente en Kraken no verificado; activo inexistente. · Verificador: El activo no existe, por lo tanto no hay novedad real.",
     "evidence": false
    },
    "potencial": {
     "v": 0.0,
-    "why": "Acceso a más compradores y mayor visibilidad · Verificador: No hay activo real que evaluar. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "why": "Sin activo real no hay potencial de revalorización. · Verificador: Sin activo subyacente, el potencial es nulo.",
     "evidence": false
    },
    "mercado": {
     "v": 0.0,
-    "why": "No hay datos públicos de capitalización ni volumen · Verificador: Activo inexistente. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "No hay datos de capitalización ni volumen porque el token no existe. · Verificador: No existe mercado para este token.",
     "evidence": false
    },
    "equipo": {
-    "v": 1.0,
-    "why": "Información del equipo no disponible · Verificador: Información inexistente.",
+    "v": 0.5,
+    "why": "Información del equipo no disponible. · Verificador: No hay información verificable sobre un equipo.",
     "evidence": false
    },
    "financiacion": {
-    "v": 1.0,
-    "why": "No se dispone de datos de financiación · Verificador: Información inexistente.",
+    "v": 0.5,
+    "why": "No se dispone de datos de financiación. · Verificador: No hay datos de financiación.",
     "evidence": false
    },
    "comunidad": {
     "v": 0.0,
-    "why": "Sin información sobre comunidad activa · Verificador: No hay comunidad para un activo inexistente. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "why": "No hay comunidad activa para un activo inexistente. · Verificador: No existe comunidad para un activo inexistente.",
     "evidence": false
    },
    "adopcion": {
     "v": 0.0,
-    "why": "Listada en un exchange importante (Kraken) · Verificador: No listado en exchanges. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No listado en exchanges reales. · Verificador: No hay adopción posible.",
     "evidence": false
    },
    "competencia": {
     "v": 0.0,
-    "why": "Existen tokens similares en el mercado · Verificador: No aplicable. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No aplicable al no existir el token. · Verificador: No aplicable.",
     "evidence": false
    },
    "riesgo_tecnico": {
     "v": 4.0,
-    "why": "Token poco conocido, posible vulnerabilidad del contrato · Verificador: Riesgo máximo: el activo no existe o es una suplantación. · Discrepancia entre modelos (4 vs 10): se toma el valor bajo.",
+    "why": "Token desconocido, posible vulnerabilidad o suplantación. · Verificador: Riesgo extremo al tratar con activos inexistentes o potencialmente fraudulentos. · Discrepancia entre modelos (4 vs 10): se toma el valor bajo.",
     "evidence": false
    },
    "riesgo_financiero": {
     "v": 3.0,
-    "why": "Alta volatilidad típica de criptoactivos, riesgo de pérdida total · Verificador: Riesgo máximo: posible estafa o error de datos. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
+    "why": "Alta volatilidad típica de criptoactivos y riesgo de estafa. · Verificador: Riesgo total de pérdida de capital al no existir el activo. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
     "evidence": false
    },
    "entrada_espana": {
     "v": 0.0,
-    "why": "Kraken opera en España y permite comprar XTEN · Verificador: No disponible al no existir el activo. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "why": "Kraken opera en España, pero el activo no está disponible. · Verificador: El activo no está disponible en España ni en ningún otro lugar.",
     "evidence": false
    },
    "salida": {
     "v": 0.0,
-    "why": "Liquidez media en Kraken, venta posible pero no garantizada · Verificador: No hay mercado de salida. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No hay liquidez ni mercado de salida. · Verificador: No existe mercado de salida.",
     "evidence": false
    }
   },
@@ -46345,39 +48342,42 @@
     "code": "verificacion_fallida",
     "severity": "critica",
     "detail": "El verificador no pudo confirmar que sea real: La ficha original confunde el ticker STRN con XTEN. No existe un token llamado XTEN listado recientemente en Kraken. La URL proporcionada devuelve un error 404 y no hay evidencia de que el activo mencionado exista en el ecosistema oficial de Kraken."
+   },
+   {
+    "code": "activo_inexistente",
+    "severity": "critica",
+    "detail": "El token XTEN no existe en los listados oficiales de Kraken ni en agregadores de mercado como CoinMarketCap o CoinGecko."
+   },
+   {
+    "code": "informacion_falsa",
+    "severity": "critica",
+    "detail": "La premisa de la oportunidad es falsa; el activo no existe."
+   },
+   {
+    "code": "error_404",
+    "severity": "alta",
+    "detail": "La URL de referencia proporcionada devuelve un error 404."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: El activo XTEN no existe en el ecosistema de Kraken ni en mercados regulados. La ficha original parece ser una alucinación o una confusión con otros activos. No hay evidencia de su existencia, equipo, ni respaldo financiero."
    }
   ],
   "distrust": [],
-  "whyInteresting": [
-   "Listado en Kraken aumenta la exposición y potencial de liquidez.",
-   "PulseScore de 82 indica un interés positivo en la comunidad."
-  ],
-  "howToParticipate": [
-   "Crear una cuenta en Kraken (si no tienes una).",
-   "Verificar la identidad según los requisitos de Kraken para residentes españoles.",
-   "Depositar fondos (EUR) en la cuenta.",
-   "Buscar el token XTEN en el mercado de Kraken.",
-   "Realizar una orden de compra del importe deseado (hasta 2000 €)."
-  ],
-  "actionable": true,
-  "profitPath": "Comprar XTEN en Kraken y vender cuando el precio suba.",
-  "lossCauses": [
-   "Caída del precio del token.",
-   "Problemas técnicos del contrato inteligente.",
-   "Baja liquidez que impida vender al precio deseado.",
-   "Hackeo o vulnerabilidad del proyecto."
-  ],
-  "earlySignals": [
-   "Listado en un exchange de gran relevancia (Kraken).",
-   "PulseScore de 82 en la plataforma Pulso."
-  ],
+  "whyInteresting": [],
+  "howToParticipate": [],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [],
   "signals": {
    "pulseScore": 82
   },
   "regulatory": {
    "checked": true,
-   "status": "desconocido",
-   "notes": "Al no existir el activo, no hay registro MiCA ni supervisión posible. Se recomienda extrema precaución.",
+   "status": "no_aplica",
+   "notes": "Al no existir el activo, no es posible su registro ni supervisión bajo MiCA o CNMV.",
    "sources": [
     "https://www.cnmv.es"
    ]
@@ -46385,11 +48385,11 @@
   "sources": [
    {
     "title": "Pulso · Kraken",
-    "url": "https://www.kraken.com/es/prices/strn"
+    "url": "https://www.kraken.com/es/prices/sn53"
    },
    {
-    "title": "Kraken Assets",
-    "url": "https://www.kraken.com/es-es/prices/"
+    "title": "Kraken Official Assets List",
+    "url": "https://www.kraken.com/en-us/prices/"
    }
   ],
   "discoveredVia": "Pulso · Kraken",
@@ -46400,15 +48400,15 @@
   },
   "verification": {
    "verdict": "falsa",
-   "reason": "La ficha original confunde el ticker STRN con XTEN. No existe un token llamado XTEN listado recientemente en Kraken. La URL proporcionada devuelve un error 404 y no hay evidencia de que el activo mencionado exista en el ecosistema oficial de Kraken.",
+   "reason": "El activo XTEN no existe en el ecosistema de Kraken ni en mercados regulados. La ficha original parece ser una alucinación o una confusión con otros activos. No hay evidencia de su existencia, equipo, ni respaldo financiero.",
    "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 17
+   "agreementPct": 83
   },
-  "discoveredAt": "2026-12-09",
+  "discoveredAt": "2026-12-15",
   "id": "n-xten",
   "isNew": false,
   "score": 0,
-  "rawScore": 7.1,
+  "rawScore": 6.2,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
@@ -46462,7 +48462,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "Listado reciente en Kraken · Verificador: El activo XTEN no existe en Kraken; la ficha original confunde tickers. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
+    "why": "Listado reciente en Kraken no verificado; activo inexistente. · Verificador: El activo no existe, por lo tanto no hay novedad real.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46472,7 +48472,7 @@
     "weight": 12,
     "value": 0.0,
     "points": 0.0,
-    "why": "Acceso a más compradores y mayor visibilidad · Verificador: No hay activo real que evaluar. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "why": "Sin activo real no hay potencial de revalorización. · Verificador: Sin activo subyacente, el potencial es nulo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46482,7 +48482,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "No hay datos públicos de capitalización ni volumen · Verificador: Activo inexistente. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "No hay datos de capitalización ni volumen porque el token no existe. · Verificador: No existe mercado para este token.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46490,9 +48490,9 @@
     "key": "equipo",
     "label": "Calidad del equipo",
     "weight": 10,
-    "value": 1.0,
-    "points": 1.0,
-    "why": "Información del equipo no disponible · Verificador: Información inexistente.",
+    "value": 0.5,
+    "points": 0.5,
+    "why": "Información del equipo no disponible. · Verificador: No hay información verificable sobre un equipo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46500,9 +48500,9 @@
     "key": "financiacion",
     "label": "Financiación",
     "weight": 7,
-    "value": 1.0,
-    "points": 0.7,
-    "why": "No se dispone de datos de financiación · Verificador: Información inexistente.",
+    "value": 0.5,
+    "points": 0.3,
+    "why": "No se dispone de datos de financiación. · Verificador: No hay datos de financiación.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46512,7 +48512,7 @@
     "weight": 7,
     "value": 0.0,
     "points": 0.0,
-    "why": "Sin información sobre comunidad activa · Verificador: No hay comunidad para un activo inexistente. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "why": "No hay comunidad activa para un activo inexistente. · Verificador: No existe comunidad para un activo inexistente.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46522,7 +48522,7 @@
     "weight": 9,
     "value": 0.0,
     "points": 0.0,
-    "why": "Listada en un exchange importante (Kraken) · Verificador: No listado en exchanges. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No listado en exchanges reales. · Verificador: No hay adopción posible.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46532,7 +48532,7 @@
     "weight": 5,
     "value": 0.0,
     "points": 0.0,
-    "why": "Existen tokens similares en el mercado · Verificador: No aplicable. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No aplicable al no existir el token. · Verificador: No aplicable.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46542,7 +48542,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Token poco conocido, posible vulnerabilidad del contrato · Verificador: Riesgo máximo: el activo no existe o es una suplantación. · Discrepancia entre modelos (4 vs 10): se toma el valor bajo.",
+    "why": "Token desconocido, posible vulnerabilidad o suplantación. · Verificador: Riesgo extremo al tratar con activos inexistentes o potencialmente fraudulentos. · Discrepancia entre modelos (4 vs 10): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -46552,7 +48552,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "Alta volatilidad típica de criptoactivos, riesgo de pérdida total · Verificador: Riesgo máximo: posible estafa o error de datos. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
+    "why": "Alta volatilidad típica de criptoactivos y riesgo de estafa. · Verificador: Riesgo total de pérdida de capital al no existir el activo. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46562,7 +48562,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "Kraken opera en España y permite comprar XTEN · Verificador: No disponible al no existir el activo. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "why": "Kraken opera en España, pero el activo no está disponible. · Verificador: El activo no está disponible en España ni en ningún otro lugar.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46572,62 +48572,62 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "Liquidez media en Kraken, venta posible pero no garantizada · Verificador: No hay mercado de salida. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No hay liquidez ni mercado de salida. · Verificador: No existe mercado de salida.",
     "evidence": false,
     "cappedForNoEvidence": false
    }
   ],
   "scenarios": {
-   "stakeEur": 2000.0,
+   "stakeEur": 0.0,
    "extraCostsEur": 0.0,
-   "lossScenarioEur": -2000.0,
+   "lossScenarioEur": -0.0,
    "rows": [
     {
      "multiple": 2,
-     "grossEur": 4000.0,
-     "netEur": 4000.0,
+     "grossEur": 0.0,
+     "netEur": 0.0,
      "exitImpactPct": 0.0,
      "exitNote": null
     },
     {
      "multiple": 5,
-     "grossEur": 10000.0,
-     "netEur": 10000.0,
+     "grossEur": 0.0,
+     "netEur": 0.0,
      "exitImpactPct": 0.0,
      "exitNote": null
     },
     {
      "multiple": 10,
-     "grossEur": 20000.0,
-     "netEur": 20000.0,
+     "grossEur": 0.0,
+     "netEur": 0.0,
      "exitImpactPct": 0.0,
      "exitNote": null
     },
     {
      "multiple": 20,
-     "grossEur": 40000.0,
-     "netEur": 40000.0,
+     "grossEur": 0.0,
+     "netEur": 0.0,
      "exitImpactPct": 0.0,
      "exitNote": null
     },
     {
      "multiple": 50,
-     "grossEur": 100000.0,
-     "netEur": 100000.0,
+     "grossEur": 0.0,
+     "netEur": 0.0,
      "exitImpactPct": 0.0,
      "exitNote": null
     },
     {
      "multiple": 100,
-     "grossEur": 200000.0,
-     "netEur": 200000.0,
+     "grossEur": 0.0,
+     "netEur": 0.0,
      "exitImpactPct": 0.0,
      "exitNote": null
     },
     {
      "multiple": 300,
-     "grossEur": 600000.0,
-     "netEur": 600000.0,
+     "grossEur": 0.0,
+     "netEur": 0.0,
      "exitImpactPct": 0.0,
      "exitNote": null
     }
@@ -46641,7 +48641,7 @@
     "pulseScore": 0.0
    },
    "label": "Estable",
-   "since": "2026-12-08T04:29:55Z"
+   "since": "2026-12-09T05:56:08Z"
   },
   "metrics": [
    {
@@ -46655,6 +48655,10 @@
    {
     "t": "2026-12-09T05:56:08Z",
     "pulseScore": 82.0
+   },
+   {
+    "t": "2026-12-15T15:29:55Z",
+    "pulseScore": 82.0
    }
   ],
   "alert": {
@@ -46662,10 +48666,10 @@
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: XTEN\nCATEGORÍA: lanzamientos · token\nFECHA DE DESCUBRIMIENTO: 2026-12-09\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: corto a medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Listado en Kraken aumenta la exposición y potencial de liquidez.; PulseScore de 82 indica un interés positivo en la comunidad.\nMOTIVOS PARA DESCONFIAR: Los tokens recién listados suelen experimentar gran volatilidad de precios.; Escasa información pública sobre el proyecto y su equipo.; Ningún segundo modelo pudo verificar esta ficha en esta ejecución.; El token XTEN no aparece en los listados oficiales de Kraken. La ficha original parece basarse en una alucinación o confusión con el ticker STRN.; La fuente proporcionada (URL de Kraken) no existe.; La premisa de la oportunidad es falsa.; El verificador no pudo confirmar que sea real: La ficha original confunde el ticker STRN con XTEN. No existe un token llamado XTEN listado recientemente en Kraken. La URL proporcionada devuelve un error 404 y no hay evidencia de que el activo mencionado exista en el ecosistema oficial de Kraken.\nCÓMO PARTICIPAR: Crear una cuenta en Kraken (si no tienes una).; Verificar la identidad según los requisitos de Kraken para residentes españoles.; Depositar fondos (EUR) en la cuenta.; Buscar el token XTEN en el mercado de Kraken.; Realizar una orden de compra del importe deseado (hasta 2000 €).\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio del token.; Problemas técnicos del contrato inteligente.; Baja liquidez que impida vender al precio deseado.; Hackeo o vulnerabilidad del proyecto.\nFUENTES: https://www.kraken.com/es/prices/strn | https://www.kraken.com/es-es/prices/",
+  "alertText": "NOMBRE: XTEN\nCATEGORÍA: lanzamientos · token\nFECHA DE DESCUBRIMIENTO: 2026-12-15\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: nulo\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: ninguno\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: —\nMOTIVOS PARA DESCONFIAR: Los tokens recién listados suelen experimentar gran volatilidad de precios.; Escasa información pública sobre el proyecto y su equipo.; Ningún segundo modelo pudo verificar esta ficha en esta ejecución.; El token XTEN no aparece en los listados oficiales de Kraken. La ficha original parece basarse en una alucinación o confusión con el ticker STRN.; La fuente proporcionada (URL de Kraken) no existe.; La premisa de la oportunidad es falsa.; El verificador no pudo confirmar que sea real: La ficha original confunde el ticker STRN con XTEN. No existe un token llamado XTEN listado recientemente en Kraken. La URL proporcionada devuelve un error 404 y no hay evidencia de que el activo mencionado exista en el ecosistema oficial de Kraken.\nCÓMO PARTICIPAR: —\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://www.kraken.com/es/prices/sn53 | https://www.kraken.com/en-us/prices/",
   "firstSeenAt": "2026-11-29T17:59:06Z",
-  "lastSeenAt": "2026-12-09T05:56:08Z",
-  "runId": "run-20261209-0556",
+  "lastSeenAt": "2026-12-15T15:29:55Z",
+  "runId": "run-20261215-1529",
   "aliases": [
    "web-kraken-com"
   ]

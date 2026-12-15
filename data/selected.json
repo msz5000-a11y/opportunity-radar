@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:46:08Z",
+ "generatedAt": "2026-12-15T15:34:46Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 126,
+ "studied": 131,
  "selected": [],
  "nearMisses": [
   {
@@ -494,6 +494,58 @@
    "webLeida": true,
    "generadoEn": "2026-12-13T09:14:11Z",
    "fichaScore": 52
+  },
+  "web-busup-com": {
+   "segundaOpinion": {
+    "veredicto": "rechazada",
+    "motivo": "No existe forma directa de inversión con capital propio.",
+    "contradicciones": []
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "La startup no ofrece participación accionarial ni recompensas a inversores."
+   },
+   "resumen": "Busup es una startup española que gestiona la movilidad corporativa con rutas de autobús flexibles y utiliza IA para optimizar el transporte de empleados. Ha recibido financiación de BBVA Spark para expandirse en EE. UU.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar que la información de la ficha sea correcta revisando las fuentes citadas",
+    "Confirmar que no existe una plataforma de inversión abierta para participar",
+    "Consultar con un asesor financiero si hay alguna forma de participar indirectamente"
+   ],
+   "pasos": [
+    {
+     "titulo": "Seguir comunicados oficiales",
+     "detalle": "Acceder al sitio web y leer los comunicados de prensa y actualizaciones",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Monitorizar rondas de inversión",
+     "detalle": "Revisar plataformas de venture capital y noticias de financiación",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Contactar fondos de inversión",
+     "detalle": "Enviar un correo a fondos que hayan participado en rondas anteriores",
+     "tiempo": "1 día"
+    }
+   ],
+   "planDeSalida": "No aplica, ya que no hay inversión.",
+   "senalesDeAlarma": [
+    "No hay forma de participar con capital propio",
+    "No se ofrece participación accionarial ni recompensas",
+    "No se publica información de salida"
+   ],
+   "erroresTipicos": [
+    "Intentar invertir en una startup sin forma de participación",
+    "Confundir la financiación de deuda con oportunidad de inversión"
+   ],
+   "fiscalidad": "No hay ingresos por inversión, por lo que no hay implicaciones fiscales. Si se participara indirectamente, habría que declarar según IRPF. Se recomienda confirmar con un asesor.",
+   "tiempoNecesario": "Bajo, solo tiempo de seguimiento",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": true,
+   "generadoEn": "2026-12-15T15:34:48Z",
+   "fichaScore": 60
   }
  },
  "ai": {
@@ -504,7 +556,7 @@
   }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-14T19:46:14Z",
+  "at": "2026-12-15T15:34:48Z",
   "status": 200
  }
 }
