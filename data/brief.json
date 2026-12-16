@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T08:46:08Z",
- "checkedAt": "2026-12-16T08:53:45Z",
- "attemptedAt": "2026-12-16T08:53:45Z",
+ "generatedAt": "2026-12-16T17:09:33Z",
+ "checkedAt": "2026-12-16T17:09:33Z",
+ "attemptedAt": "2026-12-16T17:09:33Z",
  "spend": {
   "date": "2026-12-16",
   "usd": 0.0
@@ -249,8 +249,8 @@
     "extra": 25
    },
    "casa": {
-    "generatedAt": "2026-12-16T08:46:08Z",
-    "checkedAt": "2026-12-16T08:46:08Z",
+    "generatedAt": "2026-12-16T17:09:33Z",
+    "checkedAt": "2026-12-16T17:09:33Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -258,37 +258,138 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 3,
-    "descartadas": 0,
+    "nuevas": 2,
+    "descartadas": 1,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 0,
+     "sin_caso": 1,
      "vacia": 0
     },
-    "nota": "He buscado modelos validados de servicios y productos desde casa y descartado opciones de alto inventario o licencias complejas para garantizar un inicio rápido con menos de 300 €.",
+    "nota": "He filtrado las ideas repetidas y priorizado negocios validados con baja inversión inicial en cocina, servicios inmobiliarios y diseño artesanal.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
-      "que_es": "Programa municipal para incentivar las compras en el comercio de Riba-roja. Permite adquirir productos o insumos con bonos bonificados al 50%.",
+      "que_es": "Iniciativa municipal que duplica el valor de compra en comercios del municipio. Sirve para promocionar productos o adquirir insumos locales.",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      },
      {
-      "titulo": "Plataforma Relevo de CEEI Valencia",
-      "que_es": "Iniciativa del CEEI Valencia y la Generalitat para apoyar a emprendedores a consolidar negocios locales y acceder a redes de mentoría y apoyo.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
+      "titulo": "Summit Emprende CV y Red del Ecosistema Emprendedor Valenciano",
+      "que_es": "Encuentro autonómico para conectar con otros emprendedores, buscar colaboraciones locales y conocer ferias de apoyo al pequeño negocio.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
      },
      {
-      "titulo": "Summit Emprende CV",
-      "que_es": "Encuentro del ecosistema emprendedor valenciano ideal para hacer networking con proveedores y profesionales de la Comunitat Valenciana.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
+      "titulo": "Plataforma Relevo de CEEI Valencia para Emprendedores",
+      "que_es": "Programa del CEEI que ayuda a emprendedores a conectar con oportunidades de negocio local y recibir orientación gratuita de consolidación.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "cc1a0df13",
+      "fecha": "2026-12-16T17:09:33Z",
+      "nueva": true,
+      "titulo": "Elaboración y Venta por Encargo de Quiches y Tartas Saladas Gourmet para Eventos y Cafeterías",
+      "gancho": "Prepara tartas saladas artesanas de alta gama desde tu cocina para reuniones familiares, cumpleaños y cafeterías locales.",
+      "que_es": "Consiste en cocinar bajo pedido quiches y tartas saladas gourmet con masa artesanal e ingredientes locales (como verduras de la huerta valenciana o quesos de zona). Se comercializan por encargo a través de Instagram, WhatsApp y alianzas con cafeterías locales que buscan productos salados artesanales para su vitrina.",
+      "casos": [
+       {
+        "quien": "The Star",
+        "pais": "",
+        "resultado": "How these Malaysian home-based food businesses transitioned to physical restaurants",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUzU5VVBHbzlzOUcyTTV2cWhDNGoxalY4Z2ZmNF9tSUNrNjBIbktpWXBvMzdCdzFOUUpXUnJJa0w3NVlsNkxKMUJtWmtOcUVmMkFBd21qNWZMeTdnY05relh0TlFsQlcySVZKUVJ0M1ZFS3FBZEFXZDZqUWFoX21CV3QzZ25NT1R1Nk40bXlHXzZmWUR4MUdXakxsMHd5NTZ6SW1ZckFuUlhCaEFkUWlmMHRkalB0Zjc3UGt3Zl9sa2VPV1N2Z0k1Z05Hdk1sZ2VkTEp0U1hQT2VMM3FwSkVFWHg5ZkdpVGR0OUhtYk93?oc=5"
+       }
+      ],
+      "por_que_tu": "Combina tu pasión por la cocina y el diseño visual creando tartas saladas deliciosas y con una presentación impecable.",
+      "como_empezar": [
+       "Semana 1: Define un menú corto de 4 quiches exclusivas, calcula costes de ingredientes y haz fotos profesionales de muestra.",
+       "Semana 2: Crea tu catálogo digital en PDF y perfil de Instagram; saca el certificado de manipulador de alimentos.",
+       "Semana 3: Reparte muestras entre cafeterías de Riba-roja y Camp de Túria y ofrece degustaciones a conocidos.",
+       "Semana 4: Recibe tus primeros encargos para el fin de semana y organiza las entregas en tu zona."
+      ],
+      "coste_inicial": "80 € - 130 € (moldes, ingredientes para pruebas iniciales, packaging compostable y etiquetas impresas).",
+      "herramientas": [
+       "Instagram y WhatsApp Business",
+       "Canva para el catálogo",
+       "Horno y moldes desmontables de repostería"
+      ],
+      "precio": "22 € - 28 € por quiche grande (6-8 raciones) o 3,50 € por porción individual para cafeterías.",
+      "primeras_clientas": [
+       "Visita cafeterías y panaderías locales en Riba-roja ofreciendo un lote de prueba para su vitrina.",
+       "Publica vídeos del proceso de horneado e ingredientes frescos en grupos de vecinos de Valencia y redes sociales."
+      ],
+      "ingresos_posibles": "Estimación prudente: 300 € - 700 €/mes vendiendo entre 15 y 30 quiches al mes a particulares y pequeñas cafeterías.",
+      "horas_semana": "8 - 12 horas a la semana",
+      "tramites": [
+       "Carné de manipulador de alimentos",
+       "Alta en el Régimen Especial de Trabajadores Autónomos (RETA) con Cuota Cero para nuevos autónomos en la Comunitat Valenciana",
+       "Notificación sanitaria / registro de actividad alimentaria en vivienda según normativa local"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Desperdicio de ingredientes frescos si no se gestiona estrictamente bajo pedido",
+       "Variación en precios de materia prima",
+       "Capacidad limitada del horno doméstico"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "cocina"
+      ]
+     },
+     {
+      "id": "c29f9fd42",
+      "fecha": "2026-12-16T17:09:33Z",
+      "nueva": true,
+      "titulo": "Servicio de Creación de Tours Virtuales 360° e Inspecciones Digitales para Inmobiliarias Locales",
+      "gancho": "Ofrece a inmobiliarias de la zona tours inmersivos 360° para que vendan y alquilen propiedades más rápido desde su web.",
+      "que_es": "Es un servicio B2B donde visitas inmuebles capturando imágenes panorámicas 360° con una cámara esférica o smartphone con rótula, y las montas en una plataforma interactiva. Entregas un enlace que la agencia integra en Idealista o en su propia web para que los compradores hagan visitas virtuales.",
+      "casos": [
+       {
+        "quien": "Khosmos",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 32.264 $ en 30 días",
+        "url": "https://trustmrr.com/startup/khosmos"
+       }
+      ],
+      "por_que_tu": "Aprovechas tus conocimientos del sector inmobiliario para hablar el mismo lenguaje que las agencias y ofrecerles un servicio esencial sin salir de la provincia.",
+      "como_empezar": [
+       "Semana 1: Adquiere una cámara 360 de segunda mano o una rótula panorámica para smartphone y practica en tu propia casa.",
+       "Semana 2: Regístrate en una plataforma de tours 360 (como Kuula) y crea un portfolio de 2 demos interactivas.",
+       "Semana 3: Contacta por teléfono o correo a 15 agencias inmobiliarias de Riba-roja, Manises y Valencia ofreciendo un primer tour gratuito.",
+       "Semana 4: Realiza las primeras sesiones de escaneo y entrega los enlaces listos para publicar."
+      ],
+      "coste_inicial": "150 € - 280 € (cámara 360 reacondicionada o trípode con rótula y suscripción mensual a software de recorridos virtuales).",
+      "herramientas": [
+       "Software Kuula o Metareal 3D",
+       "Cámara 360 (tipo Ricoh Theta o Insta360) o Smartphone con trípode",
+       "Canva para dossiers comercial"
+      ],
+      "precio": "60 € - 110 € por inmueble (hasta 90 m²) o paquetes de 350 €/mes por 5 inmuebles para agencias con volumen.",
+      "primeras_clientas": [
+       "Llama a agentes independientes y pequeñas inmobiliarias locales en Riba-roja y alrededores que tengan anuncios con fotos de baja calidad.",
+       "Muestra el recorrido virtual interactivo directamente en tu tablet durante reuniones breves con directores de oficina."
+      ],
+      "ingresos_posibles": "Estimación prudente: 400 € - 900 €/mes realizando de 5 a 10 recorridos virtuales al mes.",
+      "horas_semana": "6 - 10 horas a la semana",
+      "tramites": [
+       "Alta en el IAE y RETA (aprovechando la Tarifa Plana o Cuota Cero autonómica)",
+       "Redacción de contrato de prestación de servicios y cláusula de protección de datos (RGPD) para fotografiar interiores"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Dependencia de la agenda de visitas de los propietarios para capturar las fotos",
+       "Curva de aprendizaje inicial con el cosido de fotos 360",
+       "Resistencia inicial de algunas agencias pequeñas a pagar por tecnología"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "inmobiliaria"
+      ]
+     },
+     {
       "id": "c15ce5f8f",
       "fecha": "2026-12-16T08:46:08Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Elaboración y Venta por Encargo de Granola Gourmet Tostada Artesanalmente y Mixes Saludables",
       "gancho": "Tosta y empaqueta mezclas de granola artesanal de alta calidad desde tu cocina para vender por internet, a vecinas y a cafeterías locales.",
       "que_es": "Consiste en elaborar lotes pequeños de granola horneada a baja temperatura con ingredientes naturales (avena, frutos secos, miel local, especias y chocolate negro). Se comercializa en tarros de cristal reutilizables con un diseño cuidado, enfocándose en regalos, desayunos saludables y suministros semanales para cafeterías de especialidad de cercanía.",
@@ -343,7 +444,7 @@
      {
       "id": "c633baec1",
       "fecha": "2026-12-16T08:46:08Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Alquiler y Montaje Temático de Fiestas de Pijamas con Tiendas Tepee para Niños",
       "gancho": "Crea experiencias mágicas de cumpleaños infantiles alquilando kits de tiendas tepee, iluminación y decoración temática listos para montar en casa del cliente.",
       "que_es": "Consiste en adquirir o confeccionar 4-6 tiendas tipo tepee de tela con colchonetas, sábanas, luces led, cojines temáticos y banderines. Te encargas de llevar el material el día de la fiesta, dejarlo montado y decorado de forma impecable, y recogerlo al día siguiente. Ofreces temáticas como espacio, selva, unicornios o noche de cine.",
@@ -397,7 +498,7 @@
      {
       "id": "c0b4de7c1",
       "fecha": "2026-12-16T08:46:08Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Virtual Staging y Decoración Digital con IA para Inmobiliarias y Propietarios",
       "gancho": "Transforma fotos de pisos vacíos o desactualizados en estancias amuebladas y espectaculares usando herramientas de IA para vender inmuebles más rápido.",
       "que_es": "Consiste en recibir fotografías de viviendas en venta o alquiler (vacías, desamuebladas o con aspecto antiguo) y aplicar herramientas de renderizado e IA especializada para añadir muebles de diseño mediterráneo, iluminación fotorrealista y decoración moderna. Entregas las imágenes listas para publicar en portales inmobiliarios y redes sociales.",
@@ -2286,112 +2387,6 @@
        "arte",
        "diseño"
       ]
-     },
-     {
-      "id": "c130d0efe",
-      "fecha": "2026-12-11T03:57:23Z",
-      "nueva": false,
-      "titulo": "Venta de Plantillas Digitales e Impresas para Cuadros de Arte Texturizado y Relieve Mural",
-      "gancho": "Crea y vende plantillas vectoriales y guías para crear arte geométrico y orgánico en relieve para decoración de interiores.",
-      "que_es": "Diseñas plantillas (stencils) y guías visuales con patrones geométricos y orgánicos para que entusiastas del DIY o decoradores elaboren cuadros con pasta de relieve y espatulado. Vendes los archivos digitales vectoriales online y el kit físico de plantillas.",
-      "casos": [
-       {
-        "quien": "Stencil AI",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 56.615 $ en 30 días",
-        "url": "https://trustmrr.com/startup/stencil-ai"
-       }
-      ],
-      "por_que_tu": "Une tu faceta de diseño y arte con el sector inmobiliario y de decoración de interiores, ofreciendo un recurso estético de tendencia.",
-      "como_empezar": [
-       "Semana 1: Diseña una colección inicial de 10 plantillas digitales de arte texturizado (estilo minimalista y mediterráneo).",
-       "Semana 2: Genera mockups hiperrealistas de los cuadros en salones y dormitorios modernos.",
-       "Semana 3: Publica los archivos digitales en Etsy y Gumroad optimizados con palabras clave de decoración.",
-       "Semana 4: Muestra ejemplos de aplicación en vídeo en Instagram y TikTok para atraer tráfico orgánico."
-      ],
-      "coste_inicial": "50 € (suscripción a herramientas de diseño vectorial e IA visual).",
-      "herramientas": [
-       "Canva / Illustrator",
-       "Stencil AI o generador vectorial",
-       "Etsy / Gumroad",
-       "Instagram / Pinterest"
-      ],
-      "precio": "12 € por plantilla digital; 35 € por el pack de colección completa digital.",
-      "primeras_clientas": [
-       "Audiencia de decoración e interiorismo en Pinterest e Instagram",
-       "Búsquedas orgánicas en Etsy para 'textured art stencils'",
-       "Home stagers e interioristas locales que buscan cuadros DIY para inmuebles"
-      ],
-      "ingresos_posibles": "Estimación prudente: 250 € a 800 € al mes en ingresos pasivos por descargas digitales.",
-      "horas_semana": "6-10 horas a la semana.",
-      "tramites": [
-       "Alta en autónomos según volumen de ventas",
-       "Registro de propiedad intelectual de los diseños vectoriales creados"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Copia o difusión no autorizada de archivos digitales",
-       "Dependencia del algoritmo y posicionamiento en marketplaces",
-       "Nicho de mercado específico"
-      ],
-      "confianza": "media",
-      "temas": [
-       "arte",
-       "diseño",
-       "inmobiliaria"
-      ]
-     },
-     {
-      "id": "c054a0796",
-      "fecha": "2026-12-10T14:43:32Z",
-      "nueva": false,
-      "titulo": "Creación y Venta de Mezclas de Sazonadores y Sales Gourmet Artesanales en Tarro",
-      "gancho": "Crea mezclas exclusivas de especias y sales aromatizadas listas para regalar y usar en la cocina diaria.",
-      "que_es": "Consiste en formular, envasar y diseñar la imagen de mezclas gourmet de especias, hierbas mediterráneas y sales aromatizadas en frascos de cristal. Se venden online en plataformas como Etsy o Shopify y en ferias artesanales de la zona de Valencia.",
-      "casos": [
-       {
-        "quien": "Entrepreneur",
-        "pais": "",
-        "resultado": "54-Year-Old's Flavorful Side Hustle Hits $10K a Month on Amazon",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQlJPNTJlbnRELUlHYUN2VnhBeXBCOGRGTWp6SFJ0Si1GSHI5WG15am1ZMlhJRm01c1lidThtNTQwMUQ2dHR4TW5LY0oyQ2ZrWjZGR2J2QmlOa0VKdUROWDduNk9XelNDY1VwbG1GMHpUejhORVJjcmwwcHRMOVd4RHlrQllvU2JsSFJSMmUzUHkwRjVSV0lYaXQ5XzRIeV9WbXVwNjFNMUZTWHdDdnI2TUZJUjVybzF1OTJweVJFMzdlMTB1SW5Cako0bm9wdHYxSFYyWWtoZlBSbVVYelJ4bkFqTV9HbzQteXlGRUl3dkV5TEE2NUd4QkhIOEZjS00?oc=5",
-        "resultado_es": "Emprendedora de 54 años gana $10K al mes vendiendo en Amazon"
-       }
-      ],
-      "por_que_tu": "Combina perfectamente tu pasión por la cocina con tus dotes de diseño gráfico para crear frascos elegantes y atractivos visualmente.",
-      "como_empezar": [
-       "Semana 1: Diseña 4 recetas insignia (p. ej. sal con romero y lavanda, sazonador paella gourmet, rub para barbacoa).",
-       "Semana 2: Compra frascos de cristal al por mayor, especias orgánicas y diseña las etiquetas con Canva.",
-       "Semana 3: Fotografía el producto con buena luz y abre la tienda en Etsy e Instagram.",
-       "Semana 4: Ofrece muestras a comercios locales y participa en mercadillos de Riba-roja o Valencia."
-      ],
-      "coste_inicial": "120 € (materia prima, frascos de cristal, etiquetas impresas y packaging)",
-      "herramientas": [
-       "Canva para el etiquetado",
-       "Báscula de precisión",
-       "Etsy / Instagram Shopping"
-      ],
-      "precio": "Entre 6 € y 9 € por tarro individual; packs de regalo a 22 €.",
-      "primeras_clientas": [
-       "Contacta con pequeñas tiendas delicatessen de Riba-roja para dejar productos en consignación.",
-       "Publica vídeos cortos de recetas rápidas usando tus sazonadores en Instagram y TikTok."
-      ],
-      "ingresos_posibles": "Estimación prudente: 300 € a 700 €/mes en los primeros 3 meses vendiendo 50-80 tarros en mercadillos y online.",
-      "horas_semana": "8-12 horas a la semana",
-      "tramites": [
-       "Carné de manipulador de alimentos",
-       "Registro Sanitario de pequeñas producciones / minorista en la Comunitat Valenciana",
-       "Alta en Autónomos (Tarifa Plana de 80 €/mes) e IVA (modelo 303)"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Normativa alimentaria y etiquetado estricto de alérgenos.",
-       "Caducidad de materias primas si se compra demasiado stock inicial."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "cocina",
-       "diseño"
-      ]
      }
     ]
    },
@@ -2505,6 +2500,25 @@
    "descartados_por_validacion": 0
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 11,
+    "cerradas": 10,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 21,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
