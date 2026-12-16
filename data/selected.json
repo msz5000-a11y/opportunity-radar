@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:44:41Z",
+ "generatedAt": "2026-12-16T19:35:13Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 133,
+ "studied": 139,
  "selected": [],
  "nearMisses": [
   {
@@ -565,17 +565,69 @@
    "webLeida": true,
    "generadoEn": "2026-12-16T08:44:47Z",
    "fichaScore": 50
+  },
+  "web-biomixing-es": {
+   "segundaOpinion": {
+    "veredicto": "dudosa",
+    "motivo": "No existe mecanismo de inversión directa para particulares y el éxito depende de una validación industrial aún pendiente.",
+    "contradicciones": [
+     "redFlags contiene duplicado 'dependencia_validacion_industrial'"
+    ]
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "No hay forma de obtener beneficio económico directo, ya que la startup no ofrece participación accionarial ni recompensas a inversores minoristas."
+   },
+   "resumen": "Biomixing es un spin‑off sevillano que ha patentado una tecnología de agitación para biorreactores. Su objetivo es validar industrialmente la solución y expandirse a sectores biotecnológicos.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar si la empresa publica nuevas rondas de financiación o programas de aceleración.",
+    "Confirmar que no existe ninguna oferta pública de participaciones para inversores minoristas."
+   ],
+   "pasos": [
+    {
+     "titulo": "Seguir noticias",
+     "detalle": "Suscribirse a boletines y redes sociales de la empresa y de fuentes de noticias de biotecnología para detectar nuevas rondas.",
+     "tiempo": "5 min/semana"
+    },
+    {
+     "titulo": "Contactar a inversores actuales",
+     "detalle": "Enviar un correo a los contactos de AXON Partners, Fundalogy Unicaja, Clave Capital y Jaime Ventura solicitando información sobre posibles oportunidades de co‑inversión.",
+     "tiempo": "15 min"
+    },
+    {
+     "titulo": "Monitorizar aceleradoras",
+     "detalle": "Revisar las convocatorias de aceleradoras y programas de colaboración que incluyan a Biomixing.",
+     "tiempo": "10 min/mes"
+    }
+   ],
+   "planDeSalida": "No existe salida directa para inversores minoristas; la única vía sería esperar una adquisición o venta de la compañía, lo cual no está previsto en la ficha.",
+   "senalesDeAlarma": [
+    "Falta de validación industrial de la tecnología.",
+    "No se anuncian rondas de financiación abiertas a particulares."
+   ],
+   "erroresTipicos": [
+    "Invertir dinero cuando no hay mecanismo de participación.",
+    "Esperar retornos sin un plan de salida claro."
+   ],
+   "fiscalidad": "Como no se recibe ingreso, no hay obligación fiscal. Si en el futuro se obtuviera una ganancia, se gravaría como ganancia patrimonial en el IRPF. Consulte con un asesor fiscal.",
+   "tiempoNecesario": "Baja, solo seguimiento de noticias y eventos de la empresa",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": false,
+   "generadoEn": "2026-12-16T19:35:18Z",
+   "fichaScore": 62
   }
  },
  "ai": {
-  "used": 2,
+  "used": 1,
   "errors": [],
   "calls": {
-   "groq": 2
+   "groq": 1
   }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-16T08:44:47Z",
+  "at": "2026-12-16T19:35:18Z",
   "status": 200
  }
 }
