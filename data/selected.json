@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:34:46Z",
+ "generatedAt": "2026-12-16T08:44:41Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 131,
+ "studied": 133,
  "selected": [],
  "nearMisses": [
   {
@@ -99,34 +99,6 @@
    "hasManual": true
   },
   {
-   "id": "web-uphold-com",
-   "name": "Uphold tokenized securities platform (Europa)",
-   "category": "cripto",
-   "score": 50,
-   "adjustedScore": 50,
-   "risk": "bajo",
-   "officialUrl": "https://uphold.com",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": false
-  },
-  {
    "id": "web-chatgpt-com",
    "name": "Dot de ChatGPT para organizar el amigo invisible",
    "category": "ia_tecnologia",
@@ -152,7 +124,7 @@
     "Nota del radar de 70/100 o más",
     "Vía clara y legal para ganar dinero"
    ],
-   "hasManual": false
+   "hasManual": true
   },
   {
    "id": "web-near-org",
@@ -181,75 +153,105 @@
     "Vía clara y legal para ganar dinero"
    ],
    "hasManual": false
+  },
+  {
+   "id": "web-rayneo-com",
+   "name": "Gafas AR/XR RayNeo GT (oferta 279 €)",
+   "category": "ia_tecnologia",
+   "score": 49,
+   "adjustedScore": 49,
+   "risk": "medio",
+   "officialUrl": "https://www.rayneo.com/",
+   "minEntry": 279,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": false
   }
  ],
  "manuals": {
   "web-traderepublic-com": {
    "segundaOpinion": {
     "veredicto": "confirmada",
-    "motivo": "Cuenta gratuita con 2,53 % TAE y sin comisiones, regulada y disponible en España",
+    "motivo": "Producto regulado, sin comisiones y disponible para residentes en España",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": true,
-    "explicacion": "Depositar fondos en la cuenta conjunta y recibir el 2,53 % TAE como intereses sin costes adicionales"
+    "explicacion": "Depositar fondos y ganar 2,53 % TAE sin comisiones"
    },
-   "resumen": "Cuenta conjunta gratuita de Trade Republic con 2,53 % TAE sin comisiones. Permite ahorrar y generar intereses sin coste de apertura.",
+   "resumen": "Cuenta conjunta gratuita de Trade Republic con 2,53 % TAE sin comisiones, disponible en España.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Confirmar que la cuenta está disponible en España",
-    "Verificar que la TAE es 2,53 % y que no existen comisiones ocultas",
-    "Revisar que la entidad está autorizada por BaFin y CNMV"
+    "Verificar disponibilidad en España",
+    "Confirmar registro en CNMV",
+    "Revisar que no haya comisiones ocultas",
+    "Comprobar que el TAE es variable",
+    "Asegurarse de cumplir requisitos de verificación de identidad"
    ],
    "pasos": [
     {
      "titulo": "Acceder a la web",
      "detalle": "Abrir https://traderepublic.com/es-es",
-     "tiempo": "1 min"
+     "tiempo": "5 min"
     },
     {
      "titulo": "Registrarse",
      "detalle": "Crear cuenta con correo y datos personales",
-     "tiempo": "3 min"
+     "tiempo": "10 min"
     },
     {
      "titulo": "Verificar identidad",
-     "detalle": "Subir DNI y completar proceso de KYC",
-     "tiempo": "5 min"
+     "detalle": "Subir documentos y esperar confirmación",
+     "tiempo": "15 min"
     },
     {
      "titulo": "Seleccionar cuenta conjunta",
      "detalle": "Elegir la opción de cuenta conjunta gratuita",
-     "tiempo": "1 min"
+     "tiempo": "5 min"
     },
     {
      "titulo": "Depositar fondos",
-     "detalle": "Transferir el importe deseado (puede ser 0 €)",
-     "tiempo": "2 min"
+     "detalle": "Transferir dinero a la cuenta",
+     "tiempo": "5 min"
     },
     {
-     "titulo": "Confirmar intereses",
-     "detalle": "Revisar que la cuenta muestra el 2,53 % TAE",
-     "tiempo": "1 min"
+     "titulo": "Confirmar activación",
+     "detalle": "Verificar que la cuenta aparece activa en el panel",
+     "tiempo": "5 min"
     }
    ],
-   "planDeSalida": "Los fondos y los intereses pueden retirarse en cualquier momento sin penalización ni comisiones adicionales. Si el TAE baja o el producto se cierra, basta con retirar el dinero.",
+   "planDeSalida": "Cuando quieras retirar, haz una transferencia a tu cuenta bancaria; no hay penalizaciones ni comisiones",
    "senalesDeAlarma": [
-    "Reducción del TAE a valores inferiores a 2,53 %",
-    "Aparición de comisiones no anunciadas",
-    "Cierre del producto por parte de la entidad"
+    "Reducción del TAE",
+    "Aparición de comisiones ocultas",
+    "Cierre del producto"
    ],
    "erroresTipicos": [
-    "No comprobar que la cuenta es gratuita",
-    "Asumir que el 2,53 % TAE es fijo",
-    "No revisar las condiciones de retiro"
+    "No comprobar disponibilidad en España",
+    "Ignorar que el TAE es variable",
+    "No leer los términos de servicio"
    ],
-   "fiscalidad": "Los intereses se consideran rendimientos del capital mobiliario y tributan en la base del ahorro del IRPF. Se deben declarar en la declaración de la renta. Se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "Algunas horas para registro y verificación; gestión mínima posterior",
+   "fiscalidad": "Los intereses se consideran rendimientos del capital mobiliario y tributan en la base del ahorro del IRPF; confirmar con asesor fiscal",
+   "tiempoNecesario": "30 min iniciales, 5 min al mes",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": true,
-   "generadoEn": "2026-12-08T18:55:49Z",
+   "generadoEn": "2026-12-16T08:44:45Z",
    "fichaScore": 68
   },
   "web-spri-eus": {
@@ -449,52 +451,6 @@
    "generadoEn": "2026-12-12T02:41:21Z",
    "fichaScore": 57
   },
-  "web-aliasrobotics-com": {
-   "segundaOpinion": {
-    "veredicto": "rechazada",
-    "motivo": "No ofrece participación accionarial ni instrumentos financieros, por lo que no hay retorno económico",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "No existe mecanismo de beneficio económico para inversores"
-   },
-   "resumen": "Alias Robotics es una startup española de ciberseguridad IA que colabora con defensa europea y no ofrece oportunidades de inversión",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar en la web oficial si aparece algún programa de inversión o participación",
-    "Consultar la página de CNMV para confirmar que no está registrada como entidad financiera",
-    "Revisar comunicados oficiales o prensa reciente para detectar cambios en la política de participación"
-   ],
-   "pasos": [
-    {
-     "titulo": "Seguir noticias",
-     "detalle": "Suscribirse a boletines y seguir la página oficial y medios especializados para detectar nuevas oportunidades",
-     "tiempo": "1 hora/mes"
-    },
-    {
-     "titulo": "Aplicar a empleo",
-     "detalle": "Buscar ofertas de empleo en la empresa para participar indirectamente en sus proyectos",
-     "tiempo": "2-3 horas"
-    }
-   ],
-   "planDeSalida": "No aplica, ya que no hay beneficio económico ni inversión",
-   "senalesDeAlarma": [
-    "Anuncio de programa de inversión o participación accionarial",
-    "Cambios en la política de participación de la empresa"
-   ],
-   "erroresTipicos": [
-    "Invertir dinero en programas no anunciados",
-    "Compartir datos sensibles o claves con terceros no oficiales"
-   ],
-   "fiscalidad": "No hay ingresos, por lo que no hay implicaciones fiscales. Se recomienda confirmar con un asesor fiscal en caso de recibir algún beneficio inesperado",
-   "tiempoNecesario": "1-2 horas al mes",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": true,
-   "generadoEn": "2026-12-13T09:14:11Z",
-   "fichaScore": 52
-  },
   "web-busup-com": {
    "segundaOpinion": {
     "veredicto": "rechazada",
@@ -546,17 +502,80 @@
    "webLeida": true,
    "generadoEn": "2026-12-15T15:34:48Z",
    "fichaScore": 60
+  },
+  "web-chatgpt-com": {
+   "segundaOpinion": {
+    "veredicto": "confirmada",
+    "motivo": "No costes y solo riesgo de privacidad",
+    "contradicciones": []
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "No hay mecanismo de ganancia económica"
+   },
+   "resumen": "Dot de ChatGPT permite organizar un amigo invisible automatizando emparejamientos y recordatorios. Es una herramienta de productividad sin coste.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Ver que tienes acceso a ChatGPT con la función Dot",
+    "Reunir consentimiento explícito de los participantes para compartir datos",
+    "Confirmar que el envío de mensajes automatizados no viola la política de WhatsApp"
+   ],
+   "pasos": [
+    {
+     "titulo": "Acceder a ChatGPT",
+     "detalle": "Inicia sesión y activa la función Dot",
+     "tiempo": "5 min"
+    },
+    {
+     "titulo": "Preparar lista",
+     "detalle": "Recopila nombres y contactos de los participantes",
+     "tiempo": "10 min"
+    },
+    {
+     "titulo": "Enviar prompt",
+     "detalle": "Introduce el prompt en Dot y genera emparejamientos",
+     "tiempo": "5 min"
+    },
+    {
+     "titulo": "Revisar resultados",
+     "detalle": "Comprueba emparejamientos y normas",
+     "tiempo": "5 min"
+    },
+    {
+     "titulo": "Enviar mensajes",
+     "detalle": "Usa WhatsApp/Telegram para enviar recordatorios automáticos",
+     "tiempo": "10 min"
+    }
+   ],
+   "planDeSalida": "No aplica, ya que no hay beneficios económicos. Se puede dejar de usar cuando ya no sea necesario.",
+   "senalesDeAlarma": [
+    "Violación de privacidad de datos",
+    "Bloqueo de cuenta por WhatsApp",
+    "Errores graves en emparejamientos que requieran intervención manual"
+   ],
+   "erroresTipicos": [
+    "No obtener consentimiento de participantes",
+    "Enviar mensajes sin comprobar cumplimiento de política",
+    "Ignorar errores de emparejamiento"
+   ],
+   "fiscalidad": "No hay ingresos, por lo que no afecta al IRPF. Se recomienda confirmar con asesor fiscal.",
+   "tiempoNecesario": "≈35 minutos",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": true,
+   "generadoEn": "2026-12-16T08:44:47Z",
+   "fichaScore": 50
   }
  },
  "ai": {
-  "used": 1,
+  "used": 2,
   "errors": [],
   "calls": {
-   "groq": 1
+   "groq": 2
   }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-15T15:34:48Z",
+  "at": "2026-12-16T08:44:47Z",
   "status": 200
  }
 }
