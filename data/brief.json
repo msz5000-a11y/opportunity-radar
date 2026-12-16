@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T02:37:25Z",
- "checkedAt": "2026-12-16T05:55:10Z",
- "attemptedAt": "2026-12-16T05:55:10Z",
+ "generatedAt": "2026-12-16T06:43:23Z",
+ "checkedAt": "2026-12-16T06:43:23Z",
+ "attemptedAt": "2026-12-16T06:43:23Z",
  "spend": {
   "date": "2026-12-16",
   "usd": 0.0
@@ -33,13 +33,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-15T11:59:21Z",
-   "checkedAt": "2026-12-15T11:59:21Z",
+   "generatedAt": "2026-12-16T06:43:23Z",
+   "checkedAt": "2026-12-16T06:43:23Z",
    "ok": true,
    "error": null,
-   "fingerprint": "994dccf8cef0b601",
+   "fingerprint": "61d94c4170b3ae32",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -48,218 +48,159 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 10,
+    "startups": 6,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 25
+    "extra": 20
    },
-   "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 2 oportunidades más.",
-   "descartado": "Se han descartado memecoins, movimientos bruscos de criptomonedas sin fundamentales, plataformas de trading sin licencia y acciones cíclicas (navieras/petróleo) con trampas de valor.",
+   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
+   "descartado": "Descartadas todas las criptomonedas volátiles del pulso por superar tu perfil de riesgo, la subvención municipal de Montilla por ser exclusiva de Córdoba y las acciones cíclicas por encontrarse en fase correctiva de mercado.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st1",
+       "ref": "st3",
        "titulo": "Bono Microwd 2026 en Startupxplore",
-       "resumen": "Emisión de bonos de impacto social que financian microcréditos para mujeres emprendedoras en Latinoamérica.",
-       "por_que": "Encaja exactamente con tu ticket máximo de 1.000 € y ofrece un rendimiento fijo por cupón en una plataforma regulada en España.",
+       "resumen": "Emisión de bonos de deuda corporativa para microcréditos con rentabilidad anual fija del 10 %.",
+       "por_que": "Encaja exactamente con tu límite de 1.000 € por inversión y ofrece cupón fijo en una plataforma supervisada por la CNMV.",
        "pasos": [
-        "Regístrate y verifica tu perfil en la plataforma regulada Startupxplore.",
-        "Revisa el documento informativo del bono y sus garantías.",
-        "Invierte 1.000 € directamente desde tu móvil mediante transferencia o tarjeta.",
-        "Recibe los cupones periódicos fijados en la oferta."
+        "Regístrate y verifica tu identidad en Startupxplore desde el móvil.",
+        "Revisa el folleto informativo y los términos del bono Microwd 2026.",
+        "Suscribe el ticket mínimo de 1.000 € si aceptas el plazo y riesgo de emisor."
        ],
-       "coste": "1.000 € (ticket mínimo)",
+       "coste": "1.000 €",
        "plazo": "2028-03-02",
-       "potencial": "Cupón anual del 10 % con rentabilidad fija pactada",
+       "potencial": "Cupón anual fijo del 10 % hasta el vencimiento.",
        "riesgos": [
-        "Riesgo de impago o mora de la cartera de microcréditos",
-        "Falta de liquidez del bono antes del vencimiento"
+        "Riesgo de impago o quiebra del emisor (Microwd).",
+        "Falta de liquidez en mercado secundario hasta el vencimiento.",
+        "Riesgo operativo y de divisa en microcréditos internacionales."
        ],
-       "confianza": "alta",
+       "confianza": "media",
        "datos": {
         "Plataforma": "Startupxplore",
         "Ticket mínimo": "1.000 €",
         "Tipo": "bono",
         "Cierre": "2028-03-02",
-        "Completado": "18.9 %",
-        "Tipo de activo": "Bono",
-        "Cupón anual": "10 %"
+        "Completado": "20.1 %",
+        "Cupón": "10 %"
        },
        "fuentes": [
         "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
        ],
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-      },
-      {
-       "ref": "st6",
-       "titulo": "Myogene Therapeutics en Capital Cell",
-       "resumen": "Biotech que desarrolla terapia génica para regenerar el músculo cardíaco tras un infarto de miocardio.",
-       "por_que": "Permite entrar en biotecnología de alto impacto con tu ticket máximo en Capital Cell, plataforma regulada por la CNMV.",
-       "pasos": [
-        "Crea tu cuenta en la plataforma Capital Cell.",
-        "Descarga el deck de inversión y los datos de valoración pre-money (3 M€).",
-        "Completa la aportación de 1.000 € desde tu smartphone.",
-        "Sigue los hitos clínicos previstos hasta la venta o salida en 2032."
-       ],
-       "coste": "1.000 € (ticket mínimo)",
-       "plazo": "Quedan 60 días",
-       "potencial": "Revalorización multiplicadora si se valida la terapia y se vende a una farmacéutica",
-       "riesgos": [
-        "Riesgo total de pérdida del capital por fallo en ensayos clínicos",
-        "Plazo largo de iliquidez (horizonte a 2032)"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Plataforma": "Capital Cell",
-        "Ticket mínimo": "1.000 €",
-        "Tipo": "acciones",
-        "Cierre": "quedan 60 días",
-        "Completado": "66.9 %",
-        "Valoración pre-money": "3.000.000 €"
-       },
-       "fuentes": [
-        "https://capitalcell.com/campaign/myogene-therapeutics/"
-       ],
-       "enlace": "https://capitalcell.com/campaign/myogene-therapeutics/"
       }
      ],
-     "nota": "Se descartan rondas sin límite de ticket claro o con tickets superiores a tu máximo de 1.000 €."
+     "nota": "Descartadas rondas de capital riesgo puro sin ticket publicado o con cierre inminente; priorizamos renta fija regulada con tu límite de ticket."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl4",
-       "titulo": "Calculate Fuel (Calculadora de margen neto para repartidores y VTC)",
-       "resumen": "Aplicación sencilla que calcula el gasto real de combustible y beneficio de un trayecto antes de aceptarlo en plataformas de reparto o VTC.",
-       "por_que": "Ideal para montar desde el móvil usando herramientas no-code como FlutterFlow o Glide sin saber programar, resolviendo un problema directo de autónomos y gig-workers en España.",
+       "ref": "cl20",
+       "titulo": "Agencia de AEO / GEO (AEO Engine)",
+       "resumen": "Servicio de optimización para que marcas aparezcan recomendadas en respuestas de ChatGPT, Claude y Gemini.",
+       "por_que": "Factura más de 200.000 $/mes fuera y en España casi nadie ofrece AEO de forma especializada. Puedes gestionarlo desde el móvil con servicios de consultoría.",
        "pasos": [
-        "Diseña la estructura de cálculo en una hoja de Google Sheets desde el móvil.",
-        "Crea la app visual usando Glide o Softr adaptada a las tarifas de gasolina españolas.",
-        "Valida la app gratis con repartidores de tu zona en Riba-roja y Valencia.",
-        "Monetiza con una suscripción mensual de 2,99 €/mes."
+        "Crea una oferta de auditoría AEO para comercios o marcas medianas españolas.",
+        "Audita manualmente menciones en ChatGPT y Perplexity usando plantillas.",
+        "Ofrece planes mensuales de generación de fuentes y optimización de contenido.",
+        "Apóyate en redactores freelance si la carga de trabajo aumenta."
        ],
-       "coste": "500 € - 1.000 € (para herramientas no-code o diseño freelance)",
+       "coste": "100 € - 300 € (web básica y dominio)",
        "plazo": "sin plazo",
-       "potencial": "Ingresos recurrentes (MRR) mediante suscripción micro a miles de repartidores",
+       "potencial": "Captar 3 a 5 clientes con cuotas mensuales de 500 € a 1.000 €.",
        "riesgos": [
-        "Competencia con aplicaciones gratuitas de cálculo de rutas",
-        "Resistencia a pagar suscripción mensual por parte del usuario final"
+        "Cambios en los algoritmos de síntesis de las IA generativas.",
+        "Dificultad inicial para educar al cliente local sobre el valor del AEO.",
+        "Entrada rápida de agencias de SEO tradicionales al nicho."
        ],
        "confianza": "media",
        "datos": {
-        "Fuente": "Ideas del radar",
-        "País de origen": "Kenya",
-        "Coste MVP": "500 € - 1.000 €",
-        "Complejidad técnica": "Baja (No-Code)",
-        "Mercado objetivo": "Conductores Uber/Cabify y repartidores Glovo/UberEats en España"
+        "Fuente": "TrustMRR (ingresos verificados)",
+        "Ingresos 30 días": "203.850 $",
+        "Ingresos verificados": "203.850 $/mes",
+        "MRR": "189.412 $",
+        "Dificultad técnica": "Baja (no requiere código)"
        },
        "fuentes": [
-        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+        "https://trustmrr.com/startup/aeo-engine"
        ],
-       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+       "enlace": "https://trustmrr.com/startup/aeo-engine"
       },
       {
-       "ref": "cl2",
-       "titulo": "Fly Media (Agencia/SaaS de contenido animado con IA para marcas)",
-       "resumen": "Estudio o herramienta que automatiza la creación de vídeos cortos animados sin rostro humano para TikTok e Instagram.",
-       "por_que": "Puedes operarlo al 100 % desde el móvil contratando prompts o servicios en Fiverr/Upwork y gestionando las cuentas de marcas locales.",
+       "ref": "cl25",
+       "titulo": "Red de clipping y contenido UGC (Clipster)",
+       "resumen": "Marketplace que conecta creadores de clips cortos para TikTok e Instagram con marcas y artistas.",
+       "por_que": "Opera con 176.000 $/mes de facturación. No necesitas programar: puedes validar como intermediario gestionando creadores y marcas por mensajería.",
        "pasos": [
-        "Selecciona 2 o 3 herramientas de vídeo con IA accesibles desde navegador móvil (Luma, Runway, HeyGen).",
-        "Ofrece a pequeños negocios o canales temáticos paquetes de 10 vídeos/mes.",
-        "Subcontrata la edición fina si es necesario a un freelance.",
-        "Cobra una cuota fija mensual por gestión de contenido."
+        "Contacta por redes con editores de vídeo y creadores de contenido emergentes.",
+        "Presenta a pymes y creadores locales un paquete de distribución masiva de cortes.",
+        "Coordina las entregas y pagos desde herramientas en la nube y móvil.",
+        "Cobra una comisión por campaña o por visualizaciones generadas."
        ],
-       "coste": "1.000 € - 1.500 € (suscripciones a IA y delegación de tareas)",
+       "coste": "0 € - 200 €",
        "plazo": "sin plazo",
-       "potencial": "Facturación recurrente cobrando entre 300 € y 600 € al mes por cliente",
+       "potencial": "Márgenes del 20 % al 35 % por campaña gestionada.",
        "riesgos": [
-        "Cambios en los algoritmos de redes sociales",
-        "Facilidad de replicación por parte de la competencia"
+        "Dependencia de las políticas de monetización y derechos en TikTok e Instagram.",
+        "Deserción de creadores que intenten contactar directo con la marca.",
+        "Variabilidad en la viralidad del contenido."
        ],
        "confianza": "media",
        "datos": {
-        "Fuente": "Ideas del radar",
-        "País de origen": "Brasil",
-        "Coste MVP": "1.000 € - 1.500 €",
-        "Operativa": "100 % Móvil / Delegada",
-        "Canal principal": "TikTok, Instagram Reels, YouTube Shorts"
+        "Fuente": "TrustMRR (ingresos verificados)",
+        "Ingresos 30 días": "176.737 $",
+        "Ingresos verificados": "176.737 $/mes",
+        "Dificultad técnica": "Nula (gestión y acuerdos)"
        },
        "fuentes": [
-        "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
+        "https://trustmrr.com/startup/clipster"
        ],
-       "enlace": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
+       "enlace": "https://trustmrr.com/startup/clipster"
       }
      ],
-     "nota": "Se descartan proyectos que requieren grandes infraestructuras de ingeniería o presupuestos superiores a 2.000 €."
+     "nota": "Seleccionados modelos de servicio y agencia apoyados en IA que no exigen inversión en desarrollo informático ni ordenador."
     },
     "accion": {
      "picks": [],
-     "nota": "Ninguna acción de la lista cumple los criterios: la mayoría son navieras/petroleras cíclicas en máximos donde el PER bajo es engañoso, y ninguna presenta una señal clara de ruptura técnica confirmada con buen ratio riesgo/beneficio."
+     "nota": "Ninguna acción convence hoy. El S&P 500 está por debajo de su media de 200 días (modo defensivo / Risk-Off), ningún candidato muestra señal técnica de ruptura y la mayoría de valores con múltiplos bajos son cíclicas marítimas o petroleras en pico de ciclo."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No hay convocatorias públicas de la BDNS recogidas hoy que encajen específicamente con tu perfil y ubicación en la Comunitat Valenciana."
+     "nota": "No constan hoy convocatorias estatales ni autonómicas en concurrencia competitiva abiertas en la BDNS para personas físicas o autónomos en la Comunitat Valenciana."
     },
     "extra": {
      "picks": [
       {
-       "ref": "in:PLTR:2026-W51",
-       "titulo": "Compras masivas de directivos en Palantir (PLTR)",
-       "resumen": "Directivos de Palantir Technologies han comprado 122,3 M$ en acciones propias en los últimos 30 días.",
-       "por_que": "Las compras masivas de insiders con su propio dinero son una de las señales más fiables de confianza interna en el crecimiento futuro de la empresa.",
+       "ref": "n:9acd51345f1e",
+       "titulo": "Convocatoria REBUILD 2027 para proyectos y startups",
+       "resumen": "Convocatoria abierta para presentar soluciones innovadoras e industrializadas ante inversores y empresas líderes.",
+       "por_que": "Permite acceder a red de contactos e inversores en España sin coste inicial de inscripción.",
        "pasos": [
-        "Añade PLTR a tu lista de seguimiento en tu bróker móvil.",
-        "Analiza si cotiza cerca de niveles de soporte antes de considerar una entrada parcial.",
-        "Establece una orden de stop-loss prudente según tu gestión de riesgo."
+        "Revisa las bases de la convocatoria en el portal oficial.",
+        "Prepara el resumen ejecutivo del proyecto desde tu teléfono.",
+        "Presenta la candidatura antes del 7 de febrero."
        ],
-       "coste": "A partir de 50 € (compra de acciones fraccionadas)",
-       "plazo": "sin plazo",
-       "potencial": "Acompañar la tendencia alcista impulsada por el interés institucional y la directiva",
+       "coste": "0 €",
+       "plazo": "2027-02-07",
+       "potencial": "Visibilidad ante fondos de inversión y socios estratégicos del sector.",
        "riesgos": [
-        "Volatilidad alta en valores tecnológicos de alta valoración",
-        "Corrección general del mercado estadounidense"
+        "Proceso competitivo sin garantía de selección.",
+        "Enfoque sectorial centrado en edificación y sostenibilidad."
        ],
-       "confianza": "alta",
+       "confianza": "baja",
        "datos": {
-        "Volumen insider": "122,3 M$",
-        "Tipo de señal": "Insider Buying",
-        "Nota del radar": "84/100"
+        "Tipo": "Convocatoria / Evento inversor",
+        "Fecha límite": "7 de febrero"
        },
        "fuentes": [
-        "https://finance.yahoo.com/quote/PLTR/insider-transactions"
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFE2WU42bnA0bk43ZVB1Y2s4MzdyNF9oX09OWW95QjQxN052NDMzNXhhTEdKbVJKNEJzWm1hdEJCbEFZaXNxbTl4ekhfU3E0OUNzV1JJanJiOVlLRXVEcktwTFdNWTFxbjREOUtGTkgtT1g3OWZvenZaQUN0cVQtVDlkWk43WHVxWEFHOE5PdGEtUXNCdnNSc09pUmZ5STNEbFJGMGdxdXpGcERPNDNWaElFbEg5VUxCaUVLR0NETW9hMFJaemtJcUhDOVVlbGREc0E?oc=5"
        ],
-       "enlace": "https://finance.yahoo.com/quote/PLTR/insider-transactions"
-      },
-      {
-       "ref": "n:3c33e7561ded",
-       "titulo": "Programa Kit Digital para digitalización y emprendimiento",
-       "resumen": "Convocatoria del Kit Digital que ofrece bonos de hasta 2.000 € para la creación de webs, presencia en internet y herramientas digitales para autónomos.",
-       "por_que": "Te permite financiar al 100 % el desarrollo no-code o la presencia web de tus proyectos de clonación sin gastar de tu capital inicial.",
-       "pasos": [
-        "Accede al portal Acelera Pyme desde el móvil y haz el test de madurez digital.",
-        "Solicita la ayuda del Kit Digital como persona física / autónomo.",
-        "Elige un agente digitalizador homologado para que desarrolle tu web o herramienta."
-       ],
-       "coste": "0 € (ayuda subvencionada hasta 2.000 €)",
-       "plazo": "Convocatoria abierta",
-       "potencial": "Conseguir software y presencia online valorados en 2.000 € a coste cero",
-       "riesgos": [
-        "Retrasos en la tramitación administrativa",
-        "Requisitos formales de justificación"
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Cuantía máxima": "Hasta 2.000 €",
-        "Destinatarios": "Autónomos y microempresas",
-        "Ámbito": "Nacional (España)"
-       },
-       "fuentes": [],
-       "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2ZjZkhkNmZ5WUE0VXY0VjNfMnI2dmFmSXJqMEllaEJlWm5RTVU5NUFOZ3RmM2xCNUk4RkIwdkJVSlBULTNkOGhGWnNDRVdOTzZlTTA3eWNCNk1fdUpMSlpNS0hBd2VTcGxLT1hEdFZSZTBYVmxVV0dhXzFLRzA4TGlCM1ZSdVRkNTk4TFJpUnk3M0pCUG00a3Exd0VnMHd0bFhheA?oc=5"
+       "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFE2WU42bnA0bk43ZVB1Y2s4MzdyNF9oX09OWW95QjQxN052NDMzNXhhTEdKbVJKNEJzWm1hdEJCbEFZaXNxbTl4ekhfU3E0OUNzV1JJanJiOVlLRXVEcktwTFdNWTFxbjREOUtGTkgtT1g3OWZvenZaQUN0cVQtVDlkWk43WHVxWEFHOE5PdGEtUXNCdnNSc09pUmZ5STNEbFJGMGdxdXpGcERPNDNWaElFbEg5VUxCaUVLR0NETW9hMFJaemtJcUhDOVVlbGREc0E?oc=5"
       }
      ],
-     "nota": "Se han seleccionado una señal cuantitativa de compra de directivos y la ayuda del Kit Digital por su utilidad directa para tu capital disponible."
+     "nota": "Descartados movimientos de criptomonedas altamente especulativos y subvenciones locales de fuera de tu comunidad autónoma."
     }
    },
    "descartados_por_validacion": 0
@@ -287,7 +228,7 @@
     "start_tab": "casa"
    },
    "generatedAt": "2026-12-15T11:59:21Z",
-   "checkedAt": "2026-12-15T11:59:21Z",
+   "checkedAt": "2026-12-16T06:43:23Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -2479,13 +2420,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-15T11:59:21Z",
-   "checkedAt": "2026-12-15T11:59:21Z",
+   "generatedAt": "2026-12-16T06:43:23Z",
+   "checkedAt": "2026-12-16T06:43:23Z",
    "ok": true,
    "error": null,
-   "fingerprint": "b2c3fcfbde31a87e",
+   "fingerprint": "2619976cbebbf855",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -2494,77 +2435,47 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 10,
+    "startups": 6,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 25
+    "extra": 20
    },
-   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out, 2 more opportunities.",
-   "descartado": "Discarded cyclical maritime stocks lacking technical breakout signals, and European equity crowdfunding deals exceeding your $1,000 maximum ticket size.",
+   "resumen": "Today for you: no round that fits, 1 idea to clone, no undervalued stock breaking out.",
+   "descartado": "Excluded all 12 stock candidates due to risk-off market conditions and cyclical saturation, along with speculative crypto movers and capital-intensive SaaS clones requiring over $10,000.",
    "secciones": {
     "startups": {
      "picks": [],
-     "nota": "Egypt currently lacks licensed equity crowdfunding platforms for retail investors, and available European platform deals require minimum investments around €1,000 (~$1,080 USD), exceeding your $1,000 maximum ticket limit."
+     "nota": "No picks. Egypt lacks retail-licensed equity crowdfunding frameworks, and European platforms like Startupxplore entail cross-border FX restrictions and accredited investor hurdles that do not fit a $1,000 maximum ticket."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl1",
-       "titulo": "Offline-First Exam Prep App for Egyptian Students",
-       "resumen": "An edtech mobile application delivering offline-accessible practice tests, past exams, and study notes tailored for Egyptian high school (Thanaweya Amma) and university students.",
-       "por_que": "Fits well within your $2,000 budget ($500-$1,500 MVP cost) and solves the high mobile data cost and spotty connectivity challenges faced by millions of Egyptian students.",
-       "pasos": [
-        "Collect public Thanaweya Amma exam archives and answer keys.",
-        "Develop a simple Flutter mobile application with local SQLite database storage.",
-        "Implement micro-payments via Vodafone Cash or InstaPay for premium practice tests.",
-        "Distribute directly via Facebook and Telegram student communities."
-       ],
-       "coste": "$500 - $1,500",
-       "plazo": "sin plazo",
-       "potencial": "High-volume recurring micro-subscriptions across a large student demographic",
-       "riesgos": [
-        "Piracy and free sharing of content on Telegram channels",
-        "Need for frequent curriculum updates",
-        "Low conversion rate from free to paid tiers"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Source": "Ideas del radar",
-        "Origin": "Nigeria",
-        "MVP Cost": "$500 - $1,500",
-        "Target Market": "Thanaweya Amma & Uni Students"
-       },
-       "fuentes": [
-        "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
-       ],
-       "enlace": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
-      },
-      {
        "ref": "cl4",
-       "titulo": "Fuel & Net Margin Calculator for Egyptian Ride-Hailing Drivers",
-       "resumen": "A mobile application that calculates real-time fuel costs and net trip profitability for ride-hailing and delivery drivers (Uber, InDrive, DiDi).",
-       "por_que": "Egypt's large driver fleet experiences frequent fuel price adjustments. An MVP can be built quickly under $1,000 using low-code or simple mobile frameworks.",
+       "titulo": "Net Profit & Fuel Calculator for Gig Drivers in Egypt",
+       "resumen": "A lightweight web app calculating net margins and fuel expense per ride before drivers accept orders on InDrive, Uber, DiDi, or courier platforms.",
+       "por_que": "Repeated fuel price increases in Egypt have squeezed driver margins, creating urgent demand for a quick tool to reject unprofitable trips without complex math.",
        "pasos": [
-        "Build a mobile web app or Android app calculating trip fuel costs based on vehicle mileage.",
-        "Integrate current local fuel prices (Octane 80/92/95) updated automatically.",
-        "Distribute across local ride-hailing driver groups on social media.",
-        "Monetize through unobtrusive ads or partnerships with automotive service providers."
+        "Interview 15–20 active Uber and InDrive drivers in Cairo to gather standard car models, mileage, and platform commission rates.",
+        "Build a lightweight PWA using no-code (Bubble, FlutterFlow, or a simple Next.js template) preloaded with local Egyptian fuel prices.",
+        "Distribute for free across Egyptian driver Facebook and Telegram communities to achieve initial user traction.",
+        "Monetize via affiliate partnerships for car maintenance/spare parts, premium fleet management, or micro-subscriptions."
        ],
-       "coste": "$500 - $1,000",
+       "coste": "$300 – $800 using no-code or a freelance developer",
        "plazo": "sin plazo",
-       "potencial": "High daily active usage and advertising revenue potential",
+       "potencial": "Rapid viral distribution among hundreds of thousands of price-sensitive gig drivers; monetization through automotive services lead-gen.",
        "riesgos": [
-        "Simple logic easily replicated by competitors",
-        "Drivers reluctant to pay direct software fees",
-        "Manual trip data entry required by users"
+        "Local drivers are price-sensitive and may resist paying direct software fees.",
+        "Frequent Egyptian fuel tariff changes require constant data maintenance.",
+        "Ride-hailing apps could eventually build simple net-earnings estimates natively."
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
         "Origin": "Kenya",
-        "MVP Cost": "$500 - $1,000",
-        "Target Market": "Gig-economy drivers in Egypt"
+        "Estimated MVP Cost": "$300 - $800",
+        "Target Audience": "Egyptian ride-hailing and courier drivers",
+        "Inspiration": "Calculate Fuel (Kenya, Lab Innova backed)"
        },
        "fuentes": [
         "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
@@ -2572,75 +2483,79 @@
        "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
       }
      ],
-     "nota": "Both selected cloning ideas require minimal capital ($500-$1,500) and target immediate operational pain points in Egypt."
+     "nota": "Selected Calculate Fuel due to minimal initial setup cost and strong local market fit amidst Egyptian transport inflation."
     },
     "accion": {
      "picks": [],
-     "nota": "None of the stocks on the radar currently show a technical breakout signal ('senal': null). Additionally, top-ranked candidates are highly cyclical maritime and energy stocks where low P/E ratios can be value traps."
+     "nota": "No picks. The broader market is in risk-off mode (S&P 500 trading below its 200-day moving average), none of the candidates show active breakout signals, and the screener is dominated by cyclical marine/energy stocks near cyclical profit peaks."
     },
     "extra": {
-     "picks": [
-      {
-       "ref": "in:PLTR:2026-W51",
-       "titulo": "Palantir (PLTR) Executive Insider Purchases",
-       "resumen": "Company insiders purchased $122.3M worth of PLTR stock out of their own capital over the past 30 days.",
-       "por_que": "Significant insider cluster buying provides a reliable signal of leadership confidence in upcoming performance.",
-       "pasos": [
-        "Review Palantir's latest financial filings and current valuation ratios.",
-        "Wait for technical pullbacks near key support levels before entering.",
-        "Maintain strict position sizing to respect your $2,000 total capital limit."
-       ],
-       "coste": "Flexible (cost per share)",
-       "plazo": "sin plazo",
-       "potencial": "Long-term capital appreciation driven by enterprise AI adoption",
-       "riesgos": [
-        "High premium valuation multiples",
-        "General tech sector volatility",
-        "Short-term price pullback"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Insider Purchases": "$122.3 M",
-        "Time Window": "30 days"
-       },
-       "fuentes": [
-        "https://finance.yahoo.com/quote/PLTR/insider-transactions"
-       ],
-       "enlace": "https://finance.yahoo.com/quote/PLTR/insider-transactions"
-      },
-      {
-       "ref": "n:299c1d3329b7",
-       "titulo": "ElevenLabs Startup Grants for Voice AI",
-       "resumen": "ElevenLabs is offering free API credits to 1,000 startups to integrate realistic AI voice tech into their products.",
-       "por_que": "Allows you to prototype voice AI SaaS or Arabic voice applications without burning cash on API consumption.",
-       "pasos": [
-        "Design a localized voice product concept (e.g., Arabic AI customer support agent).",
-        "Submit an application to the ElevenLabs startup program.",
-        "Build and validate your prototype using free API allocations."
-       ],
-       "coste": "$0 (Grant/Credits)",
-       "plazo": "Open application period",
-       "potencial": "Eliminates initial R&D API expense for voice startup prototyping",
-       "riesgos": [
-        "Credit expiration following initial setup period",
-        "Vendor lock-in on proprietary APIs"
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Benefit": "Free API Credits",
-        "Recipient Goal": "1,000 Startups"
-       },
-       "fuentes": [],
-       "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOUFHWl9DWTdBWEV5Umg1X1FNdGNwMVdiYXlQdEtSa0FNc00yM3FtUlhfZzJpamFmTi01ejFoNGdzSVhVbDJGM2s4R1ZjQWlleXBPNnhwa3RpdVd1djRVU1NtenBfVUVIN29kOGQ1VVFadGFhamJvcHBOeEFzX2FPS09zSnpINHg4VHdUeUFsQ1hsTEJTdk5KMW1FNDJhbGFGUkw1OGU4R3dPYTJaN0pheE5TeTNzNktuWF91R1BGb1dxdUczWmhUY2Y1UUR0QkNoQlFReFdsVVNTY2hZ0gHcAUFVX3lxTFA5QUdaX0NZN0FYRXlSaDVfUU10Y3AxV2JheVB0S1JrQU1zTTIzcW1SWF9nMmlqYWZOLTV6MWg0Z3NJWFVsMkYzazhHVmNBaWV5cE82eHBrdGl1V3V2NFVTU216cF9VRUg3b2Q4ZDVVUVp0YWFqYm9wcE54QXNfYU9LT3NKekg0eDhUd1R5QWxDWGxMQlN2TkoxbUU0MmFsYUZSTDU4ZThHd09hMlo3SmF4TlN5M3M2S25YX3VHUEZvV3F1RzNaaFRjZjVRRHRCQ2hCUVF4V2xVU1NjaFk?oc=5"
-      }
-     ],
-     "nota": "Selected two high-relevance items: executive buying in tech and free API credits for building AI projects."
+     "picks": [],
+     "nota": "No picks. The latest market pulse is heavily skewed towards volatile speculative crypto tokens and Spanish regional events, neither of which match your profile or risk parameters."
     }
    },
    "descartados_por_validacion": 0
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 0,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 1,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 65,
+    "sin_relacion": 37,
+    "directa": 7,
+    "no_para_ti": 11,
+    "cerradas": 10,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2654,10 +2569,11 @@
     "abiertas": 0
    }
   },
-  "casa_historias_ella": {
+  "ayudas_eg": {
    "ok": true,
-   "n": 25,
-   "err": null
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
