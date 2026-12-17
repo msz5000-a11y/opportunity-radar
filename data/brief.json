@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-17T10:17:11Z",
- "checkedAt": "2026-12-17T10:17:11Z",
- "attemptedAt": "2026-12-17T10:17:11Z",
+ "checkedAt": "2026-12-17T12:57:13Z",
+ "attemptedAt": "2026-12-17T12:57:13Z",
  "spend": {
   "date": "2026-12-17",
   "usd": 0.0
@@ -220,7 +220,7 @@
    },
    "casa": {
     "generatedAt": "2026-12-17T10:17:11Z",
-    "checkedAt": "2026-12-17T10:17:11Z",
+    "checkedAt": "2026-12-17T12:57:13Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -228,14 +228,14 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 1,
-     "sin_caso": 0,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He buscado opciones que aprovechen tu ubicación en Riba-roja y tus habilidades creativas; he descartado ideas de reventa de productos físicos con mucho stock para minimizar tu riesgo financiero inicial.",
+    "nota": "He descartado ideas de reventa de productos físicos con stock alto por tu límite de capital y he priorizado servicios que aprovechan tu experiencia inmobiliaria y creativa.",
     "oportunidades_locales": [
      {
       "titulo": "Summit Emprende CV",
@@ -258,7 +258,7 @@
      {
       "id": "ccc516250",
       "fecha": "2026-12-17T10:17:11Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de 'Food Styling' y Fotografía Gastronómica para Negocios Locales",
       "gancho": "Ayuda a restaurantes y productores de Riba-roja a vender más con fotos profesionales hechas en casa.",
       "que_es": "Utiliza tus habilidades en cocina y diseño para preparar platos, estilizarlos y fotografiarlos para redes sociales o menús digitales. Es un servicio B2B que permite a pequeños negocios mejorar su imagen sin contratar grandes agencias.",
@@ -311,7 +311,7 @@
      {
       "id": "c014aa130",
       "fecha": "2026-12-17T10:17:11Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Consultoría de 'Home Staging' Virtual y Asesoría de Venta Inmobiliaria",
       "gancho": "Ayuda a propietarios a vender sus casas más rápido mediante la transformación digital de sus espacios.",
       "que_es": "Ofreces un servicio donde, a partir de fotos de una vivienda vacía o anticuada, creas renders o decoraciones virtuales para que el cliente vea el potencial real del inmueble. Es ideal para inmobiliarias que quieren destacar sus anuncios.",
