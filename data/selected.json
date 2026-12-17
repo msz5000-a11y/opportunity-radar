@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:50:46Z",
+ "generatedAt": "2026-12-17T10:12:09Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 141,
+ "studied": 143,
  "selected": [],
  "nearMisses": [
   {
@@ -127,14 +127,14 @@
    "hasManual": true
   },
   {
-   "id": "web-near-org",
-   "name": "NEAR Post‑Quantum Key Upgrade",
-   "category": "cripto",
-   "score": 49,
-   "adjustedScore": 49,
+   "id": "web-lidl-es",
+   "name": "Miniimpresora Tronic 14,99 € (Lidl)",
+   "category": "ia_tecnologia",
+   "score": 50,
+   "adjustedScore": 50,
    "risk": "medio",
-   "officialUrl": "https://near.org",
-   "minEntry": 0,
+   "officialUrl": "https://www.lidl.es",
+   "minEntry": 14.99,
    "canLoseAll": false,
    "checks": {
     "nota": false,
@@ -155,14 +155,14 @@
    "hasManual": false
   },
   {
-   "id": "web-rayneo-com",
-   "name": "Gafas AR/XR RayNeo GT (oferta 279 €)",
-   "category": "ia_tecnologia",
+   "id": "web-near-org",
+   "name": "NEAR Post‑Quantum Key Upgrade",
+   "category": "cripto",
    "score": 49,
    "adjustedScore": 49,
    "risk": "medio",
-   "officialUrl": "https://www.rayneo.com/",
-   "minEntry": 279,
+   "officialUrl": "https://near.org",
+   "minEntry": 0,
    "canLoseAll": false,
    "checks": {
     "nota": false,
@@ -625,7 +625,7 @@
   "calls": {}
  },
  "geminiDiagnostic": {
-  "at": "2026-12-17T01:50:46Z",
+  "at": "2026-12-17T10:12:09Z",
   "status": 200
  }
 }
