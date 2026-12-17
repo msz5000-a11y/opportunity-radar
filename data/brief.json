@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-17T02:16:31Z",
- "checkedAt": "2026-12-17T05:46:23Z",
- "attemptedAt": "2026-12-17T05:46:23Z",
+ "generatedAt": "2026-12-17T06:34:49Z",
+ "checkedAt": "2026-12-17T06:34:49Z",
+ "attemptedAt": "2026-12-17T06:34:49Z",
  "spend": {
   "date": "2026-12-17",
   "usd": 0.0
@@ -33,11 +33,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-16T06:43:23Z",
-   "checkedAt": "2026-12-16T06:43:23Z",
+   "generatedAt": "2026-12-17T06:34:49Z",
+   "checkedAt": "2026-12-17T06:34:49Z",
    "ok": true,
    "error": null,
-   "fingerprint": "61d94c4170b3ae32",
+   "fingerprint": "e2e89cad51990ada",
    "provider": "gemini",
    "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
@@ -48,34 +48,35 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 6,
+    "startups": 10,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 20
+    "extra": 17
    },
-   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
-   "descartado": "Descartadas todas las criptomonedas volátiles del pulso por superar tu perfil de riesgo, la subvención municipal de Montilla por ser exclusiva de Córdoba y las acciones cíclicas por encontrarse en fase correctiva de mercado.",
+   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 1 idea para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
+   "descartado": "Descartadas todas las acciones por ausencia de señal de ruptura en entorno risk-off, las startups biotecnológicas ilíquidas a 10 años y los tokens de alta volatilidad sin tracción contrastada.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st3",
-       "titulo": "Bono Microwd 2026 en Startupxplore",
-       "resumen": "Emisión de bonos de deuda corporativa para microcréditos con rentabilidad anual fija del 10 %.",
-       "por_que": "Encaja exactamente con tu límite de 1.000 € por inversión y ofrece cupón fijo en una plataforma supervisada por la CNMV.",
+       "ref": "st5",
+       "titulo": "Bono Microwd 2026 (Startupxplore)",
+       "resumen": "Emisión de bonos de impacto social orientados a microcréditos a mujeres emprendedoras en Latinoamérica, a través de plataforma regulada por la CNMV.",
+       "por_que": "Encaja exactamente con tu límite de 1.000 € de ticket máximo y tu perfil de riesgo medio, al tratarse de renta fija con cupón predefinido frente a la incertidumbre del capital riesgo puro.",
        "pasos": [
-        "Regístrate y verifica tu identidad en Startupxplore desde el móvil.",
-        "Revisa el folleto informativo y los términos del bono Microwd 2026.",
-        "Suscribe el ticket mínimo de 1.000 € si aceptas el plazo y riesgo de emisor."
+        "Crear o acceder a tu cuenta de inversor acreditado en Startupxplore.",
+        "Revisar el folleto de emisión y condiciones del bono Microwd 2026.",
+        "Comprobar el calendario de pago de intereses y amortización.",
+        "Suscribir el ticket mínimo permitido de 1.000 € antes del cierre."
        ],
        "coste": "1.000 €",
        "plazo": "2028-03-02",
-       "potencial": "Cupón anual fijo del 10 % hasta el vencimiento.",
+       "potencial": "Cupón anual del 10 %",
        "riesgos": [
-        "Riesgo de impago o quiebra del emisor (Microwd).",
-        "Falta de liquidez en mercado secundario hasta el vencimiento.",
-        "Riesgo operativo y de divisa en microcréditos internacionales."
+        "Riesgo de impago o retraso de la entidad emisora",
+        "Iliquidez hasta la fecha de vencimiento",
+        "Riesgo divisa/operativo indirecto en microcréditos"
        ],
        "confianza": "media",
        "datos": {
@@ -83,8 +84,8 @@
         "Ticket mínimo": "1.000 €",
         "Tipo": "bono",
         "Cierre": "2028-03-02",
-        "Completado": "20.1 %",
-        "Cupón": "10 %"
+        "Completado": "20.7 %",
+        "Cupón": "10%"
        },
        "fuentes": [
         "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
@@ -92,115 +93,84 @@
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
       }
      ],
-     "nota": "Descartadas rondas de capital riesgo puro sin ticket publicado o con cierre inminente; priorizamos renta fija regulada con tu límite de ticket."
+     "nota": "Se descartan las rondas biotecnológicas de Capital Cell por exigir horizonte hasta 2032-2034 e implicar un riesgo excesivamente alto para tu perfil moderado."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl20",
-       "titulo": "Agencia de AEO / GEO (AEO Engine)",
-       "resumen": "Servicio de optimización para que marcas aparezcan recomendadas en respuestas de ChatGPT, Claude y Gemini.",
-       "por_que": "Factura más de 200.000 $/mes fuera y en España casi nadie ofrece AEO de forma especializada. Puedes gestionarlo desde el móvil con servicios de consultoría.",
+       "ref": "cl28",
+       "titulo": "Marketplace de venta directa de fotos de eventos (modelo ZebraSnap)",
+       "resumen": "Plataforma web donde fotógrafos locales suben imágenes tomadas en competiciones deportivas, fallas o fiestas populares y los participantes las compran al instante.",
+       "por_que": "Puedes lanzarlo en la Comunidad Valenciana subcontratando el montaje técnico o mediante herramientas sin código (no-code), gestionando la relación comercial desde el móvil.",
        "pasos": [
-        "Crea una oferta de auditoría AEO para comercios o marcas medianas españolas.",
-        "Audita manualmente menciones en ChatGPT y Perplexity usando plantillas.",
-        "Ofrece planes mensuales de generación de fuentes y optimización de contenido.",
-        "Apóyate en redactores freelance si la carga de trabajo aumenta."
+        "Montar una tienda básica con pasarela de pago usando herramientas no-code (como Bubble o Shopify)",
+        "Acordar con 2 o 3 fotógrafos locales la cobertura de una carrera popular o fiesta de la comarca",
+        "Distribuir códigos QR entre participantes para que localicen y compren sus fotos al momento",
+        "Cobrar una comisión por cada descarga fotográfica procesada"
        ],
-       "coste": "100 € - 300 € (web básica y dominio)",
+       "coste": "300 € - 800 € (dominio, web no-code y marketing local)",
        "plazo": "sin plazo",
-       "potencial": "Captar 3 a 5 clientes con cuotas mensuales de 500 € a 1.000 €.",
+       "potencial": "Ingresos recurrentes por comisión por evento (15-25 % del valor de la foto)",
        "riesgos": [
-        "Cambios en los algoritmos de síntesis de las IA generativas.",
-        "Dificultad inicial para educar al cliente local sobre el valor del AEO.",
-        "Entrada rápida de agencias de SEO tradicionales al nicho."
+        "Falta de acuerdos iniciales con fotógrafos",
+        "Resistencia al pago si las fotos no tienen suficiente calidad",
+        "Gestión del cumplimiento de protección de datos e imagen"
        ],
        "confianza": "media",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "203.850 $",
-        "Ingresos verificados": "203.850 $/mes",
-        "MRR": "189.412 $",
-        "Dificultad técnica": "Baja (no requiere código)"
+        "Ingresos 30 días": "107.299 $",
+        "Facturación referencia": "107.299 $ en 30 días",
+        "Dificultad técnica": "Baja (viable sin código)"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/aeo-engine"
+        "https://trustmrr.com/startup/zebrasnap"
        ],
-       "enlace": "https://trustmrr.com/startup/aeo-engine"
-      },
-      {
-       "ref": "cl25",
-       "titulo": "Red de clipping y contenido UGC (Clipster)",
-       "resumen": "Marketplace que conecta creadores de clips cortos para TikTok e Instagram con marcas y artistas.",
-       "por_que": "Opera con 176.000 $/mes de facturación. No necesitas programar: puedes validar como intermediario gestionando creadores y marcas por mensajería.",
-       "pasos": [
-        "Contacta por redes con editores de vídeo y creadores de contenido emergentes.",
-        "Presenta a pymes y creadores locales un paquete de distribución masiva de cortes.",
-        "Coordina las entregas y pagos desde herramientas en la nube y móvil.",
-        "Cobra una comisión por campaña o por visualizaciones generadas."
-       ],
-       "coste": "0 € - 200 €",
-       "plazo": "sin plazo",
-       "potencial": "Márgenes del 20 % al 35 % por campaña gestionada.",
-       "riesgos": [
-        "Dependencia de las políticas de monetización y derechos en TikTok e Instagram.",
-        "Deserción de creadores que intenten contactar directo con la marca.",
-        "Variabilidad en la viralidad del contenido."
-       ],
-       "confianza": "media",
-       "datos": {
-        "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "176.737 $",
-        "Ingresos verificados": "176.737 $/mes",
-        "Dificultad técnica": "Nula (gestión y acuerdos)"
-       },
-       "fuentes": [
-        "https://trustmrr.com/startup/clipster"
-       ],
-       "enlace": "https://trustmrr.com/startup/clipster"
+       "enlace": "https://trustmrr.com/startup/zebrasnap"
       }
      ],
-     "nota": "Seleccionados modelos de servicio y agencia apoyados en IA que no exigen inversión en desarrollo informático ni ordenador."
+     "nota": "Descartados los modelos de infraestructura compleja de IA o chip design que requieren perfiles de ingeniería avanzada o presupuestos que superan ampliamente tu capital disponible."
     },
     "accion": {
      "picks": [],
-     "nota": "Ninguna acción convence hoy. El S&P 500 está por debajo de su media de 200 días (modo defensivo / Risk-Off), ningún candidato muestra señal técnica de ruptura y la mayoría de valores con múltiplos bajos son cíclicas marítimas o petroleras en pico de ciclo."
+     "nota": "Ninguna acción de la lista presenta señal técnica de ruptura alcista. Además, el mercado general cotiza bajo su media móvil de 200 días (modo defensivo) y la mayoría de candidatas baratas son cíclicas de transporte de petróleo/gas en riesgo de techo de ciclo."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No constan hoy convocatorias estatales ni autonómicas en concurrencia competitiva abiertas en la BDNS para personas físicas o autónomos en la Comunitat Valenciana."
+     "nota": "No constan hoy convocatorias abiertas en el radar con concurrencia competitiva válidas para personas físicas o microempresas en tu zona geográfica."
     },
     "extra": {
      "picks": [
       {
-       "ref": "n:9acd51345f1e",
-       "titulo": "Convocatoria REBUILD 2027 para proyectos y startups",
-       "resumen": "Convocatoria abierta para presentar soluciones innovadoras e industrializadas ante inversores y empresas líderes.",
-       "por_que": "Permite acceder a red de contactos e inversores en España sin coste inicial de inscripción.",
+       "ref": "n:720dfc02c930",
+       "titulo": "Programa de puntos para airdrop de Saturn y Zest",
+       "resumen": "Campaña de fidelización e interacción en protocolos DeFi para acumular puntos canjeables por futuros tokens del proyecto.",
+       "por_que": "Permite participar en el ecosistema cripto desde el móvil y sin arriesgar capital en compras especulativas.",
        "pasos": [
-        "Revisa las bases de la convocatoria en el portal oficial.",
-        "Prepara el resumen ejecutivo del proyecto desde tu teléfono.",
-        "Presenta la candidatura antes del 7 de febrero."
+        "Instalar una billetera móvil compatible y acceder a los canales oficiales",
+        "Comprobar las tareas de la campaña de puntos requeridas",
+        "Completar interacciones básicas sin comprometer fondos significativos",
+        "Seguir anuncios oficiales sobre la fecha de distribución del token"
        ],
-       "coste": "0 €",
-       "plazo": "2027-02-07",
-       "potencial": "Visibilidad ante fondos de inversión y socios estratégicos del sector.",
+       "coste": "0 € (solo comisiones de red mínimas si aplican)",
+       "plazo": "sin plazo",
+       "potencial": "Recepción de tokens gratuitos si el proyecto lanza airdrop oficial",
        "riesgos": [
-        "Proceso competitivo sin garantía de selección.",
-        "Enfoque sectorial centrado en edificación y sostenibilidad."
+        "Que los puntos acumulados no garanticen asignación económica real",
+        "Riesgo de phishing si no se usan los enlaces oficiales"
        ],
-       "confianza": "baja",
+       "confianza": "media",
        "datos": {
-        "Tipo": "Convocatoria / Evento inversor",
-        "Fecha límite": "7 de febrero"
+        "Categoría": "Airdrop / Web3",
+        "Inversión requerida": "0 €"
        },
        "fuentes": [
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFE2WU42bnA0bk43ZVB1Y2s4MzdyNF9oX09OWW95QjQxN052NDMzNXhhTEdKbVJKNEJzWm1hdEJCbEFZaXNxbTl4ekhfU3E0OUNzV1JJanJiOVlLRXVEcktwTFdNWTFxbjREOUtGTkgtT1g3OWZvenZaQUN0cVQtVDlkWk43WHVxWEFHOE5PdGEtUXNCdnNSc09pUmZ5STNEbFJGMGdxdXpGcERPNDNWaElFbEg5VUxCaUVLR0NETW9hMFJaemtJcUhDOVVlbGREc0E?oc=5"
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVW95cW5mV1BTUi1FVWt6b3dON3JHcUN0OHhCUzJGR0NDYmd5UWZwd1I3MWJNbEFzX05sTFp1dXhvcnk4OFVmVC1oMW82Ri04LUNnMldjX0VQQmU2dDFMbnRyd3dmU3otSGR6MV9PbTdWWmF6a01sRkFzTTBYc0QtQlhNYi1yQ3phR2ZRano3MA?oc=5"
        ],
-       "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFE2WU42bnA0bk43ZVB1Y2s4MzdyNF9oX09OWW95QjQxN052NDMzNXhhTEdKbVJKNEJzWm1hdEJCbEFZaXNxbTl4ekhfU3E0OUNzV1JJanJiOVlLRXVEcktwTFdNWTFxbjREOUtGTkgtT1g3OWZvenZaQUN0cVQtVDlkWk43WHVxWEFHOE5PdGEtUXNCdnNSc09pUmZ5STNEbFJGMGdxdXpGcERPNDNWaElFbEg5VUxCaUVLR0NETW9hMFJaemtJcUhDOVVlbGREc0E?oc=5"
+       "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVW95cW5mV1BTUi1FVWt6b3dON3JHcUN0OHhCUzJGR0NDYmd5UWZwd1I3MWJNbEFzX05sTFp1dXhvcnk4OFVmVC1oMW82Ri04LUNnMldjX0VQQmU2dDFMbnRyd3dmU3otSGR6MV9PbTdWWmF6a01sRkFzTTBYc0QtQlhNYi1yQ3phR2ZRano3MA?oc=5"
       }
      ],
-     "nota": "Descartados movimientos de criptomonedas altamente especulativos y subvenciones locales de fuera de tu comunidad autónoma."
+     "nota": "Se descartan activos con subidas repentinas (como o1.exchange o Falcon Finance) por considerarse movimientos de alta volatilidad y riesgo de trampa de liquidez."
     }
    },
    "descartados_por_validacion": 0
@@ -227,13 +197,13 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-15T11:59:21Z",
-   "checkedAt": "2026-12-16T06:43:23Z",
+   "generatedAt": "2026-12-17T06:34:49Z",
+   "checkedAt": "2026-12-17T06:34:49Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -246,7 +216,7 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 25
+    "extra": 17
    },
    "casa": {
     "generatedAt": "2026-12-17T02:16:31Z",
@@ -2377,14 +2347,14 @@
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "Se han excluido el resto de secciones (startups, clonar, acciones, extra) para ajustarse estrictamente al filtro de ayudas solicitado por el perfil.",
+   "descartado": "Se han omitido el resto de secciones por configuración de tu perfil y no se añaden ayudas sin convocatoria abierta oficial confirmada.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "Se filtran propuestas estatales permanentes y de digitalización por no haber convocatorias locales de concurrencia competitiva cargadas hoy en la base de datos."
+     "nota": "Actualmente no hay convocatorias abiertas en concurrencia competitiva en la base de datos oficial para emprendimiento o personas físicas en la Comunitat Valenciana."
     }
    },
-   "descartados_por_validacion": 2
+   "descartados_por_validacion": 0
   },
   "eg": {
    "profile": {
@@ -2409,13 +2379,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-16T06:43:23Z",
-   "checkedAt": "2026-12-16T06:43:23Z",
+   "generatedAt": "2026-12-17T06:34:49Z",
+   "checkedAt": "2026-12-17T06:34:49Z",
    "ok": true,
    "error": null,
-   "fingerprint": "2619976cbebbf855",
+   "fingerprint": "cadf515b17f859fc",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -2424,69 +2394,184 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 6,
+    "startups": 10,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 20
+    "extra": 17
    },
-   "resumen": "Today for you: no round that fits, 1 idea to clone, no undervalued stock breaking out.",
-   "descartado": "Excluded all 12 stock candidates due to risk-off market conditions and cyclical saturation, along with speculative crypto movers and capital-intensive SaaS clones requiring over $10,000.",
+   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
+   "descartado": "Discarded all startup equity crowdfunding rounds as they are not regulated for Egyptian residents and carry excessive cross-border risk.",
    "secciones": {
     "startups": {
      "picks": [],
-     "nota": "No picks. Egypt lacks retail-licensed equity crowdfunding frameworks, and European platforms like Startupxplore entail cross-border FX restrictions and accredited investor hurdles that do not fit a $1,000 maximum ticket."
+     "nota": "No startups found with regulated platforms accessible to Egyptian residents. Investing in EU/US platforms without local regulatory protection is high-risk and not recommended for your capital level."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl4",
-       "titulo": "Net Profit & Fuel Calculator for Gig Drivers in Egypt",
-       "resumen": "A lightweight web app calculating net margins and fuel expense per ride before drivers accept orders on InDrive, Uber, DiDi, or courier platforms.",
-       "por_que": "Repeated fuel price increases in Egypt have squeezed driver margins, creating urgent demand for a quick tool to reject unprofitable trips without complex math.",
+       "ref": "cl9",
+       "titulo": "HeyBreez",
+       "resumen": "Bilingual (Arabic-English) voice AI for customer service automation.",
+       "por_que": "Direct fit for the Egyptian market; solves a high-demand problem for local businesses with a proven model in the UAE.",
        "pasos": [
-        "Interview 15–20 active Uber and InDrive drivers in Cairo to gather standard car models, mileage, and platform commission rates.",
-        "Build a lightweight PWA using no-code (Bubble, FlutterFlow, or a simple Next.js template) preloaded with local Egyptian fuel prices.",
-        "Distribute for free across Egyptian driver Facebook and Telegram communities to achieve initial user traction.",
-        "Monetize via affiliate partnerships for car maintenance/spare parts, premium fleet management, or micro-subscriptions."
+        "Validate demand with 5 local SMEs.",
+        "Use low-code voice AI APIs (e.g., ElevenLabs, OpenAI) to build a prototype.",
+        "Focus on high-accuracy Arabic dialect support."
        ],
-       "coste": "$300 – $800 using no-code or a freelance developer",
+       "coste": "1,500 - 5,000 USD",
        "plazo": "sin plazo",
-       "potencial": "Rapid viral distribution among hundreds of thousands of price-sensitive gig drivers; monetization through automotive services lead-gen.",
+       "potencial": "High; B2B recurring revenue model.",
        "riesgos": [
-        "Local drivers are price-sensitive and may resist paying direct software fees.",
-        "Frequent Egyptian fuel tariff changes require constant data maintenance.",
-        "Ride-hailing apps could eventually build simple net-earnings estimates natively."
+        "High competition from global AI players.",
+        "Technical complexity of Arabic dialects.",
+        "Sales cycle length in Egypt."
+       ],
+       "confianza": "alta",
+       "datos": {
+        "Source": "Ideas del radar",
+        "Origin": "UAE",
+        "Sector": "SaaS / AI",
+        "MVP Cost": "1,500 - 5,000 USD"
+       },
+       "fuentes": [
+        "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
+       ],
+       "enlace": "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
+      },
+      {
+       "ref": "cl13",
+       "titulo": "ULA Iraq (Corrsy model)",
+       "resumen": "Digital learning platform for secondary students aligned with national curricula.",
+       "por_que": "The Egyptian education market is massive and underserved by high-quality, gamified digital tools.",
+       "pasos": [
+        "Partner with local teachers for content creation.",
+        "Develop a mobile-first, low-data consumption app.",
+        "Pilot with a small group of students."
+       ],
+       "coste": "2,000 - 5,000 USD",
+       "plazo": "sin plazo",
+       "potencial": "High; scalable subscription model.",
+       "riesgos": [
+        "Regulatory hurdles in education.",
+        "High customer acquisition costs.",
+        "Content maintenance."
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
-        "Origin": "Kenya",
-        "Estimated MVP Cost": "$300 - $800",
-        "Target Audience": "Egyptian ride-hailing and courier drivers",
-        "Inspiration": "Calculate Fuel (Kenya, Lab Innova backed)"
+        "Origin": "Jordan",
+        "Sector": "EdTech",
+        "MVP Cost": "2,000 - 5,000 USD"
        },
        "fuentes": [
-        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+        "https://www.wamda.com/2026/12/jo-academy-expands-iraq-corrsy-acquisition"
        ],
-       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+       "enlace": "https://www.wamda.com/2026/12/jo-academy-expands-iraq-corrsy-acquisition"
       }
      ],
-     "nota": "Selected Calculate Fuel due to minimal initial setup cost and strong local market fit amidst Egyptian transport inflation."
+     "nota": "Focus on B2B SaaS and EdTech where local language and cultural context provide a competitive moat against global giants."
     },
     "accion": {
      "picks": [],
-     "nota": "No picks. The broader market is in risk-off mode (S&P 500 trading below its 200-day moving average), none of the candidates show active breakout signals, and the screener is dominated by cyclical marine/energy stocks near cyclical profit peaks."
+     "nota": "Only consider stocks if you have a brokerage account that allows international trading. Do not use leverage."
     },
     "extra": {
-     "picks": [],
-     "nota": "No picks. The latest market pulse is heavily skewed towards volatile speculative crypto tokens and Spanish regional events, neither of which match your profile or risk parameters."
+     "picks": [
+      {
+       "ref": "dn:obex",
+       "titulo": "Obex Protocol",
+       "resumen": "Onchain capital allocator protocol.",
+       "por_que": "Opportunity to participate in early-stage protocol usage which may lead to future airdrops with zero initial investment beyond gas fees.",
+       "pasos": [
+        "Research the protocol on DefiLlama.",
+        "Interact with the platform with a small amount of capital.",
+        "Monitor for governance or airdrop announcements."
+       ],
+       "coste": "Gas fees only",
+       "plazo": "sin plazo",
+       "potencial": "Potential airdrop value.",
+       "riesgos": [
+        "Smart contract risk.",
+        "Protocol failure.",
+        "No guaranteed reward."
+       ],
+       "confianza": "baja",
+       "datos": {
+        "Category": "DeFi",
+        "TVL": "229.1 M USD"
+       },
+       "fuentes": [
+        "https://defillama.com/protocol/obex"
+       ],
+       "enlace": "https://defillama.com/protocol/obex"
+      }
+     ],
+     "nota": "Only for users comfortable with DeFi protocols. Do not deposit more than you can afford to lose."
     }
    },
-   "descartados_por_validacion": 0
+   "descartados_por_validacion": 1
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 1,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 17,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 66,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 11,
+    "cerradas": 10,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2500,10 +2585,11 @@
     "abiertas": 0
    }
   },
-  "casa_historias_ella": {
+  "ayudas_eg": {
    "ok": true,
-   "n": 20,
-   "err": null
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
