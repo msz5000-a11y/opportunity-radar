@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T10:12:09Z",
+ "generatedAt": "2026-12-17T17:59:50Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,9 +40,36 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 143,
+ "studied": 145,
  "selected": [],
  "nearMisses": [
+  {
+   "id": "web-blablacar-es",
+   "name": "BlaBlaCar integra venta de billetes OUIGO",
+   "category": "startups",
+   "score": 70,
+   "adjustedScore": 70,
+   "risk": "medio",
+   "officialUrl": "https://www.blablacar.es",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": true,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 8,
+   "failed": [
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": true
+  },
   {
    "id": "web-traderepublic-com",
    "name": "Cuenta Conjunta Trade Republic 2,53% TAE",
@@ -135,34 +162,6 @@
    "risk": "medio",
    "officialUrl": "https://www.lidl.es",
    "minEntry": 14.99,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": false
-  },
-  {
-   "id": "web-near-org",
-   "name": "NEAR Post‑Quantum Key Upgrade",
-   "category": "cripto",
-   "score": 49,
-   "adjustedScore": 49,
-   "risk": "medio",
-   "officialUrl": "https://near.org",
-   "minEntry": 0,
    "canLoseAll": false,
    "checks": {
     "nota": false,
@@ -617,15 +616,66 @@
    "webLeida": false,
    "generadoEn": "2026-12-16T19:35:18Z",
    "fichaScore": 62
+  },
+  "web-blablacar-es": {
+   "segundaOpinion": {
+    "veredicto": "confirmada",
+    "motivo": "No requiere inversión ni riesgo, solo compra de billete de tren.",
+    "contradicciones": []
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "La integración no genera ingresos directos para el usuario, solo facilita la compra de billetes."
+   },
+   "resumen": "BlaBlaCar añade la compra de billetes de tren OUIGO a su app, permitiendo búsquedas multimodales entre coche compartido, bus y tren.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar que la app de BlaBlaCar esté actualizada y que la opción de compra de billetes OUIGO esté disponible en España.",
+    "Confirmar que tu método de pago esté habilitado para compras en la app."
+   ],
+   "pasos": [
+    {
+     "titulo": "Abrir la app",
+     "detalle": "Inicia la aplicación BlaBlaCar en tu móvil.",
+     "tiempo": "1 minuto"
+    },
+    {
+     "titulo": "Buscar billete",
+     "detalle": "Selecciona la opción de compra de billetes de tren y elige OUIGO.",
+     "tiempo": "1 minuto"
+    },
+    {
+     "titulo": "Pagar",
+     "detalle": "Completa el pago dentro de la app y guarda el comprobante.",
+     "tiempo": "1 minuto"
+    }
+   ],
+   "planDeSalida": "No aplica, ya que no hay inversión ni beneficio monetario directo.",
+   "senalesDeAlarma": [
+    "La opción de compra de billetes OUIGO desaparece de la app.",
+    "El precio del billete se vuelve prohibitivo sin comparación."
+   ],
+   "erroresTipicos": [
+    "Intentar usar la app sin actualizarla y no encontrar la opción de OUIGO."
+   ],
+   "fiscalidad": "No hay ingresos sujetos a IRPF. Los gastos de viaje son deducibles solo en casos de actividad profesional, con justificantes. Consulta con un asesor fiscal.",
+   "tiempoNecesario": "pocos minutos",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": false,
+   "generadoEn": "2026-12-17T17:59:52Z",
+   "fichaScore": 70
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-17T10:12:09Z",
+  "at": "2026-12-17T17:59:52Z",
   "status": 200
  }
 }

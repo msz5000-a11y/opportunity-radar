@@ -369,6 +369,361 @@
   "profitPath": ""
  },
  {
+  "name": "BlaBlaCar integra venta de billetes OUIGO",
+  "category": "startups",
+  "subcategory": "movilidad",
+  "kind": "pasiva",
+  "description": "BlaBlaCar ha añadido a su app la compra de billetes de tren de OUIGO, completando la oferta ferroviaria española y permitiendo búsquedas multimodales entre coche compartido, bus y tren.",
+  "officialUrl": "https://www.blablacar.es",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "La integración está disponible en la app española de BlaBlaCar.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No hay inversión requerida; solo coste del billete de tren.",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "alto",
+  "difficulty": "baja",
+  "timeNeeded": "pocos minutos en la app",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Primera integración de OUIGO en la plataforma española de BlaBlaCar. · Verificador: Es una actualización de servicio que completa la oferta ferroviaria en la app.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 8.0,
+    "why": "Permite combinar tren, coche y bus, aumentando la intermodalidad y potencial de uso. · Verificador: La multimodalidad es una tendencia clara en el sector transporte.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.5,
+    "why": "Mercado de viajes multimodales en España en crecimiento, con usuarios de BlaBlaCar ya activos. · Verificador: BlaBlaCar tiene una base de usuarios consolidada en España.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 6.0,
+    "why": "BlaBlaCar es una empresa consolidada; no se detallan datos del equipo de integración. · Verificador: BlaBlaCar es una empresa tecnológica global con trayectoria probada. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 6.0,
+    "why": "BlaBlaCar cuenta con financiación privada, pero no se especifican fondos para esta integración. · Verificador: Empresa con rondas de financiación masivas y modelo de negocio operativo. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 7.0,
+    "why": "20 % de usuarios que compran su primer billete de tren vuelven a usar coche compartido o bus. · Verificador: Datos de uso intermodal reportados por la propia compañía.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 7.0,
+    "why": "10 % de reservas de tren se combinan el mismo día con coche compartido o bus. · Verificador: La integración facilita la conversión de usuarios de tren a coche compartido.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.5,
+    "why": "Otros marketplaces de viajes existen, pero BlaBlaCar es único en combinar coche, bus y tren en una sola app. · Verificador: Existe competencia en agregadores de viajes, pero BlaBlaCar mantiene su nicho de coche compartido.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.5,
+    "why": "Integración de venta de billetes es una funcionalidad de software ya probada. · Verificador: La integración de APIs de venta de billetes es estándar en el sector.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 9.5,
+    "why": "No hay inversión de capital; el único coste es el billete de tren. · Verificador: No hay inversión financiera, es un servicio de consumo.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.5,
+    "why": "La integración ya está activa en España. · Verificador: Servicio plenamente operativo en España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 9.0,
+    "why": "El usuario puede dejar de usar la app en cualquier momento sin pérdida de capital. · Verificador: No aplica, el usuario no tiene capital inmovilizado.",
+    "evidence": true
+   }
+  },
+  "redFlags": [],
+  "distrust": [],
+  "whyInteresting": [
+   "Facilita la planificación de viajes multimodales en una sola app",
+   "Posible ahorro de tiempo y dinero al comparar opciones"
+  ],
+  "howToParticipate": [
+   "1. Descargar o abrir la app de BlaBlaCar.",
+   "2. Seleccionar la opción de compra de billetes de tren.",
+   "3. Elegir OUIGO y completar el pago dentro de la app."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [
+   "Incremento del 20 % de usuarios que vuelven a usar coche compartido o bus tras comprar su primer billete de tren."
+  ],
+  "signals": {
+   "intermodal_usage_percent": 10
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "BlaBlaCar actúa como intermediario/agregador de servicios de transporte. No requiere autorización de la CNMV al no ser un producto financiero ni de inversión.",
+   "sources": [
+    "https://www.blablacar.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/ecosistema/blablacar-integra-ouigo-espana-en-su-plataforma-y-completa-la-oferta-ferroviaria-en-espana/"
+   },
+   {
+    "title": "BlaBlaCar Web Oficial",
+    "url": "https://www.blablacar.es"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La integración de OUIGO en la plataforma BlaBlaCar es una funcionalidad operativa real y confirmada por fuentes de prensa sectorial. No se trata de una oportunidad de inversión, sino de una mejora en la utilidad de la aplicación de movilidad.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 83
+  },
+  "discoveredAt": "2026-12-17",
+  "id": "web-blablacar-es",
+  "isNew": true,
+  "score": 70,
+  "rawScore": 70.1,
+  "tier": "investigar",
+  "tierLabel": "Interesante, necesita investigación",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "medio",
+  "flags": [],
+  "evidenced": 9,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Primera integración de OUIGO en la plataforma española de BlaBlaCar. · Verificador: Es una actualización de servicio que completa la oferta ferroviaria en la app.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 8.0,
+    "points": 9.6,
+    "why": "Permite combinar tren, coche y bus, aumentando la intermodalidad y potencial de uso. · Verificador: La multimodalidad es una tendencia clara en el sector transporte.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "Mercado de viajes multimodales en España en crecimiento, con usuarios de BlaBlaCar ya activos. · Verificador: BlaBlaCar tiene una base de usuarios consolidada en España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "BlaBlaCar es una empresa consolidada; no se detallan datos del equipo de integración. · Verificador: BlaBlaCar es una empresa tecnológica global con trayectoria probada. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "BlaBlaCar cuenta con financiación privada, pero no se especifican fondos para esta integración. · Verificador: Empresa con rondas de financiación masivas y modelo de negocio operativo. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 7.0,
+    "points": 4.9,
+    "why": "20 % de usuarios que compran su primer billete de tren vuelven a usar coche compartido o bus. · Verificador: Datos de uso intermodal reportados por la propia compañía.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 7.0,
+    "points": 6.3,
+    "why": "10 % de reservas de tren se combinan el mismo día con coche compartido o bus. · Verificador: La integración facilita la conversión de usuarios de tren a coche compartido.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Otros marketplaces de viajes existen, pero BlaBlaCar es único en combinar coche, bus y tren en una sola app. · Verificador: Existe competencia en agregadores de viajes, pero BlaBlaCar mantiene su nicho de coche compartido.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Integración de venta de billetes es una funcionalidad de software ya probada. · Verificador: La integración de APIs de venta de billetes es estándar en el sector.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 9.5,
+    "points": 9.5,
+    "why": "No hay inversión de capital; el único coste es el billete de tren. · Verificador: No hay inversión financiera, es un servicio de consumo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "La integración ya está activa en España. · Verificador: Servicio plenamente operativo en España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "El usuario puede dejar de usar la app en cualquier momento sin pérdida de capital. · Verificador: No aplica, el usuario no tiene capital inmovilizado.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-17T17:58:30Z",
+    "intermodal_usage_percent": 10.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: BlaBlaCar integra venta de billetes OUIGO\nCATEGORÍA: startups · movilidad\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://www.blablacar.es\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 70/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Facilita la planificación de viajes multimodales en una sola app; Posible ahorro de tiempo y dinero al comparar opciones\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: 1. Descargar o abrir la app de BlaBlaCar.; 2. Seleccionar la opción de compra de billetes de tren.; 3. Elegir OUIGO y completar el pago dentro de la app.\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/ecosistema/blablacar-integra-ouigo-espana-en-su-plataforma-y-completa-la-oferta-ferroviaria-en-espana/ | https://www.blablacar.es",
+  "firstSeenAt": "2026-12-17T17:58:30Z",
+  "lastSeenAt": "2026-12-17T17:58:30Z",
+  "runId": "run-20261217-1758",
+  "aliases": [
+   "news-elreferente-es-ecosistema-blablacar-integra-ouigo-espana-en-su-plataforma-y-completa"
+  ]
+ },
+ {
   "name": "Cuenta Conjunta Trade Republic 2,53% TAE",
   "category": "lanzamientos",
   "subcategory": "cuenta_conjunta",
@@ -8316,6 +8671,378 @@
   "runId": "run-20261209-2124",
   "aliases": [
    "news-elreferente-es-portugal-actualidad-unicorn-factory-lisboa-abre-las-candidaturas-para"
+  ]
+ },
+ {
+  "name": "EIT Food Accelerator Network - Programa de validación tecnológica 2027",
+  "category": "startups",
+  "subcategory": "foodtech|agroalimentaria",
+  "kind": "pasiva",
+  "description": "Programa de la UE que otorga 600.000 € en ayudas a 18 startups agroalimentarias para validar sus tecnologías en 2027.",
+  "officialUrl": "https://www.eitfood.eu/",
+  "participateUrl": "https://www.eitfood.eu/accelerator-network",
+  "country": "Europa",
+  "spainAvailability": "Disponible para startups españolas (como parte de la UE), no para inversores.",
+  "spainNotes": "El programa está abierto a startups europeas; no se indica un proceso de participación para inversores españoles.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se requiere inversión directa del usuario",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No hay mecanismo de salida para inversores individuales; la salida dependerá de futuras rondas de financiación de las startups.",
+  "horizon": "2027",
+  "deadline": "2026-12-17",
+  "potential": "Alto potencial de impacto en el sector agroalimentario, pero sin acceso directo a inversión.",
+  "difficulty": "baja",
+  "timeNeeded": "Seguimiento de noticias y eventos del ecosistema.",
+  "subscores": {
+   "novedad": {
+    "v": 8.0,
+    "why": "Financiación a tecnologías emergentes de foodtech · Verificador: Financiación pública a tecnologías foodtech emergentes.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Apoyo de la UE a 18 startups con soluciones innovadoras · Verificador: Apoyo directo a 18 startups con validación tecnológica.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.5,
+    "why": "Sector agroalimentario europeo en crecimiento · Verificador: Sector agroalimentario europeo con alta demanda de innovación.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.0,
+    "why": "Selección entre 65 proyectos, mentorización incluida · Verificador: Seleccionadas por EIT Food tras un proceso riguroso entre 65 proyectos.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.0,
+    "why": "600k€ en ayudas, sin dilución de capital · Verificador: Fondos públicos (EIT) sin dilución de capital para las startups.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 6.0,
+    "why": "Red de 6 centros especializados · Verificador: Red europea de 6 centros especializados.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 5.5,
+    "why": "Objetivo de validar para facilitar adopción comercial · Verificador: El objetivo es acortar la brecha hacia la comercialización.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "18 empresas seleccionadas entre 65, competencia moderada · Verificador: Alta competencia en el proceso de selección inicial.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 6.0,
+    "why": "Validación tecnológica reduce riesgos técnicos · Verificador: La validación tecnológica reduce riesgos de ejecución.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 9.5,
+    "why": "No implica inversión financiera directa · Verificador: No hay riesgo de pérdida de capital al no ser una inversión.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 4.5,
+    "why": "No hay información de participación española específica · Verificador: Disponible para startups europeas, pero no es una inversión para residentes.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 2.5,
+    "why": "Sin mecanismo de salida para inversores externos · Verificador: No existe mecanismo de salida para inversores particulares.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "sin_inversion_directa",
+    "severity": "alta",
+    "detail": "El programa no ofrece participación financiera para terceros"
+   },
+   {
+    "code": "no_es_inversion",
+    "severity": "alta",
+    "detail": "El programa es una ayuda pública a startups, no un vehículo de inversión para particulares."
+   }
+  ],
+  "distrust": [
+   "No se dispone de datos de acceso para inversores particulares"
+  ],
+  "whyInteresting": [
+   "Permite identificar startups prometedoras en foodtech",
+   "Posible futura oportunidad de inversión en rondas posteriores"
+  ],
+  "howToParticipate": [
+   "Monitorizar la evolución de las 18 startups seleccionadas",
+   "Seguir comunicados de EIT Food y eventos de la red",
+   "Contactar directamente con las empresas si abren rondas de financiación"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser un programa de ayudas públicas de la UE (EIT), no requiere registro como plataforma de financiación participativa ni está sujeto a MiCA.",
+   "sources": [
+    "https://eit.europa.eu/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/"
+   },
+   {
+    "title": "EIT Food Official Website",
+    "url": "https://www.eitfood.eu/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "El programa EIT Food Accelerator Network es una iniciativa real y consolidada de la Unión Europea. La información sobre la concesión de ayudas a las 18 startups seleccionadas es verídica según el reporte de El Referente. No es una oportunidad de inversión directa para particulares, sino un programa de aceleración institucional.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-17",
+  "id": "web-eitfood-eu",
+  "isNew": true,
+  "score": 53,
+  "rawScore": 63.0,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "sin_inversion_directa",
+    "severity": "alta",
+    "detail": "El programa no ofrece participación financiera para terceros"
+   },
+   {
+    "code": "no_es_inversion",
+    "severity": "alta",
+    "detail": "El programa es una ayuda pública a startups, no un vehículo de inversión para particulares."
+   }
+  ],
+  "evidenced": 10,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Financiación a tecnologías emergentes de foodtech · Verificador: Financiación pública a tecnologías foodtech emergentes.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Apoyo de la UE a 18 startups con soluciones innovadoras · Verificador: Apoyo directo a 18 startups con validación tecnológica.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.5,
+    "points": 5.2,
+    "why": "Sector agroalimentario europeo en crecimiento · Verificador: Sector agroalimentario europeo con alta demanda de innovación.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.0,
+    "points": 7.0,
+    "why": "Selección entre 65 proyectos, mentorización incluida · Verificador: Seleccionadas por EIT Food tras un proceso riguroso entre 65 proyectos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "600k€ en ayudas, sin dilución de capital · Verificador: Fondos públicos (EIT) sin dilución de capital para las startups.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 6.0,
+    "points": 4.2,
+    "why": "Red de 6 centros especializados · Verificador: Red europea de 6 centros especializados.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 5.5,
+    "points": 5.0,
+    "why": "Objetivo de validar para facilitar adopción comercial · Verificador: El objetivo es acortar la brecha hacia la comercialización.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.0,
+    "points": 2.5,
+    "why": "18 empresas seleccionadas entre 65, competencia moderada · Verificador: Alta competencia en el proceso de selección inicial.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Validación tecnológica reduce riesgos técnicos · Verificador: La validación tecnológica reduce riesgos de ejecución.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 9.5,
+    "points": 9.5,
+    "why": "No implica inversión financiera directa · Verificador: No hay riesgo de pérdida de capital al no ser una inversión.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No hay información de participación española específica · Verificador: Disponible para startups europeas, pero no es una inversión para residentes.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 2.5,
+    "points": 2.0,
+    "why": "Sin mecanismo de salida para inversores externos · Verificador: No existe mecanismo de salida para inversores particulares.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": -18.0,
+  "alertText": "NOMBRE: EIT Food Accelerator Network - Programa de validación tecnológica 2027\nCATEGORÍA: startups · foodtech|agroalimentaria\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://www.eitfood.eu/\nENLACE DE PARTICIPACIÓN: https://www.eitfood.eu/accelerator-network\nPAÍS: Europa\nDISPONIBILIDAD EN ESPAÑA: Disponible para startups españolas (como parte de la UE), no para inversores.\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial de impacto en el sector agroalimentario, pero sin acceso directo a inversión.\nPUNTUACIÓN: 53/100 · Especulativa\nRIESGO: medio\nPLAZO: 2027\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Permite identificar startups prometedoras en foodtech; Posible futura oportunidad de inversión en rondas posteriores\nMOTIVOS PARA DESCONFIAR: El programa no ofrece participación financiera para terceros; El programa es una ayuda pública a startups, no un vehículo de inversión para particulares.; No se dispone de datos de acceso para inversores particulares\nCÓMO PARTICIPAR: Monitorizar la evolución de las 18 startups seleccionadas; Seguir comunicados de EIT Food y eventos de la red; Contactar directamente con las empresas si abren rondas de financiación\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/ | https://www.eitfood.eu/",
+  "firstSeenAt": "2026-12-17T17:58:30Z",
+  "lastSeenAt": "2026-12-17T17:58:30Z",
+  "runId": "run-20261217-1758",
+  "aliases": [
+   "news-elreferente-es-actualidad-eit-food-accelerator-network-destinara-600-000-euros-a-la-v"
   ]
  },
  {
@@ -41925,7 +42652,7 @@
   "participateUrl": null,
   "country": "España",
   "spainAvailability": "no",
-  "spainNotes": "No se indica si la ronda está abierta a inversores minoristas con 2.000 €; la información disponible sugiere inversión institucional.",
+  "spainNotes": "No se indica acceso para inversores minoristas con 2.000 €; la ronda es privada y dirigida a inversores institucionales.",
   "costs": {
    "minEntry": null,
    "extra": null,
@@ -41944,62 +42671,62 @@
   "subscores": {
    "novedad": {
     "v": 7.0,
-    "why": "Plataforma ADA de agentes autónomos · Verificador: Plataforma ADA de agentes autónomos para desarrollo de software",
+    "why": "Plataforma ADA de agentes autónomos para desarrollo de software · Verificador: Plataforma ADA de agentes autónomos para desarrollo de software.",
     "evidence": true
    },
    "potencial": {
     "v": 8.0,
-    "why": "Crecimiento del 120 % YoY y objetivo de 15‑20 M € en 2027 · Verificador: Crecimiento del 120% en facturación y objetivos ambiciosos para 2027",
+    "why": "Crecimiento del 120 % YoY y objetivo de 15‑20 M € en 2027 · Verificador: Crecimiento del 120% YoY y objetivos de facturación ambiciosos.",
     "evidence": true
    },
    "mercado": {
-    "v": 6.5,
-    "why": "Operación en sectores clave (energía, banca, salud, automoción) con alta demanda de IA · Verificador: Alta demanda de IA empresarial en sectores críticos",
+    "v": 6.8,
+    "why": "Operación en sectores clave (energía, banca, salud, automoción) con alta demanda de IA empresarial · Verificador: Alta demanda de IA empresarial en sectores críticos.",
     "evidence": true
    },
    "equipo": {
-    "v": 8.5,
-    "why": "Fundador y consejo con experiencia en Minsait, McKinsey, Santander, SAS, MIT, etc. · Verificador: Consejo de administración con perfiles de alto nivel (ex-Minsait, Santander, McKinsey)",
+    "v": 8.8,
+    "why": "Consejo con ex‑directivos de Minsait, Santander, SAS, MIT, entre otros · Verificador: Consejo con perfiles de alto nivel (ex-Minsait, ex-Santander, MIT).",
     "evidence": true
    },
    "financiacion": {
     "v": 7.0,
-    "why": "Inversión de Luis Abril y otros inversores de alto nivel · Verificador: Ronda de inversión cerrada con inversores de renombre",
+    "why": "Inversión de Luis Abril y otros inversores de alto nivel · Verificador: Entrada de inversores de renombre en ronda privada.",
     "evidence": true
    },
    "comunidad": {
-    "v": 3.0,
-    "why": "Poca información pública sobre comunidad de usuarios o desarrolladores · Verificador: No es una plataforma abierta, es una consultora/desarrolladora B2B",
+    "v": 2.5,
+    "why": "Poca información pública sobre comunidad de usuarios o desarrolladores · Verificador: No hay comunidad pública de inversores o desarrolladores.",
     "evidence": false
    },
    "adopcion": {
     "v": 7.0,
-    "why": "Más de 35 proyectos en producción real, incluidos clientes del IBEX 35 · Verificador: Más de 35 proyectos en producción",
+    "why": "Más de 35 proyectos en producción real, incluidos clientes del IBEX 35 · Verificador: Más de 35 proyectos en producción confirmados.",
     "evidence": true
    },
    "competencia": {
     "v": 5.0,
-    "why": "Mercado de IA empresarial muy competitivo en España y Europa · Verificador: Mercado saturado de proveedores de IA empresarial",
+    "why": "Mercado de IA empresarial muy competitivo en España y Europa · Verificador: Mercado de IA empresarial altamente saturado.",
     "evidence": false
    },
    "riesgo_tecnico": {
     "v": 6.0,
-    "why": "Plataforma cumple requisitos europeos de seguridad y control humano · Verificador: Cumplimiento normativo europeo mencionado, pero requiere auditoría externa",
+    "why": "Plataforma cumple requisitos europeos de seguridad y control humano, pero sin auditoría externa pública · Verificador: Cumplimiento normativo europeo mencionado, pero sin auditoría externa pública.",
     "evidence": false
    },
    "riesgo_financiero": {
-    "v": 3.5,
-    "why": "Empresa en fase de expansión con alta valoración futura, riesgo de dilución · Verificador: Inversión en capital riesgo sin liquidez ni mercado secundario",
+    "v": 3.2,
+    "why": "Empresa en fase de expansión con alta valoración futura y riesgo de dilución; inversión illiquida · Verificador: Inversión ilíquida en startup sin mercado secundario.",
     "evidence": false
    },
    "entrada_espana": {
-    "v": 1.0,
-    "why": "Presencia en España pero falta de claridad sobre acceso a inversores locales · Verificador: No existe mecanismo de entrada para minoristas · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "v": 0.5,
+    "why": "No existe mecanismo de entrada para inversores minoristas en España · Verificador: No existe mecanismo de entrada para minoristas.",
     "evidence": false
    },
    "salida": {
-    "v": 3.5,
-    "why": "Liquidez limitada y dependencia de eventos de salida (venta, adquisición) · Verificador: Dependencia total de eventos de M&A o futuras rondas",
+    "v": 3.2,
+    "why": "Liquidez limitada y dependencia de eventos de venta o adquisición · Verificador: Dependencia total de eventos de M&A o futuras rondas.",
     "evidence": false
    }
   },
@@ -42022,7 +42749,27 @@
    {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La empresa es una entidad real con actividad comercial verificable, pero no existe ninguna vía de inversión abierta para inversores minoristas. La entrada de capital mencionada es de carácter institucional/privado (venture capital/business angels), por lo que no es accesible con un presupuesto de 2.000 €."
+    "detail": "El verificador tiene dudas: la empresa es real y operativa, pero no hay vía de inversión abierta para minoristas; la ronda es institucional."
+   },
+   {
+    "code": "inversion_no_accesible",
+    "severity": "critica",
+    "detail": "La oportunidad es una ronda privada cerrada a inversores minoristas."
+   },
+   {
+    "code": "falta_liquidez",
+    "severity": "alta",
+    "detail": "Inversión en capital social de una SL sin mercado secundario."
+   },
+   {
+    "code": "informacion_inversion_limitada",
+    "severity": "media",
+    "detail": "No existen términos públicos para la entrada de capital minorista."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La empresa es real y operativa, pero no existe ninguna vía de inversión abierta para inversores minoristas. La ronda descrita es una operación privada de capital riesgo (venture capital) dirigida a inversores institucionales y perfiles de alto patrimonio (family offices)."
    }
   ],
   "distrust": [
@@ -42034,7 +42781,7 @@
    "Plataforma propia ADA con enfoque en cumplimiento europeo"
   ],
   "howToParticipate": [
-   "1. Identificar si Logixs abre una ronda de financiación pública o privada.",
+   "1. Verificar si Logixs abre una ronda de financiación pública o privada.",
    "2. Contactar a la empresa o a sus inversores (p.ej. Luis Abril) para solicitar información de la ronda.",
    "3. Realizar due diligence del modelo de negocio y riesgos.",
    "4. Si la ronda está abierta, suscribir la inversión dentro del límite presupuestario."
@@ -42055,7 +42802,7 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "Al ser una inversión privada en capital social de una SL, no está sujeta a los registros de plataformas de financiación participativa de la CNMV, pero tampoco ofrece protección al inversor minorista.",
+   "notes": "Al tratarse de una inversión privada en capital social de una sociedad limitada, no está sujeta a los registros de plataformas de financiación participativa de la CNMV. No es un producto financiero regulado para minoristas.",
    "sources": [
     "https://www.cnmv.es"
    ]
@@ -42064,10 +42811,6 @@
    {
     "title": "El Referente",
     "url": "https://elreferente.es/inversiones/luis-abril-apuesta-por-la-ia-espanola-de-logixs-y-se-incorpora-a-la-compania-como-inversor-y-miembro-del-consejo/"
-   },
-   {
-    "title": "Logixs Web Oficial",
-    "url": "https://logixs.ai/"
    }
   ],
   "discoveredVia": "El Referente",
@@ -42078,15 +42821,15 @@
   },
   "verification": {
    "verdict": "dudosa",
-   "reason": "La empresa es una entidad real con actividad comercial verificable, pero no existe ninguna vía de inversión abierta para inversores minoristas. La entrada de capital mencionada es de carácter institucional/privado (venture capital/business angels), por lo que no es accesible con un presupuesto de 2.000 €.",
+   "reason": "La empresa es real y operativa, pero no existe ninguna vía de inversión abierta para inversores minoristas. La ronda descrita es una operación privada de capital riesgo (venture capital) dirigida a inversores institucionales y perfiles de alto patrimonio (family offices).",
    "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 92
+   "agreementPct": 100
   },
-  "discoveredAt": "2026-12-16",
+  "discoveredAt": "2026-12-17",
   "id": "web-logixs-ai",
-  "isNew": true,
+  "isNew": false,
   "score": 20,
-  "rawScore": 52.3,
+  "rawScore": 52.1,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
@@ -42115,7 +42858,7 @@
    {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La empresa es una entidad real con actividad comercial verificable, pero no existe ninguna vía de inversión abierta para inversores minoristas. La entrada de capital mencionada es de carácter institucional/privado (venture capital/business angels), por lo que no es accesible con un presupuesto de 2.000 €."
+    "detail": "El verificador tiene dudas: la empresa es real y operativa, pero no hay vía de inversión abierta para minoristas; la ronda es institucional."
    }
   ],
   "evidenced": 6,
@@ -42126,7 +42869,7 @@
     "weight": 8,
     "value": 7.0,
     "points": 5.6,
-    "why": "Plataforma ADA de agentes autónomos · Verificador: Plataforma ADA de agentes autónomos para desarrollo de software",
+    "why": "Plataforma ADA de agentes autónomos para desarrollo de software · Verificador: Plataforma ADA de agentes autónomos para desarrollo de software.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -42136,7 +42879,7 @@
     "weight": 12,
     "value": 8.0,
     "points": 9.6,
-    "why": "Crecimiento del 120 % YoY y objetivo de 15‑20 M € en 2027 · Verificador: Crecimiento del 120% en facturación y objetivos ambiciosos para 2027",
+    "why": "Crecimiento del 120 % YoY y objetivo de 15‑20 M € en 2027 · Verificador: Crecimiento del 120% YoY y objetivos de facturación ambiciosos.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -42144,9 +42887,9 @@
     "key": "mercado",
     "label": "Tamaño del mercado",
     "weight": 8,
-    "value": 6.5,
-    "points": 5.2,
-    "why": "Operación en sectores clave (energía, banca, salud, automoción) con alta demanda de IA · Verificador: Alta demanda de IA empresarial en sectores críticos",
+    "value": 6.8,
+    "points": 5.4,
+    "why": "Operación en sectores clave (energía, banca, salud, automoción) con alta demanda de IA empresarial · Verificador: Alta demanda de IA empresarial en sectores críticos.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -42154,9 +42897,9 @@
     "key": "equipo",
     "label": "Calidad del equipo",
     "weight": 10,
-    "value": 8.5,
-    "points": 8.5,
-    "why": "Fundador y consejo con experiencia en Minsait, McKinsey, Santander, SAS, MIT, etc. · Verificador: Consejo de administración con perfiles de alto nivel (ex-Minsait, Santander, McKinsey)",
+    "value": 8.8,
+    "points": 8.8,
+    "why": "Consejo con ex‑directivos de Minsait, Santander, SAS, MIT, entre otros · Verificador: Consejo con perfiles de alto nivel (ex-Minsait, ex-Santander, MIT).",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -42166,7 +42909,7 @@
     "weight": 7,
     "value": 7.0,
     "points": 4.9,
-    "why": "Inversión de Luis Abril y otros inversores de alto nivel · Verificador: Ronda de inversión cerrada con inversores de renombre",
+    "why": "Inversión de Luis Abril y otros inversores de alto nivel · Verificador: Entrada de inversores de renombre en ronda privada.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -42174,9 +42917,9 @@
     "key": "comunidad",
     "label": "Comunidad",
     "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Poca información pública sobre comunidad de usuarios o desarrolladores · Verificador: No es una plataforma abierta, es una consultora/desarrolladora B2B",
+    "value": 2.5,
+    "points": 1.8,
+    "why": "Poca información pública sobre comunidad de usuarios o desarrolladores · Verificador: No hay comunidad pública de inversores o desarrolladores.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -42186,7 +42929,7 @@
     "weight": 9,
     "value": 7.0,
     "points": 6.3,
-    "why": "Más de 35 proyectos en producción real, incluidos clientes del IBEX 35 · Verificador: Más de 35 proyectos en producción",
+    "why": "Más de 35 proyectos en producción real, incluidos clientes del IBEX 35 · Verificador: Más de 35 proyectos en producción confirmados.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -42196,7 +42939,7 @@
     "weight": 5,
     "value": 3.0,
     "points": 1.5,
-    "why": "Mercado de IA empresarial muy competitivo en España y Europa · Verificador: Mercado saturado de proveedores de IA empresarial",
+    "why": "Mercado de IA empresarial muy competitivo en España y Europa · Verificador: Mercado de IA empresarial altamente saturado.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -42206,7 +42949,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Plataforma cumple requisitos europeos de seguridad y control humano · Verificador: Cumplimiento normativo europeo mencionado, pero requiere auditoría externa",
+    "why": "Plataforma cumple requisitos europeos de seguridad y control humano, pero sin auditoría externa pública · Verificador: Cumplimiento normativo europeo mencionado, pero sin auditoría externa pública.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -42216,7 +42959,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "Empresa en fase de expansión con alta valoración futura, riesgo de dilución · Verificador: Inversión en capital riesgo sin liquidez ni mercado secundario",
+    "why": "Empresa en fase de expansión con alta valoración futura y riesgo de dilución; inversión illiquida · Verificador: Inversión ilíquida en startup sin mercado secundario.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -42224,9 +42967,9 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 1.0,
-    "points": 0.8,
-    "why": "Presencia en España pero falta de claridad sobre acceso a inversores locales · Verificador: No existe mecanismo de entrada para minoristas · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "value": 0.5,
+    "points": 0.4,
+    "why": "No existe mecanismo de entrada para inversores minoristas en España · Verificador: No existe mecanismo de entrada para minoristas.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -42236,7 +42979,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Liquidez limitada y dependencia de eventos de salida (venta, adquisición) · Verificador: Dependencia total de eventos de M&A o futuras rondas",
+    "why": "Liquidez limitada y dependencia de eventos de venta o adquisición · Verificador: Dependencia total de eventos de M&A o futuras rondas.",
     "evidence": false,
     "cappedForNoEvidence": true
    }
@@ -42310,10 +43053,10 @@
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Logixs\nCATEGORÍA: startups · IA empresarial\nFECHA DE DESCUBRIMIENTO: 2026-12-16\nWEB OFICIAL: https://logixs.ai/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Crecimiento del 120 % en facturación y objetivo de 15‑20 M € en 2027 indican alto potencial de revalorización.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano (2‑5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Crecimiento rápido y sostenido; Equipo con experiencia de alto nivel; Plataforma propia ADA con enfoque en cumplimiento europeo\nMOTIVOS PARA DESCONFIAR: No se especifican condiciones ni montos mínimos de inversión para pequeños inversores.; La oportunidad no está abierta a inversores minoristas; es una ronda privada de capital riesgo.; Inversión en equity de startup sin mercado secundario.; El verificador tiene dudas: La empresa es una entidad real con actividad comercial verificable, pero no existe ninguna vía de inversión abierta para inversores minoristas. La entrada de capital mencionada es de carácter institucional/privado (venture capital/business angels), por lo que no es accesible con un presupuesto de 2.000 €.; Falta de datos públicos sobre valoración y términos de la ronda\nCÓMO PARTICIPAR: 1. Identificar si Logixs abre una ronda de financiación pública o privada.; 2. Contactar a la empresa o a sus inversores (p.ej. Luis Abril) para solicitar información de la ronda.; 3. Realizar due diligence del modelo de negocio y riesgos.; 4. Si la ronda está abierta, suscribir la inversión dentro del límite presupuestario.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso comercial o de adopción de la plataforma; Alta competencia en IA empresarial; Falta de liquidez para vender la participación; Dilución en futuras rondas\nFUENTES: https://elreferente.es/inversiones/luis-abril-apuesta-por-la-ia-espanola-de-logixs-y-se-incorpora-a-la-compania-como-inversor-y-miembro-del-consejo/ | https://logixs.ai/",
+  "alertText": "NOMBRE: Logixs\nCATEGORÍA: startups · IA empresarial\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://logixs.ai/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Crecimiento del 120 % en facturación y objetivo de 15‑20 M € en 2027 indican alto potencial de revalorización.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano (2‑5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Crecimiento rápido y sostenido; Equipo con experiencia de alto nivel; Plataforma propia ADA con enfoque en cumplimiento europeo\nMOTIVOS PARA DESCONFIAR: No se especifican condiciones ni montos mínimos de inversión para pequeños inversores.; La oportunidad no está abierta a inversores minoristas; es una ronda privada de capital riesgo.; Inversión en equity de startup sin mercado secundario.; El verificador tiene dudas: la empresa es real y operativa, pero no hay vía de inversión abierta para minoristas; la ronda es institucional.; Falta de datos públicos sobre valoración y términos de la ronda\nCÓMO PARTICIPAR: 1. Verificar si Logixs abre una ronda de financiación pública o privada.; 2. Contactar a la empresa o a sus inversores (p.ej. Luis Abril) para solicitar información de la ronda.; 3. Realizar due diligence del modelo de negocio y riesgos.; 4. Si la ronda está abierta, suscribir la inversión dentro del límite presupuestario.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso comercial o de adopción de la plataforma; Alta competencia en IA empresarial; Falta de liquidez para vender la participación; Dilución en futuras rondas\nFUENTES: https://elreferente.es/inversiones/luis-abril-apuesta-por-la-ia-espanola-de-logixs-y-se-incorpora-a-la-compania-como-inversor-y-miembro-del-consejo/",
   "firstSeenAt": "2026-12-16T19:31:10Z",
-  "lastSeenAt": "2026-12-16T19:31:10Z",
-  "runId": "run-20261216-1931",
+  "lastSeenAt": "2026-12-17T17:58:30Z",
+  "runId": "run-20261217-1758",
   "aliases": [
    "news-elreferente-es-inversiones-luis-abril-apuesta-por-la-ia-espanola-de-logixs-y-se-incor"
   ]
