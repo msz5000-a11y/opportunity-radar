@@ -46453,6 +46453,440 @@
   ]
  },
  {
+  "name": "Coinbase iShares Tokens",
+  "category": "cripto",
+  "subcategory": "lanzamientos",
+  "kind": "activa",
+  "description": "Coinbase ha lanzado una serie de tokens que replican el comportamiento de 11 fondos iShares, permitiendo a inversores fuera de EE. UU. operar 24/7 en la cadena Base. Los tokens no son acciones del fondo subyacente, sino representaciones tokenizadas.",
+  "officialUrl": "https://www.coinbase.com",
+  "participateUrl": null,
+  "country": "EEUU",
+  "spainAvailability": "no",
+  "spainNotes": "Coinbase está disponible en España; los tokens se negocian en Base, accesible desde la UE.",
+  "costs": {
+   "minEntry": 10,
+   "extra": 0,
+   "extraNotes": "Posibles comisiones de red y de Coinbase",
+   "recommended": 2000,
+   "max": 2000
+  },
+  "canLoseAll": false,
+  "liquidity": "media",
+  "exitNotes": "Se pueden vender en Base; la liquidez depende del volumen del mercado secundario.",
+  "horizon": "medio plazo",
+  "deadline": null,
+  "potential": "Acceso continuo a fondos iShares para inversores no estadounidenses, con potencial de revalorización si la demanda crece y la regulación lo permite.",
+  "difficulty": "media",
+  "timeNeeded": "Crear cuenta en Coinbase, conectar Base y comprar el token; unas pocas horas.",
+  "subscores": {
+   "novedad": {
+    "v": 5.0,
+    "why": "Tokenización de fondos iShares es una novedad reciente anunciada por Coinbase · Verificador: La tokenización de activos RWA es tendencia, pero este producto específico no es oficial de Coinbase.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 2.0,
+    "why": "Permite a inversores fuera de EE. UU. acceder a fondos de gran tamaño · Verificador: El riesgo de contraparte y la falta de respaldo legal hacen que el potencial sea especulativo y peligroso. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 8.0,
+    "why": "Los fondos iShares gestionan cientos de miles de millones de euros · Verificador: El mercado de RWA (Real World Assets) es masivo, pero este producto no accede a él directamente.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 2.0,
+    "why": "Coinbase cuenta con un equipo reconocido en cripto · Verificador: No hay confirmación de que Coinbase sea el emisor de estos tokens. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 2.0,
+    "why": "Coinbase es una empresa pública con amplio capital · Verificador: No existe financiación directa de Coinbase para este producto específico. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 3.0,
+    "why": "Amplia base de usuarios de Coinbase, aunque comunidad específica del token es incipiente · Verificador: Comunidad fragmentada y posiblemente vinculada a protocolos DeFi de alto riesgo. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 2.0,
+    "why": "Los tokens están disponibles para inversores no EE. UU., pero la adopción aún está en fase inicial · Verificador: Adopción limitada a usuarios de protocolos DeFi específicos, no a la base de usuarios de Coinbase. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Existen otros proyectos de tokenización de fondos, pero pocos con la escala de iShares · Verificador: Alta competencia en el sector RWA, pero este producto carece de diferenciación legal.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 3.0,
+    "why": "Los tokens se emiten en Base (L2 de Ethereum); riesgo técnico moderado · Verificador: Riesgo elevado de smart contracts no auditados por Coinbase. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 1.0,
+    "why": "Los tokens no son acciones; su estatus regulatorio bajo MiCA es incierto · Verificador: Riesgo extremo: los activos no son acciones, no tienen respaldo legal y carecen de protección MiCA. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 2.0,
+    "why": "Coinbase opera en España y permite acceso a Base · Verificador: Aunque Coinbase opera en España, este producto no es un servicio ofrecido por ellos. · Discrepancia entre modelos (9 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 3.0,
+    "why": "Liquidez disponible en Base, aunque depende del volumen del mercado secundario · Verificador: La liquidez depende totalmente de pools DeFi, propensas a 'slippage' extremo. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "alta",
+    "detail": "Los tokens no son acciones del fondo y su estatus bajo MiCA no está claro"
+   },
+   {
+    "code": "token_not_share",
+    "severity": "media",
+    "detail": "Los tokens son representaciones y podrían no estar respaldados legalmente como acciones"
+   },
+   {
+    "code": "tax_implications",
+    "severity": "media",
+    "detail": "Posibles incertidumbres fiscales al invertir en tokens que replican fondos tradicionales"
+   },
+   {
+    "code": "impersonation_risk",
+    "severity": "critica",
+    "detail": "El producto se atribuye falsamente a Coinbase; no hay anuncio oficial en el blog de Coinbase."
+   },
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "critica",
+    "detail": "Producto no registrado bajo MiCA ni autorizado por la CNMV."
+   },
+   {
+    "code": "no_underlying_asset",
+    "severity": "alta",
+    "detail": "Los tokens no representan propiedad legal de los fondos iShares."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La ficha original presenta una confusión crítica entre la oferta real de Coinbase y productos de terceros o derivados sintéticos no autorizados. Coinbase no ha lanzado oficialmente tokens que repliquen fondos iShares de BlackRock para inversores minoristas en España. La fuente citada (The Defiant) parece referirse a protocolos DeFi de terceros que utilizan activos tokenizados, no a un producto directo de Coinbase. La falta de un dominio oficial y la naturaleza del activo (sintéticos no regulados) suponen un riesgo alto de suplantación o estafa."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Acceso a fondos iShares sin ser residente en EE. UU.",
+   "Tokenización de activos tradicionales en una cadena pública"
+  ],
+  "howToParticipate": [
+   "Crear cuenta en Coinbase (disponible en España)",
+   "Activar la red Base en la app de Coinbase",
+   "Depositar euros o USDC",
+   "Comprar el token del fondo iShares deseado en el mercado de Base"
+  ],
+  "actionable": true,
+  "profitPath": "Comprar los tokens y beneficiarse de la apreciación del fondo subyacente o de la diferencia de precios en el mercado secundario.",
+  "lossCauses": [
+   "Regulación que prohíba o restrinja los tokens",
+   "Falta de liquidez suficiente para vender",
+   "Desviación del precio del token respecto al valor neto del activo subyacente",
+   "Problemas técnicos o de seguridad en la cadena Base"
+  ],
+  "earlySignals": [
+   "PulseScore 64 indica interés moderado en la iniciativa"
+  ],
+  "signals": {
+   "pulseScore": 64
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "No existe registro de este producto en la CNMV ni en el registro de proveedores de servicios de activos virtuales de Coinbase España.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds"
+   },
+   {
+    "title": "Coinbase Official Blog",
+    "url": "https://blog.coinbase.com/"
+   },
+   {
+    "title": "CNMV - Advertencias sobre criptoactivos",
+    "url": "https://www.cnmv.es/portal/Inversor/Advertencias-CNMV.aspx"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La ficha original presenta una confusión crítica entre la oferta real de Coinbase y productos de terceros o derivados sintéticos no autorizados. Coinbase no ha lanzado oficialmente tokens que repliquen fondos iShares de BlackRock para inversores minoristas en España. La fuente citada (The Defiant) parece referirse a protocolos DeFi de terceros que utilizan activos tokenizados, no a un producto directo de Coinbase. La falta de un dominio oficial y la naturaleza del activo (sintéticos no regulados) suponen un riesgo alto de suplantación o estafa.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 25
+  },
+  "discoveredAt": "2026-12-17",
+  "id": "web-coinbase-com",
+  "isNew": true,
+  "score": 12,
+  "rawScore": 27.4,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "alta",
+    "detail": "Los tokens no son acciones del fondo y su estatus bajo MiCA no está claro"
+   },
+   {
+    "code": "token_not_share",
+    "severity": "media",
+    "detail": "Los tokens son representaciones y podrían no estar respaldados legalmente como acciones"
+   },
+   {
+    "code": "tax_implications",
+    "severity": "media",
+    "detail": "Posibles incertidumbres fiscales al invertir en tokens que replican fondos tradicionales"
+   },
+   {
+    "code": "impersonation_risk",
+    "severity": "critica",
+    "detail": "El producto se atribuye falsamente a Coinbase; no hay anuncio oficial en el blog de Coinbase."
+   },
+   {
+    "code": "no_underlying_asset",
+    "severity": "alta",
+    "detail": "Los tokens no representan propiedad legal de los fondos iShares."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La ficha original presenta una confusión crítica entre la oferta real de Coinbase y productos de terceros o derivados sintéticos no autorizados. Coinbase no ha lanzado oficialmente tokens que repliquen fondos iShares de BlackRock para inversores minoristas en España. La fuente citada (The Defiant) parece referirse a protocolos DeFi de terceros que utilizan activos tokenizados, no a un producto directo de Coinbase. La falta de un dominio oficial y la naturaleza del activo (sintéticos no regulados) suponen un riesgo alto de suplantación o estafa."
+   }
+  ],
+  "evidenced": 1,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Tokenización de fondos iShares es una novedad reciente anunciada por Coinbase · Verificador: La tokenización de activos RWA es tendencia, pero este producto específico no es oficial de Coinbase.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 2.0,
+    "points": 2.4,
+    "why": "Permite a inversores fuera de EE. UU. acceder a fondos de gran tamaño · Verificador: El riesgo de contraparte y la falta de respaldo legal hacen que el potencial sea especulativo y peligroso. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Los fondos iShares gestionan cientos de miles de millones de euros · Verificador: El mercado de RWA (Real World Assets) es masivo, pero este producto no accede a él directamente.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 2.0,
+    "points": 2.0,
+    "why": "Coinbase cuenta con un equipo reconocido en cripto · Verificador: No hay confirmación de que Coinbase sea el emisor de estos tokens. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "Coinbase es una empresa pública con amplio capital · Verificador: No existe financiación directa de Coinbase para este producto específico. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Amplia base de usuarios de Coinbase, aunque comunidad específica del token es incipiente · Verificador: Comunidad fragmentada y posiblemente vinculada a protocolos DeFi de alto riesgo. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 2.0,
+    "points": 1.8,
+    "why": "Los tokens están disponibles para inversores no EE. UU., pero la adopción aún está en fase inicial · Verificador: Adopción limitada a usuarios de protocolos DeFi específicos, no a la base de usuarios de Coinbase. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Existen otros proyectos de tokenización de fondos, pero pocos con la escala de iShares · Verificador: Alta competencia en el sector RWA, pero este producto carece de diferenciación legal.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Los tokens se emiten en Base (L2 de Ethereum); riesgo técnico moderado · Verificador: Riesgo elevado de smart contracts no auditados por Coinbase. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 1.0,
+    "points": 1.0,
+    "why": "Los tokens no son acciones; su estatus regulatorio bajo MiCA es incierto · Verificador: Riesgo extremo: los activos no son acciones, no tienen respaldo legal y carecen de protección MiCA. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Coinbase opera en España y permite acceso a Base · Verificador: Aunque Coinbase opera en España, este producto no es un servicio ofrecido por ellos. · Discrepancia entre modelos (9 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Liquidez disponible en Base, aunque depende del volumen del mercado secundario · Verificador: La liquidez depende totalmente de pools DeFi, propensas a 'slippage' extremo. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 3960.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 9900.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 19800.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 39600.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 99000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 198000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 594000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-17T01:49:44Z",
+    "pulseScore": 64.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Coinbase iShares Tokens\nCATEGORÍA: cripto · lanzamientos\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://www.coinbase.com\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 10,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Acceso continuo a fondos iShares para inversores no estadounidenses, con potencial de revalorización si la demanda crece y la regulación lo permite.\nPUNTUACIÓN: 12/100 · Descartar\nRIESGO: crítico\nPLAZO: medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso a fondos iShares sin ser residente en EE. UU.; Tokenización de activos tradicionales en una cadena pública\nMOTIVOS PARA DESCONFIAR: Los tokens no son acciones del fondo y su estatus bajo MiCA no está claro; Los tokens son representaciones y podrían no estar respaldados legalmente como acciones; Posibles incertidumbres fiscales al invertir en tokens que replican fondos tradicionales; El producto se atribuye falsamente a Coinbase; no hay anuncio oficial en el blog de Coinbase.; Los tokens no representan propiedad legal de los fondos iShares.; El verificador tiene dudas: La ficha original presenta una confusión crítica entre la oferta real de Coinbase y productos de terceros o derivados sintéticos no autorizados. Coinbase no ha lanzado oficialmente tokens que repliquen fondos iShares de BlackRock para inversores minoristas en España. La fuente citada (The Defiant) parece referirse a protocolos DeFi de terceros que utilizan activos tokenizados, no a un producto directo de Coinbase. La falta de un dominio oficial y la naturaleza del activo (sintéticos no regulados) suponen un riesgo alto de suplantación o estafa.\nCÓMO PARTICIPAR: Crear cuenta en Coinbase (disponible en España); Activar la red Base en la app de Coinbase; Depositar euros o USDC; Comprar el token del fondo iShares deseado en el mercado de Base\nQUÉ PODRÍA HACERME PERDER EL DINERO: Regulación que prohíba o restrinja los tokens; Falta de liquidez suficiente para vender; Desviación del precio del token respecto al valor neto del activo subyacente; Problemas técnicos o de seguridad en la cadena Base\nFUENTES: https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds | https://blog.coinbase.com/ | https://www.cnmv.es/portal/Inversor/Advertencias-CNMV.aspx",
+  "firstSeenAt": "2026-12-17T01:49:44Z",
+  "lastSeenAt": "2026-12-17T01:49:44Z",
+  "runId": "run-20261217-0149",
+  "aliases": [
+   "web-thedefiant-io"
+  ]
+ },
+ {
   "name": "Muse (Meta) – agente de IA gratuito para gestión de correos en la UE",
   "category": "ia_tecnologia",
   "subcategory": "lanzamiento",
@@ -55730,6 +56164,467 @@
   "runId": "run-20261216-1931",
   "aliases": [
    "web-es-investing-com"
+  ]
+ },
+ {
+  "name": "Airdrop de puntos Saturn & Zest",
+  "category": "lanzamientos",
+  "subcategory": "airdrop",
+  "kind": "pasiva",
+  "description": "Saturn y Zest han anunciado un airdrop de puntos que pueden canjearse por tokens. La participación es gratuita y requiere seguir unas simples instrucciones. El valor futuro de los tokens es incierto.",
+  "officialUrl": null,
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no",
+  "spainNotes": "No se ha verificado si el airdrop está disponible para residentes en España",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se requiere inversión ni gasto adicional",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No existe un mercado secundario definido; el valor dependerá de futuros listados o usos de los puntos",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Posible obtener tokens gratuitos que, si adquieren valor, podrían generar ganancias o utilidad",
+  "difficulty": "baja",
+  "timeNeeded": "Revisar el anuncio, seguir las instrucciones proporcionadas y reclamar los puntos a través del portal indicado",
+  "subscores": {
+   "novedad": {
+    "v": 2.0,
+    "why": "Anuncio reciente de Saturn y Zest sobre un airdrop · Verificador: La información es vaga y no se encuentra en canales oficiales de proyectos cripto reconocidos. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 1.0,
+    "why": "Los tokens gratuitos podrían tener valor futuro, pero no hay datos de mercado · Verificador: Sin proyecto real, el potencial es nulo. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 0.0,
+    "why": "No se dispone de información sobre el mercado o liquidez de los puntos · Verificador: No existe mercado ni activo subyacente. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 0.0,
+    "why": "No se encontró información pública sobre los equipos detrás de Saturn y Zest · Verificador: No se ha podido identificar a los desarrolladores o empresas detrás de este supuesto airdrop. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No requiere inversión de capital propio · Verificador: La falta de transparencia sugiere ausencia de financiación real. · Discrepancia entre modelos (9 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 1.0,
+    "why": "No se especifica una comunidad objetivo concreta · Verificador: No hay presencia social verificable. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 0.0,
+    "why": "Falta detalle sobre cómo y cuándo se podrán usar los puntos · Verificador: No hay producto ni protocolo que adoptar. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 0.0,
+    "why": "Existen otros airdrops similares en el ecosistema cripto · Verificador: No aplica al no existir el proyecto. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 1.0,
+    "why": "Reclamar los puntos implica bajo riesgo técnico según la fuente · Verificador: Alto riesgo de phishing al intentar buscar enlaces de participación inexistentes. · Discrepancia entre modelos (7 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 1.0,
+    "why": "No hay inversión financiera, por lo que el riesgo es prácticamente nulo · Verificador: Aunque no requiere inversión, el riesgo de robo de datos o activos en wallets es elevado. · Discrepancia entre modelos (9 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 0.0,
+    "why": "Anuncio publicado en medio español, pero sin confirmación oficial de disponibilidad en España · Verificador: No hay disponibilidad legal ni operativa. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 1.0,
+    "why": "No hay mecanismo de salida financiero definido; depende de futuros listados · Verificador: No existe mecanismo de salida.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "falta_url_oficial",
+    "severity": "critica",
+    "detail": "No se dispone de una URL oficial que confirme la convocatoria del airdrop"
+   },
+   {
+    "code": "falta_participate_url",
+    "severity": "alta",
+    "detail": "El anuncio no incluye enlace directo para reclamar los puntos"
+   },
+   {
+    "code": "falta_deadline",
+    "severity": "media",
+    "detail": "No se indica fecha límite para participar"
+   },
+   {
+    "code": "falta_detalle_aidrop",
+    "severity": "media",
+    "detail": "No se especifican condiciones, montos ni criterios de elegibilidad del airdrop"
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "La información proviene de un agregador de noticias sin enlace a fuente oficial"
+   },
+   {
+    "code": "falta_url_oficial",
+    "severity": "critica",
+    "detail": "No existe sitio web oficial para los proyectos mencionados en este contexto."
+   },
+   {
+    "code": "fuente_no_fiable",
+    "severity": "alta",
+    "detail": "La fuente original es un agregador de noticias automatizado sin verificación de datos."
+   },
+   {
+    "code": "riesgo_phishing",
+    "severity": "critica",
+    "detail": "La búsqueda de airdrops sin fuentes oficiales es el vector principal de ataques de phishing."
+   },
+   {
+    "code": "proyecto_inexistente",
+    "severity": "alta",
+    "detail": "No hay rastro de un protocolo legítimo que combine Saturn y Zest."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: La información carece de fuentes oficiales verificables. Tras realizar búsquedas, no existe evidencia de una colaboración o airdrop conjunto entre 'Saturn' y 'Zest'. Los agregadores de noticias como 'Pulso · Pluang' parecen estar replicando contenido automatizado o malinterpretado. No hay dominios oficiales, equipos identificables ni documentación técnica que respalde esta oportunidad, lo que sugiere un alto riesgo de phishing o estafa."
+   }
+  ],
+  "distrust": [
+   "Información limitada, sin URL oficial ni detalles de elegibilidad"
+  ],
+  "whyInteresting": [
+   "Tokens gratuitos sin coste inicial",
+   "Posible upside si los puntos se convierten en tokens con valor"
+  ],
+  "howToParticipate": [
+   "Buscar el anuncio oficial de Saturn y Zest en sus canales oficiales",
+   "Seguir las instrucciones publicadas para registrar la cuenta o dirección requerida",
+   "Reclamar los puntos dentro del periodo indicado (si se especifica)"
+  ],
+  "actionable": true,
+  "profitPath": "Reclamar los puntos del airdrop y, si adquieren valor en el mercado, venderlos o utilizarlos para acceder a servicios",
+  "lossCauses": [
+   "No recibir los puntos por falta de cumplimiento de requisitos",
+   "Los tokens resultantes no adquieren valor comercial",
+   "Posible estafa o proyecto sin respaldo"
+  ],
+  "earlySignals": [
+   "PulseScore 80 en la fuente Pulso · Pluang",
+   "Anuncio reciente de Saturn y Zest"
+  ],
+  "signals": {
+   "pulseScore": 80
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "No existe entidad registrada bajo estos nombres en los registros de la CNMV ni en el registro MiCA de la ESMA.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Pluang",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVW95cW5mV1BTUi1FVWt6b3dON3JHcUN0OHhCUzJGR0NDYmd5UWZwd1I3MWJNbEFzX05sTFp1dXhvcnk4OFVmVC1oMW82Ri04LUNnMldjX0VQQmU2dDFMbnRyd3dmU3otSGR6MV9PbTdWWmF6a01sRkFzTTBYc0QtQlhNYi1yQ3phR2ZRano3MA?oc=5"
+   },
+   {
+    "title": "CNMV - Registro de plataformas de financiación participativa",
+    "url": "https://www.cnmv.es/portal/Consultas/ListadoEntidades.aspx?id=12"
+   }
+  ],
+  "discoveredVia": "Pulso · Pluang",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "falsa",
+   "reason": "La información carece de fuentes oficiales verificables. Tras realizar búsquedas, no existe evidencia de una colaboración o airdrop conjunto entre 'Saturn' y 'Zest'. Los agregadores de noticias como 'Pulso · Pluang' parecen estar replicando contenido automatizado o malinterpretado. No hay dominios oficiales, equipos identificables ni documentación técnica que respalde esta oportunidad, lo que sugiere un alto riesgo de phishing o estafa.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 8
+  },
+  "discoveredAt": "2026-12-17",
+  "id": "n-airdrop-de-puntos-saturn-zest",
+  "isNew": true,
+  "score": 0,
+  "rawScore": 6.1,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-20 por 4 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "falta_url_oficial",
+    "severity": "critica",
+    "detail": "No se dispone de una URL oficial que confirme la convocatoria del airdrop"
+   },
+   {
+    "code": "falta_participate_url",
+    "severity": "alta",
+    "detail": "El anuncio no incluye enlace directo para reclamar los puntos"
+   },
+   {
+    "code": "falta_deadline",
+    "severity": "media",
+    "detail": "No se indica fecha límite para participar"
+   },
+   {
+    "code": "falta_detalle_aidrop",
+    "severity": "media",
+    "detail": "No se especifican condiciones, montos ni criterios de elegibilidad del airdrop"
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "La información proviene de un agregador de noticias sin enlace a fuente oficial"
+   },
+   {
+    "code": "fuente_no_fiable",
+    "severity": "alta",
+    "detail": "La fuente original es un agregador de noticias automatizado sin verificación de datos."
+   },
+   {
+    "code": "riesgo_phishing",
+    "severity": "critica",
+    "detail": "La búsqueda de airdrops sin fuentes oficiales es el vector principal de ataques de phishing."
+   },
+   {
+    "code": "proyecto_inexistente",
+    "severity": "alta",
+    "detail": "No hay rastro de un protocolo legítimo que combine Saturn y Zest."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: La información carece de fuentes oficiales verificables. Tras realizar búsquedas, no existe evidencia de una colaboración o airdrop conjunto entre 'Saturn' y 'Zest'. Los agregadores de noticias como 'Pulso · Pluang' parecen estar replicando contenido automatizado o malinterpretado. No hay dominios oficiales, equipos identificables ni documentación técnica que respalde esta oportunidad, lo que sugiere un alto riesgo de phishing o estafa."
+   }
+  ],
+  "evidenced": 0,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Anuncio reciente de Saturn y Zest sobre un airdrop · Verificador: La información es vaga y no se encuentra en canales oficiales de proyectos cripto reconocidos. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 1.0,
+    "points": 1.2,
+    "why": "Los tokens gratuitos podrían tener valor futuro, pero no hay datos de mercado · Verificador: Sin proyecto real, el potencial es nulo. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se dispone de información sobre el mercado o liquidez de los puntos · Verificador: No existe mercado ni activo subyacente. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se encontró información pública sobre los equipos detrás de Saturn y Zest · Verificador: No se ha podido identificar a los desarrolladores o empresas detrás de este supuesto airdrop. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No requiere inversión de capital propio · Verificador: La falta de transparencia sugiere ausencia de financiación real. · Discrepancia entre modelos (9 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 1.0,
+    "points": 0.7,
+    "why": "No se especifica una comunidad objetivo concreta · Verificador: No hay presencia social verificable. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Falta detalle sobre cómo y cuándo se podrán usar los puntos · Verificador: No hay producto ni protocolo que adoptar. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Existen otros airdrops similares en el ecosistema cripto · Verificador: No aplica al no existir el proyecto. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Reclamar los puntos implica bajo riesgo técnico según la fuente · Verificador: Alto riesgo de phishing al intentar buscar enlaces de participación inexistentes. · Discrepancia entre modelos (7 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 1.0,
+    "points": 1.0,
+    "why": "No hay inversión financiera, por lo que el riesgo es prácticamente nulo · Verificador: Aunque no requiere inversión, el riesgo de robo de datos o activos en wallets es elevado. · Discrepancia entre modelos (9 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Anuncio publicado en medio español, pero sin confirmación oficial de disponibilidad en España · Verificador: No hay disponibilidad legal ni operativa. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "No hay mecanismo de salida financiero definido; depende de futuros listados · Verificador: No existe mecanismo de salida.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-17T01:49:44Z",
+    "pulseScore": 80.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Airdrop de puntos Saturn & Zest\nCATEGORÍA: lanzamientos · airdrop\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Posible obtener tokens gratuitos que, si adquieren valor, podrían generar ganancias o utilidad\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Tokens gratuitos sin coste inicial; Posible upside si los puntos se convierten en tokens con valor\nMOTIVOS PARA DESCONFIAR: No se dispone de una URL oficial que confirme la convocatoria del airdrop; El anuncio no incluye enlace directo para reclamar los puntos; No se indica fecha límite para participar; No se especifican condiciones, montos ni criterios de elegibilidad del airdrop; La información proviene de un agregador de noticias sin enlace a fuente oficial; La fuente original es un agregador de noticias automatizado sin verificación de datos.; La búsqueda de airdrops sin fuentes oficiales es el vector principal de ataques de phishing.; No hay rastro de un protocolo legítimo que combine Saturn y Zest.; El verificador no pudo confirmar que sea real: La información carece de fuentes oficiales verificables. Tras realizar búsquedas, no existe evidencia de una colaboración o airdrop conjunto entre 'Saturn' y 'Zest'. Los agregadores de noticias como 'Pulso · Pluang' parecen estar replicando contenido automatizado o malinterpretado. No hay dominios oficiales, equipos identificables ni documentación técnica que respalde esta oportunidad, lo que sugiere un alto riesgo de phishing o estafa.; Información limitada, sin URL oficial ni detalles de elegibilidad\nCÓMO PARTICIPAR: Buscar el anuncio oficial de Saturn y Zest en sus canales oficiales; Seguir las instrucciones publicadas para registrar la cuenta o dirección requerida; Reclamar los puntos dentro del periodo indicado (si se especifica)\nQUÉ PODRÍA HACERME PERDER EL DINERO: No recibir los puntos por falta de cumplimiento de requisitos; Los tokens resultantes no adquieren valor comercial; Posible estafa o proyecto sin respaldo\nFUENTES: https://news.google.com/rss/articles/CBMijwFBVV95cUxOVW95cW5mV1BTUi1FVWt6b3dON3JHcUN0OHhCUzJGR0NDYmd5UWZwd1I3MWJNbEFzX05sTFp1dXhvcnk4OFVmVC1oMW82Ri04LUNnMldjX0VQQmU2dDFMbnRyd3dmU3otSGR6MV9PbTdWWmF6a01sRkFzTTBYc0QtQlhNYi1yQ3phR2ZRano3MA?oc=5 | https://www.cnmv.es/portal/Consultas/ListadoEntidades.aspx?id=12",
+  "firstSeenAt": "2026-12-17T01:49:44Z",
+  "lastSeenAt": "2026-12-17T01:49:44Z",
+  "runId": "run-20261217-0149",
+  "aliases": [
+   "web-news-google-com"
   ]
  }
 ]
