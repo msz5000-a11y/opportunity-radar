@@ -1827,6 +1827,358 @@
   ]
  },
  {
+  "name": "Google Finance iOS App",
+  "category": "ia_tecnologia",
+  "subcategory": "lanzamientos",
+  "kind": "pasiva",
+  "description": "Google ha lanzado globalmente su nueva aplicación Google Finance para iOS, ofreciendo datos de mercado en tiempo real y respuestas impulsadas por IA. La app permite crear carteras, seguir noticias y obtener insights instantáneos. Es gratuita y está disponible en la App Store.",
+  "officialUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "participateUrl": null,
+  "country": "Global",
+  "spainAvailability": "si",
+  "spainNotes": "Disponible en la App Store de España y en español.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Sin costes adicionales; la app es gratuita.",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "Desinstalación sin penalizaciones.",
+  "horizon": "corto plazo (uso inmediato)",
+  "deadline": null,
+  "potential": "Bajo potencial de rentabilidad directa; valor añadido como herramienta de gestión personal.",
+  "difficulty": "baja",
+  "timeNeeded": "pocos minutos para descargar y configurar.",
+  "subscores": {
+   "novedad": {
+    "v": 8.5,
+    "why": "Primer lanzamiento en iOS tras debut en Android · Verificador: Lanzamiento global oficial en iOS en la fecha indicada.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 4.0,
+    "why": "Aporta insights AI pero sin mecanismo de ganancia directa · Verificador: Es una herramienta de consulta, no genera rentabilidad directa.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.5,
+    "why": "Mercado de apps financieras es amplio y en crecimiento · Verificador: Google tiene una posición dominante en búsqueda y datos financieros.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.0,
+    "why": "Desarrollada por ingenieros de Google Search · Verificador: Desarrollado por el equipo de Google Search. · Discrepancia entre modelos (7 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 9.5,
+    "why": "Respaldada por los recursos de Google · Verificador: Producto interno de Google (Alphabet Inc).",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Aún sin comunidad establecida · Verificador: Es una app de utilidad, no una red social o comunidad.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 5.5,
+    "why": "Lanzamiento reciente, adopción incipiente · Verificador: Lanzamiento reciente con alta capacidad de distribución global.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "Compite con apps como Bloomberg, Yahoo Finance · Verificador: Compite directamente con Yahoo Finance y Bloomberg.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.5,
+    "why": "Infraestructura y soporte de Google reducen riesgos técnicos · Verificador: Infraestructura robusta de Google.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 9.5,
+    "why": "App gratuita, sin inversión financiera requerida · Verificador: App gratuita, no implica riesgo de capital.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.5,
+    "why": "Disponible en la App Store española · Verificador: Disponible en la App Store de España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 9.5,
+    "why": "Se puede desinstalar sin coste ni penalización · Verificador: Desinstalación inmediata sin costes.",
+    "evidence": true
+   }
+  },
+  "redFlags": [],
+  "distrust": [],
+  "whyInteresting": [
+   "Nueva app de Google con IA para finanzas personales",
+   "Acceso gratuito a datos de mercado en tiempo real"
+  ],
+  "howToParticipate": [
+   "Abrir la App Store en iOS",
+   "Buscar \"Google Finance\"",
+   "Descargar e instalar la aplicación",
+   "Crear o importar una cartera para comenzar a usarla"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [
+   "Descargas iniciales, reseñas de usuarios en la App Store"
+  ],
+  "signals": {
+   "pulseScore": 60
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser una herramienta informativa y de seguimiento de mercado sin servicios de inversión, asesoramiento financiero ni custodia, no está sujeta a supervisión de la CNMV ni requiere registro MiCA.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Google AI",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+   }
+  ],
+  "discoveredVia": "Pulso · Google AI",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La aplicación Google Finance para iOS ha sido lanzada oficialmente por Google el 17 de diciembre de 2026, tal como se detalla en el blog oficial de la compañía. Es una herramienta de información financiera sin componentes de inversión directa o custodia de activos, por lo que no requiere registro en la CNMV ni MiCA.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-17",
+  "id": "web-blog-google",
+  "isNew": true,
+  "score": 66,
+  "rawScore": 66.5,
+  "tier": "investigar",
+  "tierLabel": "Interesante, necesita investigación",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "medio",
+  "flags": [],
+  "evidenced": 9,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Primer lanzamiento en iOS tras debut en Android · Verificador: Lanzamiento global oficial en iOS en la fecha indicada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 4.0,
+    "points": 4.8,
+    "why": "Aporta insights AI pero sin mecanismo de ganancia directa · Verificador: Es una herramienta de consulta, no genera rentabilidad directa.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.5,
+    "points": 5.2,
+    "why": "Mercado de apps financieras es amplio y en crecimiento · Verificador: Google tiene una posición dominante en búsqueda y datos financieros.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Desarrollada por ingenieros de Google Search · Verificador: Desarrollado por el equipo de Google Search. · Discrepancia entre modelos (7 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 9.5,
+    "points": 6.7,
+    "why": "Respaldada por los recursos de Google · Verificador: Producto interno de Google (Alphabet Inc).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Aún sin comunidad establecida · Verificador: Es una app de utilidad, no una red social o comunidad.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 5.5,
+    "points": 5.0,
+    "why": "Lanzamiento reciente, adopción incipiente · Verificador: Lanzamiento reciente con alta capacidad de distribución global.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Compite con apps como Bloomberg, Yahoo Finance · Verificador: Compite directamente con Yahoo Finance y Bloomberg.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Infraestructura y soporte de Google reducen riesgos técnicos · Verificador: Infraestructura robusta de Google.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 9.5,
+    "points": 9.5,
+    "why": "App gratuita, sin inversión financiera requerida · Verificador: App gratuita, no implica riesgo de capital.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "Disponible en la App Store española · Verificador: Disponible en la App Store de España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "Se puede desinstalar sin coste ni penalización · Verificador: Desinstalación inmediata sin costes.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-17T22:16:09Z",
+    "pulseScore": 60.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Google Finance iOS App\nCATEGORÍA: ia_tecnologia · lanzamientos\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: Global\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Bajo potencial de rentabilidad directa; valor añadido como herramienta de gestión personal.\nPUNTUACIÓN: 66/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto plazo (uso inmediato)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Nueva app de Google con IA para finanzas personales; Acceso gratuito a datos de mercado en tiempo real\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: Abrir la App Store en iOS; Buscar \"Google Finance\"; Descargar e instalar la aplicación; Crear o importar una cartera para comenzar a usarla\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "firstSeenAt": "2026-12-17T22:16:09Z",
+  "lastSeenAt": "2026-12-17T22:16:09Z",
+  "runId": "run-20261217-2216",
+  "aliases": [
+   "web-blog-google"
+  ]
+ },
+ {
   "name": "Take Off – VI edición",
   "category": "startups",
   "subcategory": "aceleradora",
@@ -18785,6 +19137,428 @@
   ]
  },
  {
+  "name": "OpenAI IPO (participación minorista)",
+  "category": "lanzamientos",
+  "subcategory": "ia_tecnologia",
+  "kind": "activa",
+  "description": "OpenAI está preparando su salida a bolsa en 2027 y ha creado un puesto de relaciones con inversores minoristas para facilitar la participación de pequeños inversores. La empresa buscará asignar una parte de sus acciones a inversores retail en la IPO.",
+  "officialUrl": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+  "participateUrl": null,
+  "country": "EEUU",
+  "spainAvailability": "dudosa",
+  "spainNotes": "Se espera que la IPO sea en un mercado estadounidense (NASDAQ); los inversores españoles podrían comprar a través de brokers que operen en EE.UU., pero no hay confirmación de asignación específica.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Posibles comisiones de broker y tipo de cambio",
+   "recommended": 0,
+   "max": 2000
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "Una vez cotizada, la acción podrá venderse en el mercado secundario.",
+  "horizon": "medio plazo (2027 IPO, luego venta o retención)",
+  "deadline": null,
+  "potential": "Alto potencial de revalorización si la IPO tiene buena acogida y la empresa mantiene su liderazgo en IA.",
+  "difficulty": "media",
+  "timeNeeded": "Horas de investigación y apertura de cuenta de corretaje.",
+  "subscores": {
+   "novedad": {
+    "v": 8.0,
+    "why": "OpenAI ha creado un puesto de relaciones con inversores minoristas · Verificador: La creación de un puesto específico para retail es un paso reciente y relevante.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 8.5,
+    "why": "IPO prevista para 2027 con asignación a retail · Verificador: El interés de mercado en OpenAI es masivo, aunque la valoración final es incierta.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 8.5,
+    "why": "El sector de IA está en rápido crecimiento · Verificador: El sector IA es el de mayor crecimiento actual.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 9.0,
+    "why": "OpenAI liderada por Sam Altman y equipo reconocido · Verificador: Liderazgo consolidado con Sam Altman y Sarah Friar.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 7.5,
+    "why": "OpenAI ya ha presentado prospecto y busca capital en IPO · Verificador: Prospecto presentado confidencialmente ante la SEC en junio de 2026.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 6.0,
+    "why": "No se menciona comunidad de usuarios · Verificador: La base de usuarios es enorme, pero no es una comunidad de inversores organizada.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 8.0,
+    "why": "OpenAI ya tiene productos ampliamente usados · Verificador: Productos de OpenAI son estándar en la industria.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 7.0,
+    "why": "Anthropic y SpaceX son rivales con asignaciones retail · Verificador: Competencia directa con Anthropic y otros actores de IA.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 4.5,
+    "why": "Infraestructura costosa y presión para generar ingresos · Verificador: Altos costes de infraestructura y necesidad de rentabilidad.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.5,
+    "why": "Volatilidad de IPO y posible baja demanda · Verificador: Volatilidad inherente a las IPOs tecnológicas.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 4.0,
+    "why": "No hay confirmación de acceso directo para inversores españoles · Verificador: No hay garantía de acceso para inversores minoristas fuera de EE.UU.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 7.0,
+    "why": "Acciones cotizarán en bolsa y podrán venderse · Verificador: La salida a bolsa en NASDAQ permitiría liquidez futura.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "ipo_risk",
+    "severity": "alta",
+    "detail": "La salida a bolsa puede retrasarse o cancelarse, lo que impediría la inversión."
+   },
+   {
+    "code": "volatilidad",
+    "severity": "media",
+    "detail": "Acciones de IA han mostrado alta volatilidad tras IPO."
+   },
+   {
+    "code": "regulatory_scrutiny",
+    "severity": "media",
+    "detail": "Mayor escrutinio regulatorio sobre IA podría afectar valoración."
+   },
+   {
+    "code": "ipo_risk",
+    "severity": "alta",
+    "detail": "La IPO es una expectativa, no una garantía; puede cancelarse o retrasarse."
+   },
+   {
+    "code": "jurisdiction_risk",
+    "severity": "alta",
+    "detail": "Los inversores minoristas en España suelen quedar excluidos de las asignaciones directas en IPOs de EE.UU."
+   },
+   {
+    "code": "regulatory_scrutiny",
+    "severity": "media",
+    "detail": "El escrutinio de la SEC y reguladores europeos sobre la IA puede afectar el calendario y la valoración."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información sobre la IPO de OpenAI en 2027 y la contratación de personal para inversores minoristas es coherente con el texto proporcionado, pero la disponibilidad para inversores minoristas en España es incierta y depende de la estructura final de la oferta en EE.UU. y las políticas de los brokers internacionales."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Posibilidad de participar en la IPO de una de las empresas líderes en IA con asignación a retail."
+  ],
+  "howToParticipate": [
+   "1. Abrir cuenta en un broker que permita operar en EE.UU.",
+   "2. Mantener fondos disponibles para la IPO.",
+   "3. Seguir anuncios de OpenAI sobre fecha y proceso de suscripción.",
+   "4. Presentar orden de compra cuando se abra la suscripción."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Cancelación o retraso de la IPO",
+   "Baja demanda de acciones",
+   "Regulación restrictiva",
+   "Desempeño financiero inferior al esperado"
+  ],
+  "earlySignals": [
+   "Anuncios de fechas de roadshow",
+   "Apertura de suscripción",
+   "Cambios en la asignación a retail"
+  ],
+  "signals": {
+   "pulseScore": 78
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "No existe registro en CNMV ni ESMA para esta oferta, ya que es una IPO en EE.UU. bajo normativa SEC. La participación desde España dependerá de las condiciones del broker utilizado.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+   }
+  ],
+  "discoveredVia": "Pulso · CNBC",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La información sobre la IPO de OpenAI en 2027 y la contratación de personal para inversores minoristas es coherente con el texto proporcionado, pero la disponibilidad para inversores minoristas en España es incierta y depende de la estructura final de la oferta en EE.UU. y las políticas de los brokers internacionales.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-17",
+  "id": "web-cnbc-com",
+  "isNew": true,
+  "score": 44,
+  "rawScore": 58.7,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "ipo_risk",
+    "severity": "alta",
+    "detail": "La salida a bolsa puede retrasarse o cancelarse, lo que impediría la inversión."
+   },
+   {
+    "code": "volatilidad",
+    "severity": "media",
+    "detail": "Acciones de IA han mostrado alta volatilidad tras IPO."
+   },
+   {
+    "code": "regulatory_scrutiny",
+    "severity": "media",
+    "detail": "Mayor escrutinio regulatorio sobre IA podría afectar valoración."
+   },
+   {
+    "code": "jurisdiction_risk",
+    "severity": "alta",
+    "detail": "Los inversores minoristas en España suelen quedar excluidos de las asignaciones directas en IPOs de EE.UU."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información sobre la IPO de OpenAI en 2027 y la contratación de personal para inversores minoristas es coherente con el texto proporcionado, pero la disponibilidad para inversores minoristas en España es incierta y depende de la estructura final de la oferta en EE.UU. y las políticas de los brokers internacionales."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "OpenAI ha creado un puesto de relaciones con inversores minoristas · Verificador: La creación de un puesto específico para retail es un paso reciente y relevante.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 8.5,
+    "points": 10.2,
+    "why": "IPO prevista para 2027 con asignación a retail · Verificador: El interés de mercado en OpenAI es masivo, aunque la valoración final es incierta.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "El sector de IA está en rápido crecimiento · Verificador: El sector IA es el de mayor crecimiento actual.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 9.0,
+    "points": 9.0,
+    "why": "OpenAI liderada por Sam Altman y equipo reconocido · Verificador: Liderazgo consolidado con Sam Altman y Sarah Friar.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 7.5,
+    "points": 5.2,
+    "why": "OpenAI ya ha presentado prospecto y busca capital en IPO · Verificador: Prospecto presentado confidencialmente ante la SEC en junio de 2026.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se menciona comunidad de usuarios · Verificador: La base de usuarios es enorme, pero no es una comunidad de inversores organizada.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "OpenAI ya tiene productos ampliamente usados · Verificador: Productos de OpenAI son estándar en la industria.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 7.0,
+    "points": 3.5,
+    "why": "Anthropic y SpaceX son rivales con asignaciones retail · Verificador: Competencia directa con Anthropic y otros actores de IA.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 4.5,
+    "points": 3.6,
+    "why": "Infraestructura costosa y presión para generar ingresos · Verificador: Altos costes de infraestructura y necesidad de rentabilidad.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 5.5,
+    "points": 5.5,
+    "why": "Volatilidad de IPO y posible baja demanda · Verificador: Volatilidad inherente a las IPOs tecnológicas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No hay confirmación de acceso directo para inversores españoles · Verificador: No hay garantía de acceso para inversores minoristas fuera de EE.UU.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Acciones cotizarán en bolsa y podrán venderse · Verificador: La salida a bolsa en NASDAQ permitiría liquidez futura.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-17T22:16:09Z",
+    "pulseScore": 78.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: OpenAI IPO (participación minorista)\nCATEGORÍA: lanzamientos · ia_tecnologia\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: dudosa\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial de revalorización si la IPO tiene buena acogida y la empresa mantiene su liderazgo en IA.\nPUNTUACIÓN: 44/100 · Especulativa\nRIESGO: medio\nPLAZO: medio plazo (2027 IPO, luego venta o retención)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de participar en la IPO de una de las empresas líderes en IA con asignación a retail.\nMOTIVOS PARA DESCONFIAR: La salida a bolsa puede retrasarse o cancelarse, lo que impediría la inversión.; Acciones de IA han mostrado alta volatilidad tras IPO.; Mayor escrutinio regulatorio sobre IA podría afectar valoración.; Los inversores minoristas en España suelen quedar excluidos de las asignaciones directas en IPOs de EE.UU.; El verificador tiene dudas: La información sobre la IPO de OpenAI en 2027 y la contratación de personal para inversores minoristas es coherente con el texto proporcionado, pero la disponibilidad para inversores minoristas en España es incierta y depende de la estructura final de la oferta en EE.UU. y las políticas de los brokers internacionales.\nCÓMO PARTICIPAR: 1. Abrir cuenta en un broker que permita operar en EE.UU.; 2. Mantener fondos disponibles para la IPO.; 3. Seguir anuncios de OpenAI sobre fecha y proceso de suscripción.; 4. Presentar orden de compra cuando se abra la suscripción.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Cancelación o retraso de la IPO; Baja demanda de acciones; Regulación restrictiva; Desempeño financiero inferior al esperado\nFUENTES: https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+  "firstSeenAt": "2026-12-17T22:16:09Z",
+  "lastSeenAt": "2026-12-17T22:16:09Z",
+  "runId": "run-20261217-2216",
+  "aliases": [
+   "web-cnbc-com"
+  ]
+ },
+ {
   "name": "ZeroPact",
   "category": "startups",
   "subcategory": "saas_ambiental",
@@ -28314,6 +29088,374 @@
   ]
  },
  {
+  "name": "Claude Voice Task & Email Drafting",
+  "category": "ia_tecnologia",
+  "subcategory": "lanzamientos",
+  "kind": "activa",
+  "description": "Claude de Anthropic incorpora modo voz que permite activar tareas y redactar correos mediante comandos hablados, con traducción en tiempo real y soporte en 60 idiomas.",
+  "officialUrl": "https://claude.ai",
+  "participateUrl": "https://claude.ai",
+  "country": "EE.UU.",
+  "spainAvailability": "disponible",
+  "spainNotes": "El servicio está disponible globalmente en iOS y Android, pero no se indica explícitamente su disponibilidad en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": null,
+   "extraNotes": "Precio de los planes Pro/Max/Ultra no especificado en la fuente",
+   "recommended": 0,
+   "max": null
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No aplica, no hay inversión financiera que liquidar.",
+  "horizon": "corto plazo (uso inmediato del producto)",
+  "deadline": null,
+  "potential": "bajo (no genera ingreso directo)",
+  "difficulty": "baja",
+  "timeNeeded": "5 minutos para crear cuenta y activar voz",
+  "subscores": {
+   "novedad": {
+    "v": 8.0,
+    "why": "Actualización que añade activación de tareas y redacción de emails por voz · Verificador: Actualización de software que añade comandos de voz para tareas y redacción.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 3.0,
+    "why": "Mejora de productividad personal, sin generación directa de ingresos · Verificador: Mejora de productividad personal, sin generación directa de ingresos.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 5.5,
+    "why": "Mercado de asistentes de voz en IA en crecimiento, sin datos concretos · Verificador: Mercado de asistentes IA altamente competitivo (OpenAI, Google, Meta).",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 6.0,
+    "why": "Anthropic es un equipo reconocido en IA, aunque no se detalla en la fuente · Verificador: Anthropic es un líder reconocido en el sector de la IA. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 5.0,
+    "why": "Financiación de Anthropic conocida pero no relevante para el usuario · Verificador: Empresa con financiación masiva de actores como Amazon y Google. · Discrepancia entre modelos (5 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 6.0,
+    "why": "Existe una base de usuarios de Claude, sin cifras específicas · Verificador: Base de usuarios global creciente en plataformas iOS y Android.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 5.5,
+    "why": "Disponible en planes Free y de pago, adopción real no cuantificada · Verificador: Funcionalidad disponible en planes Free y de pago (Pro/Max/Ultra).",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 4.0,
+    "why": "OpenAI Skydive, Google modelo full‑duplex y Meta Muse son competidores citados · Verificador: Competencia directa con OpenAI, Google y Meta en modelos de voz. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 7.0,
+    "why": "Funcionalidad de voz estable, sin almacenamiento de audio y con permisos claros · Verificador: Funcionalidad de voz estable; Anthropic declara no almacenar audio ni usarlo para entrenamiento.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 8.5,
+    "why": "Coste limitado a suscripción; sin riesgo de pérdida de capital · Verificador: Riesgo financiero nulo; es un servicio de suscripción de software.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 5.0,
+    "why": "Disponibilidad global, pero sin confirmación específica para España · Verificador: Claude está disponible oficialmente en España a través de la web y apps móviles. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 0.0,
+    "why": "No hay mecanismo de salida financiera · Verificador: No aplica, es un servicio de suscripción.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "no_oportunidad_financiera",
+    "severity": "alta",
+    "detail": "La noticia describe una funcionalidad de producto, no una oportunidad de inversión directa."
+   },
+   {
+    "code": "no_oportunidad_financiera",
+    "severity": "alta",
+    "detail": "El usuario ha clasificado erróneamente una actualización de software como una oportunidad de inversión."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Introduce interacción por voz en IA de productividad, compitiendo con OpenAI y Google"
+  ],
+  "howToParticipate": [
+   "Visitar el sitio de Anthropic o la app Claude",
+   "Crear una cuenta (plan Free o suscribirse a Pro/Max/Ultra)",
+   "Descargar la aplicación en iOS o Android",
+   "Activar el modo voz y probar la generación de tareas y correos"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [],
+  "signals": {
+   "pulseScore": 60
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Es un servicio de software (SaaS) y no un producto financiero, por lo que no requiere registro en la CNMV ni bajo MiCA.",
+   "sources": [
+    "https://claude.ai"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+   }
+  ],
+  "discoveredVia": "Pulso · TechCrunch AI",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La funcionalidad es una actualización de software de Anthropic para su asistente Claude. No es una oportunidad de inversión, sino una herramienta de productividad. La información coincide con el reporte de TechCrunch.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 67
+  },
+  "discoveredAt": "2026-12-17",
+  "id": "web-claude-ai",
+  "isNew": true,
+  "score": 35,
+  "rawScore": 40.3,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "no_oportunidad_financiera",
+    "severity": "alta",
+    "detail": "La noticia describe una funcionalidad de producto, no una oportunidad de inversión directa."
+   }
+  ],
+  "evidenced": 3,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Actualización que añade activación de tareas y redacción de emails por voz · Verificador: Actualización de software que añade comandos de voz para tareas y redacción.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Mejora de productividad personal, sin generación directa de ingresos · Verificador: Mejora de productividad personal, sin generación directa de ingresos.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Mercado de asistentes de voz en IA en crecimiento, sin datos concretos · Verificador: Mercado de asistentes IA altamente competitivo (OpenAI, Google, Meta).",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Anthropic es un equipo reconocido en IA, aunque no se detalla en la fuente · Verificador: Anthropic es un líder reconocido en el sector de la IA. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Financiación de Anthropic conocida pero no relevante para el usuario · Verificador: Empresa con financiación masiva de actores como Amazon y Google. · Discrepancia entre modelos (5 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Existe una base de usuarios de Claude, sin cifras específicas · Verificador: Base de usuarios global creciente en plataformas iOS y Android.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Disponible en planes Free y de pago, adopción real no cuantificada · Verificador: Funcionalidad disponible en planes Free y de pago (Pro/Max/Ultra).",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "OpenAI Skydive, Google modelo full‑duplex y Meta Muse son competidores citados · Verificador: Competencia directa con OpenAI, Google y Meta en modelos de voz. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Funcionalidad de voz estable, sin almacenamiento de audio y con permisos claros · Verificador: Funcionalidad de voz estable; Anthropic declara no almacenar audio ni usarlo para entrenamiento.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 8.5,
+    "points": 8.5,
+    "why": "Coste limitado a suscripción; sin riesgo de pérdida de capital · Verificador: Riesgo financiero nulo; es un servicio de suscripción de software.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Disponibilidad global, pero sin confirmación específica para España · Verificador: Claude está disponible oficialmente en España a través de la web y apps móviles. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay mecanismo de salida financiera · Verificador: No aplica, es un servicio de suscripción.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-17T22:16:09Z",
+    "pulseScore": 60.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Claude Voice Task & Email Drafting\nCATEGORÍA: ia_tecnologia · lanzamientos\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://claude.ai\nENLACE DE PARTICIPACIÓN: https://claude.ai\nPAÍS: EE.UU.\nDISPONIBILIDAD EN ESPAÑA: disponible\nCOSTE DE ENTRADA: 0,00 € (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: bajo (no genera ingreso directo)\nPUNTUACIÓN: 35/100 · Descartar\nRIESGO: medio\nPLAZO: corto plazo (uso inmediato del producto)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Introduce interacción por voz en IA de productividad, compitiendo con OpenAI y Google\nMOTIVOS PARA DESCONFIAR: La noticia describe una funcionalidad de producto, no una oportunidad de inversión directa.\nCÓMO PARTICIPAR: Visitar el sitio de Anthropic o la app Claude; Crear una cuenta (plan Free o suscribirse a Pro/Max/Ultra); Descargar la aplicación en iOS o Android; Activar el modo voz y probar la generación de tareas y correos\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "firstSeenAt": "2026-12-17T22:16:09Z",
+  "lastSeenAt": "2026-12-17T22:16:09Z",
+  "runId": "run-20261217-2216",
+  "aliases": [
+   "web-techcrunch-com"
+  ]
+ },
+ {
   "name": "ExpertGrain",
   "category": "startups",
   "subcategory": "agritech|ia",
@@ -30375,6 +31517,398 @@
   "runId": "run-20261214-0108",
   "aliases": [
    "news-elreferente-es-inversiones-aumdrive-cierra-una-ronda-de-890-000-euros-para-anticipar"
+  ]
+ },
+ {
+  "name": "MoonPay (servicio de compra de cripto)",
+  "category": "cripto",
+  "subcategory": "servicios",
+  "kind": "activa",
+  "description": "MoonPay permite comprar criptomonedas con tarjeta a través de Apple Pay o Google Pay, aunque las tarjetas guardadas no aparecen en el checkout. La compra directa con tarjeta no está disponible, pero el método de pago digital sigue activo. Es una vía rápida para entrar al mercado cripto sin pasar por exchanges tradicionales.",
+  "officialUrl": "https://www.moonpay.com",
+  "participateUrl": "https://www.moonpay.com/buy",
+  "country": "Reino Unido (Sede principal)",
+  "spainAvailability": "disponible",
+  "spainNotes": "No se indica explícitamente si MoonPay opera en España; la información disponible no lo confirma.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Comisiones de MoonPay no especificadas en la fuente; pueden aplicarse tarifas de red y de servicio.",
+   "recommended": 0,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "alta",
+  "exitNotes": "El cripto adquirido puede venderse en cualquier exchange con liquidez suficiente.",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "moderado, depende del comportamiento del mercado cripto y de la adopción del método de pago vía Apple/Google Pay.",
+  "difficulty": "baja",
+  "timeNeeded": "unos minutos",
+  "subscores": {
+   "novedad": {
+    "v": 4.0,
+    "why": "El método de compra mediante Apple/Google Pay es una variante de los servicios de compra de cripto existentes. · Verificador: Es un servicio consolidado, no una novedad tecnológica.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 5.0,
+    "why": "Potencial ligado al crecimiento del mercado cripto y a la facilidad de pago digital. · Verificador: Es una herramienta de acceso, no un activo de inversión per se.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 7.5,
+    "why": "El mercado de criptomonedas es amplio y líquido. · Verificador: Alta integración en el ecosistema cripto global.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 4.0,
+    "why": "No se dispone de información pública sobre el equipo de MoonPay en la fuente. · Verificador: Fundado por Ivan Soto-Wright y Victor Faramond, con amplia trayectoria en fintech. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 4.0,
+    "why": "No se citan datos de financiación en la fuente. · Verificador: Ha levantado cientos de millones de dólares en rondas de capital riesgo (ej. Tiger Global, Coatue). · Discrepancia entre modelos (4 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 6.0,
+    "why": "MoonPay tiene usuarios, pero la fuente no detalla comunidad activa. · Verificador: Base de usuarios masiva a través de integraciones B2B.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "Permite comprar cripto vía Apple Pay/Google Pay, lo que indica adopción de pagos móviles. · Verificador: Utilizado por cientos de aplicaciones y wallets líderes. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 7.0,
+    "why": "Existen varios proveedores de compra de cripto (e.g., Binance, Coinbase). · Verificador: Mercado altamente competitivo (Transak, Ramp, Banxa).",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 4.5,
+    "why": "Riesgo medio asociado a la infraestructura de pagos y a la integración con Apple/Google Pay. · Verificador: Riesgo estándar de pasarela de pagos, mitigado por cumplimiento normativo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 5.5,
+    "why": "Riesgo de pérdida total ligado a la volatilidad del cripto comprado. · Verificador: El riesgo reside en la volatilidad del activo comprado, no en el servicio.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 4.0,
+    "why": "No hay confirmación de disponibilidad del servicio en España. · Verificador: Operativo y registrado ante el Banco de España. · Discrepancia entre modelos (4 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 8.0,
+    "why": "Alta liquidez de la mayoría de cripto permite venta rápida. · Verificador: Alta liquidez al ser un servicio de rampa de entrada/salida.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "limitaciones_pago",
+    "severity": "media",
+    "detail": "La compra directa con tarjeta no está disponible; solo a través de Apple/Google Pay."
+   },
+   {
+    "code": "comisiones_altas",
+    "severity": "media",
+    "detail": "Las comisiones por compra directa con tarjeta/Apple Pay suelen ser significativamente más altas que en exchanges centralizados (CEX)."
+   },
+   {
+    "code": "limitaciones_pago",
+    "severity": "baja",
+    "detail": "Dependencia de terceros (Apple/Google Pay) para procesar pagos, lo que puede causar rechazos bancarios."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Facilidad de compra instantánea mediante Apple Pay/Google Pay",
+   "Acceso rápido al mercado cripto sin crear cuenta en exchange"
+  ],
+  "howToParticipate": [
+   "Acceder a la web o app de MoonPay",
+   "Seleccionar la criptomoneda deseada",
+   "Elegir Apple Pay o Google Pay como método de pago",
+   "Completar la transacción siguiendo las indicaciones"
+  ],
+  "actionable": true,
+  "profitPath": "Comprar cripto a precio de mercado y revender cuando su valor aumente en un exchange.",
+  "lossCauses": [
+   "Caída del precio del cripto adquirido",
+   "Comisiones de compra/venta",
+   "Posibles restricciones regulatorias",
+   "Fallos en el proceso de pago"
+  ],
+  "earlySignals": [
+   "PulseScore 58 indica interés moderado"
+  ],
+  "signals": {
+   "pulseScore": 58
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "autorizada",
+   "notes": "MoonPay (MoonPay Spain, S.L.) figura en el registro de proveedores de servicios de cambio de moneda virtual por moneda fiduciaria y de custodia de monederos electrónicos del Banco de España con el número D-102.",
+   "sources": [
+    "https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registro-de-proveedores-de-servicios-de-cambio-de-moneda-virtual-por-moneda-fiduciaria-y-de-custodia-de-monederos-electronicos/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/cefi/moonpay-restores-crypto-buying-but-not-direct-card-payments"
+   },
+   {
+    "title": "Registro de proveedores de servicios de activos virtuales - Banco de España",
+    "url": "https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registro-de-proveedores-de-servicios-de-cambio-de-moneda-virtual-por-moneda-fiduciaria-y-de-custodia-de-monederos-electronicos/"
+   },
+   {
+    "title": "MoonPay Official Website",
+    "url": "https://www.moonpay.com"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "MoonPay es un proveedor de servicios de activos virtuales (VASP) reconocido internacionalmente. Está registrado en el Banco de España como proveedor de servicios de cambio de moneda virtual por moneda fiduciaria y de custodia de monederos electrónicos (Registro D-102).",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 67
+  },
+  "discoveredAt": "2026-12-17",
+  "id": "web-moonpay-com",
+  "isNew": true,
+  "score": 30,
+  "rawScore": 30.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "alto",
+  "flags": [
+   {
+    "code": "limitaciones_pago",
+    "severity": "media",
+    "detail": "La compra directa con tarjeta no está disponible; solo a través de Apple/Google Pay."
+   },
+   {
+    "code": "comisiones_altas",
+    "severity": "media",
+    "detail": "Las comisiones por compra directa con tarjeta/Apple Pay suelen ser significativamente más altas que en exchanges centralizados (CEX)."
+   }
+  ],
+  "evidenced": 0,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "El método de compra mediante Apple/Google Pay es una variante de los servicios de compra de cripto existentes. · Verificador: Es un servicio consolidado, no una novedad tecnológica.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Potencial ligado al crecimiento del mercado cripto y a la facilidad de pago digital. · Verificador: Es una herramienta de acceso, no un activo de inversión per se.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "El mercado de criptomonedas es amplio y líquido. · Verificador: Alta integración en el ecosistema cripto global.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No se dispone de información pública sobre el equipo de MoonPay en la fuente. · Verificador: Fundado por Ivan Soto-Wright y Victor Faramond, con amplia trayectoria en fintech. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se citan datos de financiación en la fuente. · Verificador: Ha levantado cientos de millones de dólares en rondas de capital riesgo (ej. Tiger Global, Coatue). · Discrepancia entre modelos (4 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "MoonPay tiene usuarios, pero la fuente no detalla comunidad activa. · Verificador: Base de usuarios masiva a través de integraciones B2B.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Permite comprar cripto vía Apple Pay/Google Pay, lo que indica adopción de pagos móviles. · Verificador: Utilizado por cientos de aplicaciones y wallets líderes. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Existen varios proveedores de compra de cripto (e.g., Binance, Coinbase). · Verificador: Mercado altamente competitivo (Transak, Ramp, Banxa).",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Riesgo medio asociado a la infraestructura de pagos y a la integración con Apple/Google Pay. · Verificador: Riesgo estándar de pasarela de pagos, mitigado por cumplimiento normativo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Riesgo de pérdida total ligado a la volatilidad del cripto comprado. · Verificador: El riesgo reside en la volatilidad del activo comprado, no en el servicio.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No hay confirmación de disponibilidad del servicio en España. · Verificador: Operativo y registrado ante el Banco de España. · Discrepancia entre modelos (4 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Alta liquidez de la mayoría de cripto permite venta rápida. · Verificador: Alta liquidez al ser un servicio de rampa de entrada/salida.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-17T22:16:09Z",
+    "pulseScore": 58.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: MoonPay (servicio de compra de cripto)\nCATEGORÍA: cripto · servicios\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://www.moonpay.com\nENLACE DE PARTICIPACIÓN: https://www.moonpay.com/buy\nPAÍS: Reino Unido (Sede principal)\nDISPONIBILIDAD EN ESPAÑA: disponible\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: moderado, depende del comportamiento del mercado cripto y de la adopción del método de pago vía Apple/Google Pay.\nPUNTUACIÓN: 30/100 · Descartar\nRIESGO: alto\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Facilidad de compra instantánea mediante Apple Pay/Google Pay; Acceso rápido al mercado cripto sin crear cuenta en exchange\nMOTIVOS PARA DESCONFIAR: La compra directa con tarjeta no está disponible; solo a través de Apple/Google Pay.; Las comisiones por compra directa con tarjeta/Apple Pay suelen ser significativamente más altas que en exchanges centralizados (CEX).\nCÓMO PARTICIPAR: Acceder a la web o app de MoonPay; Seleccionar la criptomoneda deseada; Elegir Apple Pay o Google Pay como método de pago; Completar la transacción siguiendo las indicaciones\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio del cripto adquirido; Comisiones de compra/venta; Posibles restricciones regulatorias; Fallos en el proceso de pago\nFUENTES: https://thedefiant.io/news/cefi/moonpay-restores-crypto-buying-but-not-direct-card-payments | https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registro-de-proveedores-de-servicios-de-cambio-de-moneda-virtual-por-moneda-fiduciaria-y-de-custodia-de-monederos-electronicos/ | https://www.moonpay.com",
+  "firstSeenAt": "2026-12-17T22:16:09Z",
+  "lastSeenAt": "2026-12-17T22:16:09Z",
+  "runId": "run-20261217-2216",
+  "aliases": [
+   "web-thedefiant-io"
   ]
  },
  {
