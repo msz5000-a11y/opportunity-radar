@@ -31520,6 +31520,394 @@
   ]
  },
  {
+  "name": "Aave V4 Position Migration Tool",
+  "category": "cripto",
+  "subcategory": "lanzamientos",
+  "kind": "pasiva",
+  "description": "Aave ha lanzado una herramienta que permite mover depósitos y préstamos a la versión V4 sin alterar la composición de colateral, con vista previa de tasas y riesgo de liquidación antes de firmar.",
+  "officialUrl": "https://app.aave.com",
+  "participateUrl": "https://app.aave.com",
+  "country": "global",
+  "spainAvailability": "si",
+  "spainNotes": "Disponible mediante wallet compatible (MetaMask, etc.)",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Posibles comisiones de gas en la red Ethereum",
+   "recommended": 0,
+   "max": 2000
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "No aplica, es una herramienta de gestión de posiciones",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "Mejora de eficiencia y reducción de riesgo al migrar a V4",
+  "difficulty": "media",
+  "timeNeeded": "Alrededor de 10‑15 minutos",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Aave lanzó herramienta para mover posiciones a V4 · Verificador: La migración a V4 es una actualización técnica relevante en el ecosistema DeFi.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 6.0,
+    "why": "Permite previsualizar nuevas tasas y riesgo de liquidación antes de firmar · Verificador: Optimiza la gestión de deuda y colateral, reduciendo fricciones operativas.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 8.5,
+    "why": "Aave es uno de los mayores protocolos DeFi con gran liquidez · Verificador: Aave es el protocolo de préstamos líder en TVL (Total Value Locked).",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 8.0,
+    "why": "Equipo fundado por Stani Kulechov y reconocido en el ecosistema DeFi · Verificador: Aave Labs es una entidad consolidada y reconocida en el sector.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 8.0,
+    "why": "Aave cuenta con financiación y respaldo de inversores institucionales · Verificador: Protocolo con alta liquidez y respaldo de capital riesgo institucional.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 8.5,
+    "why": "Amplia comunidad de usuarios y desarrolladores en todo el mundo · Verificador: Comunidad de gobernanza activa y amplia base de usuarios.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 7.5,
+    "why": "Alta adopción en el sector DeFi · Verificador: Estándar de facto en el mercado de préstamos DeFi.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 6.5,
+    "why": "Compite con protocolos como Compound y Maker · Verificador: Mercado altamente competitivo (Compound, Morpho, Spark).",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 7.5,
+    "why": "Herramienta integrada y auditada dentro del protocolo Aave · Verificador: El riesgo reside en la auditoría de los nuevos smart contracts de V4.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 7.5,
+    "why": "Bajo riesgo financiero al ser una función de gestión, no una inversión directa · Verificador: El riesgo de liquidación persiste independientemente de la versión del protocolo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 9.0,
+    "why": "Accesible para usuarios españoles con wallet compatible · Verificador: Acceso sin restricciones geográficas mediante wallets no custodias.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 9.0,
+    "why": "No requiere salida de posición, solo gestión interna · Verificador: Liquidez inmediata al ser un protocolo DeFi con mercados profundos.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "GAS_FEES",
+    "severity": "media",
+    "detail": "Las migraciones en Ethereum pueden tener costes de gas elevados dependiendo de la congestión de la red."
+   },
+   {
+    "code": "SMART_CONTRACT_RISK",
+    "severity": "alta",
+    "detail": "Toda interacción con nuevas versiones de protocolos DeFi conlleva riesgo de vulnerabilidades no detectadas en auditorías."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Facilita migrar a la versión V4 de Aave sin cambiar colateral",
+   "Permite previsualizar tasas y riesgo de liquidación"
+  ],
+  "howToParticipate": [
+   "Conectar wallet compatible a la app de Aave",
+   "Acceder a la herramienta de migración de posiciones",
+   "Seleccionar la posición a mover y previsualizar nuevas condiciones",
+   "Confirmar la transacción y pagar las comisiones de gas"
+  ],
+  "actionable": true,
+  "profitPath": "Ahorra posibles costos de liquidación y mejora la tasa de interés al migrar a V4, generando un ahorro económico directo",
+  "lossCauses": [
+   "Pagar comisiones de gas",
+   "Ejecutar una migración con condiciones subóptimas que aumenten la deuda"
+  ],
+  "earlySignals": [
+   "PulseScore 61 indica interés moderado",
+   "Lanzamiento de la versión V4 de Aave"
+  ],
+  "signals": {
+   "pulseScore": 61
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Aave es un protocolo descentralizado (DeFi). No es una entidad financiera regulada bajo MiCA ni requiere registro en la CNMV para su uso como herramienta de software. El usuario es responsable de sus propias claves privadas.",
+   "sources": [
+    "https://aave.com"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4"
+   },
+   {
+    "title": "Aave Protocol Documentation",
+    "url": "https://docs.aave.com"
+   },
+   {
+    "title": "Aave App",
+    "url": "https://app.aave.com"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La herramienta de migración de Aave V4 es una funcionalidad nativa del protocolo DeFi Aave. Al ser un protocolo descentralizado, no requiere registro en la CNMV ni licencias MiCA para el usuario final, aunque opera bajo un modelo de gobernanza DAO. La URL oficial es app.aave.com.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-18",
+  "id": "web-app-aave-com",
+  "isNew": true,
+  "score": 32,
+  "rawScore": 36.8,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "GAS_FEES",
+    "severity": "media",
+    "detail": "Las migraciones en Ethereum pueden tener costes de gas elevados dependiendo de la congestión de la red."
+   },
+   {
+    "code": "SMART_CONTRACT_RISK",
+    "severity": "alta",
+    "detail": "Toda interacción con nuevas versiones de protocolos DeFi conlleva riesgo de vulnerabilidades no detectadas en auditorías."
+   }
+  ],
+  "evidenced": 2,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Aave lanzó herramienta para mover posiciones a V4 · Verificador: La migración a V4 es una actualización técnica relevante en el ecosistema DeFi.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 6.0,
+    "points": 7.2,
+    "why": "Permite previsualizar nuevas tasas y riesgo de liquidación antes de firmar · Verificador: Optimiza la gestión de deuda y colateral, reduciendo fricciones operativas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Aave es uno de los mayores protocolos DeFi con gran liquidez · Verificador: Aave es el protocolo de préstamos líder en TVL (Total Value Locked).",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Equipo fundado por Stani Kulechov y reconocido en el ecosistema DeFi · Verificador: Aave Labs es una entidad consolidada y reconocida en el sector.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Aave cuenta con financiación y respaldo de inversores institucionales · Verificador: Protocolo con alta liquidez y respaldo de capital riesgo institucional.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Amplia comunidad de usuarios y desarrolladores en todo el mundo · Verificador: Comunidad de gobernanza activa y amplia base de usuarios.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Alta adopción en el sector DeFi · Verificador: Estándar de facto en el mercado de préstamos DeFi.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Compite con protocolos como Compound y Maker · Verificador: Mercado altamente competitivo (Compound, Morpho, Spark).",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Herramienta integrada y auditada dentro del protocolo Aave · Verificador: El riesgo reside en la auditoría de los nuevos smart contracts de V4.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Bajo riesgo financiero al ser una función de gestión, no una inversión directa · Verificador: El riesgo de liquidación persiste independientemente de la versión del protocolo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Accesible para usuarios españoles con wallet compatible · Verificador: Acceso sin restricciones geográficas mediante wallets no custodias.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No requiere salida de posición, solo gestión interna · Verificador: Liquidez inmediata al ser un protocolo DeFi con mercados profundos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-18T05:38:47Z",
+    "pulseScore": 61.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Aave V4 Position Migration Tool\nCATEGORÍA: cripto · lanzamientos\nFECHA DE DESCUBRIMIENTO: 2026-12-18\nWEB OFICIAL: https://app.aave.com\nENLACE DE PARTICIPACIÓN: https://app.aave.com\nPAÍS: global\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Mejora de eficiencia y reducción de riesgo al migrar a V4\nPUNTUACIÓN: 32/100 · Descartar\nRIESGO: medio\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Facilita migrar a la versión V4 de Aave sin cambiar colateral; Permite previsualizar tasas y riesgo de liquidación\nMOTIVOS PARA DESCONFIAR: Las migraciones en Ethereum pueden tener costes de gas elevados dependiendo de la congestión de la red.; Toda interacción con nuevas versiones de protocolos DeFi conlleva riesgo de vulnerabilidades no detectadas en auditorías.\nCÓMO PARTICIPAR: Conectar wallet compatible a la app de Aave; Acceder a la herramienta de migración de posiciones; Seleccionar la posición a mover y previsualizar nuevas condiciones; Confirmar la transacción y pagar las comisiones de gas\nQUÉ PODRÍA HACERME PERDER EL DINERO: Pagar comisiones de gas; Ejecutar una migración con condiciones subóptimas que aumenten la deuda\nFUENTES: https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4 | https://docs.aave.com | https://app.aave.com",
+  "firstSeenAt": "2026-12-18T05:38:47Z",
+  "lastSeenAt": "2026-12-18T05:38:47Z",
+  "runId": "run-20261218-0538",
+  "aliases": [
+   "web-thedefiant-io"
+  ]
+ },
+ {
   "name": "MoonPay (servicio de compra de cripto)",
   "category": "cripto",
   "subcategory": "servicios",
