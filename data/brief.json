@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-18T08:05:52Z",
- "checkedAt": "2026-12-18T09:29:47Z",
- "attemptedAt": "2026-12-18T09:29:47Z",
+ "checkedAt": "2026-12-18T13:06:38Z",
+ "attemptedAt": "2026-12-18T13:06:38Z",
  "spend": {
   "date": "2026-12-18",
   "usd": 0.0
@@ -253,22 +253,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-18T08:05:52Z",
-    "checkedAt": "2026-12-18T08:05:52Z",
+    "checkedAt": "2026-12-18T13:06:38Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado modelos de bajo coste probados internacionalmente e investigado oportunidades locales en Valencia y Riba-roja, descartando negocios que requerían locales, inventarios pesados o multinivel.",
+    "nota": "He descartado ideas de reventa de productos físicos por el riesgo de stock y me he centrado en servicios creativos y de gestión que aprovechan tu experiencia inmobiliaria y artística.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
@@ -281,7 +281,7 @@
      {
       "id": "c2fd0840f",
       "fecha": "2026-12-18T08:05:52Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Confección y Venta Online de Mantas y Colchas Acolchadas Personalizadas para Niños ('Patchwork Quilting')",
       "gancho": "Crea colchas artesanales y mantas temáticas acolchadas a medida para cunas y dormitorios infantiles.",
       "que_es": "Negocio de artesanía textil enfocado en el diseño y costura de mantas acolchadas personalizadas para niños y bebés. Se confeccionan bajo pedido con telas de algodón orgánico, incorporando nombres, motivos temáticos (cuentos, naturaleza, espacio) o combinación de colores personalizados.",
@@ -335,7 +335,7 @@
      {
       "id": "c69ac57f2",
       "fecha": "2026-12-18T08:05:52Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Elaboración y Venta de Velas Botánicas y Escultóricas de Cera de Soja",
       "gancho": "Crea objetos de decoración aromáticos y ecológicos hechos a mano en tu cocina para regalos y eventos.",
       "que_es": "Creación artesanal de velas decorativas con cera de soja 100% vegetal, mechas de algodón/madera, aceites esenciales y elementos botánicos secos. Se venden online y en comercios locales como piezas de diseño de interiores, regalos de boda o detalles para eventos.",
@@ -2557,6 +2557,25 @@
    "descartados_por_validacion": 2
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 67,
+    "sin_relacion": 39,
+    "directa": 7,
+    "no_para_ti": 11,
+    "cerradas": 10,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 22,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
