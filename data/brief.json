@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-18T19:57:17Z",
- "checkedAt": "2026-12-18T21:55:31Z",
- "attemptedAt": "2026-12-18T21:55:31Z",
+ "checkedAt": "2026-12-18T22:44:49Z",
+ "attemptedAt": "2026-12-18T22:44:49Z",
  "spend": {
   "date": "2026-12-18",
   "usd": 0.0
@@ -253,22 +253,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-18T19:57:17Z",
-    "checkedAt": "2026-12-18T19:57:17Z",
+    "checkedAt": "2026-12-18T22:44:49Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "Hemos seleccionado 3 ideas viables con inversión inferior a 250 € orientadas a sus habilidades de diseño, conocimientos inmobiliarios y creatividad infantil, descartando esquemas de afiliados agresivos o modelos que requieran inventario físico pesado.",
+    "nota": "He descartado ideas de trading y multinivel por tu petición expresa; me he centrado en servicios de alto valor añadido que aprovechan tu experiencia inmobiliaria y creativa.",
     "oportunidades_locales": [
      {
       "titulo": "Plataforma Relevo del CEEI Valencia para Emprendedores",
@@ -286,7 +286,7 @@
      {
       "id": "cbd9102fe",
       "fecha": "2026-12-18T19:57:17Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Boletín Digital de Inversión y Tendencias Inmobiliarias Locales en Valencia y Camp de Túria",
       "gancho": "Crea una newsletter semanal por suscripción analizando oportunidades, precios y subvenciones del mercado inmobiliario local.",
       "que_es": "Servicio de publicación digital (en plataformas como Substack o Beehiiv) donde analizas semanalmente el mercado inmobiliario de Valencia y su comarca (Riba-roja, L'Eliana, Manises). Informas sobre oportunidades de reforma, ayudas públicas de vivienda de la Generalitat y consejos prácticos para compradores e inversores.",
@@ -336,7 +336,7 @@
      {
       "id": "c1ab44b81",
       "fecha": "2026-12-18T19:57:17Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Directorio y Curaduría Digital de Herramientas de IA para Creativos e Interioristas",
       "gancho": "Monetiza una web de recomendaciones sobre el mejor software de inteligencia artificial aplicado al diseño y la decoración.",
       "que_es": "Consiste en crear un portal o directorio en línea que analiza, clasifica y prueba herramientas de IA enfocadas a la generación de renderizados, rediseño de interiores, paletas de colores y estilismo visual. Se monetiza mediante afiliación ética de software, patrocinios de startups y consultas 1 a 1 de recomendación de herramientas.",
@@ -2555,6 +2555,25 @@
    "descartados_por_validacion": 2
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 63,
+    "sin_relacion": 37,
+    "directa": 7,
+    "no_para_ti": 10,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
