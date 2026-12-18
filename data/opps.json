@@ -397,62 +397,62 @@
   "subscores": {
    "novedad": {
     "v": 7.0,
-    "why": "Primera integración de OUIGO en la plataforma española de BlaBlaCar. · Verificador: Es una actualización de servicio que completa la oferta ferroviaria en la app.",
+    "why": "Primera integración de OUIGO en la plataforma española de BlaBlaCar. · Verificador: Es la última pieza para completar la oferta ferroviaria de alta velocidad en la app.",
     "evidence": true
    },
    "potencial": {
     "v": 8.0,
-    "why": "Permite combinar tren, coche y bus, aumentando la intermodalidad y potencial de uso. · Verificador: La multimodalidad es una tendencia clara en el sector transporte.",
+    "why": "Permite combinar tren, coche y bus, aumentando la intermodalidad y potencial de uso. · Verificador: La intermodalidad aumenta el valor de uso de la plataforma para el usuario final.",
     "evidence": true
    },
    "mercado": {
     "v": 7.5,
-    "why": "Mercado de viajes multimodales en España en crecimiento, con usuarios de BlaBlaCar ya activos. · Verificador: BlaBlaCar tiene una base de usuarios consolidada en España.",
+    "why": "Mercado de viajes multimodales en España en crecimiento, con usuarios de BlaBlaCar ya activos. · Verificador: Mercado de transporte de pasajeros consolidado en España.",
     "evidence": true
    },
    "equipo": {
-    "v": 6.0,
-    "why": "BlaBlaCar es una empresa consolidada; no se detallan datos del equipo de integración. · Verificador: BlaBlaCar es una empresa tecnológica global con trayectoria probada. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "v": 7.0,
+    "why": "BlaBlaCar es una empresa consolidada; no se detallan datos del equipo de integración. · Verificador: BlaBlaCar es una empresa tecnológica global con trayectoria probada.",
     "evidence": false
    },
    "financiacion": {
-    "v": 6.0,
-    "why": "BlaBlaCar cuenta con financiación privada, pero no se especifican fondos para esta integración. · Verificador: Empresa con rondas de financiación masivas y modelo de negocio operativo. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "v": 7.0,
+    "why": "BlaBlaCar cuenta con financiación privada, pero no se especifican fondos para esta integración. · Verificador: Empresa con rondas de financiación de capital riesgo de gran escala.",
     "evidence": false
    },
    "comunidad": {
     "v": 7.0,
-    "why": "20 % de usuarios que compran su primer billete de tren vuelven a usar coche compartido o bus. · Verificador: Datos de uso intermodal reportados por la propia compañía.",
+    "why": "20 % de usuarios que compran su primer billete de tren vuelven a usar coche compartido o bus. · Verificador: Base de usuarios masiva en España que ya utiliza la plataforma.",
     "evidence": true
    },
    "adopcion": {
     "v": 7.0,
-    "why": "10 % de reservas de tren se combinan el mismo día con coche compartido o bus. · Verificador: La integración facilita la conversión de usuarios de tren a coche compartido.",
+    "why": "10 % de reservas de tren se combinan el mismo día con coche compartido o bus. · Verificador: Datos de uso intermodal reportados por la compañía.",
     "evidence": true
    },
    "competencia": {
-    "v": 5.5,
-    "why": "Otros marketplaces de viajes existen, pero BlaBlaCar es único en combinar coche, bus y tren en una sola app. · Verificador: Existe competencia en agregadores de viajes, pero BlaBlaCar mantiene su nicho de coche compartido.",
+    "v": 5.8,
+    "why": "Otros marketplaces de viajes existen, pero BlaBlaCar es único en combinar coche, bus y tren en una sola app. · Verificador: Compite con agregadores de viajes y webs directas de operadores.",
     "evidence": false
    },
    "riesgo_tecnico": {
-    "v": 8.5,
-    "why": "Integración de venta de billetes es una funcionalidad de software ya probada. · Verificador: La integración de APIs de venta de billetes es estándar en el sector.",
+    "v": 8.8,
+    "why": "Integración de venta de billetes es una funcionalidad de software ya probada. · Verificador: Integración mediante APIs estándar de venta de billetes.",
     "evidence": true
    },
    "riesgo_financiero": {
-    "v": 9.5,
-    "why": "No hay inversión de capital; el único coste es el billete de tren. · Verificador: No hay inversión financiera, es un servicio de consumo.",
+    "v": 9.8,
+    "why": "No hay inversión de capital; el único coste es el billete de tren. · Verificador: No es una inversión, es un servicio de compra de billetes.",
     "evidence": true
    },
    "entrada_espana": {
-    "v": 9.5,
-    "why": "La integración ya está activa en España. · Verificador: Servicio plenamente operativo en España.",
+    "v": 9.8,
+    "why": "La integración ya está activa en España. · Verificador: Servicio plenamente operativo en el territorio nacional.",
     "evidence": true
    },
    "salida": {
-    "v": 9.0,
-    "why": "El usuario puede dejar de usar la app en cualquier momento sin pérdida de capital. · Verificador: No aplica, el usuario no tiene capital inmovilizado.",
+    "v": 9.5,
+    "why": "El usuario puede dejar de usar la app en cualquier momento sin pérdida de capital. · Verificador: Al no ser una inversión, no requiere estrategia de salida.",
     "evidence": true
    }
   },
@@ -479,9 +479,10 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "BlaBlaCar actúa como intermediario/agregador de servicios de transporte. No requiere autorización de la CNMV al no ser un producto financiero ni de inversión.",
+   "notes": "BlaBlaCar actúa como plataforma de intermediación de servicios de transporte. No está sujeta a supervisión de la CNMV ni requiere registro MiCA al no ofrecer servicios financieros o de criptoactivos.",
    "sources": [
-    "https://www.blablacar.es"
+    "https://www.blablacar.es",
+    "https://www.cnmv.es"
    ]
   },
   "sources": [
@@ -502,15 +503,15 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "La integración de OUIGO en la plataforma BlaBlaCar es una funcionalidad operativa real y confirmada por fuentes de prensa sectorial. No se trata de una oportunidad de inversión, sino de una mejora en la utilidad de la aplicación de movilidad.",
+   "reason": "La integración de OUIGO en la plataforma BlaBlaCar es una funcionalidad operativa de movilidad y no un producto de inversión. La información es coherente con la estrategia de multimodalidad de la empresa en España.",
    "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 83
+   "agreementPct": 100
   },
-  "discoveredAt": "2026-12-17",
+  "discoveredAt": "2026-12-18",
   "id": "web-blablacar-es",
-  "isNew": true,
-  "score": 70,
-  "rawScore": 70.1,
+  "isNew": false,
+  "score": 71,
+  "rawScore": 71.3,
   "tier": "investigar",
   "tierLabel": "Interesante, necesita investigación",
   "humanReview": false,
@@ -526,7 +527,7 @@
     "weight": 8,
     "value": 7.0,
     "points": 5.6,
-    "why": "Primera integración de OUIGO en la plataforma española de BlaBlaCar. · Verificador: Es una actualización de servicio que completa la oferta ferroviaria en la app.",
+    "why": "Primera integración de OUIGO en la plataforma española de BlaBlaCar. · Verificador: Es la última pieza para completar la oferta ferroviaria de alta velocidad en la app.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -536,7 +537,7 @@
     "weight": 12,
     "value": 8.0,
     "points": 9.6,
-    "why": "Permite combinar tren, coche y bus, aumentando la intermodalidad y potencial de uso. · Verificador: La multimodalidad es una tendencia clara en el sector transporte.",
+    "why": "Permite combinar tren, coche y bus, aumentando la intermodalidad y potencial de uso. · Verificador: La intermodalidad aumenta el valor de uso de la plataforma para el usuario final.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -546,7 +547,7 @@
     "weight": 8,
     "value": 7.5,
     "points": 6.0,
-    "why": "Mercado de viajes multimodales en España en crecimiento, con usuarios de BlaBlaCar ya activos. · Verificador: BlaBlaCar tiene una base de usuarios consolidada en España.",
+    "why": "Mercado de viajes multimodales en España en crecimiento, con usuarios de BlaBlaCar ya activos. · Verificador: Mercado de transporte de pasajeros consolidado en España.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -556,7 +557,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "BlaBlaCar es una empresa consolidada; no se detallan datos del equipo de integración. · Verificador: BlaBlaCar es una empresa tecnológica global con trayectoria probada. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "why": "BlaBlaCar es una empresa consolidada; no se detallan datos del equipo de integración. · Verificador: BlaBlaCar es una empresa tecnológica global con trayectoria probada.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -566,7 +567,7 @@
     "weight": 7,
     "value": 3.0,
     "points": 2.1,
-    "why": "BlaBlaCar cuenta con financiación privada, pero no se especifican fondos para esta integración. · Verificador: Empresa con rondas de financiación masivas y modelo de negocio operativo. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "why": "BlaBlaCar cuenta con financiación privada, pero no se especifican fondos para esta integración. · Verificador: Empresa con rondas de financiación de capital riesgo de gran escala.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -576,7 +577,7 @@
     "weight": 7,
     "value": 7.0,
     "points": 4.9,
-    "why": "20 % de usuarios que compran su primer billete de tren vuelven a usar coche compartido o bus. · Verificador: Datos de uso intermodal reportados por la propia compañía.",
+    "why": "20 % de usuarios que compran su primer billete de tren vuelven a usar coche compartido o bus. · Verificador: Base de usuarios masiva en España que ya utiliza la plataforma.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -586,7 +587,7 @@
     "weight": 9,
     "value": 7.0,
     "points": 6.3,
-    "why": "10 % de reservas de tren se combinan el mismo día con coche compartido o bus. · Verificador: La integración facilita la conversión de usuarios de tren a coche compartido.",
+    "why": "10 % de reservas de tren se combinan el mismo día con coche compartido o bus. · Verificador: Datos de uso intermodal reportados por la compañía.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -596,7 +597,7 @@
     "weight": 5,
     "value": 3.0,
     "points": 1.5,
-    "why": "Otros marketplaces de viajes existen, pero BlaBlaCar es único en combinar coche, bus y tren en una sola app. · Verificador: Existe competencia en agregadores de viajes, pero BlaBlaCar mantiene su nicho de coche compartido.",
+    "why": "Otros marketplaces de viajes existen, pero BlaBlaCar es único en combinar coche, bus y tren en una sola app. · Verificador: Compite con agregadores de viajes y webs directas de operadores.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -604,9 +605,9 @@
     "key": "riesgo_tecnico",
     "label": "Riesgo técnico (10 = bajo)",
     "weight": 8,
-    "value": 8.5,
-    "points": 6.8,
-    "why": "Integración de venta de billetes es una funcionalidad de software ya probada. · Verificador: La integración de APIs de venta de billetes es estándar en el sector.",
+    "value": 8.8,
+    "points": 7.0,
+    "why": "Integración de venta de billetes es una funcionalidad de software ya probada. · Verificador: Integración mediante APIs estándar de venta de billetes.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -614,9 +615,9 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 9.5,
-    "points": 9.5,
-    "why": "No hay inversión de capital; el único coste es el billete de tren. · Verificador: No hay inversión financiera, es un servicio de consumo.",
+    "value": 9.8,
+    "points": 9.8,
+    "why": "No hay inversión de capital; el único coste es el billete de tren. · Verificador: No es una inversión, es un servicio de compra de billetes.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -624,9 +625,9 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 9.5,
-    "points": 7.6,
-    "why": "La integración ya está activa en España. · Verificador: Servicio plenamente operativo en España.",
+    "value": 9.8,
+    "points": 7.8,
+    "why": "La integración ya está activa en España. · Verificador: Servicio plenamente operativo en el territorio nacional.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -634,9 +635,9 @@
     "key": "salida",
     "label": "Posibilidad de salida o monetización",
     "weight": 8,
-    "value": 9.0,
-    "points": 7.2,
-    "why": "El usuario puede dejar de usar la app en cualquier momento sin pérdida de capital. · Verificador: No aplica, el usuario no tiene capital inmovilizado.",
+    "value": 9.5,
+    "points": 7.6,
+    "why": "El usuario puede dejar de usar la app en cualquier momento sin pérdida de capital. · Verificador: Al no ser una inversión, no requiere estrategia de salida.",
     "evidence": true,
     "cappedForNoEvidence": false
    }
@@ -700,13 +701,20 @@
    "basis": "capital"
   },
   "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
+   "available": true,
+   "changes": {
+    "intermodal_usage_percent": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-12-17T17:58:30Z"
   },
   "metrics": [
    {
     "t": "2026-12-17T17:58:30Z",
+    "intermodal_usage_percent": 10.0
+   },
+   {
+    "t": "2026-12-18T19:51:21Z",
     "intermodal_usage_percent": 10.0
    }
   ],
@@ -715,10 +723,10 @@
    "reason": ""
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: BlaBlaCar integra venta de billetes OUIGO\nCATEGORÍA: startups · movilidad\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://www.blablacar.es\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 70/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Facilita la planificación de viajes multimodales en una sola app; Posible ahorro de tiempo y dinero al comparar opciones\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: 1. Descargar o abrir la app de BlaBlaCar.; 2. Seleccionar la opción de compra de billetes de tren.; 3. Elegir OUIGO y completar el pago dentro de la app.\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/ecosistema/blablacar-integra-ouigo-espana-en-su-plataforma-y-completa-la-oferta-ferroviaria-en-espana/ | https://www.blablacar.es",
+  "alertText": "NOMBRE: BlaBlaCar integra venta de billetes OUIGO\nCATEGORÍA: startups · movilidad\nFECHA DE DESCUBRIMIENTO: 2026-12-18\nWEB OFICIAL: https://www.blablacar.es\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 71/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Facilita la planificación de viajes multimodales en una sola app; Posible ahorro de tiempo y dinero al comparar opciones\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: 1. Descargar o abrir la app de BlaBlaCar.; 2. Seleccionar la opción de compra de billetes de tren.; 3. Elegir OUIGO y completar el pago dentro de la app.\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/ecosistema/blablacar-integra-ouigo-espana-en-su-plataforma-y-completa-la-oferta-ferroviaria-en-espana/ | https://www.blablacar.es",
   "firstSeenAt": "2026-12-17T17:58:30Z",
-  "lastSeenAt": "2026-12-17T17:58:30Z",
-  "runId": "run-20261217-1758",
+  "lastSeenAt": "2026-12-18T19:51:21Z",
+  "runId": "run-20261218-1951",
   "aliases": [
    "news-elreferente-es-ecosistema-blablacar-integra-ouigo-espana-en-su-plataforma-y-completa"
   ]
@@ -4047,6 +4055,411 @@
   ],
   "actionable": false,
   "profitPath": ""
+ },
+ {
+  "name": "Gemini Agent (acceso vía VPN en España)",
+  "category": "ia_tecnologia",
+  "subcategory": "agentes_ia|productividad",
+  "kind": "pasiva",
+  "description": "Acceso al agente de IA Gemini de Google desde España mediante VPN y cambio de idioma, sin coste directo o con gasto mínimo de suscripción VPN.",
+  "officialUrl": "https://gemini.google.com",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no_disponible",
+  "spainNotes": "Solo accesible mediante VPN a EE. UU. y configuración del móvil en inglés EE. UU.; no está oficialmente soportado por Google en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 10,
+   "extraNotes": "Suscripción mensual a VPN de calidad (≈10 €)",
+   "recommended": 10,
+   "max": 20
+  },
+  "canLoseAll": false,
+  "liquidity": "alta",
+  "exitNotes": "Dejar de usar la VPN y la cuenta; no hay inversión que recuperar.",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "medio",
+  "difficulty": "baja",
+  "timeNeeded": "poco (configuración de VPN y ajustes de idioma)",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Gemini Agent es una herramienta de IA reciente de Google aún no disponible oficialmente en España · Verificador: El agente es una funcionalidad reciente de Google aún en despliegue regional limitado.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 5.0,
+    "why": "Permite usar IA avanzada sin suscripción paga, generando ahorro potencial · Verificador: Ahorro de costes en herramientas de IA de terceros mediante el uso de la suite de Google.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Mercado de agentes IA en expansión, con competidores como Muse, Instinct y Dots · Verificador: Alta competencia en el sector de agentes IA (Muse, Instinct, Dots).",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 8.0,
+    "why": "Desarrollado por Google, empresa con amplio respaldo financiero y técnico · Verificador: Desarrollado por Google, entidad con solvencia técnica probada.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 9.0,
+    "why": "Financiado internamente por Google, sin necesidad de financiación externa · Verificador: Financiación corporativa interna de Google.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 6.0,
+    "why": "Gran base de usuarios de Google y de herramientas IA, aunque la comunidad del agente en España es limitada · Verificador: Base de usuarios global de Google masiva, aunque el uso mediante VPN es un nicho.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "Limitado a usuarios que empleen VPN y cambien el idioma; adopción real en España aún incipiente · Verificador: Adopción limitada por la fricción técnica de la configuración VPN.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "Existen varios agentes IA (Muse, Instinct, Dots) con presencia en el mercado · Verificador: Mercado saturado de agentes IA con funcionalidades similares.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 7.0,
+    "why": "Requiere VPN estable y posible inestabilidad al usar servicios fuera de la región · Verificador: Dependencia de VPN y posibles bloqueos de IP por parte de Google.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 9.0,
+    "why": "Coste limitado a la suscripción VPN; no hay riesgo de pérdida de capital · Verificador: Riesgo nulo de pérdida de capital; solo coste de suscripción VPN.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 3.0,
+    "why": "No está oficialmente disponible en España; solo mediante atajo no garantizado · Verificador: No disponible oficialmente; requiere bypass técnico.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 8.0,
+    "why": "Se puede dejar de usar en cualquier momento sin costes de salida · Verificador: Salida inmediata al cesar el uso de la VPN.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "uso_vpn",
+    "severity": "media",
+    "detail": "Requiere VPN, lo que puede infringir los TOS de Google y conlleva riesgos de privacidad"
+   },
+   {
+    "code": "violacion_terminos",
+    "severity": "alta",
+    "detail": "Acceder al agente fuera de los países soportados podría considerarse una violación de los términos de servicio"
+   },
+   {
+    "code": "disponibilidad_dudosa",
+    "severity": "media",
+    "detail": "El agente no está oficialmente lanzado en España; su acceso no está garantizado a largo plazo"
+   },
+   {
+    "code": "violacion_terminos",
+    "severity": "alta",
+    "detail": "El uso de VPN para eludir restricciones geográficas infringe los Términos de Servicio de Google y puede resultar en la suspensión de la cuenta."
+   },
+   {
+    "code": "privacidad_vpn",
+    "severity": "media",
+    "detail": "El uso de servicios VPN de terceros implica delegar la privacidad del tráfico de red a un proveedor externo."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Acceso gratuito a IA avanzada de Google",
+   "Posible ahorro frente a suscripciones de IA de pago"
+  ],
+  "howToParticipate": [
+   "Contratar una VPN con servidores en EE. UU.",
+   "Configurar el móvil (Android) en idioma inglés EE. UU.",
+   "Acceder a https://gemini.google.com e iniciar sesión con la cuenta Google",
+   "Activar el agente en la barra lateral siguiendo las indicaciones del artículo"
+  ],
+  "actionable": true,
+  "profitPath": "Ahorro al no pagar suscripciones a servicios de IA de pago y aumento de productividad que puede traducirse en ingresos o reducción de costes operativos",
+  "lossCauses": [
+   "Bloqueo o suspensión de la cuenta por violar los TOS",
+   "Dependencia de una VPN estable y de pago",
+   "Posibles limitaciones de uso o degradación del servicio"
+  ],
+  "earlySignals": [
+   "PulseScore 55 indica interés moderado en la publicación"
+  ],
+  "signals": {
+   "pulseScore": 55
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Es un servicio de software de consumo, no un producto financiero. No está sujeto a supervisión de la CNMV ni al reglamento MiCA.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Xataka",
+    "url": "https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado"
+   }
+  ],
+  "discoveredVia": "Pulso · Xataka",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La información es coherente con la operativa técnica descrita en el artículo de Xataka. Se trata de un servicio de software de Google y no de una inversión financiera, por lo que no requiere registro en CNMV ni MiCA. El acceso es posible mediante técnicas de elusión de geobloqueo (VPN), lo cual conlleva riesgos de cumplimiento de términos de servicio.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-18",
+  "id": "web-gemini-google-com",
+  "isNew": true,
+  "score": 61,
+  "rawScore": 65.8,
+  "tier": "investigar",
+  "tierLabel": "Interesante, necesita investigación",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "uso_vpn",
+    "severity": "media",
+    "detail": "Requiere VPN, lo que puede infringir los TOS de Google y conlleva riesgos de privacidad"
+   },
+   {
+    "code": "violacion_terminos",
+    "severity": "alta",
+    "detail": "Acceder al agente fuera de los países soportados podría considerarse una violación de los términos de servicio"
+   },
+   {
+    "code": "disponibilidad_dudosa",
+    "severity": "media",
+    "detail": "El agente no está oficialmente lanzado en España; su acceso no está garantizado a largo plazo"
+   },
+   {
+    "code": "privacidad_vpn",
+    "severity": "media",
+    "detail": "El uso de servicios VPN de terceros implica delegar la privacidad del tráfico de red a un proveedor externo."
+   }
+  ],
+  "evidenced": 12,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Gemini Agent es una herramienta de IA reciente de Google aún no disponible oficialmente en España · Verificador: El agente es una funcionalidad reciente de Google aún en despliegue regional limitado.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 5.0,
+    "points": 6.0,
+    "why": "Permite usar IA avanzada sin suscripción paga, generando ahorro potencial · Verificador: Ahorro de costes en herramientas de IA de terceros mediante el uso de la suite de Google.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Mercado de agentes IA en expansión, con competidores como Muse, Instinct y Dots · Verificador: Alta competencia en el sector de agentes IA (Muse, Instinct, Dots).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 8.0,
+    "points": 8.0,
+    "why": "Desarrollado por Google, empresa con amplio respaldo financiero y técnico · Verificador: Desarrollado por Google, entidad con solvencia técnica probada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 9.0,
+    "points": 6.3,
+    "why": "Financiado internamente por Google, sin necesidad de financiación externa · Verificador: Financiación corporativa interna de Google.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 6.0,
+    "points": 4.2,
+    "why": "Gran base de usuarios de Google y de herramientas IA, aunque la comunidad del agente en España es limitada · Verificador: Base de usuarios global de Google masiva, aunque el uso mediante VPN es un nicho.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 5.0,
+    "points": 4.5,
+    "why": "Limitado a usuarios que empleen VPN y cambien el idioma; adopción real en España aún incipiente · Verificador: Adopción limitada por la fricción técnica de la configuración VPN.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 6.0,
+    "points": 3.0,
+    "why": "Existen varios agentes IA (Muse, Instinct, Dots) con presencia en el mercado · Verificador: Mercado saturado de agentes IA con funcionalidades similares.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Requiere VPN estable y posible inestabilidad al usar servicios fuera de la región · Verificador: Dependencia de VPN y posibles bloqueos de IP por parte de Google.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 9.0,
+    "points": 9.0,
+    "why": "Coste limitado a la suscripción VPN; no hay riesgo de pérdida de capital · Verificador: Riesgo nulo de pérdida de capital; solo coste de suscripción VPN.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No está oficialmente disponible en España; solo mediante atajo no garantizado · Verificador: No disponible oficialmente; requiere bypass técnico.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Se puede dejar de usar en cualquier momento sin costes de salida · Verificador: Salida inmediata al cesar el uso de la VPN.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 10.0,
+   "extraCostsEur": 10.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 20.0,
+     "netEur": 10.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 50.0,
+     "netEur": 40.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 100.0,
+     "netEur": 90.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 200.0,
+     "netEur": 190.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 500.0,
+     "netEur": 490.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 1000.0,
+     "netEur": 990.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 3000.0,
+     "netEur": 2990.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-18T19:51:21Z",
+    "pulseScore": 55.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Gemini Agent (acceso vía VPN en España)\nCATEGORÍA: ia_tecnologia · agentes_ia|productividad\nFECHA DE DESCUBRIMIENTO: 2026-12-18\nWEB OFICIAL: https://gemini.google.com\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no_disponible\nCOSTE DE ENTRADA: 0,00 € (+ 10,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 10,00 €\nPOTENCIAL: medio\nPUNTUACIÓN: 61/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso gratuito a IA avanzada de Google; Posible ahorro frente a suscripciones de IA de pago\nMOTIVOS PARA DESCONFIAR: Requiere VPN, lo que puede infringir los TOS de Google y conlleva riesgos de privacidad; Acceder al agente fuera de los países soportados podría considerarse una violación de los términos de servicio; El agente no está oficialmente lanzado en España; su acceso no está garantizado a largo plazo; El uso de servicios VPN de terceros implica delegar la privacidad del tráfico de red a un proveedor externo.\nCÓMO PARTICIPAR: Contratar una VPN con servidores en EE. UU.; Configurar el móvil (Android) en idioma inglés EE. UU.; Acceder a https://gemini.google.com e iniciar sesión con la cuenta Google; Activar el agente en la barra lateral siguiendo las indicaciones del artículo\nQUÉ PODRÍA HACERME PERDER EL DINERO: Bloqueo o suspensión de la cuenta por violar los TOS; Dependencia de una VPN estable y de pago; Posibles limitaciones de uso o degradación del servicio\nFUENTES: https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado",
+  "firstSeenAt": "2026-12-18T19:51:21Z",
+  "lastSeenAt": "2026-12-18T19:51:21Z",
+  "runId": "run-20261218-1951",
+  "aliases": [
+   "web-xataka-com"
+  ]
  },
  {
   "name": "Convocatoria LEADER Rioja Alta 2026",
@@ -9030,12 +9443,12 @@
   "category": "startups",
   "subcategory": "foodtech|agroalimentaria",
   "kind": "pasiva",
-  "description": "Programa de la UE que otorga 600.000 € en ayudas a 18 startups agroalimentarias para validar sus tecnologías en 2027.",
+  "description": "Programa de la UE que otorga 600.000 € en ayudas a 18 startups agroalimentarias para validar sus tecnologías en 2027. No implica inversión directa para terceros.",
   "officialUrl": "https://www.eitfood.eu/",
   "participateUrl": "https://www.eitfood.eu/accelerator-network",
   "country": "Europa",
-  "spainAvailability": "Disponible para startups españolas (como parte de la UE), no para inversores.",
-  "spainNotes": "El programa está abierto a startups europeas; no se indica un proceso de participación para inversores españoles.",
+  "spainAvailability": "si",
+  "spainNotes": "El programa está abierto a startups europeas; no ofrece participación financiera para inversores residentes en España.",
   "costs": {
    "minEntry": 0,
    "extra": 0,
@@ -9045,71 +9458,71 @@
   },
   "canLoseAll": false,
   "liquidity": "nula",
-  "exitNotes": "No hay mecanismo de salida para inversores individuales; la salida dependerá de futuras rondas de financiación de las startups.",
+  "exitNotes": "No hay mecanismo de salida para inversores particulares; la salida dependerá de futuras rondas de financiación de las startups beneficiarias.",
   "horizon": "2027",
   "deadline": "2026-12-17",
-  "potential": "Alto potencial de impacto en el sector agroalimentario, pero sin acceso directo a inversión.",
+  "potential": "Alto potencial de impacto en el sector agroalimentario, pero sin acceso directo a inversión para particulares.",
   "difficulty": "baja",
-  "timeNeeded": "Seguimiento de noticias y eventos del ecosistema.",
+  "timeNeeded": "Seguimiento de noticias y eventos del ecosistema foodtech europeo.",
   "subscores": {
    "novedad": {
     "v": 8.0,
-    "why": "Financiación a tecnologías emergentes de foodtech · Verificador: Financiación pública a tecnologías foodtech emergentes.",
+    "why": "Financiación pública a tecnologías emergentes de foodtech",
     "evidence": true
    },
    "potencial": {
     "v": 7.0,
-    "why": "Apoyo de la UE a 18 startups con soluciones innovadoras · Verificador: Apoyo directo a 18 startups con validación tecnológica.",
+    "why": "Apoyo de la UE a 18 startups con soluciones innovadoras",
     "evidence": true
    },
    "mercado": {
     "v": 6.5,
-    "why": "Sector agroalimentario europeo en crecimiento · Verificador: Sector agroalimentario europeo con alta demanda de innovación.",
+    "why": "Sector agroalimentario europeo en crecimiento y con alta demanda de innovación · Verificador: Sector agroalimentario europeo en crecimiento",
     "evidence": true
    },
    "equipo": {
     "v": 7.0,
-    "why": "Selección entre 65 proyectos, mentorización incluida · Verificador: Seleccionadas por EIT Food tras un proceso riguroso entre 65 proyectos.",
+    "why": "Selección entre 65 proyectos, mentorización incluida por EIT Food",
     "evidence": true
    },
    "financiacion": {
     "v": 8.0,
-    "why": "600k€ en ayudas, sin dilución de capital · Verificador: Fondos públicos (EIT) sin dilución de capital para las startups.",
+    "why": "600 k€ en ayudas sin dilución de capital para las startups · Verificador: 600k€ en ayudas sin dilución de capital para las startups",
     "evidence": true
    },
    "comunidad": {
     "v": 6.0,
-    "why": "Red de 6 centros especializados · Verificador: Red europea de 6 centros especializados.",
+    "why": "Red europea de 6 centros especializados en foodtech · Verificador: Red europea de centros especializados en foodtech",
     "evidence": true
    },
    "adopcion": {
     "v": 5.5,
-    "why": "Objetivo de validar para facilitar adopción comercial · Verificador: El objetivo es acortar la brecha hacia la comercialización.",
+    "why": "Objetivo de validar para facilitar la adopción comercial de las soluciones · Verificador: Objetivo de validar para facilitar la adopción comercial",
     "evidence": true
    },
    "competencia": {
     "v": 5.0,
-    "why": "18 empresas seleccionadas entre 65, competencia moderada · Verificador: Alta competencia en el proceso de selección inicial.",
+    "why": "18 empresas seleccionadas entre 65 candidaturas, competencia moderada · Verificador: 18 empresas seleccionadas entre 65 candidaturas",
     "evidence": true
    },
    "riesgo_tecnico": {
     "v": 6.0,
-    "why": "Validación tecnológica reduce riesgos técnicos · Verificador: La validación tecnológica reduce riesgos de ejecución.",
+    "why": "La validación tecnológica reduce riesgos técnicos de desarrollo · Verificador: La validación tecnológica reduce riesgos técnicos",
     "evidence": true
    },
    "riesgo_financiero": {
     "v": 9.5,
-    "why": "No implica inversión financiera directa · Verificador: No hay riesgo de pérdida de capital al no ser una inversión.",
+    "why": "No implica inversión financiera directa para el usuario",
     "evidence": true
    },
    "entrada_espana": {
     "v": 4.5,
-    "why": "No hay información de participación española específica · Verificador: Disponible para startups europeas, pero no es una inversión para residentes.",
+    "why": "No hay información de participación española específica para inversores · Verificador: Programa europeo, abierto a startups españolas, pero no es una oportunidad de inversión para particulares",
     "evidence": false
    },
    "salida": {
     "v": 2.5,
-    "why": "Sin mecanismo de salida para inversores externos · Verificador: No existe mecanismo de salida para inversores particulares.",
+    "why": "Sin mecanismo de salida para inversores externos; depende de rondas futuras · Verificador: Sin mecanismo de salida para inversores externos",
     "evidence": false
    }
   },
@@ -9123,6 +9536,11 @@
     "code": "no_es_inversion",
     "severity": "alta",
     "detail": "El programa es una ayuda pública a startups, no un vehículo de inversión para particulares."
+   },
+   {
+    "code": "no_es_inversion",
+    "severity": "alta",
+    "detail": "El programa es una ayuda pública a startups, no un vehículo de inversión para particulares."
    }
   ],
   "distrust": [
@@ -9130,7 +9548,7 @@
   ],
   "whyInteresting": [
    "Permite identificar startups prometedoras en foodtech",
-   "Posible futura oportunidad de inversión en rondas posteriores"
+   "Posible futura oportunidad de inversión en rondas de financiación posteriores"
   ],
   "howToParticipate": [
    "Monitorizar la evolución de las 18 startups seleccionadas",
@@ -9139,7 +9557,9 @@
   ],
   "actionable": false,
   "profitPath": "",
-  "lossCauses": [],
+  "lossCauses": [
+   "No hay riesgo de pérdida de capital porque no se requiere inversión"
+  ],
   "earlySignals": [],
   "signals": {},
   "regulatory": {
@@ -9147,17 +9567,13 @@
    "status": "no_aplica",
    "notes": "Al ser un programa de ayudas públicas de la UE (EIT), no requiere registro como plataforma de financiación participativa ni está sujeto a MiCA.",
    "sources": [
-    "https://eit.europa.eu/"
+    "https://www.eitfood.eu/"
    ]
   },
   "sources": [
    {
     "title": "El Referente",
     "url": "https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/"
-   },
-   {
-    "title": "EIT Food Official Website",
-    "url": "https://www.eitfood.eu/"
    }
   ],
   "discoveredVia": "El Referente",
@@ -9168,13 +9584,13 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "El programa EIT Food Accelerator Network es una iniciativa real y consolidada de la Unión Europea. La información sobre la concesión de ayudas a las 18 startups seleccionadas es verídica según el reporte de El Referente. No es una oportunidad de inversión directa para particulares, sino un programa de aceleración institucional.",
+   "reason": "El programa es una iniciativa pública de la UE (EIT Food) debidamente documentada. No es un vehículo de inversión, sino una subvención para startups. La información sobre la selección de las 18 empresas y los importes es coherente con la fuente oficial y el reporte de prensa.",
    "model": "gemini:gemini-3.1-flash-lite",
    "agreementPct": 100
   },
-  "discoveredAt": "2026-12-17",
+  "discoveredAt": "2026-12-18",
   "id": "web-eitfood-eu",
-  "isNew": true,
+  "isNew": false,
   "score": 53,
   "rawScore": 63.0,
   "tier": "especulativa",
@@ -9205,7 +9621,7 @@
     "weight": 8,
     "value": 8.0,
     "points": 6.4,
-    "why": "Financiación a tecnologías emergentes de foodtech · Verificador: Financiación pública a tecnologías foodtech emergentes.",
+    "why": "Financiación pública a tecnologías emergentes de foodtech",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9215,7 +9631,7 @@
     "weight": 12,
     "value": 7.0,
     "points": 8.4,
-    "why": "Apoyo de la UE a 18 startups con soluciones innovadoras · Verificador: Apoyo directo a 18 startups con validación tecnológica.",
+    "why": "Apoyo de la UE a 18 startups con soluciones innovadoras",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9225,7 +9641,7 @@
     "weight": 8,
     "value": 6.5,
     "points": 5.2,
-    "why": "Sector agroalimentario europeo en crecimiento · Verificador: Sector agroalimentario europeo con alta demanda de innovación.",
+    "why": "Sector agroalimentario europeo en crecimiento y con alta demanda de innovación · Verificador: Sector agroalimentario europeo en crecimiento",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9235,7 +9651,7 @@
     "weight": 10,
     "value": 7.0,
     "points": 7.0,
-    "why": "Selección entre 65 proyectos, mentorización incluida · Verificador: Seleccionadas por EIT Food tras un proceso riguroso entre 65 proyectos.",
+    "why": "Selección entre 65 proyectos, mentorización incluida por EIT Food",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9245,7 +9661,7 @@
     "weight": 7,
     "value": 8.0,
     "points": 5.6,
-    "why": "600k€ en ayudas, sin dilución de capital · Verificador: Fondos públicos (EIT) sin dilución de capital para las startups.",
+    "why": "600 k€ en ayudas sin dilución de capital para las startups · Verificador: 600k€ en ayudas sin dilución de capital para las startups",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9255,7 +9671,7 @@
     "weight": 7,
     "value": 6.0,
     "points": 4.2,
-    "why": "Red de 6 centros especializados · Verificador: Red europea de 6 centros especializados.",
+    "why": "Red europea de 6 centros especializados en foodtech · Verificador: Red europea de centros especializados en foodtech",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9265,7 +9681,7 @@
     "weight": 9,
     "value": 5.5,
     "points": 5.0,
-    "why": "Objetivo de validar para facilitar adopción comercial · Verificador: El objetivo es acortar la brecha hacia la comercialización.",
+    "why": "Objetivo de validar para facilitar la adopción comercial de las soluciones · Verificador: Objetivo de validar para facilitar la adopción comercial",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9275,7 +9691,7 @@
     "weight": 5,
     "value": 5.0,
     "points": 2.5,
-    "why": "18 empresas seleccionadas entre 65, competencia moderada · Verificador: Alta competencia en el proceso de selección inicial.",
+    "why": "18 empresas seleccionadas entre 65 candidaturas, competencia moderada · Verificador: 18 empresas seleccionadas entre 65 candidaturas",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9285,7 +9701,7 @@
     "weight": 8,
     "value": 6.0,
     "points": 4.8,
-    "why": "Validación tecnológica reduce riesgos técnicos · Verificador: La validación tecnológica reduce riesgos de ejecución.",
+    "why": "La validación tecnológica reduce riesgos técnicos de desarrollo · Verificador: La validación tecnológica reduce riesgos técnicos",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9295,7 +9711,7 @@
     "weight": 10,
     "value": 9.5,
     "points": 9.5,
-    "why": "No implica inversión financiera directa · Verificador: No hay riesgo de pérdida de capital al no ser una inversión.",
+    "why": "No implica inversión financiera directa para el usuario",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -9305,7 +9721,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "No hay información de participación española específica · Verificador: Disponible para startups europeas, pero no es una inversión para residentes.",
+    "why": "No hay información de participación española específica para inversores · Verificador: Programa europeo, abierto a startups españolas, pero no es una oportunidad de inversión para particulares",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -9315,7 +9731,7 @@
     "weight": 8,
     "value": 2.5,
     "points": 2.0,
-    "why": "Sin mecanismo de salida para inversores externos · Verificador: No existe mecanismo de salida para inversores particulares.",
+    "why": "Sin mecanismo de salida para inversores externos; depende de rondas futuras · Verificador: Sin mecanismo de salida para inversores externos",
     "evidence": false,
     "cappedForNoEvidence": false
    }
@@ -9388,11 +9804,11 @@
    "level": "ninguna",
    "reason": ""
   },
-  "hoursLeft": -18.0,
-  "alertText": "NOMBRE: EIT Food Accelerator Network - Programa de validación tecnológica 2027\nCATEGORÍA: startups · foodtech|agroalimentaria\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://www.eitfood.eu/\nENLACE DE PARTICIPACIÓN: https://www.eitfood.eu/accelerator-network\nPAÍS: Europa\nDISPONIBILIDAD EN ESPAÑA: Disponible para startups españolas (como parte de la UE), no para inversores.\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial de impacto en el sector agroalimentario, pero sin acceso directo a inversión.\nPUNTUACIÓN: 53/100 · Especulativa\nRIESGO: medio\nPLAZO: 2027\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Permite identificar startups prometedoras en foodtech; Posible futura oportunidad de inversión en rondas posteriores\nMOTIVOS PARA DESCONFIAR: El programa no ofrece participación financiera para terceros; El programa es una ayuda pública a startups, no un vehículo de inversión para particulares.; No se dispone de datos de acceso para inversores particulares\nCÓMO PARTICIPAR: Monitorizar la evolución de las 18 startups seleccionadas; Seguir comunicados de EIT Food y eventos de la red; Contactar directamente con las empresas si abren rondas de financiación\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/ | https://www.eitfood.eu/",
+  "hoursLeft": -43.9,
+  "alertText": "NOMBRE: EIT Food Accelerator Network - Programa de validación tecnológica 2027\nCATEGORÍA: startups · foodtech|agroalimentaria\nFECHA DE DESCUBRIMIENTO: 2026-12-18\nWEB OFICIAL: https://www.eitfood.eu/\nENLACE DE PARTICIPACIÓN: https://www.eitfood.eu/accelerator-network\nPAÍS: Europa\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial de impacto en el sector agroalimentario, pero sin acceso directo a inversión para particulares.\nPUNTUACIÓN: 53/100 · Especulativa\nRIESGO: medio\nPLAZO: 2027\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Permite identificar startups prometedoras en foodtech; Posible futura oportunidad de inversión en rondas de financiación posteriores\nMOTIVOS PARA DESCONFIAR: El programa no ofrece participación financiera para terceros; El programa es una ayuda pública a startups, no un vehículo de inversión para particulares.; No se dispone de datos de acceso para inversores particulares\nCÓMO PARTICIPAR: Monitorizar la evolución de las 18 startups seleccionadas; Seguir comunicados de EIT Food y eventos de la red; Contactar directamente con las empresas si abren rondas de financiación\nQUÉ PODRÍA HACERME PERDER EL DINERO: No hay riesgo de pérdida de capital porque no se requiere inversión\nFUENTES: https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/",
   "firstSeenAt": "2026-12-17T17:58:30Z",
-  "lastSeenAt": "2026-12-17T17:58:30Z",
-  "runId": "run-20261217-1758",
+  "lastSeenAt": "2026-12-18T19:51:21Z",
+  "runId": "run-20261218-1951",
   "aliases": [
    "news-elreferente-es-actualidad-eit-food-accelerator-network-destinara-600-000-euros-a-la-v"
   ]
