@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-17T22:19:49Z",
- "checkedAt": "2026-12-18T02:02:16Z",
- "attemptedAt": "2026-12-18T02:02:16Z",
+ "checkedAt": "2026-12-18T05:40:48Z",
+ "attemptedAt": "2026-12-18T05:40:48Z",
  "spend": {
   "date": "2026-12-18",
   "usd": 0.0
@@ -220,37 +220,37 @@
    },
    "casa": {
     "generatedAt": "2026-12-17T22:19:49Z",
-    "checkedAt": "2026-12-18T02:02:16Z",
+    "checkedAt": "2026-12-18T05:40:48Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
     "nuevas": 0,
-    "descartadas": 0,
+    "descartadas": 3,
     "motivos": {
-     "repetida": 0,
-     "sin_caso": 0,
+     "repetida": 1,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "",
+    "nota": "He descartado ideas de productos con stock físico grande o que requieran licencias de local comercial, priorizando servicios y productos de bajo volumen que puedes gestionar desde casa en Riba-roja.",
     "oportunidades_locales": [
      {
-      "titulo": "Bonos Comercio Local Riba-roja",
-      "que_es": "Iniciativa del Ayuntamiento de Riba-roja de Túria que duplica el saldo de compra para incentivar las ventas en establecimientos y emprendimientos del municipio.",
+      "titulo": "Summit Emprende CV",
+      "que_es": "Encuentro para conocer emprendedores locales y observar tendencias de mercado.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
+     },
+     {
+      "titulo": "Bonos Riba-roja",
+      "que_es": "Programa municipal para dinamizar el comercio local que puedes usar para comprar insumos.",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      },
      {
-      "titulo": "Plataforma Relevo CEEI Valencia",
-      "que_es": "Programa impulsado por la Generalitat y CEEI Valencia para conectar a emprendedores con oportunidades de negocio local y apoyo institucional.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
-     },
-     {
-      "titulo": "Summit Emprende CV",
-      "que_es": "Encuentro del ecosistema emprendedor de la Comunitat Valenciana ideal para hacer networking, conocer proveedores y validar productos.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
+      "titulo": "Plataforma Relevo (CEEI Valencia)",
+      "que_es": "Conecta emprendedores con negocios en traspaso, ideal si buscas un local o base de clientes.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
      }
     ],
     "ayudas": [],
@@ -2544,7 +2544,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 22,
+   "n": 23,
    "err": null
   }
  },
