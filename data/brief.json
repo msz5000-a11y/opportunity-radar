@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-17T22:19:49Z",
- "checkedAt": "2026-12-18T00:30:45Z",
- "attemptedAt": "2026-12-18T00:30:45Z",
+ "checkedAt": "2026-12-18T02:02:16Z",
+ "attemptedAt": "2026-12-18T02:02:16Z",
  "spend": {
   "date": "2026-12-18",
   "usd": 0.0
@@ -220,7 +220,7 @@
    },
    "casa": {
     "generatedAt": "2026-12-17T22:19:49Z",
-    "checkedAt": "2026-12-17T22:19:49Z",
+    "checkedAt": "2026-12-18T02:02:16Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -228,14 +228,14 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 3,
+    "nuevas": 0,
     "descartadas": 0,
     "motivos": {
      "repetida": 0,
      "sin_caso": 0,
      "vacia": 0
     },
-    "nota": "He buscado modelos validados de conservas artesanales de autor, herramientas de diseño interactivo QR para el sector inmobiliario y clubes de experiencias de arte en familia, descartando opciones que exigieran local físico o inversiones superiores a 300 €.",
+    "nota": "",
     "oportunidades_locales": [
      {
       "titulo": "Bonos Comercio Local Riba-roja",
@@ -258,7 +258,7 @@
      {
       "id": "cd490222f",
       "fecha": "2026-12-17T22:19:49Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Elaboración y Venta de Mermeladas y Jaleas Gourmet de Autor para Maridajes y Cestas de Regalo",
       "gancho": "Crea mermeladas artesanas de sabores sofisticados para maridar quesos y eventos sin necesidad de local comercial.",
       "que_es": "Consiste en elaborar en pequeñas tandas mermeladas y jaleas gourmet con maridajes especiales (como pimiento asado, vino bobal valenciano, higos con especias o naranja con azahar). Se venden en frascos de diseño por internet, en ferias locales y a tiendas gourmet o cáterings para eventos.",
@@ -310,7 +310,7 @@
      {
       "id": "ceb855ce5",
       "fecha": "2026-12-17T22:19:49Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Creación de Códigos QR Artísticos y Cartelería AI para Escaparates e Inmuebles",
       "gancho": "Transforma carteles inmobiliarios aburridos en obras de arte interactivas con códigos QR integrados con IA.",
       "que_es": "Ofrece a agencias e inmobiliarias locales el diseño de carteles y códigos QR integrados de forma artística en imágenes de las propiedades o logotipos. Al escanearlos en el escaparate o en la calle, el cliente accede al tour virtual, ficha técnica o contacto del agente.",
@@ -361,7 +361,7 @@
      {
       "id": "c65eed933",
       "fecha": "2026-12-17T22:19:49Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Creación y Gestión de un Club Social de Experiencias y Talleres de Arte en Familia",
       "gancho": "Organiza encuentros y talleres artísticos creativos para padres e hijos los fines de semana sin local propio.",
       "que_es": "Consiste en crear un club local que organiza talleres de arte, pintura y creatividad sensorial en familia (en parques, salas alquiladas por horas o cafeterías asociadas). Los padres pagan una entrada por sesión o suscripción mensual que incluye todos los materiales de arte.",
@@ -2528,6 +2528,25 @@
    "descartados_por_validacion": 1
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 67,
+    "sin_relacion": 39,
+    "directa": 7,
+    "no_para_ti": 11,
+    "cerradas": 10,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 22,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
