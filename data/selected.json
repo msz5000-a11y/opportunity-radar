@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T09:28:59Z",
+ "generatedAt": "2026-12-19T17:13:14Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -47,8 +47,8 @@
    "id": "web-blablacar-es",
    "name": "BlaBlaCar integra venta de billetes OUIGO",
    "category": "startups",
-   "score": 71,
-   "adjustedScore": 71,
+   "score": 72,
+   "adjustedScore": 72,
    "risk": "medio",
    "officialUrl": "https://www.blablacar.es",
    "minEntry": 0,
@@ -576,59 +576,76 @@
   "web-blablacar-es": {
    "segundaOpinion": {
     "veredicto": "confirmada",
-    "motivo": "Se trata de una integración de servicios de movilidad, no de una inversión financiera, por lo que no conlleva riesgo de pérdida de capital.",
+    "motivo": "Es una funcionalidad de compra de billetes, no una inversión.",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "No es una vía de inversión ni genera rentabilidad. Es una herramienta de consumo para comparar y comprar billetes de transporte."
+    "explicacion": "No hay forma de obtener ingresos; solo se paga por billetes."
    },
-   "resumen": "BlaBlaCar ha integrado la venta de billetes de tren de OUIGO en su aplicación. Permite buscar y reservar viajes combinando coche compartido, autobús y tren en una única plataforma.",
-   "cuantoPoner": "0 €, ya que no es una oportunidad de inversión, sino una utilidad de compra de servicios de transporte.",
+   "resumen": "BlaBlaCar integra la compra de billetes de OUIGO en su app, permitiendo búsquedas multimodales entre coche compartido, bus y tren. Es una funcionalidad de servicio sin inversión.",
+   "cuantoPoner": 0,
    "antesDeEmpezar": [
-    "Verificar que la aplicación de BlaBlaCar esté actualizada a la última versión en la App Store o Google Play.",
-    "Comparar el precio del billete en la app de BlaBlaCar frente a la web oficial de OUIGO para asegurar que no existen comisiones adicionales ocultas."
+    "Verificar que la app de BlaBlaCar esté actualizada y que la opción de compra de billetes de OUIGO esté disponible en España.",
+    "Confirmar que el usuario tenga una tarjeta o método de pago válido para completar la compra.",
+    "Revisar la disponibilidad de billetes y horarios de OUIGO para el destino deseado."
    ],
    "pasos": [
     {
-     "titulo": "Búsqueda de trayecto",
-     "detalle": "Introduce origen, destino y fecha en la app de BlaBlaCar.",
-     "tiempo": "2 minutos"
+     "titulo": "Abrir la app",
+     "detalle": "Inicia la aplicación BlaBlaCar en tu móvil.",
+     "tiempo": "menos de 1 min"
     },
     {
-     "titulo": "Selección y pago",
-     "detalle": "Filtra por tren si aparece la opción, selecciona el billete de OUIGO y finaliza la compra siguiendo los pasos de la pasarela de pago.",
-     "tiempo": "5 minutos"
+     "titulo": "Seleccionar compra de billetes",
+     "detalle": "En el menú principal, pulsa la opción de “Comprar billetes” o “Tickets”.",
+     "tiempo": "menos de 1 min"
+    },
+    {
+     "titulo": "Elegir OUIGO",
+     "detalle": "Busca el servicio OUIGO y selecciona la ruta, fecha y asiento deseado.",
+     "tiempo": "1-2 min"
+    },
+    {
+     "titulo": "Pagar",
+     "detalle": "Introduce los datos de pago y confirma la compra dentro de la app.",
+     "tiempo": "1-2 min"
+    },
+    {
+     "titulo": "Recibir billete",
+     "detalle": "El billete se mostrará en la app y se enviará por correo electrónico.",
+     "tiempo": "menos de 1 min"
     }
    ],
-   "planDeSalida": "Al ser una compra de consumo, la salida es el uso del servicio de transporte adquirido. En caso de cancelación, se aplican las condiciones de reembolso de OUIGO.",
+   "planDeSalida": "No aplica; basta con dejar de usar la app en cualquier momento.",
    "senalesDeAlarma": [
-    "Recibir correos electrónicos solicitando claves de acceso a la app.",
-    "Diferencias de precio injustificadas respecto a la web oficial de OUIGO.",
-    "Páginas de pago que no redirigen a dominios oficiales o seguros."
+    "Tickets no disponibles para la ruta o fecha deseada",
+    "La app no muestra la opción de OUIGO",
+    "El precio de los billetes es excesivamente alto"
    ],
    "erroresTipicos": [
-    "Confundir esta integración con una oportunidad de inversión o airdrop.",
-    "No leer las condiciones de cancelación específicas del billete antes de confirmar la compra."
+    "Usar un método de pago no aceptado",
+    "No revisar la política de cancelación y reembolso",
+    "Comprar billetes sin confirmar la disponibilidad"
    ],
-   "fiscalidad": "No genera rendimientos financieros, por lo que no tiene impacto en el IRPF como inversión. Es un gasto de consumo personal. Consulta con un asesor si el viaje es por motivos profesionales para deducir el gasto.",
-   "tiempoNecesario": "Solo el tiempo necesario para realizar la reserva del viaje.",
-   "modelo": "gemini:gemini-3.1-flash-lite",
+   "fiscalidad": "El gasto en billetes es una compra normal; no hay efectos fiscales especiales. Se recomienda confirmar con un asesor.",
+   "tiempoNecesario": "pocos minutos en la app",
+   "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-12-18T19:54:36Z",
-   "fichaScore": 71
+   "generadoEn": "2026-12-19T17:13:17Z",
+   "fichaScore": 72
   }
  },
  "ai": {
-  "used": 2,
+  "used": 1,
   "errors": [],
   "calls": {
-   "groq": 2
+   "groq": 1
   }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-19T09:29:18Z",
+  "at": "2026-12-19T17:13:17Z",
   "status": 200
  }
 }
