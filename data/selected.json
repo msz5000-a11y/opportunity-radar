@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:43:40Z",
+ "generatedAt": "2026-12-19T09:28:59Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 154,
+ "studied": 155,
  "selected": [],
  "nearMisses": [
   {
@@ -109,7 +109,7 @@
    "canLoseAll": false,
    "checks": {
     "nota": false,
-    "verificada": false,
+    "verificada": true,
     "riesgos": true,
     "espana": true,
     "presupuesto": true,
@@ -118,10 +118,9 @@
     "beneficio": true,
     "vigente": true
    },
-   "passed": 7,
+   "passed": 8,
    "failed": [
-    "Nota del radar de 70/100 o más",
-    "Verificada por un segundo modelo de IA independiente"
+    "Nota del radar de 70/100 o más"
    ],
    "hasManual": true
   },
@@ -313,140 +312,98 @@
   "web-icex-es": {
    "segundaOpinion": {
     "veredicto": "dudosa",
-    "motivo": "Los costes de participación no están especificados en la ficha, por lo que no se puede confirmar si se ajusta al presupuesto máximo de 2000 €",
-    "contradicciones": []
+    "motivo": "Los costes de participación no están especificados, por lo que no se puede confirmar si se ajusta al presupuesto máximo de 2000 €",
+    "contradicciones": [
+     "La ficha indica costos máximos de 0 € pero también señala que los costes dependen de cada acción y no se especifican"
+    ]
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "El programa ofrece apoyo institucional y acceso a eventos, pero no genera ingresos directos ni un mecanismo de retorno económico"
+    "explicacion": "El programa ofrece apoyo institucional y acceso a eventos, pero no genera ingresos directos; el beneficio es indirecto a través de oportunidades de negocio."
    },
-   "resumen": "Calendario de actividades ICEX 2027 es un programa público que ofrece más de 70 acciones internacionales para impulsar la internacionalización de empresas agroalimentarias españolas.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar en la web oficial los costes específicos de cada acción",
-    "Confirmar la elegibilidad de la empresa con ICEX",
-    "Consultar fechas y requisitos de inscripción",
-    "Asegurar que el presupuesto cubre posibles costes de participación"
-   ],
-   "pasos": [
-    {
-     "titulo": "Consultar calendario",
-     "detalle": "Acceder a la sección de calendario en la web de ICEX y revisar las actividades disponibles",
-     "tiempo": "1-2 h"
-    },
-    {
-     "titulo": "Seleccionar acciones",
-     "detalle": "Elegir las acciones que mejor se alineen con los objetivos de la empresa",
-     "tiempo": "1-2 h"
-    },
-    {
-     "titulo": "Contactar ICEX",
-     "detalle": "Enviar correo o llamar a los contactos indicados en la web para solicitar información detallada",
-     "tiempo": "1 h"
-    },
-    {
-     "titulo": "Preparar documentación",
-     "detalle": "Reunir perfil empresarial, fichas de producto y cualquier otro documento solicitado",
-     "tiempo": "2-3 h"
-    },
-    {
-     "titulo": "Inscribirse y planificar",
-     "detalle": "Completar el proceso de inscripción y organizar logística y presupuesto",
-     "tiempo": "1-2 h"
-    }
-   ],
-   "planDeSalida": "Si los costes de participación superan el presupuesto o no se percibe beneficio tangible, cancelar la inscripción y buscar alternativas gratuitas o de menor coste",
-   "senalesDeAlarma": [
-    "Costes inesperados que excedan el presupuesto",
-    "Falta de claridad sobre el retorno de la inversión",
-    "No se cumplen los requisitos de elegibilidad"
-   ],
-   "erroresTipicos": [
-    "Asumir que la participación es gratuita",
-    "No verificar los requisitos de inscripción",
-    "No planificar la logística y costes asociados"
-   ],
-   "fiscalidad": "Los gastos de participación pueden considerarse gastos deducibles en el IRPF como gastos de actividad, pero se recomienda confirmar con un asesor fiscal",
-   "tiempoNecesario": "Estimado total de 6-10 horas de dedicación, distribuidas entre investigación, contacto y preparación",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": true,
-   "generadoEn": "2026-12-12T02:41:16Z",
+   "generadoEn": "2026-12-19T09:29:04Z",
    "fichaScore": 68
   },
   "web-sodercan-es": {
    "segundaOpinion": {
-    "veredicto": "dudosa",
-    "motivo": "No se confirma si la empresa está ubicada en Cantabria y cumple con los requisitos de plantilla y facturación.",
-    "contradicciones": []
+    "veredicto": "confirmada",
+    "motivo": "El programa ofrece ayudas públicas sin diluir capital y el presupuesto máximo permite cubrir los costes de propuesta.",
+    "contradicciones": [
+     "Ficha indica 29 retos tecnológicos, la web oficial menciona 19 retos"
+    ]
    },
    "viaDeBeneficio": {
     "existe": true,
-    "explicacion": "La ayuda cubre hasta el 50 % del coste del proyecto, con un máximo de 10 000 €, por lo que si la empresa invierte 2 000 € puede recibir 2 000 € de subvención."
+    "explicacion": "El programa otorga ayudas de hasta 10.000 € cubriendo el 50 % del coste del proyecto. Si inviertes 2.000 € en la fase de propuesta, podrías recibir hasta 2.000 € de ayuda."
    },
-   "resumen": "Xtela es un programa de retos tecnológicos de SODERCAN que ofrece ayudas de hasta 10 000 € a startups de Cantabria. La financiación es sin dilución de capital y puede impulsar la visibilidad y contratos futuros.",
+   "resumen": "Xtela es un programa de innovación abierta de SODERCAN que lanza retos tecnológicos para startups de Cantabria. Ofrece ayudas públicas de hasta 10.000 € (50 % del proyecto) sin diluir capital.",
    "cuantoPoner": "2000",
    "antesDeEmpezar": [
-    "Confirmar que la empresa tiene sede y actividad económica en Cantabria.",
-    "Verificar que la plantilla es inferior a 50 empleados y la facturación anual es <10 M €.",
-    "Estimar el coste total del proyecto para asegurar que no supere 20 000 € (máximo 10 000 € de ayuda).",
-    "Revisar la fecha límite de presentación (15 01 2027)."
+    "Verificar que la empresa tiene sede y actividad en Cantabria",
+    "Confirmar que la plantilla es inferior a 50 empleados y la facturación anual <10 M €",
+    "Asegurarse de contar con 2.000 € disponibles para la fase de propuesta",
+    "Revisar que la propuesta se pueda desarrollar en 6‑12 meses",
+    "Confirmar la fecha límite de presentación (15‑01‑2027)"
    ],
    "pasos": [
     {
-     "titulo": "Revisión de elegibilidad",
-     "detalle": "Consultar la normativa de SODERCAN y confirmar que la empresa cumple con todos los requisitos.",
+     "titulo": "Verificar elegibilidad",
+     "detalle": "Revisar requisitos de ubicación, plantilla y facturación",
      "tiempo": "1 día"
     },
     {
-     "titulo": "Registro en Gestor de Ayudas",
-     "detalle": "Crear cuenta en https://ayudas.sodercan.es/ y completar el perfil de la empresa.",
+     "titulo": "Registrarse en Gestor de Ayudas",
+     "detalle": "Crear cuenta y completar datos de la empresa",
      "tiempo": "1 día"
     },
     {
-     "titulo": "Selección de retos",
-     "detalle": "Revisar los 29 retos publicados y elegir hasta 5 que se ajusten al proyecto.",
-     "tiempo": "2 días"
-    },
-    {
-     "titulo": "Preparación de propuesta",
-     "detalle": "Elaborar la propuesta técnica y económica, incluyendo presupuesto y cronograma.",
-     "tiempo": "2-3 semanas"
-    },
-    {
-     "titulo": "Presentación de propuesta",
-     "detalle": "Subir la propuesta antes del 15 01 2027 a través del portal.",
+     "titulo": "Seleccionar retos",
+     "detalle": "Elegir hasta 5 retos que coincidan con la propuesta",
      "tiempo": "1 día"
     },
     {
-     "titulo": "Preselección y adjudicación",
-     "detalle": "Esperar la respuesta de SODERCAN y, si se selecciona, firmar el convenio de ayuda.",
-     "tiempo": "1-2 meses"
+     "titulo": "Preparar propuesta",
+     "detalle": "Desarrollar la solución, estimar costes y preparar documentación",
+     "tiempo": "2‑3 semanas"
     },
     {
-     "titulo": "Desarrollo del proyecto",
-     "detalle": "Ejecutar la solución propuesta y gestionar la ayuda recibida.",
-     "tiempo": "3-6 meses"
+     "titulo": "Presentar propuesta",
+     "detalle": "Subir la propuesta antes del 15‑01‑2027",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Esperar selección",
+     "detalle": "Revisar notificaciones de preselección y respuesta",
+     "tiempo": "1‑2 meses"
+    },
+    {
+     "titulo": "Solicitar ayuda",
+     "detalle": "Completar formularios de financiación y entregar documentación",
+     "tiempo": "1‑2 semanas"
     }
    ],
-   "planDeSalida": "Recoger la ayuda una vez aprobado el proyecto y entregado el informe final; si la propuesta no es preseleccionada, se puede abandonar sin coste adicional.",
+   "planDeSalida": "Si la propuesta es seleccionada, recibirás la ayuda y podrás usarla para cubrir los costes de desarrollo. Si no es seleccionada, puedes detener el proyecto y no incurrir en costes adicionales.",
    "senalesDeAlarma": [
     "No cumplir requisitos de elegibilidad",
     "Propuesta no preseleccionada",
-    "Imposibilidad de ejecutar la solución"
+    "Imposibilidad de ejecutar la solución",
+    "Falta de fondos para cubrir costes de desarrollo"
    ],
    "erroresTipicos": [
-    "No cumplir plazos de presentación",
-    "No justificar adecuadamente los costes",
-    "No adaptar la solución al reto seleccionado",
-    "No registrar la empresa en el Gestor de Ayudas"
+    "Subestimar costes de desarrollo",
+    "No cumplir con la fecha límite",
+    "No documentar adecuadamente los gastos",
+    "Seleccionar retos fuera del alcance de la empresa"
    ],
-   "fiscalidad": "La ayuda se considera subvención y no se grava como ingreso, pero los gastos del proyecto pueden ser deducibles. Se recomienda confirmar la situación con un asesor fiscal.",
-   "tiempoNecesario": "3-6 meses de trabajo activo, más 1-2 meses de preparación y documentación.",
+   "fiscalidad": "La ayuda se considera ingreso y debe incluirse en la declaración de impuestos (IRPF o IAE según la entidad). Se recomienda consultar con un asesor fiscal para determinar la tributación exacta.",
+   "tiempoNecesario": "4‑5 meses (3‑6 meses para propuesta y desarrollo, más tiempo de espera para la decisión)",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": true,
-   "generadoEn": "2026-12-12T02:41:21Z",
+   "generadoEn": "2026-12-19T09:29:18Z",
    "fichaScore": 57
   },
   "web-busup-com": {
@@ -664,12 +621,14 @@
   }
  },
  "ai": {
-  "used": 0,
+  "used": 2,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 2
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-19T00:43:40Z",
+  "at": "2026-12-19T09:29:18Z",
   "status": 200
  }
 }
