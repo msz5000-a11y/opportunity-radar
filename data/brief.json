@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-19T12:44:15Z",
- "checkedAt": "2026-12-19T12:44:15Z",
- "attemptedAt": "2026-12-19T12:44:15Z",
+ "checkedAt": "2026-12-19T16:59:11Z",
+ "attemptedAt": "2026-12-19T16:59:11Z",
  "spend": {
   "date": "2026-12-19",
   "usd": 0.0
@@ -244,22 +244,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-19T12:44:15Z",
-    "checkedAt": "2026-12-19T12:44:15Z",
+    "checkedAt": "2026-12-19T16:59:11Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3.6-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 3,
-    "descartadas": 0,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 0,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado ideas que aprovechen tu experiencia en inmobiliaria y diseño, descartando opciones de dropshipping genérico por su baja rentabilidad y alta competencia.",
+    "nota": "He descartado ideas que requieran local comercial u homologaciones complejas de laboratorio gastronómico de alto coste, centrándome en servicios validables con menos de 150 € desde casa.",
     "oportunidades_locales": [
      {
       "titulo": "Summit Emprende CV",
@@ -277,7 +277,7 @@
      {
       "id": "c634bbb8f",
       "fecha": "2026-12-19T12:44:15Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Catering de 'Finger Food' para Eventos Inmobiliarios",
       "gancho": "Aprovecha tu red inmobiliaria para ofrecer bandejas de catering gourmet diseñadas para jornadas de puertas abiertas.",
       "que_es": "Preparación de bandejas de comida fría y 'finger food' (bocados fáciles de comer) para eventos de inmobiliarias, inauguraciones de pisos piloto o visitas de clientes. Te enfocas en estética visual y facilidad de consumo sin necesidad de cubiertos.",
@@ -330,7 +330,7 @@
      {
       "id": "c9222be36",
       "fecha": "2026-12-19T12:44:15Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Diseño de 'Habitaciones Sensoriales' (Consultoría Online)",
       "gancho": "Ayuda a padres a transformar espacios infantiles en entornos de aprendizaje y calma mediante diseño consciente.",
       "que_es": "Servicio de consultoría online donde diseñas la distribución y decoración de habitaciones infantiles enfocadas en la estimulación sensorial (montessori/waldorf). Entregas un 'moodboard' y una lista de compra optimizada.",
@@ -381,7 +381,7 @@
      {
       "id": "c52e3a2ec",
       "fecha": "2026-12-19T12:44:15Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Curaduría y Venta de 'Arte Digital para Impresión' (Print-on-Demand)",
       "gancho": "Crea colecciones de arte digital exclusivo para decoración de interiores y véndelo sin stock.",
       "que_es": "Diseñas láminas, patrones o arte abstracto que los clientes compran como archivo digital o a través de un servicio de impresión bajo demanda (Print-on-Demand). Tú te encargas del diseño y la curaduría estética.",
@@ -2554,7 +2554,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 22,
+   "n": 21,
    "err": null
   }
  },
