@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T19:53:00Z",
+ "generatedAt": "2026-12-19T00:43:40Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -664,17 +664,12 @@
   }
  },
  "ai": {
-  "used": 1,
-  "errors": [
-   "selector/groq: HTTP 429"
-  ],
-  "calls": {
-   "gemini": 1,
-   "groq": 1
-  }
+  "used": 0,
+  "errors": [],
+  "calls": {}
  },
  "geminiDiagnostic": {
-  "at": "2026-12-18T19:54:36Z",
+  "at": "2026-12-19T00:43:40Z",
   "status": 200
  }
 }
