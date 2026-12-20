@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:40:45Z",
+ "generatedAt": "2026-12-20T19:26:29Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 157,
+ "studied": 158,
  "selected": [],
  "nearMisses": [
   {
@@ -125,14 +125,14 @@
    "hasManual": true
   },
   {
-   "id": "web-chatgpt-com",
-   "name": "Dot de ChatGPT para organizar el amigo invisible",
+   "id": "web-lidl-es",
+   "name": "Miniimpresora Tronic 14,99 € (Lidl)",
    "category": "ia_tecnologia",
    "score": 50,
    "adjustedScore": 50,
-   "risk": "bajo",
-   "officialUrl": "https://chatgpt.com",
-   "minEntry": 0,
+   "risk": "medio",
+   "officialUrl": "https://www.lidl.es",
+   "minEntry": 14.99,
    "canLoseAll": false,
    "checks": {
     "nota": false,
@@ -150,17 +150,17 @@
     "Nota del radar de 70/100 o más",
     "Vía clara y legal para ganar dinero"
    ],
-   "hasManual": true
+   "hasManual": false
   },
   {
-   "id": "web-lidl-es",
-   "name": "Miniimpresora Tronic 14,99 € (Lidl)",
+   "id": "web-rayneo-com",
+   "name": "Gafas AR/XR RayNeo GT (oferta 279 €)",
    "category": "ia_tecnologia",
-   "score": 50,
-   "adjustedScore": 50,
+   "score": 49,
+   "adjustedScore": 49,
    "risk": "medio",
-   "officialUrl": "https://www.lidl.es",
-   "minEntry": 14.99,
+   "officialUrl": "https://www.rayneo.com/",
+   "minEntry": 279,
    "canLoseAll": false,
    "checks": {
     "nota": false,
@@ -458,69 +458,6 @@
    "generadoEn": "2026-12-15T15:34:48Z",
    "fichaScore": 60
   },
-  "web-chatgpt-com": {
-   "segundaOpinion": {
-    "veredicto": "confirmada",
-    "motivo": "No costes y solo riesgo de privacidad",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "No hay mecanismo de ganancia económica"
-   },
-   "resumen": "Dot de ChatGPT permite organizar un amigo invisible automatizando emparejamientos y recordatorios. Es una herramienta de productividad sin coste.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Ver que tienes acceso a ChatGPT con la función Dot",
-    "Reunir consentimiento explícito de los participantes para compartir datos",
-    "Confirmar que el envío de mensajes automatizados no viola la política de WhatsApp"
-   ],
-   "pasos": [
-    {
-     "titulo": "Acceder a ChatGPT",
-     "detalle": "Inicia sesión y activa la función Dot",
-     "tiempo": "5 min"
-    },
-    {
-     "titulo": "Preparar lista",
-     "detalle": "Recopila nombres y contactos de los participantes",
-     "tiempo": "10 min"
-    },
-    {
-     "titulo": "Enviar prompt",
-     "detalle": "Introduce el prompt en Dot y genera emparejamientos",
-     "tiempo": "5 min"
-    },
-    {
-     "titulo": "Revisar resultados",
-     "detalle": "Comprueba emparejamientos y normas",
-     "tiempo": "5 min"
-    },
-    {
-     "titulo": "Enviar mensajes",
-     "detalle": "Usa WhatsApp/Telegram para enviar recordatorios automáticos",
-     "tiempo": "10 min"
-    }
-   ],
-   "planDeSalida": "No aplica, ya que no hay beneficios económicos. Se puede dejar de usar cuando ya no sea necesario.",
-   "senalesDeAlarma": [
-    "Violación de privacidad de datos",
-    "Bloqueo de cuenta por WhatsApp",
-    "Errores graves en emparejamientos que requieran intervención manual"
-   ],
-   "erroresTipicos": [
-    "No obtener consentimiento de participantes",
-    "Enviar mensajes sin comprobar cumplimiento de política",
-    "Ignorar errores de emparejamiento"
-   ],
-   "fiscalidad": "No hay ingresos, por lo que no afecta al IRPF. Se recomienda confirmar con asesor fiscal.",
-   "tiempoNecesario": "≈35 minutos",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": true,
-   "generadoEn": "2026-12-16T08:44:47Z",
-   "fichaScore": 50
-  },
   "web-biomixing-es": {
    "segundaOpinion": {
     "veredicto": "dudosa",
@@ -643,7 +580,7 @@
   "calls": {}
  },
  "geminiDiagnostic": {
-  "at": "2026-12-20T12:40:45Z",
+  "at": "2026-12-20T19:26:29Z",
   "status": 200
  }
 }
