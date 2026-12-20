@@ -16042,6 +16042,391 @@
   ]
  },
  {
+  "name": "Montevive AI",
+  "category": "ia_tecnologia",
+  "subcategory": "ciberseguridad_ia",
+  "kind": "activa",
+  "description": "Startup granadina que desarrolla MOVIWA, un SaaS de gobernanza de IA que anonimiza datos en tiempo real desde el teclado del usuario. Opera bajo un modelo híbrido de consultoría y suscripción, enfocado en el cumplimiento normativo europeo (RGPD, NIS2, EU AI Act).",
+  "officialUrl": "https://montevive.ai",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Empresa constituida en Granada, con operaciones y clientes en territorio español.",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "Modelo de suscripción SaaS por usuario y contratos de consultoría; no hay oferta pública de inversión.",
+   "recommended": 0.0,
+   "max": 0.0
+  },
+  "canLoseAll": true,
+  "liquidity": "nula",
+  "exitNotes": "No existen mecanismos de salida para inversores minoristas; la empresa es una sociedad limitada privada.",
+  "horizon": "mediano plazo (2-4 años)",
+  "deadline": null,
+  "potential": "alto",
+  "difficulty": "alta",
+  "timeNeeded": "alto",
+  "subscores": {
+   "novedad": {
+    "v": 8.0,
+    "why": "Anonimización reversible on-device en el teclado para evitar fugas de datos en IA. · Verificador: Anonimización reversible on‑device en el teclado, característica única descrita en la fuente.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Alta demanda por cumplimiento normativo (EU AI Act) en sectores regulados. · Verificador: Alta demanda de soluciones de cumplimiento normativo (EU AI Act, RGPD, NIS2) en sectores regulados.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.5,
+    "why": "El mercado de gobernanza de IA es crítico para empresas europeas bajo regulación. · Verificador: El mercado de gobernanza de IA es crítico para empresas europeas bajo regulación, según la descripción.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.0,
+    "why": "Fundadores con perfil técnico, incubados en Wayra/Telefónica. · Verificador: Fundadores identificados (CEO y CTO) y incubación en Wayra/Telefónica confirmada.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 2.0,
+    "why": "Bootstrapped; sin rondas de inversión externas confirmadas. · Verificador: Bootstrapped, capital inicial 3.000 €, sin rondas externas según la fuente.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 1.0,
+    "why": "No se menciona comunidad de usuarios o desarrolladores. · Verificador: No se menciona comunidad de usuarios o desarrolladores en la fuente.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "Facturación activa desde febrero 2026, pero sin métricas de escala publicadas. · Verificador: Facturación activa desde febrero 2026, aunque sin métricas de escala públicas.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Mercado fragmentado con soluciones de ciberseguridad y herramientas nativas de IA. · Verificador: El artículo indica un mercado fragmentado, pero no detalla competidores concretos.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 6.0,
+    "why": "Desarrollo propio de modelos y dependencia de infraestructura de procesamiento local. · Verificador: Desarrollo propio de modelos entrenados en MareNostrum 5 y procesamiento local en el dispositivo.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "Alta dependencia de ingresos operativos; sin respaldo de capital riesgo. · Verificador: Dependencia de ingresos operativos y ausencia de capital riesgo externo.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.0,
+    "why": "Empresa española con sede en Granada, operativa legalmente. · Verificador: Empresa española constituida en Granada y operativa legalmente en territorio nacional.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 1.0,
+    "why": "Sin mercado secundario ni mecanismos de salida para inversores minoristas. · Verificador: No existen mecanismos de salida para inversores minoristas; la empresa es una SL privada.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "no_investment_opportunity",
+    "severity": "alta",
+    "detail": "La empresa no está buscando capital externo ni tiene mecanismos de participación para inversores minoristas."
+   },
+   {
+    "code": "early_stage",
+    "severity": "media",
+    "detail": "Startup en fase de crecimiento inicial financiada exclusivamente por ingresos propios."
+   },
+   {
+    "code": "no_investment_opportunity",
+    "severity": "alta",
+    "detail": "La empresa no busca capital externo ni ofrece instrumentos de inversión a minoristas."
+   },
+   {
+    "code": "early_stage",
+    "severity": "media",
+    "detail": "Startup en fase inicial, financiada exclusivamente con ingresos propios."
+   }
+  ],
+  "distrust": [
+   "Dependencia de pocos clientes iniciales",
+   "Falta de transparencia en métricas de crecimiento"
+  ],
+  "whyInteresting": [
+   "IA segura para sectores regulados con cumplimiento normativo europeo",
+   "Modelo híbrido de SaaS + consultoría que genera ingresos recurrentes"
+  ],
+  "howToParticipate": [
+   "Contactar a Montevive AI a través de su página web para solicitar información sobre posibles rondas de inversión futuras o colaboraciones comerciales."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Falta de adopción por parte de pymes",
+   "Competencia de soluciones consolidadas",
+   "Cambios regulatorios inesperados",
+   "Insuficiente financiación para escalar"
+  ],
+  "earlySignals": [
+   "Obtención de certificaciones ISO 27001 y ENS en 2027",
+   "Expansión a Portugal, Italia y Alemania"
+  ],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Montevive AI no es una entidad financiera ni una plataforma de financiación participativa; por tanto, no está sujeta a autorización CNMV ni al registro MiCA de ESMA.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/startups/montevive-ia-segura-para-sectores-regulados/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "gemini:gemini-3.1-flash-lite",
+   "verifier": "groq:openai/gpt-oss-120b"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La información de la ficha coincide con el artículo de El Referente y no se detectan inconsistencias ni indicios de suplantación de dominio. No existen advertencias de la CNMV ni requisitos regulatorios específicos para este tipo de empresa de software.",
+   "model": "groq:openai/gpt-oss-120b",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-20",
+  "id": "web-montevive-ai",
+  "isNew": false,
+  "score": 49,
+  "rawScore": 53.7,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "no_investment_opportunity",
+    "severity": "alta",
+    "detail": "La empresa no está buscando capital externo ni tiene mecanismos de participación para inversores minoristas."
+   },
+   {
+    "code": "early_stage",
+    "severity": "media",
+    "detail": "Startup en fase de crecimiento inicial financiada exclusivamente por ingresos propios."
+   }
+  ],
+  "evidenced": 9,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Anonimización reversible on-device en el teclado para evitar fugas de datos en IA. · Verificador: Anonimización reversible on‑device en el teclado, característica única descrita en la fuente.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Alta demanda por cumplimiento normativo (EU AI Act) en sectores regulados. · Verificador: Alta demanda de soluciones de cumplimiento normativo (EU AI Act, RGPD, NIS2) en sectores regulados.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "El mercado de gobernanza de IA es crítico para empresas europeas bajo regulación. · Verificador: El mercado de gobernanza de IA es crítico para empresas europeas bajo regulación, según la descripción.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.0,
+    "points": 7.0,
+    "why": "Fundadores con perfil técnico, incubados en Wayra/Telefónica. · Verificador: Fundadores identificados (CEO y CTO) y incubación en Wayra/Telefónica confirmada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "Bootstrapped; sin rondas de inversión externas confirmadas. · Verificador: Bootstrapped, capital inicial 3.000 €, sin rondas externas según la fuente.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 1.0,
+    "points": 0.7,
+    "why": "No se menciona comunidad de usuarios o desarrolladores. · Verificador: No se menciona comunidad de usuarios o desarrolladores en la fuente.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 5.0,
+    "points": 4.5,
+    "why": "Facturación activa desde febrero 2026, pero sin métricas de escala publicadas. · Verificador: Facturación activa desde febrero 2026, aunque sin métricas de escala públicas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Mercado fragmentado con soluciones de ciberseguridad y herramientas nativas de IA. · Verificador: El artículo indica un mercado fragmentado, pero no detalla competidores concretos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Desarrollo propio de modelos y dependencia de infraestructura de procesamiento local. · Verificador: Desarrollo propio de modelos entrenados en MareNostrum 5 y procesamiento local en el dispositivo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 5.0,
+    "points": 5.0,
+    "why": "Alta dependencia de ingresos operativos; sin respaldo de capital riesgo. · Verificador: Dependencia de ingresos operativos y ausencia de capital riesgo externo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "Empresa española con sede en Granada, operativa legalmente. · Verificador: Empresa española constituida en Granada y operativa legalmente en territorio nacional.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Sin mercado secundario ni mecanismos de salida para inversores minoristas. · Verificador: No existen mecanismos de salida para inversores minoristas; la empresa es una SL privada.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Montevive AI\nCATEGORÍA: ia_tecnologia · ciberseguridad_ia\nFECHA DE DESCUBRIMIENTO: 2026-12-20\nWEB OFICIAL: https://montevive.ai\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 49/100 · Especulativa\nRIESGO: muy alto\nPLAZO: mediano plazo (2-4 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: IA segura para sectores regulados con cumplimiento normativo europeo; Modelo híbrido de SaaS + consultoría que genera ingresos recurrentes\nMOTIVOS PARA DESCONFIAR: La empresa no está buscando capital externo ni tiene mecanismos de participación para inversores minoristas.; Startup en fase de crecimiento inicial financiada exclusivamente por ingresos propios.; Dependencia de pocos clientes iniciales; Falta de transparencia en métricas de crecimiento\nCÓMO PARTICIPAR: Contactar a Montevive AI a través de su página web para solicitar información sobre posibles rondas de inversión futuras o colaboraciones comerciales.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Falta de adopción por parte de pymes; Competencia de soluciones consolidadas; Cambios regulatorios inesperados; Insuficiente financiación para escalar\nFUENTES: https://elreferente.es/startups/montevive-ia-segura-para-sectores-regulados/",
+  "firstSeenAt": "2026-12-18T13:02:39Z",
+  "lastSeenAt": "2026-12-20T12:39:00Z",
+  "runId": "run-20261220-1239",
+  "aliases": [
+   "news-elreferente-es-startups-montevive-ia-segura-para-sectores-regulados"
+  ]
+ },
+ {
   "name": "Hisense Roam View 32S6S",
   "category": "ia_tecnologia",
   "subcategory": "hardware|televisores|portátil",
@@ -21220,400 +21605,6 @@
   "runId": "run-20261210-1437",
   "aliases": [
    "news-elreferente-es-portugal-inversiones-zeropact-capta-600-000-euros-para-expandir-por-eu"
-  ]
- },
- {
-  "name": "Montevive AI",
-  "category": "startups",
-  "subcategory": "ia_tecnologia",
-  "kind": "activa",
-  "description": "Startup granadina que ofrece MOVIWA, un SaaS que protege datos confidenciales en tiempo real para sectores regulados, combinando anonimización reversible y análisis on‑device. Se financia con ingresos propios y reinversión de beneficios.",
-  "officialUrl": "https://montevive.ai",
-  "participateUrl": null,
-  "country": "España",
-  "spainAvailability": "si",
-  "spainNotes": "Producto SaaS disponible para pymes españolas en sectores regulados",
-  "costs": {
-   "minEntry": null,
-   "extra": null,
-   "extraNotes": "Precio por usuario no divulgado; modelo de suscripción SaaS",
-   "recommended": null,
-   "max": null
-  },
-  "canLoseAll": true,
-  "liquidity": "nula",
-  "exitNotes": "Posible salida vía adquisición o futura ronda de financiación",
-  "horizon": "mediano plazo (2-4 años)",
-  "deadline": null,
-  "potential": "alto",
-  "difficulty": "media",
-  "timeNeeded": "alto",
-  "subscores": {
-   "novedad": {
-    "v": 7.5,
-    "why": "Combina protección de datos en el teclado con IA on‑device, diferencial frente a soluciones separadas · Verificador: Integración de anonimización reversible on-device en el teclado para sectores regulados.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 6.0,
-    "why": "Alta demanda de cumplimiento normativo en sectores regulados de la UE · Verificador: Alta demanda por cumplimiento de EU AI Act y RGPD.",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 6.5,
-    "why": "Regulación EU IA Act, RGPD y NIS2 crea necesidad de soluciones de IA segura · Verificador: El mercado de gobernanza de IA es creciente, especialmente en pymes bajo regulación.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 6.5,
-    "why": "Fundadores con experiencia y incubación en Wayra/Telefónica · Verificador: Fundadores con perfil técnico, incubados en Wayra/Telefónica.",
-    "evidence": true
-   },
-   "financiacion": {
-    "v": 2.0,
-    "why": "Capital inicial 3.000 €, sin financiación externa; reinversión de 52.000 € en 2026 · Verificador: Bootstrapped; sin rondas de inversión externas confirmadas.",
-    "evidence": true
-   },
-   "comunidad": {
-    "v": 1.0,
-    "why": "No se menciona comunidad de usuarios o desarrolladores · Verificador: No existe comunidad pública de usuarios o desarrolladores.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 5.0,
-    "why": "Ingresos desde febrero 2026 con clientes reales · Verificador: Facturación desde febrero 2026, pero sin métricas de escala publicadas.",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5.5,
-    "why": "Existen alternativas parciales de ciberseguridad y herramientas nativas de IA · Verificador: Mercado fragmentado con soluciones de ciberseguridad y herramientas nativas de IA.",
-    "evidence": true
-   },
-   "riesgo_tecnico": {
-    "v": 5.5,
-    "why": "Uso de modelos entrenados en MareNostrum 5 y procesamiento on‑device <100 ms, pero depende de infraestructura propia · Verificador: Dependencia de infraestructura propia y modelos de lenguaje específicos.",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 6.0,
-    "why": "Alta dependencia de ingresos tempranos y reinversión de fondos propios, sin capital externo · Verificador: Alta dependencia de ingresos operativos; sin respaldo de capital riesgo.",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 8.5,
-    "why": "Empresa española con sede en Granada, operativa legalmente y producto comercializado en España · Verificador: Empresa española con sede en Granada, operativa.",
-    "evidence": true
-   },
-   "salida": {
-    "v": 2.0,
-    "why": "Salida solo mediante adquisición o futura ronda de inversión, sin mercado secundario · Verificador: Sin mercado secundario ni mecanismos de salida para inversores minoristas.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "early_stage",
-    "severity": "media",
-    "detail": "Empresa fundada en 2025, sin financiación externa y con trayectoria comercial limitada"
-   },
-   {
-    "code": "no_investment_opportunity",
-    "severity": "alta",
-    "detail": "La empresa no está buscando capital externo ni tiene mecanismos de participación para inversores minoristas"
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "La empresa existe como sociedad limitada pero es una startup en fase muy temprana (bootstrapped) sin rondas de inversión abiertas al público"
-   },
-   {
-    "code": "no_investment_opportunity",
-    "severity": "alta",
-    "detail": "La empresa no ofrece mecanismos de participación para inversores minoristas; es una sociedad limitada privada."
-   },
-   {
-    "code": "early_stage",
-    "severity": "media",
-    "detail": "Startup en fase de crecimiento inicial financiada exclusivamente por ingresos propios."
-   }
-  ],
-  "distrust": [
-   "Dependencia de pocos clientes iniciales"
-  ],
-  "whyInteresting": [
-   "IA segura para sectores regulados con cumplimiento normativo europeo",
-   "Modelo híbrido de SaaS + consultoría que genera ingresos recurrentes"
-  ],
-  "howToParticipate": [
-   "Contactar a Montevive AI a través de su página web o correo institucional para solicitar información sobre posibles rondas de inversión o colaboraciones"
-  ],
-  "actionable": false,
-  "profitPath": "",
-  "lossCauses": [
-   "Falta de adopción por parte de pymes",
-   "Competencia de soluciones consolidadas",
-   "Cambios regulatorios inesperados",
-   "Insuficiente financiación para escalar"
-  ],
-  "earlySignals": [
-   "Obtención de certificaciones ISO 27001 y ENS en 2027",
-   "Expansión a Portugal, Italia y Alemania"
-  ],
-  "signals": {},
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "No es una entidad financiera ni plataforma de financiación participativa. Es una empresa de desarrollo de software y consultoría tecnológica.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "El Referente",
-    "url": "https://elreferente.es/startups/montevive-ia-segura-para-sectores-regulados/"
-   }
-  ],
-  "discoveredVia": "El Referente",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "confirmada",
-   "reason": "La empresa Montevive Artificial Intelligence S.L. existe legalmente en España. Es una startup en fase inicial (bootstrapped) que opera como SaaS y consultoría. No es una oportunidad de inversión abierta al público ni regulada por la CNMV.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-12-19",
-  "id": "web-montevive-ai",
-  "isNew": false,
-  "score": 43,
-  "rawScore": 53.0,
-  "tier": "especulativa",
-  "tierLabel": "Especulativa",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "muy alto",
-  "flags": [
-   {
-    "code": "early_stage",
-    "severity": "media",
-    "detail": "Empresa fundada en 2025, sin financiación externa y con trayectoria comercial limitada"
-   },
-   {
-    "code": "no_investment_opportunity",
-    "severity": "alta",
-    "detail": "La empresa no está buscando capital externo ni tiene mecanismos de participación para inversores minoristas"
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "La empresa existe como sociedad limitada pero es una startup en fase muy temprana (bootstrapped) sin rondas de inversión abiertas al público"
-   }
-  ],
-  "evidenced": 10,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 7.5,
-    "points": 6.0,
-    "why": "Combina protección de datos en el teclado con IA on‑device, diferencial frente a soluciones separadas · Verificador: Integración de anonimización reversible on-device en el teclado para sectores regulados.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 6.0,
-    "points": 7.2,
-    "why": "Alta demanda de cumplimiento normativo en sectores regulados de la UE · Verificador: Alta demanda por cumplimiento de EU AI Act y RGPD.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 6.5,
-    "points": 5.2,
-    "why": "Regulación EU IA Act, RGPD y NIS2 crea necesidad de soluciones de IA segura · Verificador: El mercado de gobernanza de IA es creciente, especialmente en pymes bajo regulación.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 6.5,
-    "points": 6.5,
-    "why": "Fundadores con experiencia y incubación en Wayra/Telefónica · Verificador: Fundadores con perfil técnico, incubados en Wayra/Telefónica.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "Capital inicial 3.000 €, sin financiación externa; reinversión de 52.000 € en 2026 · Verificador: Bootstrapped; sin rondas de inversión externas confirmadas.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 1.0,
-    "points": 0.7,
-    "why": "No se menciona comunidad de usuarios o desarrolladores · Verificador: No existe comunidad pública de usuarios o desarrolladores.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 5.0,
-    "points": 4.5,
-    "why": "Ingresos desde febrero 2026 con clientes reales · Verificador: Facturación desde febrero 2026, pero sin métricas de escala publicadas.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 5.5,
-    "points": 2.8,
-    "why": "Existen alternativas parciales de ciberseguridad y herramientas nativas de IA · Verificador: Mercado fragmentado con soluciones de ciberseguridad y herramientas nativas de IA.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 5.5,
-    "points": 4.4,
-    "why": "Uso de modelos entrenados en MareNostrum 5 y procesamiento on‑device <100 ms, pero depende de infraestructura propia · Verificador: Dependencia de infraestructura propia y modelos de lenguaje específicos.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 6.0,
-    "points": 6.0,
-    "why": "Alta dependencia de ingresos tempranos y reinversión de fondos propios, sin capital externo · Verificador: Alta dependencia de ingresos operativos; sin respaldo de capital riesgo.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 8.5,
-    "points": 6.8,
-    "why": "Empresa española con sede en Granada, operativa legalmente y producto comercializado en España · Verificador: Empresa española con sede en Granada, operativa.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 2.0,
-    "points": 1.6,
-    "why": "Salida solo mediante adquisición o futura ronda de inversión, sin mercado secundario · Verificador: Sin mercado secundario ni mecanismos de salida para inversores minoristas.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -0.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Montevive AI\nCATEGORÍA: startups · ia_tecnologia\nFECHA DE DESCUBRIMIENTO: 2026-12-19\nWEB OFICIAL: https://montevive.ai\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 43/100 · Especulativa\nRIESGO: muy alto\nPLAZO: mediano plazo (2-4 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: IA segura para sectores regulados con cumplimiento normativo europeo; Modelo híbrido de SaaS + consultoría que genera ingresos recurrentes\nMOTIVOS PARA DESCONFIAR: Empresa fundada en 2025, sin financiación externa y con trayectoria comercial limitada; La empresa no está buscando capital externo ni tiene mecanismos de participación para inversores minoristas; La empresa existe como sociedad limitada pero es una startup en fase muy temprana (bootstrapped) sin rondas de inversión abiertas al público; Dependencia de pocos clientes iniciales\nCÓMO PARTICIPAR: Contactar a Montevive AI a través de su página web o correo institucional para solicitar información sobre posibles rondas de inversión o colaboraciones\nQUÉ PODRÍA HACERME PERDER EL DINERO: Falta de adopción por parte de pymes; Competencia de soluciones consolidadas; Cambios regulatorios inesperados; Insuficiente financiación para escalar\nFUENTES: https://elreferente.es/startups/montevive-ia-segura-para-sectores-regulados/",
-  "firstSeenAt": "2026-12-18T13:02:39Z",
-  "lastSeenAt": "2026-12-19T09:27:11Z",
-  "runId": "run-20261219-0927",
-  "aliases": [
-   "news-elreferente-es-startups-montevive-ia-segura-para-sectores-regulados"
   ]
  },
  {
@@ -46683,17 +46674,17 @@
   "subscores": {
    "novedad": {
     "v": 8.0,
-    "why": "Primer fondo de inversión de impacto centrado en la infancia en África subsahariana · Verificador: Primer fondo de impacto enfocado exclusivamente en la infancia en África subsahariana.",
+    "why": "Primer fondo de inversión de impacto centrado en la infancia en África subsahariana · Verificador: Primer fondo de impacto enfocado específicamente en la infancia en África subsahariana.",
     "evidence": true
    },
    "potencial": {
     "v": 7.0,
-    "why": "Objetivo de beneficiar a ~8 M de niños en 7 países con un fondo de 100 M USD · Verificador: Objetivo de 100M USD para impactar a 8 millones de niños.",
+    "why": "Objetivo de beneficiar a ~8 M de niños en 7 países con un fondo de 100 M USD · Verificador: Objetivo de 100 M USD con impacto en 8 millones de niños.",
     "evidence": true
    },
    "mercado": {
     "v": 6.0,
-    "why": "Gran necesidad de servicios esenciales en África subsahariana · Verificador: Alta necesidad en África subsahariana, pero mercado complejo.",
+    "why": "Gran necesidad de servicios esenciales en África subsahariana · Verificador: Mercado de inversión de impacto en desarrollo en África.",
     "evidence": true
    },
    "equipo": {
@@ -46702,43 +46693,43 @@
     "evidence": false
    },
    "financiacion": {
-    "v": 7.8,
-    "why": "Primer cierre de 80 M USD y compromiso de 67.5 M USD de M&G · Verificador: Primer cierre de 80M USD confirmado.",
+    "v": 7.9,
+    "why": "Primer cierre de 80 M USD y compromiso de 67.5 M USD de M&G · Verificador: Primer cierre confirmado de 80 M USD.",
     "evidence": true
    },
    "comunidad": {
     "v": 6.0,
-    "why": "Apoyo de ONG y entidades financieras internacionales · Verificador: Alianzas con instituciones financieras internacionales.",
+    "why": "Apoyo de ONG y entidades financieras internacionales · Verificador: Alianzas con entidades financieras internacionales.",
     "evidence": true
    },
    "adopcion": {
-    "v": 3.2,
+    "v": 3.1,
     "why": "Fondo en fase inicial de captación, sin historial de inversiones realizadas · Verificador: Fondo en fase de despliegue, sin historial de retornos.",
     "evidence": false
    },
    "competencia": {
-    "v": 5.5,
-    "why": "Pocos fondos de impacto con enfoque exclusivo en infancia en la región · Verificador: Pocos fondos con este enfoque específico, pero alta competencia en impacto general.",
+    "v": 5.2,
+    "why": "Pocos fondos de impacto con enfoque exclusivo en infancia en la región · Verificador: Nicho muy específico con pocos actores directos.",
     "evidence": false
    },
    "riesgo_tecnico": {
-    "v": 5.5,
+    "v": 5.2,
     "why": "Estructura de blended finance compleja y dependiente de garantías externas · Verificador: Estructura compleja de blended finance.",
     "evidence": true
    },
    "riesgo_financiero": {
-    "v": 5.8,
+    "v": 5.9,
     "why": "Riesgo de impago de préstamos y falta de liquidez del fondo · Verificador: Riesgo inherente a mercados emergentes y falta de liquidez.",
     "evidence": true
    },
    "entrada_espana": {
-    "v": 1.5,
-    "why": "No se especifican vías de participación para inversores particulares españoles · Verificador: No disponible para inversores particulares.",
+    "v": 1.2,
+    "why": "No se especifican vías de participación para inversores particulares españoles · Verificador: No disponible para inversores minoristas.",
     "evidence": false
    },
    "salida": {
-    "v": 2.5,
-    "why": "Liquidez limitada y salida solo al final del periodo del fondo · Verificador: Sin mercado secundario; horizonte de 10 años.",
+    "v": 2.2,
+    "why": "Liquidez limitada y salida solo al final del periodo del fondo · Verificador: Horizonte de 10 años sin mercado secundario.",
     "evidence": false
    }
   },
@@ -46751,7 +46742,7 @@
    {
     "code": "inversion_institucional_exclusiva",
     "severity": "critica",
-    "detail": "El fondo no está abierto a inversores particulares. El presupuesto de 2.000 € es insuficiente y no existe canal de suscripción minorista."
+    "detail": "El fondo no está abierto a inversores particulares. El presupuesto de 2.000 € es insuficiente y no existe canal de suscripción minorista."
    },
    {
     "code": "falta_liquidez",
@@ -46766,12 +46757,12 @@
    {
     "code": "inversion_institucional_exclusiva",
     "severity": "critica",
-    "detail": "El fondo es exclusivamente para inversores institucionales. No existe vía de entrada para particulares."
+    "detail": "El fondo es exclusivamente para inversores institucionales. No es apto para un presupuesto de 2.000 €."
    },
    {
     "code": "falta_liquidez",
     "severity": "alta",
-    "detail": "Inversión bloqueada por 10 años sin mercado secundario."
+    "detail": "Inversión bloqueada a 10 años sin posibilidad de salida anticipada."
    }
   ],
   "distrust": [
@@ -46798,7 +46789,7 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "Al ser un fondo de inversión institucional (Private Equity/Debt) no comercializado al público minorista, no requiere registro de comercialización en la CNMV para particulares.",
+   "notes": "Al ser un fondo de inversión institucional no comercializado al público minorista, no requiere registro de comercialización en la CNMV para particulares.",
    "sources": [
     "https://www.cnmv.es"
    ]
@@ -46807,10 +46798,6 @@
    {
     "title": "El Referente",
     "url": "https://elreferente.es/venture-capital/save-the-children-global-ventures-lanza-el-primer-fondo-de-inversion-de-impacto-centrado-en-la-infancia-en-africa-subsahariana/"
-   },
-   {
-    "title": "Save the Children Global Ventures - GenEm Launch",
-    "url": "https://www.savethechildren.org.uk/global-ventures"
    }
   ],
   "discoveredVia": "El Referente",
@@ -46821,15 +46808,15 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "El fondo Generation Empowerment (GenEm) es una iniciativa real de Save the Children Global Ventures y PIDG. Se confirma que es un vehículo de inversión institucional (blended finance) sin acceso para inversores minoristas, lo que lo hace inviable para el presupuesto de 2.000 € del usuario.",
+   "reason": "El fondo Generation Empowerment (GenEm) es un vehículo de inversión de impacto real, gestionado por Save the Children Global Ventures y PIDG. Se confirma que es un fondo institucional de capital privado (Private Equity/Debt) destinado a inversores profesionales, sin acceso para inversores minoristas con presupuestos de 2.000 €.",
    "model": "gemini:gemini-3.1-flash-lite",
    "agreementPct": 92
   },
-  "discoveredAt": "2026-12-19",
+  "discoveredAt": "2026-12-20",
   "id": "web-savethechildren-org-uk",
   "isNew": false,
   "score": 20,
-  "rawScore": 49.9,
+  "rawScore": 49.3,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
@@ -46848,7 +46835,7 @@
    {
     "code": "inversion_institucional_exclusiva",
     "severity": "critica",
-    "detail": "El fondo no está abierto a inversores particulares. El presupuesto de 2.000 € es insuficiente y no existe canal de suscripción minorista."
+    "detail": "El fondo no está abierto a inversores particulares. El presupuesto de 2.000 € es insuficiente y no existe canal de suscripción minorista."
    },
    {
     "code": "falta_liquidez",
@@ -46869,7 +46856,7 @@
     "weight": 8,
     "value": 8.0,
     "points": 6.4,
-    "why": "Primer fondo de inversión de impacto centrado en la infancia en África subsahariana · Verificador: Primer fondo de impacto enfocado exclusivamente en la infancia en África subsahariana.",
+    "why": "Primer fondo de inversión de impacto centrado en la infancia en África subsahariana · Verificador: Primer fondo de impacto enfocado específicamente en la infancia en África subsahariana.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -46879,7 +46866,7 @@
     "weight": 12,
     "value": 7.0,
     "points": 8.4,
-    "why": "Objetivo de beneficiar a ~8 M de niños en 7 países con un fondo de 100 M USD · Verificador: Objetivo de 100M USD para impactar a 8 millones de niños.",
+    "why": "Objetivo de beneficiar a ~8 M de niños en 7 países con un fondo de 100 M USD · Verificador: Objetivo de 100 M USD con impacto en 8 millones de niños.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -46889,7 +46876,7 @@
     "weight": 8,
     "value": 6.0,
     "points": 4.8,
-    "why": "Gran necesidad de servicios esenciales en África subsahariana · Verificador: Alta necesidad en África subsahariana, pero mercado complejo.",
+    "why": "Gran necesidad de servicios esenciales en África subsahariana · Verificador: Mercado de inversión de impacto en desarrollo en África.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -46907,9 +46894,9 @@
     "key": "financiacion",
     "label": "Financiación",
     "weight": 7,
-    "value": 7.8,
+    "value": 7.9,
     "points": 5.5,
-    "why": "Primer cierre de 80 M USD y compromiso de 67.5 M USD de M&G · Verificador: Primer cierre de 80M USD confirmado.",
+    "why": "Primer cierre de 80 M USD y compromiso de 67.5 M USD de M&G · Verificador: Primer cierre confirmado de 80 M USD.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -46919,7 +46906,7 @@
     "weight": 7,
     "value": 6.0,
     "points": 4.2,
-    "why": "Apoyo de ONG y entidades financieras internacionales · Verificador: Alianzas con instituciones financieras internacionales.",
+    "why": "Apoyo de ONG y entidades financieras internacionales · Verificador: Alianzas con entidades financieras internacionales.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -46939,7 +46926,7 @@
     "weight": 5,
     "value": 3.0,
     "points": 1.5,
-    "why": "Pocos fondos de impacto con enfoque exclusivo en infancia en la región · Verificador: Pocos fondos con este enfoque específico, pero alta competencia en impacto general.",
+    "why": "Pocos fondos de impacto con enfoque exclusivo en infancia en la región · Verificador: Nicho muy específico con pocos actores directos.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -46947,8 +46934,8 @@
     "key": "riesgo_tecnico",
     "label": "Riesgo técnico (10 = bajo)",
     "weight": 8,
-    "value": 5.5,
-    "points": 4.4,
+    "value": 5.2,
+    "points": 4.2,
     "why": "Estructura de blended finance compleja y dependiente de garantías externas · Verificador: Estructura compleja de blended finance.",
     "evidence": true,
     "cappedForNoEvidence": false
@@ -46957,8 +46944,8 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 5.8,
-    "points": 5.8,
+    "value": 5.9,
+    "points": 5.9,
     "why": "Riesgo de impago de préstamos y falta de liquidez del fondo · Verificador: Riesgo inherente a mercados emergentes y falta de liquidez.",
     "evidence": true,
     "cappedForNoEvidence": false
@@ -46967,9 +46954,9 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 1.5,
-    "points": 1.2,
-    "why": "No se especifican vías de participación para inversores particulares españoles · Verificador: No disponible para inversores particulares.",
+    "value": 1.2,
+    "points": 1.0,
+    "why": "No se especifican vías de participación para inversores particulares españoles · Verificador: No disponible para inversores minoristas.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -46977,9 +46964,9 @@
     "key": "salida",
     "label": "Posibilidad de salida o monetización",
     "weight": 8,
-    "value": 2.5,
-    "points": 2.0,
-    "why": "Liquidez limitada y salida solo al final del periodo del fondo · Verificador: Sin mercado secundario; horizonte de 10 años.",
+    "value": 2.2,
+    "points": 1.8,
+    "why": "Liquidez limitada y salida solo al final del periodo del fondo · Verificador: Horizonte de 10 años sin mercado secundario.",
     "evidence": false,
     "cappedForNoEvidence": false
    }
@@ -47053,10 +47040,10 @@
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Generation Empowerment (GenEm) – Fondo de Inversión de Impacto de Save the Children\nCATEGORÍA: negocio · impact_fund\nFECHA DE DESCUBRIMIENTO: 2026-12-19\nWEB OFICIAL: https://www.savethechildren.org.uk/global-ventures\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: Reino Unido / Global\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto impacto social con retorno financiero incierto\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: largo plazo (10 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de combinar retorno financiero con alto impacto social en la infancia africana\nMOTIVOS PARA DESCONFIAR: El fondo parece dirigido a inversores institucionales; la inversión mínima no está divulgada y probablemente sea muy alta.; El fondo no está abierto a inversores particulares. El presupuesto de 2.000 € es insuficiente y no existe canal de suscripción minorista.; Inversión bloqueada a largo plazo (10 años) sin mercado secundario.; El verificador tiene dudas: El fondo GenEm es un vehículo de inversión institucional diseñado para capital privado a gran escala (blended finance). No existe ninguna vía de acceso para inversores minoristas o particulares en España.; Falta de información pública sobre requisitos de inversión para particulares\nCÓMO PARTICIPAR: 1. Contactar a Save the Children Global Ventures a través de su página oficial o correo institucional.; 2. Solicitar información sobre requisitos de inversión y mínimos de entrada.; 3. Evaluar si el monto mínimo es compatible con el presupuesto disponible.; 4. Si es viable, seguir el proceso de due diligence y suscripción al fondo.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Riesgo de mercado en África subsahariana; Incumplimiento de prestatarios de los proyectos financiados; Falta de liquidez y dificultad para vender la participación antes del cierre del fondo\nFUENTES: https://elreferente.es/venture-capital/save-the-children-global-ventures-lanza-el-primer-fondo-de-inversion-de-impacto-centrado-en-la-infancia-en-africa-subsahariana/ | https://www.savethechildren.org.uk/global-ventures",
+  "alertText": "NOMBRE: Generation Empowerment (GenEm) – Fondo de Inversión de Impacto de Save the Children\nCATEGORÍA: negocio · impact_fund\nFECHA DE DESCUBRIMIENTO: 2026-12-20\nWEB OFICIAL: https://www.savethechildren.org.uk/global-ventures\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: Reino Unido / Global\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto impacto social con retorno financiero incierto\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: largo plazo (10 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de combinar retorno financiero con alto impacto social en la infancia africana\nMOTIVOS PARA DESCONFIAR: El fondo parece dirigido a inversores institucionales; la inversión mínima no está divulgada y probablemente sea muy alta.; El fondo no está abierto a inversores particulares. El presupuesto de 2.000 € es insuficiente y no existe canal de suscripción minorista.; Inversión bloqueada a largo plazo (10 años) sin mercado secundario.; El verificador tiene dudas: El fondo GenEm es un vehículo de inversión institucional diseñado para capital privado a gran escala (blended finance). No existe ninguna vía de acceso para inversores minoristas o particulares en España.; Falta de información pública sobre requisitos de inversión para particulares\nCÓMO PARTICIPAR: 1. Contactar a Save the Children Global Ventures a través de su página oficial o correo institucional.; 2. Solicitar información sobre requisitos de inversión y mínimos de entrada.; 3. Evaluar si el monto mínimo es compatible con el presupuesto disponible.; 4. Si es viable, seguir el proceso de due diligence y suscripción al fondo.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Riesgo de mercado en África subsahariana; Incumplimiento de prestatarios de los proyectos financiados; Falta de liquidez y dificultad para vender la participación antes del cierre del fondo\nFUENTES: https://elreferente.es/venture-capital/save-the-children-global-ventures-lanza-el-primer-fondo-de-inversion-de-impacto-centrado-en-la-infancia-en-africa-subsahariana/",
   "firstSeenAt": "2026-12-18T13:02:39Z",
-  "lastSeenAt": "2026-12-19T09:27:11Z",
-  "runId": "run-20261219-0927",
+  "lastSeenAt": "2026-12-20T12:39:00Z",
+  "runId": "run-20261220-1239",
   "aliases": [
    "news-elreferente-es-venture-capital-save-the-children-global-ventures-lanza-el-primer-fond"
   ]
@@ -49080,6 +49067,459 @@
   "runId": "run-20261121-1200",
   "aliases": [
    "news-www-theblock-co-news-regulation-2026-11-20-rep-casten-seeks-curb-prediction-market-in"
+  ]
+ },
+ {
+  "name": "Manchester City Fan Token (CITY)",
+  "category": "cripto",
+  "subcategory": "fan_token",
+  "kind": "activa",
+  "description": "Token oficial de los seguidores del Manchester City, cotizado en Binance. Permite a los fans participar en encuestas y obtener recompensas dentro del ecosistema del club. Su precio se muestra en AUD y está disponible para inversores españoles.",
+  "officialUrl": "https://www.mancity.com/fans/city-fan-token",
+  "participateUrl": "https://www.binance.com/es/trade/CITY_USDT",
+  "country": "Reino Unido (Emisor)",
+  "spainAvailability": "si",
+  "spainNotes": "Token cotiza en Binance y es accesible para residentes en España según el resumen de la fuente.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Precio mínimo desconocido; Binance permite comprar fracciones del token",
+   "recommended": 2000,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "baja",
+  "exitNotes": "Se puede vender en Binance si existen compradores, pero el mercado es limitado y la profundidad de órdenes es reducida.",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Posible revalorización si el club gana popularidad o si aumenta la demanda de fan tokens, aunque es altamente especulativo.",
+  "difficulty": "baja",
+  "timeNeeded": "Abrir cuenta en Binance, depositar fondos y comprar el token mediante el par CITY/AUD.",
+  "subscores": {
+   "novedad": {
+    "v": 2.0,
+    "why": "Los fan tokens ya existen y no son una novedad en el mercado cripto · Verificador: El token CITY existe desde 2021; no es una novedad.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 3.0,
+    "why": "El valor depende del desempeño del club y la demanda de los fans, lo que es incierto · Verificador: Activo altamente especulativo vinculado a la popularidad del club, no a valor intrínseco.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 3.5,
+    "why": "Solo disponible en Binance, con liquidez limitada y pocos pares de negociación · Verificador: Alta dependencia de Binance; liquidez fragmentada entre exchanges.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 2.0,
+    "why": "No se proporciona información sobre el equipo detrás del token · Verificador: El equipo es el Manchester City FC y Chiliz (Socios.com), pero el token no tiene gobernanza real sobre el club.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 2.0,
+    "why": "No se indica cómo está financiado el proyecto del fan token · Verificador: Modelo basado en la venta de tokens a fans; no es una inversión de capital tradicional.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 5.5,
+    "why": "Dirigido a la comunidad de seguidores de Manchester City · Verificador: Base de fans global del Manchester City, aunque el engagement con el token es bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 3.5,
+    "why": "Uso principal dentro de la plataforma de fans del club, con adopción limitada fuera de ella · Verificador: Uso limitado a encuestas menores en la app Socios.com.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 4.5,
+    "why": "Existen varios fan tokens de otros clubes que compiten por la atención de los fans · Verificador: Mercado saturado de fan tokens de otros clubes deportivos.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 7.5,
+    "why": "Token ya listado en Binance, pero existe riesgo inherente a contratos inteligentes · Verificador: Riesgo de smart contract en la red Chiliz Chain.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 8.0,
+    "why": "Alta volatilidad del precio y posible pérdida total del capital invertido · Verificador: Alta volatilidad; los fan tokens han mostrado caídas drásticas de valor.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 8.5,
+    "why": "Resumen indica que inversores españoles pueden comprar el token con poco capital · Verificador: Accesible vía Binance, pero requiere registro y verificación KYC.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 6.0,
+    "why": "Puede venderse en Binance, pero la liquidez es baja y el spread puede ser amplio · Verificador: Alta liquidez en Binance comparada con otros mercados, pero sujeta a volatilidad.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "falta_oficial_url",
+    "severity": "media",
+    "detail": "No se proporciona URL oficial del proyecto o del token"
+   },
+   {
+    "code": "regulacion_incierta",
+    "severity": "alta",
+    "detail": "Los fan tokens pueden estar sujetos a regulaciones de valores en algunos países"
+   },
+   {
+    "code": "liquidez_baja",
+    "severity": "media",
+    "detail": "Mercado limitado a Binance y posible escasez de compradores"
+   },
+   {
+    "code": "dependencia_deportivo",
+    "severity": "alta",
+    "detail": "El valor está fuertemente ligado al desempeño deportivo del club"
+   },
+   {
+    "code": "riesgo_especulativo",
+    "severity": "alta",
+    "detail": "Los fan tokens no son inversiones financieras, sino activos de utilidad limitada con alta volatilidad."
+   },
+   {
+    "code": "error_par_moneda",
+    "severity": "media",
+    "detail": "La ficha sugiere operar en AUD (dólares australianos) desde España, lo cual genera comisiones innecesarias por cambio de divisa."
+   },
+   {
+    "code": "falta_regulacion",
+    "severity": "alta",
+    "detail": "No existe protección al inversor bajo la normativa de valores española (CNMV)."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La ficha original contiene errores técnicos graves, como sugerir el uso del par CITY/AUD para un residente en España, lo cual es ineficiente y confuso. El token es un activo especulativo sin utilidad real fuera de la plataforma Socios.com/Binance y carece de supervisión regulatoria bajo MiCA como valor financiero."
+   }
+  ],
+  "distrust": [
+   "Token no regulado como valor en la UE",
+   "Alta volatilidad y dependencia del éxito deportivo",
+   "Posible falta de información transparente del proyecto"
+  ],
+  "whyInteresting": [
+   "Exposición al mundo del deporte y los fans",
+   "Bajo coste de entrada comparado con otras criptomonedas"
+  ],
+  "howToParticipate": [
+   "Crear y verificar una cuenta en Binance",
+   "Depositar euros y convertirlos a AUD o USDT",
+   "Buscar el par CITY/AUD y comprar la cantidad deseada",
+   "Almacenar el token en la wallet de Binance o en una wallet compatible"
+  ],
+  "actionable": true,
+  "profitPath": "Comprar el token y venderlo cuando su precio aumente en Binance",
+  "lossCauses": [
+   "Caída del precio del token",
+   "Baja liquidez que impida vender",
+   "Cambios regulatorios que restrinjan su negociación"
+  ],
+  "earlySignals": [
+   "Listado en Binance",
+   "PulseScore 59 de la fuente Pulso · Binance"
+  ],
+  "signals": {
+   "pulseScore": 59
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "No clasificado como instrumento financiero regulado por la CNMV. Binance opera en España bajo registro de proveedor de servicios de activos virtuales (VASP).",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Binance",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2d2syb0VEb3JrTHlURkRfYVZLTWJJYkttM3czNXNQZ1pHeDR2ZTdrNEhxQ3FySVZHOUZDU1pNMnlURWgyN055aGZHTGpldDVxN3RISGdpT0ZhUE1fYjRmeGVNVV96UHlFVUxZeGVxYk9ONkk?oc=5"
+   },
+   {
+    "title": "Manchester City Official Fan Token Page",
+    "url": "https://www.mancity.com/fans/city-fan-token"
+   },
+   {
+    "title": "Binance Market Data CITY/USDT",
+    "url": "https://www.binance.com/es/trade/CITY_USDT"
+   }
+  ],
+  "discoveredVia": "Pulso · Binance",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La ficha original contiene errores técnicos graves, como sugerir el uso del par CITY/AUD para un residente en España, lo cual es ineficiente y confuso. El token es un activo especulativo sin utilidad real fuera de la plataforma Socios.com/Binance y carece de supervisión regulatoria bajo MiCA como valor financiero.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-20",
+  "id": "web-mancity-com",
+  "isNew": true,
+  "score": 16,
+  "rawScore": 35.5,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-20 por 5 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "falta_oficial_url",
+    "severity": "media",
+    "detail": "No se proporciona URL oficial del proyecto o del token"
+   },
+   {
+    "code": "regulacion_incierta",
+    "severity": "alta",
+    "detail": "Los fan tokens pueden estar sujetos a regulaciones de valores en algunos países"
+   },
+   {
+    "code": "liquidez_baja",
+    "severity": "media",
+    "detail": "Mercado limitado a Binance y posible escasez de compradores"
+   },
+   {
+    "code": "dependencia_deportivo",
+    "severity": "alta",
+    "detail": "El valor está fuertemente ligado al desempeño deportivo del club"
+   },
+   {
+    "code": "riesgo_especulativo",
+    "severity": "alta",
+    "detail": "Los fan tokens no son inversiones financieras, sino activos de utilidad limitada con alta volatilidad."
+   },
+   {
+    "code": "error_par_moneda",
+    "severity": "media",
+    "detail": "La ficha sugiere operar en AUD (dólares australianos) desde España, lo cual genera comisiones innecesarias por cambio de divisa."
+   },
+   {
+    "code": "falta_regulacion",
+    "severity": "alta",
+    "detail": "No existe protección al inversor bajo la normativa de valores española (CNMV)."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La ficha original contiene errores técnicos graves, como sugerir el uso del par CITY/AUD para un residente en España, lo cual es ineficiente y confuso. El token es un activo especulativo sin utilidad real fuera de la plataforma Socios.com/Binance y carece de supervisión regulatoria bajo MiCA como valor financiero."
+   }
+  ],
+  "evidenced": 2,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Los fan tokens ya existen y no son una novedad en el mercado cripto · Verificador: El token CITY existe desde 2021; no es una novedad.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "El valor depende del desempeño del club y la demanda de los fans, lo que es incierto · Verificador: Activo altamente especulativo vinculado a la popularidad del club, no a valor intrínseco.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Solo disponible en Binance, con liquidez limitada y pocos pares de negociación · Verificador: Alta dependencia de Binance; liquidez fragmentada entre exchanges.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 2.0,
+    "points": 2.0,
+    "why": "No se proporciona información sobre el equipo detrás del token · Verificador: El equipo es el Manchester City FC y Chiliz (Socios.com), pero el token no tiene gobernanza real sobre el club.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "No se indica cómo está financiado el proyecto del fan token · Verificador: Modelo basado en la venta de tokens a fans; no es una inversión de capital tradicional.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Dirigido a la comunidad de seguidores de Manchester City · Verificador: Base de fans global del Manchester City, aunque el engagement con el token es bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Uso principal dentro de la plataforma de fans del club, con adopción limitada fuera de ella · Verificador: Uso limitado a encuestas menores en la app Socios.com.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Existen varios fan tokens de otros clubes que compiten por la atención de los fans · Verificador: Mercado saturado de fan tokens de otros clubes deportivos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "Token ya listado en Binance, pero existe riesgo inherente a contratos inteligentes · Verificador: Riesgo de smart contract en la red Chiliz Chain.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Alta volatilidad del precio y posible pérdida total del capital invertido · Verificador: Alta volatilidad; los fan tokens han mostrado caídas drásticas de valor.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Resumen indica que inversores españoles pueden comprar el token con poco capital · Verificador: Accesible vía Binance, pero requiere registro y verificación KYC.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Puede venderse en Binance, pero la liquidez es baja y el spread puede ser amplio · Verificador: Alta liquidez en Binance comparada con otros mercados, pero sujeta a volatilidad.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -2000.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 3960.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 9900.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 19800.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 39600.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 99000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 198000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 594000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-20T12:39:00Z",
+    "pulseScore": 59.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Manchester City Fan Token (CITY)\nCATEGORÍA: cripto · fan_token\nFECHA DE DESCUBRIMIENTO: 2026-12-20\nWEB OFICIAL: https://www.mancity.com/fans/city-fan-token\nENLACE DE PARTICIPACIÓN: https://www.binance.com/es/trade/CITY_USDT\nPAÍS: Reino Unido (Emisor)\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Posible revalorización si el club gana popularidad o si aumenta la demanda de fan tokens, aunque es altamente especulativo.\nPUNTUACIÓN: 16/100 · Descartar\nRIESGO: muy alto\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Exposición al mundo del deporte y los fans; Bajo coste de entrada comparado con otras criptomonedas\nMOTIVOS PARA DESCONFIAR: No se proporciona URL oficial del proyecto o del token; Los fan tokens pueden estar sujetos a regulaciones de valores en algunos países; Mercado limitado a Binance y posible escasez de compradores; El valor está fuertemente ligado al desempeño deportivo del club; Los fan tokens no son inversiones financieras, sino activos de utilidad limitada con alta volatilidad.; La ficha sugiere operar en AUD (dólares australianos) desde España, lo cual genera comisiones innecesarias por cambio de divisa.; No existe protección al inversor bajo la normativa de valores española (CNMV).; El verificador tiene dudas: La ficha original contiene errores técnicos graves, como sugerir el uso del par CITY/AUD para un residente en España, lo cual es ineficiente y confuso. El token es un activo especulativo sin utilidad real fuera de la plataforma Socios.com/Binance y carece de supervisión regulatoria bajo MiCA como valor financiero.; Token no regulado como valor en la UE; Alta volatilidad y dependencia del éxito deportivo; Posible falta de información transparente del proyecto\nCÓMO PARTICIPAR: Crear y verificar una cuenta en Binance; Depositar euros y convertirlos a AUD o USDT; Buscar el par CITY/AUD y comprar la cantidad deseada; Almacenar el token en la wallet de Binance o en una wallet compatible\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio del token; Baja liquidez que impida vender; Cambios regulatorios que restrinjan su negociación\nFUENTES: https://news.google.com/rss/articles/CBMic0FVX3lxTFB2d2syb0VEb3JrTHlURkRfYVZLTWJJYkttM3czNXNQZ1pHeDR2ZTdrNEhxQ3FySVZHOUZDU1pNMnlURWgyN055aGZHTGpldDVxN3RISGdpT0ZhUE1fYjRmeGVNVV96UHlFVUxZeGVxYk9ONkk?oc=5 | https://www.mancity.com/fans/city-fan-token | https://www.binance.com/es/trade/CITY_USDT",
+  "firstSeenAt": "2026-12-20T12:39:00Z",
+  "lastSeenAt": "2026-12-20T12:39:00Z",
+  "runId": "run-20261220-1239",
+  "aliases": [
+   "web-news-google-com"
   ]
  },
  {
