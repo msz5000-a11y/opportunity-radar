@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-19T12:44:15Z",
- "checkedAt": "2026-12-20T04:54:36Z",
- "attemptedAt": "2026-12-20T04:54:36Z",
+ "generatedAt": "2026-12-20T09:53:59Z",
+ "checkedAt": "2026-12-20T09:53:59Z",
+ "attemptedAt": "2026-12-20T09:53:59Z",
  "spend": {
   "date": "2026-12-20",
   "usd": 0.0
@@ -33,11 +33,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-19T07:53:06Z",
-   "checkedAt": "2026-12-19T07:53:06Z",
+   "generatedAt": "2026-12-20T09:53:59Z",
+   "checkedAt": "2026-12-20T09:53:59Z",
    "ok": true,
    "error": null,
-   "fingerprint": "0726e662dd397015",
+   "fingerprint": "9ecf21bad6ade54f",
    "provider": "gemini",
    "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
@@ -54,28 +54,28 @@
     "ayudas": 0,
     "extra": 20
    },
-   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
-   "descartado": "Descartadas todas las criptomonedas del radar por alta volatilidad especulativa y todas las acciones de transporte marítimo por riesgo de trampa de valor en un mercado en risk-off.",
+   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
+   "descartado": "Descartamos las acciones de transporte marítimo por ser cíclicas en techos operativos, las biotechs por plazo excesivo y todas las criptomonedas del pulso por volatilidad especulativa.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st5",
-       "titulo": "Bono Microwd 2026 en Startupxplore",
-       "resumen": "Bono corporativo con un cupón anual del 10 % emitido por Microwd en la plataforma regulada Startupxplore.",
-       "por_que": "Encaja con tu ticket máximo (1.000 €) y tu perfil de riesgo medio, ofreciendo un rendimiento pactado frente a la incertidumbre de entrar en capital de startups en fases iniciales.",
+       "ref": "st1",
+       "titulo": "Bono Microwd 2026 (Startupxplore)",
+       "resumen": "Bono corporativo con cupón anual del 10 % emitido por Microwd en la plataforma regulada Startupxplore.",
+       "por_que": "Encaja exactamente con tu límite de 1.000 € por inversión y ofrece rentabilidad predecible sin la volatilidad extrema ni la iliquidez a 10 años del capital riesgo biotecnológico.",
        "pasos": [
-        "Regístrate y completa la acreditación de inversor en Startupxplore desde el móvil.",
-        "Lee el documento de información clave y las condiciones de cobro del cupón.",
-        "Valora si comprometer la mitad de tus ahorros (1.000 €) es prudente para tu colchón de seguridad personal."
+        "Regístrate y verifica tu perfil de inversor en la plataforma regulada Startupxplore.",
+        "Descarga y revisa el folleto de emisión del bono y las cuentas auditadas de Microwd.",
+        "Suscribe el ticket mínimo de 1.000 € antes del cierre de la ronda."
        ],
-       "coste": "1.000 €",
+       "coste": "1.000 € (ticket mínimo)",
        "plazo": "2028-03-02",
-       "potencial": "Rentabilidad fija del 10 % anual en formato cupón.",
+       "potencial": "Cupón fijo del 10 % anual sobre el capital invertido hasta vencimiento.",
        "riesgos": [
-        "Riesgo de crédito e impago del emisor.",
-        "Falta de liquidez para recuperar el capital antes de vencimiento.",
-        "Elevada concentración: consume el 50 % de tu capital total disponible."
+        "Riesgo de crédito e impago de la entidad emisora.",
+        "Iliquidez del capital hasta la fecha de amortización del bono.",
+        "Exposición al riesgo cambiario y operativo en microfinanzas."
        ],
        "confianza": "media",
        "datos": {
@@ -84,7 +84,7 @@
         "Tipo": "bono",
         "Cierre": "2028-03-02",
         "Completado": "21.7 %",
-        "Instrumento": "Bono corporativo",
+        "Tipo de activo": "Bono corporativo",
         "Cupón anual": "10 %"
        },
        "fuentes": [
@@ -93,108 +93,84 @@
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
       }
      ],
-     "nota": "Se descartan las rondas de biotecnología de Capital Cell por requerir horizontes de 6 a 8 años y conllevar un riesgo binario de pérdida total no apto para tu nivel de capital."
+     "nota": "Descartamos las rondas de biotecnología (Myogene, Detera, MSInsight) porque comprometer el 50 % de tus ahorros en activos ilíquidos a 8 años con alto riesgo de pérdida total no encaja en tu perfil de riesgo medio."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl6",
-       "titulo": "Calculadora de combustible y rentabilidad para repartidores (clon de Calculate Fuel)",
-       "resumen": "Herramienta móvil sencilla que estima el consumo exacto de combustible y el margen neto por pedido para repartidores de comida y mensajería urbana.",
-       "por_que": "En el área metropolitana de Valencia hay miles de repartidores de última milla. Puedes crear un MVP con un freelance o herramientas sin código (Glide) por poco dinero y gestionarlo desde el móvil.",
+       "ref": "cl17",
+       "titulo": "Agencia de optimización para motores de IA (AEO)",
+       "resumen": "Servicio B2B enfocado en auditar y posicionar marcas para que aparezcan recomendadas en ChatGPT, Perplexity y resúmenes de Google.",
+       "por_que": "AEO Engine factura más de 190.000 $ al mes en EE. UU. En España casi ninguna agencia lo ofrece aún y puedes gestionarlo desde el móvil con prompts estructurados y un freelance para la web.",
        "pasos": [
-        "Contacta con 5 o 10 repartidores en Valencia para saber cómo calculan hoy su coste por entrega.",
-        "Encarga a un freelance en Fiverr o Workana un prototipo en Glide que cruce kilómetros y precio diario de gasolina.",
-        "Distribúyelo gratuitamente en canales de mensajería local para validar retención antes de cobrar suscripción."
+        "Crea una landing sencilla con Carrd o Framer orientada a pymes españolas.",
+        "Diseña una auditoría básica consultando manualmente marcas en ChatGPT y Perplexity.",
+        "Contacta por LinkedIn con directores de marketing ofreciendo una auditoría de visibilidad en IA gratuita."
        ],
-       "coste": "400 € - 800 € para el prototipo inicial",
+       "coste": "300 - 800 € (dominio, web y suscripciones de IA)",
        "plazo": "sin plazo",
-       "potencial": "Cobro de una suscripción simbólica de 3 € a 5 € al mes por repartidor si les ayuda a rechazar pedidos que dan pérdidas.",
+       "potencial": "Cuotas mensuales recurrentes de 300 € a 1.200 € por cliente B2B.",
        "riesgos": [
-        "Público con presupuestos ajustados y reticente a pagar suscripciones.",
-        "Competencia de hojas de cálculo o estimaciones manuales gratuitas."
-       ],
-       "confianza": "media",
-       "datos": {
-        "Fuente": "Ideas del radar",
-        "País de origen": "Kenya",
-        "Inspiración original": "Calculate Fuel (Kenia)",
-        "Modelo operativo": "No-code / Freelance"
-       },
-       "fuentes": [
-        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
-       ],
-       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
-      },
-      {
-       "ref": "cl18",
-       "titulo": "Agencia de visibilidad para búsquedas en IA (AEO Engine local)",
-       "resumen": "Servicio de auditoría y optimización para que pequeños negocios y marcas aparezcan como recomendación en ChatGPT, Perplexity y Google AI Overviews.",
-       "por_que": "Factura más de 200.000 $ al mes en EE. UU. y en España las pymes aún no saben cómo salir en respuestas de IA. Solo necesitas tu móvil para hacer auditorías de prueba y venderlo a negocios locales.",
-       "pasos": [
-        "Pregunta a ChatGPT y Perplexity por los mejores fontaneros, clínicas o academias de Valencia y documenta las ausencias.",
-        "Prepara un informe de 1 página desde el móvil mostrando al dueño por qué su competencia sale recomendada y él no.",
-        "Ofrece un servicio de optimización de perfil web y menciones digitales subcontratando los ajustes a un redactor freelance."
-       ],
-       "coste": "100 € - 200 € (web mínima en Carrd y pruebas)",
-       "plazo": "sin plazo",
-       "potencial": "Cobro por auditoría inicial (150 € - 300 €) y cuota mensual de mantenimiento.",
-       "riesgos": [
-        "Falta de conocimiento de las pymes sobre la búsqueda por IA.",
-        "Cambios continuos en los algoritmos de recomendación de los modelos LLM."
+        "Opacidad en los cambios de respuesta de los modelos de IA.",
+        "Necesidad de educar al cliente español sobre el valor del AEO.",
+        "Competencia futura de agencias SEO tradicionales."
        ],
        "confianza": "alta",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "233.553 $",
-        "Facturación del modelo original": "233.553 $ / 30 días",
-        "Modelo de entrega": "Servicio gestionado (sin programar)"
+        "Ingresos 30 días": "230.553 $",
+        "Ingresos del modelo original": "230.553 $ / mes",
+        "Tipo de servicio": "SaaS / Agencia de servicios"
        },
        "fuentes": [
         "https://trustmrr.com/startup/aeo-engine"
        ],
        "enlace": "https://trustmrr.com/startup/aeo-engine"
+      },
+      {
+       "ref": "cl16",
+       "titulo": "Plataforma de microvídeos y clipping para creadores y marcas",
+       "resumen": "Red que conecta podcasts y marcas con editores jóvenes para recortar momentos clave y viralizarlos en TikTok y Reels a éxito.",
+       "por_que": "Clipster factura 243.000 $ al mes; en el mercado hispanohablante hay enorme demanda de contenido corto y puedes intermediar el servicio usando solo WhatsApp, Tally y Airtable desde el móvil.",
+       "pasos": [
+        "Monta un formulario gratuito en Tally para captar editores de vídeo interesados en cobrar por visualizaciones.",
+        "Cierra tu primer acuerdo con un podcaster o ecommerce local para gestionar sus clips.",
+        "Reparte el contenido bruto y liquida comisiones según las métricas logradas."
+       ],
+       "coste": "200 - 500 € (herramientas no-code y branding básico)",
+       "plazo": "sin plazo",
+       "potencial": "Margen del 25 % al 40 % sobre el presupuesto de marketing de cada campaña.",
+       "riesgos": [
+        "Variabilidad de los algoritmos de TikTok e Instagram.",
+        "Rotación frecuente de los creadores y editores freelance.",
+        "Gestión del control de calidad del contenido entregado."
+       ],
+       "confianza": "media",
+       "datos": {
+        "Fuente": "TrustMRR (ingresos verificados)",
+        "Ingresos 30 días": "243.379 $",
+        "Ingresos del modelo original": "243.379 $ / mes",
+        "Dificultad técnica": "Baja (ejecutable sin programar)"
+       },
+       "fuentes": [
+        "https://trustmrr.com/startup/clipster"
+       ],
+       "enlace": "https://trustmrr.com/startup/clipster"
       }
      ],
-     "nota": "Se seleccionan dos modelos de servicio ligero ejecutables mediante subcontratación puntual, evitando proyectos con infraestructura compleja de servidores."
+     "nota": "Seleccionados modelos de servicio B2B con tracción verificada que no requieren programar ni disponer de ordenador para la fase inicial."
     },
     "accion": {
      "picks": [],
-     "nota": "No se recomienda ninguna acción hoy. El índice S&P 500 cotiza por debajo de su media móvil de 200 días (entorno de precaución / risk-off) y ninguna acción muestra una señal fiable de ruptura alcista. Los títulos con múltiplos bajos del radar (Dorian LPG, Teekay Tankers) son empresas de transporte m…"
+     "nota": "Descartamos todas las acciones del radar hoy: el mercado general está en fase correctiva (SPY por debajo de su media de 200 sesiones) y los candidatos son en su mayoría navieras y petroleras cíclicas con riesgo de trampa de valor tras máximos de beneficios."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No constan hoy convocatorias estatales o autonómicas abiertas en la base de datos que se adapten a tu situación. Para Riba-roja de Túria (Valencia), mantén el seguimiento de las ayudas de Labora (Generalitat Valenciana) para fomento del empleo autónomo, cuyas aperturas suelen producirse en el prime…"
+     "nota": "No constan hoy convocatorias estatales o de la Comunitat Valenciana abiertas en concurrencia competitiva que encajen para iniciar actividad como persona física o autónomo con este perfil."
     },
     "extra": {
-     "picks": [
-      {
-       "ref": "n:55a0c1b50569",
-       "titulo": "Modelo Gemini Helium de Google para abaratar software",
-       "resumen": "Google ha presentado Gemini Helium, un modelo diseñado para abaratar los costes de generación de código hasta un 30 %.",
-       "por_que": "Al no tener conocimientos de programación, cualquier bajada en los costes de desarrollo te permite negociar presupuestos más bajos con freelancers para tus proyectos.",
-       "pasos": [
-        "Menciona esta herramienta a los desarrolladores independientes que consultes para exigir presupuestos más ajustados.",
-        "Utilízalo mediante asistentes no-code para generar fragmentos de automatización sin coste elevado."
-       ],
-       "coste": "0 €",
-       "plazo": "sin plazo",
-       "potencial": "Ahorro directo de hasta el 30 % en presupuestos técnicos para el desarrollo de MVPs.",
-       "riesgos": [
-        "El código generado automáticamente requiere supervisión para evitar errores de seguridad."
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Empresa": "Google",
-        "Ahorro estimado": "Hasta 30 % en costes de codificación"
-       },
-       "fuentes": [
-        "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
-       ],
-       "enlace": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
-      }
-     ],
-     "nota": "Se descartan todas las alertas de subidas en criptomonedas (Virtuals, Pepe, Worldcoin) por tratarse de operativa especulativa incompatible con tus filtros y nivel de riesgo."
+     "picks": [],
+     "nota": "Se han descartado todas las alertas del pulso (subidas en tokens como VIRTUAL, ENA o WLD) por tratarse de operativa de trading especulativo y alta volatilidad contraria a tus preferencias de inversión."
     }
    },
    "descartados_por_validacion": 0
@@ -221,8 +197,8 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-19T07:53:06Z",
-   "checkedAt": "2026-12-19T07:53:06Z",
+   "generatedAt": "2026-12-20T09:53:59Z",
+   "checkedAt": "2026-12-20T09:53:59Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -244,7 +220,7 @@
    },
    "casa": {
     "generatedAt": "2026-12-19T12:44:15Z",
-    "checkedAt": "2026-12-20T03:51:57Z",
+    "checkedAt": "2026-12-20T09:53:59Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -259,16 +235,16 @@
      "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He descartado ideas de trading y multinivel por tu perfil de riesgo bajo y he priorizado negocios de servicios que requieren poca inversión inicial y aprovechan tus habilidades creativas e inmobiliarias.",
+    "nota": "He descartado ideas de venta de productos físicos masivos por falta de espacio y capital, enfocándome en servicios de alto valor añadido que aprovechan tu red local.",
     "oportunidades_locales": [
      {
-      "titulo": "Summit Emprende CV",
-      "que_es": "Encuentro del ecosistema emprendedor valenciano para conectar y observar tendencias.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
+      "titulo": "Riba-roja: Bonos de Comercio Local",
+      "que_es": "Programa para dinamizar el comercio que puedes aprovechar para comprar materiales o promocionarte.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      },
      {
       "titulo": "Plataforma Relevo (CEEI Valencia)",
-      "que_es": "Conecta a empresarios que traspasan negocios con emprendedores, ideal para buscar oportunidades de colaboración o expansión.",
+      "que_es": "Conecta a emprendedores con negocios que buscan traspaso; ideal si quieres adquirir una cocina o local pequeño.",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
      }
     ],
@@ -2376,11 +2352,11 @@
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "Se han descartado todas las secciones de inversión y modelos de negocio a petición expresa de tu perfil, así como ayudas genéricas sin bases abiertas y verificadas.",
+   "descartado": "Se han omitido las demás categorías por no estar solicitadas en tu perfil y no se añaden ayudas genéricas al no haber convocatorias activas comprobadas.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "No constan actualmente en el radar convocatorias abiertas en concurrencia competitiva para autónomos o emprendedores en la Comunitat Valenciana o ámbito municipal que se adapten a tu caso. Seguiremos monitorizando las bases de la BDNS y LABORA para avisarte en cuanto se publiquen."
+     "nota": "No constan convocatorias abiertas en este momento en el radar de la BDNS dirigidas a personas físicas o nuevo emprendimiento en tu municipio o comunidad autónoma."
     }
    },
    "descartados_por_validacion": 0
@@ -2408,13 +2384,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-19T07:53:06Z",
-   "checkedAt": "2026-12-19T07:53:06Z",
+   "generatedAt": "2026-12-20T09:53:59Z",
+   "checkedAt": "2026-12-20T09:53:59Z",
    "ok": true,
    "error": null,
-   "fingerprint": "b60296cb949e6043",
+   "fingerprint": "2f6d0f77039cd80f",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -2429,38 +2405,41 @@
     "ayudas": 0,
     "extra": 20
    },
-   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
-   "descartado": "Excluded volatile memecoins, day trading assets, and EU-based startups with tickets or licensing unsuited for Egyptian retail investors.",
+   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
+   "descartado": "Discarded speculative crypto momentum tokens, high-capex AI startups, and tanker stocks trading at cyclical peak earnings without technical breakout confirmations.",
    "secciones": {
     "startups": {
      "picks": [],
-     "nota": "Egypt lacks regulated equity crowdfunding platforms for retail investors. European options in the radar carry regulatory restrictions or minimum investment tickets that exceed your $1,000 per-trade limit."
+     "nota": "Egypt lacks regulated retail equity crowdfunding platforms for individual investors. The radar deals are Spanish/EU offerings with €1,000 minimum tickets (exceeding your $1,000 maximum ticket when converted to USD) and significant currency/regulatory friction for Egyptian residents."
     },
     "clonar": {
      "picks": [
       {
        "ref": "cl2",
-       "titulo": "Offline-First Exam Prep App (Class54 Clone)",
-       "resumen": "An edtech mobile application providing exam practice questions, mock tests, and study notes designed to work offline to save mobile data.",
-       "por_que": "Highly relevant in Egypt where mobile data costs matter and students preparing for national exams (Thanaweya Amma and university tests) form a huge target market. Can be built within your $2,000 budget.",
+       "titulo": "Class54 — Offline-First Exam Prep App",
+       "resumen": "A mobile edtech app providing practice test banks and simulated exams built to work fully offline to save mobile data.",
+       "por_que": "Egypt has a massive tutoring and exam-prep market (Thanaweya Amma), where students frequently need reliable study tools without burning expensive mobile data.",
        "pasos": [
-        "Gather past national exam papers and structure categorized question banks.",
-        "Develop a lightweight mobile MVP storing quiz data locally on the device.",
-        "Launch beta testing with local high school students and offer affordable monthly access."
+        "Gather past national curriculum test questions and model answers for key secondary subjects.",
+        "Build an offline-first MVP using Flutter or React Native with local SQLite storage.",
+        "Distribute through high school Facebook and Telegram study communities.",
+        "Monetize through micro-payments via Vodafone Cash or Fawry for complete answer keys."
        ],
-       "coste": "$500 - $2,000 for content digitisation and MVP development",
+       "coste": "$500 - $2,500 for MVP development and content digitisation",
        "plazo": "sin plazo",
-       "potencial": "Recurring subscription revenue from students and parents",
+       "potencial": "Recurring seasonal subscription revenue from students preparing for national exams.",
        "riesgos": [
-        "Piracy of educational content",
-        "Seasonal revenue drop outside exam periods"
+        "Sharp drop in revenue outside of active exam seasons",
+        "Content leakage via PDFs and social media groups",
+        "Periodic changes to official national curriculum formats"
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
         "Origin": "Nigeria",
-        "Estimated MVP Cost": "$500 - $2,000",
-        "Target Market": "Egyptian students"
+        "Estimated MVP cost": "$500 - $2,500",
+        "Model": "Offline-first edtech",
+        "Target users": "Egyptian secondary & university students"
        },
        "fuentes": [
         "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
@@ -2469,27 +2448,30 @@
       },
       {
        "ref": "cl6",
-       "titulo": "Fuel & Trip Profit Calculator for Drivers (Calculate Fuel Clone)",
-       "resumen": "A mobile utility tool that estimates fuel consumption and net trip profit for ride-hailing and delivery drivers before accepting rides.",
-       "por_que": "Egypt has a massive gig-economy driver workforce (Uber, InDrive, DiDi, delivery apps) heavily impacted by rising fuel prices. Helps drivers optimize daily earnings.",
+       "titulo": "Calculate Fuel — Trip Profit Calculator for Gig Drivers",
+       "resumen": "A utility app that calculates vehicle fuel cost and net earnings before drivers accept a delivery or ride-hailing gig.",
+       "por_que": "Recent fuel price revisions in Egypt make it essential for Uber, InDrive, and delivery couriers to quickly check whether a fare is profitable before accepting it.",
        "pasos": [
-        "Build a simple calculator taking vehicle specs, route distance, and current local fuel prices.",
-        "Integrate free mapping APIs to compute net driver profit per trip automatically.",
-        "Distribute directly across Egyptian driver communities on Telegram and Facebook."
+        "Interview drivers in Cairo or Alexandria to map out average vehicle consumption and commission structures.",
+        "Build a lightweight PWA using FlutterFlow or Bubble with preset fuel prices and car models.",
+        "Share the tool inside driver WhatsApp and Facebook groups as a free utility.",
+        "Introduce premium vehicle expense tracking and local auto service sponsorships."
        ],
-       "coste": "$500 - $1,500 using no-code/low-code frameworks",
+       "coste": "$500 - $1,500 using no-code or a lightweight web app",
        "plazo": "sin plazo",
-       "potencial": "Freemium monetization via ads or premium route analytics",
+       "potencial": "High organic adoption in gig communities, monetised via freemium tools and automotive sponsorships.",
        "riesgos": [
-        "Low driver willingness to pay, requiring ad revenue dependence",
-        "Changes in ride-hailing app policies"
+        "Reluctance of gig workers to pay upfront software fees",
+        "InDrive and Uber UI/fare structure modifications",
+        "Simplicity of tool allows basic Excel alternatives"
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
         "Origin": "Kenya",
-        "Estimated MVP Cost": "$500 - $1,500",
-        "Target Market": "Ride-hailing and delivery drivers in Egypt"
+        "Estimated MVP cost": "$500 - $1,500",
+        "Platform": "Mobile PWA / no-code",
+        "Target market": "Ride-hailing and delivery couriers"
        },
        "fuentes": [
         "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
@@ -2497,47 +2479,103 @@
        "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
       }
      ],
-     "nota": "Both business models address immediate local pain points in Egypt and can be launched within your $2,000 capital constraint."
+     "nota": "Selected two lean software concepts with proven demand in emerging markets that solve acute local pain points (expensive mobile data and volatile fuel costs) well within your budget."
     },
     "accion": {
      "picks": [],
-     "nota": "TNK has a strong technical setup off its 200 SMA with zero debt, but watch out for cyclical peak risks in tanker shipping."
+     "nota": "No actionable breakout setups today. The radar is dominated by tanker and marine shipping companies (STNG, LPG, TNK, INSW, TRMD) that appear cheap by P/E but carry high cyclical peak-earnings risk, while the broad market (SPY) remains below its 200-day moving average."
     },
     "extra": {
-     "picks": [
-      {
-       "ref": "n:55a0c1b50569",
-       "titulo": "Google Launches Gemini Helium AI Model",
-       "resumen": "Google released Gemini Helium, a specialized AI model designed to cut software development and coding costs by up to 30%.",
-       "por_que": "Helps a small dev team build and iterate SaaS or app MVPs much faster while stretching your limited capital.",
-       "pasos": [
-        "Review Gemini Helium documentation for integration into your coding tools.",
-        "Use the model to lower API and backend costs during early MVP development."
-       ],
-       "coste": "Free / pay-per-use API tier",
-       "plazo": "sin plazo",
-       "potencial": "Up to 30% reduction in software development costs",
-       "riesgos": [
-        "Generated code requires human verification",
-        "Vendor dependency on Google Cloud ecosystem"
-       ],
-       "confianza": "alta",
-       "datos": {
-        "Development Cost Reduction": "Up to 30%",
-        "Category": "Developer AI Tools"
-       },
-       "fuentes": [
-        "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
-       ],
-       "enlace": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
-      }
-     ],
-     "nota": "Focusing on developer tools that lower your execution costs for cloning apps."
+     "picks": [],
+     "nota": "All current pulse opportunities consist of speculative crypto day-trading spikes and local Spanish regional subsidies, both of which conflict directly with your preferences."
     }
    },
-   "descartados_por_validacion": 1
+   "descartados_por_validacion": 0
   }
  },
- "sources": {},
+ "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 1,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 64,
+    "sin_relacion": 38,
+    "directa": 7,
+    "no_para_ti": 10,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 64,
+    "sin_relacion": 38,
+    "directa": 7,
+    "no_para_ti": 10,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 21,
+   "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
