@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-20T12:50:15Z",
- "checkedAt": "2026-12-20T12:50:15Z",
- "attemptedAt": "2026-12-20T12:50:15Z",
+ "checkedAt": "2026-12-20T15:32:04Z",
+ "attemptedAt": "2026-12-20T15:32:04Z",
  "spend": {
   "date": "2026-12-20",
   "usd": 0.0
@@ -220,22 +220,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-20T12:50:15Z",
-    "checkedAt": "2026-12-20T12:50:15Z",
+    "checkedAt": "2026-12-20T15:32:04Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado ideas que encajen estrictamente con los sectores solicitados (niños y cocina, más un servicio de alta demanda) sin repetir ideas anteriores y apoyándome en datos de negocios reales lanzados con poco capital.",
+    "nota": "He descartado ideas de trading, multinivel y aquellas que requieren grandes inversiones en stock, enfocándome en servicios de alto valor añadido basados en tus habilidades actuales.",
     "oportunidades_locales": [
      {
       "titulo": "Riba-roja activa el comercio local con 2.000 bonos de compra",
@@ -258,7 +258,7 @@
      {
       "id": "cc2066561",
       "fecha": "2026-12-20T12:50:15Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Micro-Relaciones Públicas Digitales y Notas de Prensa para Negocios e Inmobiliarias Locales",
       "gancho": "Ayuda a comercios, pequeñas inmobiliarias y creativos de Valencia a salir en medios y portales sin pagar agencias caras.",
       "que_es": "Ofrecer un servicio desde casa donde redactas notas de prensa atractivas, preparas dossieres visuales e historias de marca y los distribuyes a periódicos locales, blogs y portales digitales de la Comunitat Valenciana.",
@@ -2515,7 +2515,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 22,
+   "n": 20,
    "err": null
   }
  },
