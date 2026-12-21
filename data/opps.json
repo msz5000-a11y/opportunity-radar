@@ -1,5 +1,383 @@
 [
  {
+  "name": "Asesoramiento gratuito Comunidad de Madrid",
+  "category": "negocio",
+  "subcategory": "asesoramiento_emprendedores",
+  "kind": "pasiva",
+  "description": "La Comunidad de Madrid destinará más de 1,2 M€ en 2027‑2028 a ampliar el servicio gratuito de asesoramiento y mentoría para emprendedores, autónomos y pymes. El programa ofrece apoyo en finanzas, fiscalidad, tecnología, legal, RR.HH., marketing y comunicación, con hasta 10 horas de mentoría por empresa.",
+  "officialUrl": "https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores",
+  "participateUrl": "https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores",
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Programa regional de la Comunidad de Madrid, disponible presencialmente y a distancia.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Sin coste para los beneficiarios",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "No aplica, es un servicio gratuito sin inversión.",
+  "horizon": "corto plazo (meses)",
+  "deadline": "Indefinido (durante la vigencia del contrato de 18 meses)",
+  "potential": "alto",
+  "difficulty": "baja",
+  "timeNeeded": "varias semanas para presentar la solicitud y recibir la mentoría",
+  "subscores": {
+   "novedad": {
+    "v": 6.0,
+    "why": "Ampliación del equipo de asesores de 5 a 10 y aumento del presupuesto a >1,2 M€ · Verificador: Ampliación de presupuesto y equipo confirmada en el anuncio oficial de diciembre 2026.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Puede ayudar a validar ideas, buscar financiación y acelerar el lanzamiento · Verificador: El acceso a consultoría especializada gratuita tiene un alto valor para pymes y autónomos.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 8.0,
+    "why": "Dirigido a emprendedores, autónomos y pymes de la Comunidad de Madrid · Verificador: Dirigido a un segmento amplio de emprendedores y pymes en la Comunidad de Madrid.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.0,
+    "why": "Equipo de 10 asesores con especialidades en finanzas, fiscalidad, tecnología, legal, RR.HH., marketing y comunicación · Verificador: El servicio es prestado por consultores externos seleccionados mediante licitación pública.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.0,
+    "why": "Financiado con >1,2 M€ de fondos del Servicio Público de Empleo Estatal · Verificador: Financiado mediante fondos del Servicio Público de Empleo Estatal (SEPE).",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 7.0,
+    "why": "Disponible en centros de la Comunidad de Madrid y a distancia vía videoconferencia · Verificador: Disponible presencialmente en centros de la Comunidad de Madrid y vía telemática.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "Se prevén 2.250 horas de acompañamiento; la adopción dependerá de la demanda · Verificador: Limitado a 2.250 horas de acompañamiento total, sujeto a demanda.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Existe competencia de consultoras privadas que cobran por servicios similares · Verificador: Existe oferta privada, pero el servicio público es gratuito.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 9.0,
+    "why": "Servicio no tecnológico, sin riesgos técnicos · Verificador: Servicio de consultoría sin componentes tecnológicos críticos.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 9.0,
+    "why": "Gratuito, sin inversión ni exposición financiera · Verificador: Servicio gratuito, sin riesgo de pérdida de capital.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 10.0,
+    "why": "Programa ya activo en la Comunidad de Madrid · Verificador: Programa regional activo y consolidado.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 10.0,
+    "why": "No hay inversión que requiera salida; el beneficio es el ahorro obtenido · Verificador: No aplica, es un servicio de apoyo, no una inversión.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "dependencia_fondos_publicos",
+    "severity": "baja",
+    "detail": "El programa depende de la continuidad de la financiación pública."
+   },
+   {
+    "code": "dependencia_fondos_publicos",
+    "severity": "baja",
+    "detail": "La continuidad del servicio está sujeta a la disponibilidad presupuestaria de la Comunidad de Madrid y fondos del SEPE."
+   }
+  ],
+  "distrust": [
+   "Posible falta de seguimiento después de las horas de mentoría."
+  ],
+  "whyInteresting": [
+   "Reduce costes de consultoría para emprendedores",
+   "Mejora la viabilidad de proyectos al contar con asesoría especializada"
+  ],
+  "howToParticipate": [
+   "Acceder al Portal de Emprendedores del Gobierno regional.",
+   "Presentar la solicitud de asesoramiento indicando la fase del proyecto.",
+   "Esperar la valoración y selección por parte del equipo de asesores.",
+   "Coordinar las sesiones presenciales o virtuales y recibir la mentoría."
+  ],
+  "actionable": true,
+  "profitPath": "Ahorro en costes de consultoría y mentoría al aprovechar el servicio gratuito.",
+  "lossCauses": [
+   "No ser seleccionado en la convocatoria",
+   "Límite de horas de mentoría que no cubra todas las necesidades",
+   "Falta de tiempo para seguir las recomendaciones"
+  ],
+  "earlySignals": [
+   "Publicación del anuncio en El Referente (21‑dic‑2026)"
+  ],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser un servicio público de asesoramiento gratuito, no está sujeto a regulación financiera de la CNMV ni a la normativa MiCA.",
+   "sources": [
+    "https://www.comunidad.madrid/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/actualidad/madrid-amplia-el-asesoramiento-gratuito-a-emprendedores/"
+   },
+   {
+    "title": "Comunidad de Madrid - Asesoramiento a emprendedores",
+    "url": "https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La información es coherente con los anuncios oficiales de la Comunidad de Madrid sobre servicios de asesoramiento público. El servicio es una iniciativa gubernamental de apoyo al emprendimiento, no una inversión financiera, por lo que no requiere registro en CNMV ni MiCA.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-21",
+  "id": "web-comunidad-madrid",
+  "isNew": true,
+  "score": 76,
+  "rawScore": 76.2,
+  "tier": "prometedora",
+  "tierLabel": "Oportunidad prometedora",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "dependencia_fondos_publicos",
+    "severity": "baja",
+    "detail": "El programa depende de la continuidad de la financiación pública."
+   }
+  ],
+  "evidenced": 11,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Ampliación del equipo de asesores de 5 a 10 y aumento del presupuesto a >1,2 M€ · Verificador: Ampliación de presupuesto y equipo confirmada en el anuncio oficial de diciembre 2026.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Puede ayudar a validar ideas, buscar financiación y acelerar el lanzamiento · Verificador: El acceso a consultoría especializada gratuita tiene un alto valor para pymes y autónomos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Dirigido a emprendedores, autónomos y pymes de la Comunidad de Madrid · Verificador: Dirigido a un segmento amplio de emprendedores y pymes en la Comunidad de Madrid.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.0,
+    "points": 7.0,
+    "why": "Equipo de 10 asesores con especialidades en finanzas, fiscalidad, tecnología, legal, RR.HH., marketing y comunicación · Verificador: El servicio es prestado por consultores externos seleccionados mediante licitación pública.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "Financiado con >1,2 M€ de fondos del Servicio Público de Empleo Estatal · Verificador: Financiado mediante fondos del Servicio Público de Empleo Estatal (SEPE).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 7.0,
+    "points": 4.9,
+    "why": "Disponible en centros de la Comunidad de Madrid y a distancia vía videoconferencia · Verificador: Disponible presencialmente en centros de la Comunidad de Madrid y vía telemática.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.0,
+    "points": 5.4,
+    "why": "Se prevén 2.250 horas de acompañamiento; la adopción dependerá de la demanda · Verificador: Limitado a 2.250 horas de acompañamiento total, sujeto a demanda.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Existe competencia de consultoras privadas que cobran por servicios similares · Verificador: Existe oferta privada, pero el servicio público es gratuito.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "Servicio no tecnológico, sin riesgos técnicos · Verificador: Servicio de consultoría sin componentes tecnológicos críticos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 9.0,
+    "points": 9.0,
+    "why": "Gratuito, sin inversión ni exposición financiera · Verificador: Servicio gratuito, sin riesgo de pérdida de capital.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 10.0,
+    "points": 8.0,
+    "why": "Programa ya activo en la Comunidad de Madrid · Verificador: Programa regional activo y consolidado.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 10.0,
+    "points": 8.0,
+    "why": "No hay inversión que requiera salida; el beneficio es el ahorro obtenido · Verificador: No aplica, es un servicio de apoyo, no una inversión.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "normal",
+   "reason": "Nueva oportunidad por encima de tu umbral"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Asesoramiento gratuito Comunidad de Madrid\nCATEGORÍA: negocio · asesoramiento_emprendedores\nFECHA DE DESCUBRIMIENTO: 2026-12-21\nWEB OFICIAL: https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores\nENLACE DE PARTICIPACIÓN: https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 76/100 · Oportunidad prometedora\nRIESGO: medio\nPLAZO: corto plazo (meses)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Reduce costes de consultoría para emprendedores; Mejora la viabilidad de proyectos al contar con asesoría especializada\nMOTIVOS PARA DESCONFIAR: El programa depende de la continuidad de la financiación pública.; Posible falta de seguimiento después de las horas de mentoría.\nCÓMO PARTICIPAR: Acceder al Portal de Emprendedores del Gobierno regional.; Presentar la solicitud de asesoramiento indicando la fase del proyecto.; Esperar la valoración y selección por parte del equipo de asesores.; Coordinar las sesiones presenciales o virtuales y recibir la mentoría.\nQUÉ PODRÍA HACERME PERDER EL DINERO: No ser seleccionado en la convocatoria; Límite de horas de mentoría que no cubra todas las necesidades; Falta de tiempo para seguir las recomendaciones\nFUENTES: https://elreferente.es/actualidad/madrid-amplia-el-asesoramiento-gratuito-a-emprendedores/ | https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores",
+  "firstSeenAt": "2026-12-21T21:10:47Z",
+  "lastSeenAt": "2026-12-21T21:10:47Z",
+  "runId": "run-20261221-2110",
+  "aliases": [
+   "news-elreferente-es-actualidad-madrid-amplia-el-asesoramiento-gratuito-a-emprendedores"
+  ],
+  "lastAlert": {
+   "level": "normal",
+   "reason": "Nueva oportunidad por encima de tu umbral",
+   "at": "2026-12-21T21:10:47Z"
+  },
+  "notifiedAt": "2026-12-21T21:10:47Z"
+ },
+ {
   "name": "FIT 2026 – Foro de Inversión y Territorio",
   "category": "negocio",
   "subcategory": "evento_inversor",
@@ -18396,412 +18774,6 @@
   ]
  },
  {
-  "name": "Factorial adquisición de Kenjo y Agyn",
-  "category": "startups",
-  "subcategory": "HR SaaS / IA",
-  "kind": "pasiva",
-  "description": "Factorial, plataforma española de gestión de recursos humanos, ha adquirido la startup alemana Kenjo y la empresa de infraestructura IA Agyn para reforzar su presencia en Alemania y acelerar su tecnología de inteligencia artificial.",
-  "officialUrl": "https://elreferente.es/actualidad/factorial-adquiere-kenjo-y-agyn-para-crecer-en-alemania-y-reforzar-su-tecnologia-de-inteligencia-artificial/",
-  "participateUrl": null,
-  "country": "España",
-  "spainAvailability": "si",
-  "spainNotes": "Factorial ya opera en España y la expansión alemana refuerza su posición europea.",
-  "costs": {
-   "minEntry": null,
-   "extra": null,
-   "extraNotes": "No hay mecanismo de inversión directa disponible para usuarios particulares.",
-   "recommended": null,
-   "max": null
-  },
-  "canLoseAll": false,
-  "liquidity": "no aplica",
-  "exitNotes": "Al ser una empresa privada, no existe mercado secundario para sus acciones.",
-  "horizon": "mediano plazo (2-5 años)",
-  "deadline": null,
-  "potential": "alto",
-  "difficulty": "media",
-  "timeNeeded": "seguimiento de noticias y posibles rondas de financiación futuras",
-  "subscores": {
-   "novedad": {
-    "v": 7,
-    "why": "Adquisiciones recientes en 2026 que amplían la oferta IA",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 8,
-    "why": "Incremento estimado del 25 % de ingresos en Alemania",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 7,
-    "why": "Sector HR SaaS en Europa con crecimiento sostenido",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 6,
-    "why": "Fundadores de Kenjo incorporados a Factorial en roles directivos",
-    "evidence": true
-   },
-   "financiacion": {
-    "v": 8,
-    "why": "Ronda Serie D de 129 M € cerrada en junio 2026",
-    "evidence": true
-   },
-   "comunidad": {
-    "v": 5,
-    "why": "Base de 2 000 empresas en Alemania, pero sin datos de comunidad de usuarios",
-    "evidence": true
-   },
-   "adopcion": {
-    "v": 6,
-    "why": "Kenjo aporta 1 100 clientes industriales y logísticos",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5,
-    "why": "Mercado HR SaaS con varios jugadores consolidados",
-    "evidence": true
-   },
-   "riesgo_tecnico": {
-    "v": 6,
-    "why": "Integración de infraestructura IA de Agyn es compleja",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 5,
-    "why": "Valor de adquisiciones no divulgado; inversión indirecta depende de futuras rondas",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 8,
-    "why": "Factorial ya está presente en España",
-    "evidence": true
-   },
-   "salida": {
-    "v": 4,
-    "why": "Sin salida clara para inversores particulares",
-    "evidence": true
-   }
-  },
-  "redFlags": [
-   {
-    "code": "valor_no_divulgado",
-    "severity": "media",
-    "detail": "No se ha publicado el importe de las adquisiciones"
-   },
-   {
-    "code": "empresa_privada",
-    "severity": "alta",
-    "detail": "Factorial no cotiza en bolsa, limitando la liquidez"
-   },
-   {
-    "code": "integracion_riesgosa",
-    "severity": "media",
-    "detail": "Integrar tecnología IA de Agyn puede presentar desafíos técnicos"
-   },
-   {
-    "code": "sin_verificacion_independiente",
-    "severity": "alta",
-    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
-   }
-  ],
-  "distrust": [
-   "Falta de información financiera detallada sobre las adquisiciones"
-  ],
-  "whyInteresting": [
-   "Expansión estratégica de Factorial en el mercado alemán",
-   "Refuerzo de capacidades de IA para automatizar procesos de nómina"
-  ],
-  "howToParticipate": [
-   "1. Monitorizar comunicados de Factorial sobre futuras rondas de financiación.",
-   "2. Identificar fondos de venture capital que tengan participación en Factorial.",
-   "3. Evaluar la posibilidad de invertir indirectamente a través de dichos fondos."
-  ],
-  "lossCauses": [
-   "Fracaso en la integración de Kenjo y Agyn",
-   "Desaceleración del mercado HR SaaS en Europa",
-   "Competencia de grandes jugadores internacionales"
-  ],
-  "earlySignals": [
-   "Anuncio de adquisición en diciembre 2026",
-   "Ronda Serie D de 129 M € cerrada en junio 2026"
-  ],
-  "signals": {},
-  "regulatory": {
-   "checked": false,
-   "status": "desconocido",
-   "notes": "Pendiente de verificación de normativa aplicable a inversiones en startups privadas",
-   "sources": []
-  },
-  "sources": [
-   {
-    "title": "El Referente",
-    "url": "https://elreferente.es/actualidad/factorial-adquiere-kenjo-y-agyn-para-crecer-en-alemania-y-reforzar-su-tecnologia-de-inteligencia-artificial/"
-   }
-  ],
-  "discoveredVia": "El Referente",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b"
-  },
-  "verification": {
-   "verdict": "sin verificar",
-   "model": null
-  },
-  "discoveredAt": "2026-12-10",
-  "id": "web-elreferente-es",
-  "isNew": false,
-  "score": 46,
-  "rawScore": 56.5,
-  "tier": "especulativa",
-  "tierLabel": "Especulativa",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "muy alto",
-  "flags": [
-   {
-    "code": "regulatory_approval_pending",
-    "severity": "alta",
-    "detail": "El dispositivo aún necesita certificación CE y aprobaciones regulatorias en cada mercado."
-   },
-   {
-    "code": "early_stage",
-    "severity": "media",
-    "detail": "Empresa en fase seed con limitada tracción comercial."
-   },
-   {
-    "code": "sin_verificacion_independiente",
-    "severity": "alta",
-    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
-   }
-  ],
-  "evidenced": 12,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Dispositivo único que combina barrera física y guía de intubación.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 8.0,
-    "points": 9.6,
-    "why": "Creciente demanda de equipos de protección en cuidados críticos.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 6.0,
-    "points": 4.8,
-    "why": "Mercado global de dispositivos de intubación estimado en varios cientos de millones de euros.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 7.0,
-    "points": 7.0,
-    "why": "Fundador es médico intensivista con experiencia clínica.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 5.0,
-    "points": 3.5,
-    "why": "Ronda reciente de 350 k €, pero aún en fase seed.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 5.0,
-    "points": 3.5,
-    "why": "Apoyo de Angels Capital y business angels, pero comunidad de usuarios limitada.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 5.0,
-    "points": 4.5,
-    "why": "Primeras ventas en España, pero adopción internacional incipiente.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 4.0,
-    "points": 2.0,
-    "why": "Existen varios dispositivos de intubación y barreras de aerosol en el mercado.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Necesidad de certificación CE y pruebas clínicas extensas.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 4.0,
-    "points": 4.0,
-    "why": "Alta dependencia de rondas de financiación futuras.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 8.0,
-    "points": 6.4,
-    "why": "Ya tiene ventas y respaldo de inversores españoles.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 4.0,
-    "points": 3.2,
-    "why": "Salida solo mediante adquisición o ronda de financiación mayor.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -0.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {},
-   "label": "Estable",
-   "since": "2026-12-04T15:05:44Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-23T13:15:25Z",
-    "premio": 1.0
-   },
-   {
-    "t": "2026-11-29T17:59:06Z",
-    "métrica": 0.0
-   },
-   {
-    "t": "2026-12-04T15:05:44Z",
-    "pulseScore": 63.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Airway Shield\nCATEGORÍA: startups · medtech\nFECHA DE DESCUBRIMIENTO: 2026-12-10\nWEB OFICIAL: https://elreferente.es/inversiones/airway-shield-cierra-una-ronda-de-350-000-euros-para-impulsar-la-expansion-de-la-compania/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto, si logra escalar la producción y obtener certificaciones regulatorias en Europa y EE. UU.\nPUNTUACIÓN: 46/100 · Especulativa\nRIESGO: muy alto\nPLAZO: 2-5 años\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Innovación en seguridad de intubación, relevante tras la pandemia.; Respaldo de inversores reconocidos como Angels Capital.\nMOTIVOS PARA DESCONFIAR: El dispositivo aún necesita certificación CE y aprobaciones regulatorias en cada mercado.; Empresa en fase seed con limitada tracción comercial.; Ningún segundo modelo pudo verificar esta ficha en esta ejecución.; Dependencia de aprobaciones regulatorias para escalar.; Riesgo de que la tecnología no supere a soluciones ya establecidas.\nCÓMO PARTICIPAR: 1. Identificar el contacto de Airway Shield (p.ej., vía LinkedIn o correo institucional).; 2. Preguntar por oportunidades de inversión en rondas privadas o SAFE.; 3. Preparar documentación de inversor (KYC, NDA).; 4. Negociar términos y firmar el acuerdo de inversión.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Falta de certificación CE.; No alcanzar volumen de ventas esperado.; Competidores con mayor financiación.\nFUENTES: https://elreferente.es/inversiones/airway-shield-cierra-una-ronda-de-350-000-euros-para-impulsar-la-expansion-de-la-compania/",
-  "firstSeenAt": "2026-11-21T02:32:23Z",
-  "lastSeenAt": "2026-12-10T14:37:35Z",
-  "runId": "run-20261210-1437",
-  "aliases": [
-   "news-elreferente-es-actualidad-28digital-acerca-las-oportunidades-de-financiacion-privada",
-   "news-elreferente-es-actualidad-28digital-refuerza-su-apoyo-a-las-empresas-en-la-busqueda-d",
-   "news-elreferente-es-actualidad-el-gobierno-aprueba-un-real-decreto-ley-para-reforzar-la-so",
-   "news-elreferente-es-actualidad-factorial-adquiere-kenjo-y-agyn-para-crecer-en-alemania-y-r",
-   "news-elreferente-es-actualidad-talent-tech-y-trust-los-tres-ejes-del-innovation-day-de-28d",
-   "news-elreferente-es-ecosistema-las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-star",
-   "news-elreferente-es-startups-biodex-gana-la-32a-edicion-de-techstars-startup-weekend-sevil",
-   "news-elreferente-es-startups-orbita-premia-a-las-startups-collimate-space-chatpol-biotasma"
-  ],
-  "actionable": false,
-  "profitPath": ""
- },
- {
   "name": "ART Technologies",
   "category": "startups",
   "subcategory": "ia_tecnologia",
@@ -28784,6 +28756,382 @@
   ]
  },
  {
+  "name": "SOPEF III – Spain Oman Private Equity Fund III",
+  "category": "startups",
+  "subcategory": "venture_capital",
+  "kind": "pasiva",
+  "description": "Fondo de capital privado de 204 M€ creado por COFIDES y el Oman Investment Authority para financiar la internacionalización de empresas españolas con modelos consolidados. Se centra en sectores como tecnología, alimentación, turismo, salud y espacio. La gestión está a cargo de MCH Private Equity.",
+  "officialUrl": "https://www.cofides.es",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no",
+  "spainNotes": "Fondo dirigido a inversores institucionales; no abierto al público general",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "No hay información pública sobre requisitos de inversión mínima",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": false,
+  "liquidity": "baja",
+  "exitNotes": "Salida típica a 5‑10 años mediante venta de participaciones o salida a bolsa de las compañías participadas",
+  "horizon": "largo plazo (5‑10 años)",
+  "deadline": null,
+  "potential": "alto potencial de crecimiento para empresas españolas en internacionalización",
+  "difficulty": "alta",
+  "timeNeeded": "requiere proceso de due diligence y compromiso institucional",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Tercer fondo SOPEF lanzado en 2026 · Verificador: Lanzamiento oficial en diciembre de 2026 como tercera iteración del vehículo.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 8.0,
+    "why": "Enfocado en sectores con alto crecimiento y expansión internacional · Verificador: Respaldado por capital soberano y gestora experimentada (MCH).",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.0,
+    "why": "Apunta a sectores como tecnología, alimentación, turismo, salud y espacio con demanda creciente · Verificador: Enfoque en sectores estratégicos con alta demanda de internacionalización.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 6.0,
+    "why": "Gestión a cargo de MCH Private Equity, COFIDES y OIA · Verificador: Gestión profesionalizada por MCH Private Equity y supervisión de COFIDES. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 9.5,
+    "why": "Capital comprometido de 204 M€ (100 M€ COFIDES, 100 M€ OIA, 4 M€ MCH) · Verificador: Capital de 204 millones de euros totalmente comprometido por los socios.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 2.0,
+    "why": "No se describen comunidades de inversores o ecosistemas de apoyo · Verificador: No es un fondo abierto, por lo que no existe comunidad de inversores minoristas. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "Busca impulsar la expansión internacional de empresas españolas · Verificador: Alta adopción institucional, nula adopción minorista.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Competencia en venture capital no detallada en la fuente · Verificador: Mercado de Private Equity competitivo, pero con nicho específico en Omán.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.0,
+    "why": "Invierte en empresas con modelos consolidados, reduciendo riesgo tecnológico · Verificador: El riesgo técnico es bajo al invertir en empresas con modelos consolidados.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 6.0,
+    "why": "Private equity implica riesgo de iliquidez y fracaso de empresas participadas · Verificador: Riesgo inherente al capital privado (iliquidez y horizonte temporal largo).",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 1.5,
+    "why": "No está abierto a inversores particulares en España · Verificador: No disponible para inversores particulares en España.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 5.0,
+    "why": "Salida depende de eventos de liquidez de las compañías participadas · Verificador: Depende de eventos de liquidez (M&A, salidas a bolsa) de las participadas.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "acceso_limitado",
+    "severity": "alta",
+    "detail": "El fondo no está disponible para inversores particulares, solo institucionales"
+   },
+   {
+    "code": "acceso_limitado",
+    "severity": "critica",
+    "detail": "Fondo exclusivo para inversores institucionales. No es apto para el presupuesto ni perfil del usuario."
+   }
+  ],
+  "distrust": [
+   "falta de información pública sobre requisitos de inversión mínima"
+  ],
+  "whyInteresting": [
+   "exposición a crecimiento de empresas españolas con apoyo de fondos soberanos",
+   "potencial de retornos en sectores estratégicos"
+  ],
+  "howToParticipate": [
+   "1. Contactar a COFIDES o a MCH Private Equity para solicitar información de participación",
+   "2. Verificar si se cumple el perfil de inversor institucional requerido",
+   "3. Realizar due diligence del fondo y de sus inversiones potenciales",
+   "4. Suscribir la inversión si se aprueba el proceso"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "fracaso de las empresas participadas",
+   "falta de liquidez del fondo",
+   "condiciones macroeconómicas adversas"
+  ],
+  "earlySignals": [
+   "anuncios de nuevas inversiones del fondo",
+   "reportes de desempeño de SOPEF I y SOPEF II"
+  ],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser un fondo de capital privado para inversores institucionales, no requiere registro de comercialización minorista bajo MiCA o CNMV para el público general.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/venture-capital/cofides-y-el-fondo-soberano-de-oman-lanzan-el-fondo-sopef-iii-para-apoyar-la-internacionalizacion-de-empresas-espanolas/"
+   },
+   {
+    "title": "COFIDES - Nota de prensa oficial",
+    "url": "https://www.cofides.es"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "El fondo SOPEF III es una iniciativa real de coinversión institucional entre COFIDES y Oman Investment Authority, gestionada por MCH Private Equity. La información es coherente con la naturaleza de los fondos de capital privado (Private Equity) de este tipo, los cuales no están abiertos a inversores minoristas.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 83
+  },
+  "discoveredAt": "2026-12-21",
+  "id": "web-cofides-es",
+  "isNew": true,
+  "score": 39,
+  "rawScore": 54.7,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)",
+   "Tope 39: no disponible en tu región"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "acceso_limitado",
+    "severity": "alta",
+    "detail": "El fondo no está disponible para inversores particulares, solo institucionales"
+   }
+  ],
+  "evidenced": 7,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Tercer fondo SOPEF lanzado en 2026 · Verificador: Lanzamiento oficial en diciembre de 2026 como tercera iteración del vehículo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 8.0,
+    "points": 9.6,
+    "why": "Enfocado en sectores con alto crecimiento y expansión internacional · Verificador: Respaldado por capital soberano y gestora experimentada (MCH).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Apunta a sectores como tecnología, alimentación, turismo, salud y espacio con demanda creciente · Verificador: Enfoque en sectores estratégicos con alta demanda de internacionalización.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Gestión a cargo de MCH Private Equity, COFIDES y OIA · Verificador: Gestión profesionalizada por MCH Private Equity y supervisión de COFIDES. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 9.5,
+    "points": 6.7,
+    "why": "Capital comprometido de 204 M€ (100 M€ COFIDES, 100 M€ OIA, 4 M€ MCH) · Verificador: Capital de 204 millones de euros totalmente comprometido por los socios.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "No se describen comunidades de inversores o ecosistemas de apoyo · Verificador: No es un fondo abierto, por lo que no existe comunidad de inversores minoristas. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.0,
+    "points": 5.4,
+    "why": "Busca impulsar la expansión internacional de empresas españolas · Verificador: Alta adopción institucional, nula adopción minorista.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Competencia en venture capital no detallada en la fuente · Verificador: Mercado de Private Equity competitivo, pero con nicho específico en Omán.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Invierte en empresas con modelos consolidados, reduciendo riesgo tecnológico · Verificador: El riesgo técnico es bajo al invertir en empresas con modelos consolidados.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 6.0,
+    "points": 6.0,
+    "why": "Private equity implica riesgo de iliquidez y fracaso de empresas participadas · Verificador: Riesgo inherente al capital privado (iliquidez y horizonte temporal largo).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 1.5,
+    "points": 1.2,
+    "why": "No está abierto a inversores particulares en España · Verificador: No disponible para inversores particulares en España.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Salida depende de eventos de liquidez de las compañías participadas · Verificador: Depende de eventos de liquidez (M&A, salidas a bolsa) de las participadas.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: SOPEF III – Spain Oman Private Equity Fund III\nCATEGORÍA: startups · venture_capital\nFECHA DE DESCUBRIMIENTO: 2026-12-21\nWEB OFICIAL: https://www.cofides.es\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de crecimiento para empresas españolas en internacionalización\nPUNTUACIÓN: 39/100 · Descartar\nRIESGO: medio\nPLAZO: largo plazo (5‑10 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: exposición a crecimiento de empresas españolas con apoyo de fondos soberanos; potencial de retornos en sectores estratégicos\nMOTIVOS PARA DESCONFIAR: El fondo no está disponible para inversores particulares, solo institucionales; falta de información pública sobre requisitos de inversión mínima\nCÓMO PARTICIPAR: 1. Contactar a COFIDES o a MCH Private Equity para solicitar información de participación; 2. Verificar si se cumple el perfil de inversor institucional requerido; 3. Realizar due diligence del fondo y de sus inversiones potenciales; 4. Suscribir la inversión si se aprueba el proceso\nQUÉ PODRÍA HACERME PERDER EL DINERO: fracaso de las empresas participadas; falta de liquidez del fondo; condiciones macroeconómicas adversas\nFUENTES: https://elreferente.es/venture-capital/cofides-y-el-fondo-soberano-de-oman-lanzan-el-fondo-sopef-iii-para-apoyar-la-internacionalizacion-de-empresas-espanolas/ | https://www.cofides.es",
+  "firstSeenAt": "2026-12-21T21:10:47Z",
+  "lastSeenAt": "2026-12-21T21:10:47Z",
+  "runId": "run-20261221-2110",
+  "aliases": [
+   "news-elreferente-es-venture-capital-cofides-y-el-fondo-soberano-de-oman-lanzan-el-fondo-so"
+  ]
+ },
+ {
   "name": "Swan DAO",
   "category": "lanzamientos",
   "subcategory": "DeFi CDP",
@@ -33205,6 +33553,436 @@
   ]
  },
  {
+  "name": "Chainflip Cross‑Chain Swaps Reanudados",
+  "category": "cripto",
+  "subcategory": "exchange",
+  "kind": "activa",
+  "description": "Chainflip ha restablecido sus swaps cross‑chain tras el hack del Vault y ha eliminado el límite de $10 000 por operación. Los usuarios pueden volver a intercambiar activos entre distintas blockchains sin restricciones de monto, aunque el fondo de recuperación se abrirá en enero.",
+  "officialUrl": "https://chainflip.io",
+  "participateUrl": "https://app.chainflip.io",
+  "country": "desconocido",
+  "spainAvailability": "no regulada",
+  "spainNotes": "El servicio es accesible vía wallet, pero no hay claridad regulatoria en España ni registro oficial de la entidad.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Tarifa de gas de la red utilizada para el swap",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "alta",
+  "exitNotes": "Los tokens recibidos tras el swap quedan en tu wallet y pueden venderse o usarse en otras plataformas.",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "Reanudar los swaps permite operar sin límite de $10 k, lo que abre oportunidades de arbitraje y movimiento de capital entre cadenas.",
+  "difficulty": "media",
+  "timeNeeded": "unos minutos para conectar la wallet y confirmar el swap",
+  "subscores": {
+   "novedad": {
+    "v": 5.0,
+    "why": "Reactivación del servicio tras hack; no es una novedad de producto · Verificador: Reactivación operativa tras incidente de seguridad; no es una innovación de producto.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 5.5,
+    "why": "Posibilidad de arbitraje y mayor liquidez tras levantar el límite · Verificador: La eliminación de límites facilita el arbitraje, pero el riesgo de seguridad persiste.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.0,
+    "why": "Chainflip opera en un mercado de swaps cross‑chain con varios competidores · Verificador: El sector de swaps cross-chain es competitivo y líquido.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 4.0,
+    "why": "Información limitada sobre el equipo en la fuente · Verificador: Información pública limitada sobre la estructura legal y responsabilidad del equipo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 3.0,
+    "why": "No se menciona financiación específica en la noticia · Verificador: No hay transparencia sobre el respaldo financiero para cubrir futuras brechas de seguridad.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Existe comunidad en redes sociales, pero sin datos concretos en la fuente · Verificador: Comunidad activa en redes, pero con alta incertidumbre post-hack.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "El servicio ya cuenta con usuarios activos, aunque el hack generó incertidumbre · Verificador: Protocolo con volumen histórico, aunque afectado por la interrupción.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.5,
+    "why": "Hay varios protocolos de swaps cross‑chain (e.g., Thorchain, Axelar) · Verificador: Compite con protocolos más consolidados como Thorchain.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 3.0,
+    "why": "Reciente hack del Vault indica vulnerabilidades técnicas · Verificador: Historial reciente de hackeo en el Vault principal.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 4.0,
+    "why": "Sin inversión directa, pero riesgo de pérdida por fallos de contrato o slippage · Verificador: Riesgo de pérdida total de fondos depositados en el contrato inteligente.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 3.5,
+    "why": "Accesible vía wallet, pero sin claridad regulatoria en España · Verificador: Accesible sin restricciones geográficas, pero sin protección legal para el usuario español.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 7.5,
+    "why": "Los tokens pueden venderse en exchanges con buena liquidez · Verificador: Alta liquidez en los activos resultantes del swap.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "hack_vault",
+    "severity": "alta",
+    "detail": "El protocolo sufrió un hack al Vault, lo que indica riesgos de seguridad."
+   },
+   {
+    "code": "recovery_fund_delay",
+    "severity": "media",
+    "detail": "El fondo de recuperación se abrirá en enero, lo que puede afectar la confianza de los usuarios."
+   },
+   {
+    "code": "hack_vault",
+    "severity": "critica",
+    "detail": "El protocolo sufrió un hackeo directo en su Vault, lo que compromete la integridad de los fondos."
+   },
+   {
+    "code": "no_regulado",
+    "severity": "alta",
+    "detail": "La entidad no figura en los registros de la CNMV ni cumple con la normativa MiCA para proveedores de servicios de activos virtuales (CASP)."
+   },
+   {
+    "code": "recovery_fund_delay",
+    "severity": "media",
+    "detail": "El fondo de compensación para afectados no está operativo hasta enero de 2027."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El protocolo ha sufrido un hack crítico reciente en su Vault. Aunque el servicio se ha reanudado, la falta de registro en la CNMV y la ausencia de supervisión bajo el marco MiCA en España lo convierten en una operación de alto riesgo técnico y legal para un residente español."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Reanudación del servicio tras hack",
+   "Eliminación del límite de $10 000 por swap"
+  ],
+  "howToParticipate": [
+   "Conectar tu wallet compatible con Chainflip",
+   "Seleccionar el par de activos y la cadena de destino",
+   "Confirmar el swap y pagar la tarifa de gas",
+   "Verificar que los tokens llegan a tu wallet"
+  ],
+  "lossCauses": [
+   "Fallos de contrato o vulnerabilidades post‑hack",
+   "Slippage excesivo",
+   "Gas insuficiente o precios de gas muy altos"
+  ],
+  "earlySignals": [
+   "Anuncio del levantamiento del límite de $10 000",
+   "Reactivación del router SwapKit"
+  ],
+  "signals": {
+   "pulseScore": 64
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "No consta en el registro de proveedores de servicios de activos virtuales de la CNMV. Al ser un protocolo descentralizado, no existe una entidad jurídica clara bajo supervisión en España.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/hacks/chainflip-restarts-cross-chain-swaps-after-vault-hack"
+   },
+   {
+    "title": "Chainflip Official Website",
+    "url": "https://chainflip.io"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "El protocolo ha sufrido un hack crítico reciente en su Vault. Aunque el servicio se ha reanudado, la falta de registro en la CNMV y la ausencia de supervisión bajo el marco MiCA en España lo convierten en una operación de alto riesgo técnico y legal para un residente español.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-21",
+  "id": "web-chainflip-io",
+  "isNew": false,
+  "score": 31,
+  "rawScore": 46.4,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "hack_vault",
+    "severity": "alta",
+    "detail": "El protocolo sufrió un hack al Vault, lo que indica riesgos de seguridad."
+   },
+   {
+    "code": "recovery_fund_delay",
+    "severity": "media",
+    "detail": "El fondo de recuperación se abrirá en enero, lo que puede afectar la confianza de los usuarios."
+   },
+   {
+    "code": "no_regulado",
+    "severity": "alta",
+    "detail": "La entidad no figura en los registros de la CNMV ni cumple con la normativa MiCA para proveedores de servicios de activos virtuales (CASP)."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El protocolo ha sufrido un hack crítico reciente en su Vault. Aunque el servicio se ha reanudado, la falta de registro en la CNMV y la ausencia de supervisión bajo el marco MiCA en España lo convierten en una operación de alto riesgo técnico y legal para un residente español."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "Reactivación del servicio tras hack; no es una novedad de producto · Verificador: Reactivación operativa tras incidente de seguridad; no es una innovación de producto.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 5.5,
+    "points": 6.6,
+    "why": "Posibilidad de arbitraje y mayor liquidez tras levantar el límite · Verificador: La eliminación de límites facilita el arbitraje, pero el riesgo de seguridad persiste.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Chainflip opera en un mercado de swaps cross‑chain con varios competidores · Verificador: El sector de swaps cross-chain es competitivo y líquido.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Información limitada sobre el equipo en la fuente · Verificador: Información pública limitada sobre la estructura legal y responsabilidad del equipo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se menciona financiación específica en la noticia · Verificador: No hay transparencia sobre el respaldo financiero para cubrir futuras brechas de seguridad.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Existe comunidad en redes sociales, pero sin datos concretos en la fuente · Verificador: Comunidad activa en redes, pero con alta incertidumbre post-hack.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.0,
+    "points": 5.4,
+    "why": "El servicio ya cuenta con usuarios activos, aunque el hack generó incertidumbre · Verificador: Protocolo con volumen histórico, aunque afectado por la interrupción.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.5,
+    "points": 2.8,
+    "why": "Hay varios protocolos de swaps cross‑chain (e.g., Thorchain, Axelar) · Verificador: Compite con protocolos más consolidados como Thorchain.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Reciente hack del Vault indica vulnerabilidades técnicas · Verificador: Historial reciente de hackeo en el Vault principal.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 4.0,
+    "points": 4.0,
+    "why": "Sin inversión directa, pero riesgo de pérdida por fallos de contrato o slippage · Verificador: Riesgo de pérdida total de fondos depositados en el contrato inteligente.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Accesible vía wallet, pero sin claridad regulatoria en España · Verificador: Accesible sin restricciones geográficas, pero sin protección legal para el usuario español.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "Los tokens pueden venderse en exchanges con buena liquidez · Verificador: Alta liquidez en los activos resultantes del swap.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {},
+   "label": "Estable",
+   "since": "2026-11-23T01:50:15Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-11-21T15:43:17Z",
+    "priceDropPercent": -34.0
+   },
+   {
+    "t": "2026-11-22T19:51:12Z",
+    "priceDropPercent": -34.0
+   },
+   {
+    "t": "2026-11-23T01:50:15Z",
+    "bountyOffered": 1.0
+   },
+   {
+    "t": "2026-12-21T21:10:47Z",
+    "pulseScore": 64.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Chainflip Cross‑Chain Swaps Reanudados\nCATEGORÍA: cripto · exchange\nFECHA DE DESCUBRIMIENTO: 2026-12-21\nWEB OFICIAL: https://chainflip.io\nENLACE DE PARTICIPACIÓN: https://app.chainflip.io\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: no regulada\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Reanudar los swaps permite operar sin límite de $10 k, lo que abre oportunidades de arbitraje y movimiento de capital entre cadenas.\nPUNTUACIÓN: 31/100 · Descartar\nRIESGO: medio\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Reanudación del servicio tras hack; Eliminación del límite de $10 000 por swap\nMOTIVOS PARA DESCONFIAR: El protocolo sufrió un hack al Vault, lo que indica riesgos de seguridad.; El fondo de recuperación se abrirá en enero, lo que puede afectar la confianza de los usuarios.; La entidad no figura en los registros de la CNMV ni cumple con la normativa MiCA para proveedores de servicios de activos virtuales (CASP).; El verificador tiene dudas: El protocolo ha sufrido un hack crítico reciente en su Vault. Aunque el servicio se ha reanudado, la falta de registro en la CNMV y la ausencia de supervisión bajo el marco MiCA en España lo convierten en una operación de alto riesgo técnico y legal para un residente español.\nCÓMO PARTICIPAR: Conectar tu wallet compatible con Chainflip; Seleccionar el par de activos y la cadena de destino; Confirmar el swap y pagar la tarifa de gas; Verificar que los tokens llegan a tu wallet\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fallos de contrato o vulnerabilidades post‑hack; Slippage excesivo; Gas insuficiente o precios de gas muy altos\nFUENTES: https://thedefiant.io/news/hacks/chainflip-restarts-cross-chain-swaps-after-vault-hack | https://chainflip.io",
+  "firstSeenAt": "2026-11-21T15:43:17Z",
+  "lastSeenAt": "2026-12-21T21:10:47Z",
+  "runId": "run-20261221-2110",
+  "aliases": [
+   "news-www-theblock-co-news-defi-2026-11-21-chainflips-flip-drops-34-after-attacker-drains-4",
+   "news-www-theblock-co-news-defi-2026-11-22-chainflips-losses-climb-to-12-million-after-prot",
+   "web-thedefiant-io"
+  ],
+  "actionable": true,
+  "profitPath": "Obtener ganancias mediante swaps cross‑chain, aprovechando la ausencia de límite y posibles diferencias de precios entre cadenas"
+ },
+ {
   "name": "MoonPay (servicio de compra de cripto)",
   "category": "cripto",
   "subcategory": "servicios",
@@ -36027,6 +36805,457 @@
   "aliases": [
    "web-news-google-com"
   ]
+ },
+ {
+  "name": "Alquiler de segunda vivienda vacía en España",
+  "category": "negocio",
+  "subcategory": "inmobiliario",
+  "kind": "activa",
+  "description": "Aprovecha una segunda vivienda desocupada alquilándola para generar ingresos mensuales que superen los gastos fijos (IBI, comunidad, seguros, suministros). Requiere gestionar la puesta en alquiler y cubrir los costes iniciales.",
+  "officialUrl": "https://elreferente.es/ecosistema/una-vivienda-vacia-tambien-cuesta-dinero-gastos-impuestos-y-opciones-para-sacarle-partido/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Aplica a viviendas con valor catastral en cualquier municipio español.",
+  "costs": {
+   "minEntry": 2000,
+   "extra": 0,
+   "extraNotes": "Posibles comisiones de agencia (2‑6% del precio de venta) y gastos de gestión inmobiliaria.",
+   "recommended": 2000,
+   "max": 3070
+  },
+  "canLoseAll": false,
+  "liquidity": "baja",
+  "exitNotes": "Vender la vivienda implica comisiones inmobiliarias (2‑6%) y posible plusvalía municipal; el proceso puede tardar varios meses.",
+  "horizon": "medio plazo (1‑3 años)",
+  "deadline": null,
+  "potential": "rentabilidad bruta aproximada del 4,3 % anual, con potencial de rentabilidad neta positiva si se controlan los gastos.",
+  "difficulty": "media",
+  "timeNeeded": "gestión de anuncio, visitas, firma de contrato, mantenimiento y seguimiento de pagos.",
+  "subscores": {
+   "novedad": {
+    "v": 2.0,
+    "why": "El alquiler de segundas viviendas es una práctica ya extendida · Verificador: Es una actividad económica tradicional, no una novedad.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 5.5,
+    "why": "Rentabilidad bruta del 4,3 % según el artículo · Verificador: La rentabilidad neta es ajustada tras deducir gastos fijos e impuestos.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Existe demanda de alquileres en España, aunque no se detalla en la fuente · Verificador: Alta demanda de alquiler residencial en España.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 4.5,
+    "why": "El propietario gestiona directamente la operación · Verificador: Depende totalmente de la gestión del propietario o agencia contratada.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 5.0,
+    "why": "Requiere capital propio para cubrir gastos fijos anuales · Verificador: Requiere capital previo para mantenimiento y gastos fijos.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 3.0,
+    "why": "No hay comunidad de usuarios específica para esta actividad · Verificador: No existe una comunidad de usuarios, es una gestión individual.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "Propietarios de segundas viviendas pueden optar por alquilar · Verificador: Práctica muy común entre propietarios de segundas residencias. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 6.5,
+    "why": "Muchos inmuebles compiten en el mercado de alquileres · Verificador: Mercado saturado en zonas de alta demanda.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.5,
+    "why": "Baja complejidad operativa, solo gestión inmobiliaria y mantenimiento · Verificador: Baja complejidad técnica, gestión administrativa y mantenimiento.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 5.5,
+    "why": "Costes fijos anuales y riesgo de impagos de alquiler · Verificador: Riesgo de impago y vacancia, además de carga fiscal.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.5,
+    "why": "Oportunidad disponible en territorio español · Verificador: Totalmente disponible y regulado en España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 4.5,
+    "why": "Venta conlleva comisiones del 2‑6 % y posible plusvalía municipal · Verificador: La venta es posible pero sujeta a costes de intermediación y plusvalías.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "costes_fijos_altos",
+    "severity": "alta",
+    "detail": "IBI, comunidad, seguros y suministros pueden superar los 2.500 € al año."
+   },
+   {
+    "code": "imputacion_renta",
+    "severity": "media",
+    "detail": "Obligación de declarar renta ficticia (2 % del valor catastral) que genera tributación adicional."
+   },
+   {
+    "code": "vacancia_riesgo",
+    "severity": "media",
+    "detail": "Periodo sin inquilino implica pérdida de ingresos y aumento de gastos."
+   },
+   {
+    "code": "carga_fiscal_irpf",
+    "severity": "alta",
+    "detail": "La imputación de rentas inmobiliarias obliga a tributar por una renta ficticia aunque la vivienda esté vacía."
+   },
+   {
+    "code": "riesgo_impago",
+    "severity": "alta",
+    "detail": "La morosidad del inquilino y los procesos de desahucio pueden ser largos y costosos."
+   },
+   {
+    "code": "recargos_municipales",
+    "severity": "media",
+    "detail": "Posibilidad de recargos en el IBI por vivienda desocupada según normativa municipal."
+   }
+  ],
+  "distrust": [
+   "alta carga fiscal sobre segundas viviendas",
+   "posibles recargos municipales por inmuebles desocupados"
+  ],
+  "whyInteresting": [
+   "Genera ingresos pasivos con un activo ya poseído",
+   "Permite amortizar los gastos fijos de una vivienda vacía"
+  ],
+  "howToParticipate": [
+   "1. Calcular los costes anuales de la vivienda (IBI, comunidad, seguros, suministros, mantenimiento).",
+   "2. Evaluar la rentabilidad bruta comparando la renta mensual potencial con los costes.",
+   "3. Elegir una agencia inmobiliaria o plataforma de gestión para publicar el anuncio.",
+   "4. Firmar contrato de alquiler y establecer garantías de pago.",
+   "5. Gestionar el mantenimiento y supervisar los pagos mensuales."
+  ],
+  "lossCauses": [
+   "impago del inquilino",
+   "vacancia prolongada",
+   "aumento inesperado de impuestos o recargos municipales",
+   "gastos de reparación mayores a lo previsto"
+  ],
+  "earlySignals": [
+   "incremento de la demanda de alquileres en la zona",
+   "baja tasa de vacancia en el municipio"
+  ],
+  "signals": {
+   "rentabilidad_bruta": 4.3
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "No es un producto financiero ni de inversión colectiva, por lo que no requiere registro en CNMV ni MiCA. Se rige por la Ley de Arrendamientos Urbanos (LAU) y la normativa fiscal estatal.",
+   "sources": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1994-25844"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/ecosistema/una-vivienda-vacia-tambien-cuesta-dinero-gastos-impuestos-y-opciones-para-sacarle-partido/"
+   },
+   {
+    "title": "Ley de Arrendamientos Urbanos (BOE)",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-25844"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La oportunidad describe una gestión inmobiliaria estándar de alquiler de vivienda propia. La información sobre costes, fiscalidad (IRPF, imputación de rentas, IBI) y riesgos es coherente con la normativa vigente en España a fecha de 2026.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-21",
+  "id": "web-elreferente-es",
+  "isNew": false,
+  "score": 26,
+  "rawScore": 41.1,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "costes_fijos_altos",
+    "severity": "alta",
+    "detail": "IBI, comunidad, seguros y suministros pueden superar los 2.500 € al año."
+   },
+   {
+    "code": "imputacion_renta",
+    "severity": "media",
+    "detail": "Obligación de declarar renta ficticia (2 % del valor catastral) que genera tributación adicional."
+   },
+   {
+    "code": "vacancia_riesgo",
+    "severity": "media",
+    "detail": "Periodo sin inquilino implica pérdida de ingresos y aumento de gastos."
+   },
+   {
+    "code": "carga_fiscal_irpf",
+    "severity": "alta",
+    "detail": "La imputación de rentas inmobiliarias obliga a tributar por una renta ficticia aunque la vivienda esté vacía."
+   },
+   {
+    "code": "riesgo_impago",
+    "severity": "alta",
+    "detail": "La morosidad del inquilino y los procesos de desahucio pueden ser largos y costosos."
+   },
+   {
+    "code": "recargos_municipales",
+    "severity": "media",
+    "detail": "Posibilidad de recargos en el IBI por vivienda desocupada según normativa municipal."
+   }
+  ],
+  "evidenced": 4,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "El alquiler de segundas viviendas es una práctica ya extendida · Verificador: Es una actividad económica tradicional, no una novedad.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 5.5,
+    "points": 6.6,
+    "why": "Rentabilidad bruta del 4,3 % según el artículo · Verificador: La rentabilidad neta es ajustada tras deducir gastos fijos e impuestos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Existe demanda de alquileres en España, aunque no se detalla en la fuente · Verificador: Alta demanda de alquiler residencial en España.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "El propietario gestiona directamente la operación · Verificador: Depende totalmente de la gestión del propietario o agencia contratada.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Requiere capital propio para cubrir gastos fijos anuales · Verificador: Requiere capital previo para mantenimiento y gastos fijos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No hay comunidad de usuarios específica para esta actividad · Verificador: No existe una comunidad de usuarios, es una gestión individual.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Propietarios de segundas viviendas pueden optar por alquilar · Verificador: Práctica muy común entre propietarios de segundas residencias. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Muchos inmuebles compiten en el mercado de alquileres · Verificador: Mercado saturado en zonas de alta demanda.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Baja complejidad operativa, solo gestión inmobiliaria y mantenimiento · Verificador: Baja complejidad técnica, gestión administrativa y mantenimiento.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 5.5,
+    "points": 5.5,
+    "why": "Costes fijos anuales y riesgo de impagos de alquiler · Verificador: Riesgo de impago y vacancia, además de carga fiscal.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "Oportunidad disponible en territorio español · Verificador: Totalmente disponible y regulado en España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 4.5,
+    "points": 3.6,
+    "why": "Venta conlleva comisiones del 2‑6 % y posible plusvalía municipal · Verificador: La venta es posible pero sujeta a costes de intermediación y plusvalías.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 4000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 10000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 20000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 40000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 100000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 200000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 600000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {},
+   "label": "Estable",
+   "since": "2026-12-04T15:05:44Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-11-23T13:15:25Z",
+    "premio": 1.0
+   },
+   {
+    "t": "2026-11-29T17:59:06Z",
+    "métrica": 0.0
+   },
+   {
+    "t": "2026-12-04T15:05:44Z",
+    "pulseScore": 63.0
+   },
+   {
+    "t": "2026-12-21T21:10:47Z",
+    "rentabilidad_bruta": 4.3
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Alquiler de segunda vivienda vacía en España\nCATEGORÍA: negocio · inmobiliario\nFECHA DE DESCUBRIMIENTO: 2026-12-21\nWEB OFICIAL: https://elreferente.es/ecosistema/una-vivienda-vacia-tambien-cuesta-dinero-gastos-impuestos-y-opciones-para-sacarle-partido/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 2.000,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: rentabilidad bruta aproximada del 4,3 % anual, con potencial de rentabilidad neta positiva si se controlan los gastos.\nPUNTUACIÓN: 26/100 · Descartar\nRIESGO: medio\nPLAZO: medio plazo (1‑3 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Genera ingresos pasivos con un activo ya poseído; Permite amortizar los gastos fijos de una vivienda vacía\nMOTIVOS PARA DESCONFIAR: IBI, comunidad, seguros y suministros pueden superar los 2.500 € al año.; Obligación de declarar renta ficticia (2 % del valor catastral) que genera tributación adicional.; Periodo sin inquilino implica pérdida de ingresos y aumento de gastos.; La imputación de rentas inmobiliarias obliga a tributar por una renta ficticia aunque la vivienda esté vacía.; La morosidad del inquilino y los procesos de desahucio pueden ser largos y costosos.; Posibilidad de recargos en el IBI por vivienda desocupada según normativa municipal.; alta carga fiscal sobre segundas viviendas; posibles recargos municipales por inmuebles desocupados\nCÓMO PARTICIPAR: 1. Calcular los costes anuales de la vivienda (IBI, comunidad, seguros, suministros, mantenimiento).; 2. Evaluar la rentabilidad bruta comparando la renta mensual potencial con los costes.; 3. Elegir una agencia inmobiliaria o plataforma de gestión para publicar el anuncio.; 4. Firmar contrato de alquiler y establecer garantías de pago.; 5. Gestionar el mantenimiento y supervisar los pagos mensuales.\nQUÉ PODRÍA HACERME PERDER EL DINERO: impago del inquilino; vacancia prolongada; aumento inesperado de impuestos o recargos municipales; gastos de reparación mayores a lo previsto\nFUENTES: https://elreferente.es/ecosistema/una-vivienda-vacia-tambien-cuesta-dinero-gastos-impuestos-y-opciones-para-sacarle-partido/ | https://www.boe.es/buscar/act.php?id=BOE-A-1994-25844",
+  "firstSeenAt": "2026-11-21T02:32:23Z",
+  "lastSeenAt": "2026-12-21T21:10:47Z",
+  "runId": "run-20261221-2110",
+  "aliases": [
+   "news-elreferente-es-actualidad-28digital-acerca-las-oportunidades-de-financiacion-privada",
+   "news-elreferente-es-actualidad-28digital-refuerza-su-apoyo-a-las-empresas-en-la-busqueda-d",
+   "news-elreferente-es-actualidad-el-gobierno-aprueba-un-real-decreto-ley-para-reforzar-la-so",
+   "news-elreferente-es-actualidad-factorial-adquiere-kenjo-y-agyn-para-crecer-en-alemania-y-r",
+   "news-elreferente-es-actualidad-talent-tech-y-trust-los-tres-ejes-del-innovation-day-de-28d",
+   "news-elreferente-es-ecosistema-las-scaleups-reclaman-acelerar-la-reforma-de-la-ley-de-star",
+   "news-elreferente-es-ecosistema-una-vivienda-vacia-tambien-cuesta-dinero-gastos-impuestos-y",
+   "news-elreferente-es-startups-biodex-gana-la-32a-edicion-de-techstars-startup-weekend-sevil",
+   "news-elreferente-es-startups-orbita-premia-a-las-startups-collimate-space-chatpol-biotasma"
+  ],
+  "actionable": true,
+  "profitPath": "Alquilar la vivienda genera ingresos mensuales que, restando los gastos fijos y tributarios, producen flujo de caja positivo."
  },
  {
   "name": "Infracap Small Cap Income ETF",
@@ -38949,404 +40178,6 @@
   "runId": "run-20261124-2357",
   "aliases": [
    "news-elreferente-es-actualidad-el-cdti-innovacion-ejercera-la-secretaria-de-la-nueva-comis"
-  ]
- },
- {
-  "name": "Fortitude",
-  "category": "cripto",
-  "subcategory": "minería",
-  "kind": "activa",
-  "description": "Fortitude, la filial minera de Zcash de DCG, ha obtenido el respaldo de sus accionistas para iniciar una salida a bolsa en Nasdaq. La empresa busca capitalizar el creciente interés institucional en criptomonedas, aunque el precio de ZEC cotiza 55 % por debajo de su máximo histórico.",
-  "officialUrl": null,
-  "participateUrl": null,
-  "country": "EEUU",
-  "spainAvailability": "no",
-  "spainNotes": "No está disponible directamente para inversores particulares en España; se requiere un bróker que opere en Nasdaq.",
-  "costs": {
-   "minEntry": null,
-   "extra": null,
-   "extraNotes": "Posibles comisiones de corretaje y costes de custodia.",
-   "recommended": null,
-   "max": null
-  },
-  "canLoseAll": false,
-  "liquidity": "alta",
-  "exitNotes": "Las acciones podrán venderse en el mercado secundario de Nasdaq una vez cotizadas.",
-  "horizon": "mediano a largo plazo",
-  "deadline": null,
-  "potential": "alto potencial de revalorización si ZEC recupera valor y la empresa mejora su eficiencia minera.",
-  "difficulty": "media",
-  "timeNeeded": "requiere seguimiento de la salida a bolsa y análisis de la evolución de ZEC.",
-  "subscores": {
-   "novedad": {
-    "v": 6.0,
-    "why": "Primera vez que una minera de Zcash busca cotizar en Nasdaq · Verificador: Es una propuesta de salida a bolsa de una filial de DCG, un evento corporativo relevante.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 4.5,
-    "why": "Depende del precio de ZEC y de la capacidad operativa de la minera · Verificador: Depende totalmente de la volatilidad de ZEC y la eficiencia operativa no verificada.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 3.5,
-    "why": "Mercado de minería de Zcash es nicho y volátil · Verificador: El mercado de minería de Zcash es altamente especializado y dependiente de la red Zcash.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 2.5,
-    "why": "Información pública limitada sobre el equipo directivo · Verificador: No hay transparencia sobre el equipo directivo específico de Fortitude.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 3.0,
-    "why": "Financiación mayormente interna de DCG, sin datos públicos detallados · Verificador: Dependencia total de DCG, cuya salud financiera es un factor de riesgo externo.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 2.0,
-    "why": "Escasa comunidad de inversores conocida fuera de DCG · Verificador: No existe una comunidad de inversores minoristas establecida para esta entidad.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 3.0,
-    "why": "Adopción de ZEC es moderada y su uso está limitado a ciertos nichos · Verificador: Zcash tiene una adopción limitada en comparación con otras redes PoW.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 4.0,
-    "why": "Alta competencia en minería de criptomonedas y en el sector de Zcash · Verificador: Alta competencia en minería de criptoactivos.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 5.0,
-    "why": "Riesgo asociado a la obsolescencia de hardware y a la dificultad de minería · Verificador: Riesgo inherente a la infraestructura de minería y cambios en el protocolo Zcash.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 5.5,
-    "why": "Exposición al precio de ZEC y a la volatilidad del mercado de acciones tech · Verificador: Alta exposición a la volatilidad de ZEC y riesgos de ejecución de la IPO.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 1.5,
-    "why": "No hay canales de inversión directa para residentes españoles · Verificador: No hay acceso directo; requiere bróker internacional con acceso a Nasdaq.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 7.0,
-    "why": "Alta liquidez tras la cotización en Nasdaq · Verificador: Si llega a cotizar en Nasdaq, la liquidez es alta en mercado secundario.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "El marco regulatorio de criptomonedas y minería sigue siendo incierto en EE. UU. y Europa."
-   },
-   {
-    "code": "lack_of_transparency",
-    "severity": "alta",
-    "detail": "Ausencia de sitio web oficial y de documentación regulatoria pública (SEC filings)."
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "La minería de criptoactivos enfrenta escrutinio regulatorio creciente en EE. UU."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La información proviene de una fuente de noticias (The Block) que reporta una intención de salida a bolsa, pero no existe una web oficial de la empresa ni un registro público de la oferta (S-1 ante la SEC) a fecha de hoy. La inversión en acciones de empresas mineras extranjeras no está regulada por la CNMV ni bajo el marco MiCA, y el acceso depende exclusivamente de la oferta de brókers internacionales."
-   }
-  ],
-  "distrust": [
-   "poca transparencia sobre el equipo y la estructura de costes"
-  ],
-  "whyInteresting": [
-   "exposición a Zcash a través de una empresa cotizada",
-   "potencial de revalorización tras la salida a bolsa"
-  ],
-  "howToParticipate": [
-   "1. Abrir una cuenta en un bróker que opere en Nasdaq;",
-   "2. Esperar a que Fortitude cotice tras la IPO;",
-   "3. Comprar acciones mediante la plataforma del bróker;",
-   "4. Monitorizar el precio de ZEC y los resultados operativos de la empresa."
-  ],
-  "lossCauses": [
-   "caída sostenida del precio de ZEC",
-   "problemas regulatorios que afecten a la minería de criptomonedas",
-   "obsolescencia del hardware minero",
-   "mal desempeño financiero tras la IPO"
-  ],
-  "earlySignals": [
-   "voto favorable de los accionistas para la IPO",
-   "anuncio público de intención de cotizar en Nasdaq"
-  ],
-  "signals": {
-   "votoAccionistas": 1
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "desconocido",
-   "notes": "No consta en los registros de la CNMV ni en el registro MiCA de ESMA. La inversión en acciones extranjeras a través de brókers no está supervisada por la CNMV en cuanto al activo subyacente.",
-   "sources": [
-    "https://www.cnmv.es",
-    "https://www.esma.europa.eu"
-   ]
-  },
-  "sources": [
-   {
-    "title": "The Block",
-    "url": "https://www.theblock.co/news/business/2026-11-20-dcgs-zcash-miner-fortitude-clears-vote-nasdaq-listing-zec-retreats-all-time-high-444784"
-   }
-  ],
-  "discoveredVia": "The Block",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La información proviene de una fuente de noticias (The Block) que reporta una intención de salida a bolsa, pero no existe una web oficial de la empresa ni un registro público de la oferta (S-1 ante la SEC) a fecha de hoy. La inversión en acciones de empresas mineras extranjeras no está regulada por la CNMV ni bajo el marco MiCA, y el acceso depende exclusivamente de la oferta de brókers internacionales.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-11-21",
-  "id": "n-fortitude",
-  "isNew": true,
-  "score": 20,
-  "rawScore": 30.0,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "El marco regulatorio de criptomonedas y minería sigue siendo incierto en EE. UU. y Europa."
-   },
-   {
-    "code": "lack_of_transparency",
-    "severity": "alta",
-    "detail": "Ausencia de sitio web oficial y de documentación regulatoria pública (SEC filings)."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La información proviene de una fuente de noticias (The Block) que reporta una intención de salida a bolsa, pero no existe una web oficial de la empresa ni un registro público de la oferta (S-1 ante la SEC) a fecha de hoy. La inversión en acciones de empresas mineras extranjeras no está regulada por la CNMV ni bajo el marco MiCA, y el acceso depende exclusivamente de la oferta de brókers internacionales."
-   }
-  ],
-  "evidenced": 1,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 6.0,
-    "points": 4.8,
-    "why": "Primera vez que una minera de Zcash busca cotizar en Nasdaq · Verificador: Es una propuesta de salida a bolsa de una filial de DCG, un evento corporativo relevante.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 3.0,
-    "points": 3.6,
-    "why": "Depende del precio de ZEC y de la capacidad operativa de la minera · Verificador: Depende totalmente de la volatilidad de ZEC y la eficiencia operativa no verificada.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Mercado de minería de Zcash es nicho y volátil · Verificador: El mercado de minería de Zcash es altamente especializado y dependiente de la red Zcash.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 2.5,
-    "points": 2.5,
-    "why": "Información pública limitada sobre el equipo directivo · Verificador: No hay transparencia sobre el equipo directivo específico de Fortitude.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Financiación mayormente interna de DCG, sin datos públicos detallados · Verificador: Dependencia total de DCG, cuya salud financiera es un factor de riesgo externo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "Escasa comunidad de inversores conocida fuera de DCG · Verificador: No existe una comunidad de inversores minoristas establecida para esta entidad.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 3.0,
-    "points": 2.7,
-    "why": "Adopción de ZEC es moderada y su uso está limitado a ciertos nichos · Verificador: Zcash tiene una adopción limitada en comparación con otras redes PoW.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Alta competencia en minería de criptomonedas y en el sector de Zcash · Verificador: Alta competencia en minería de criptoactivos.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Riesgo asociado a la obsolescencia de hardware y a la dificultad de minería · Verificador: Riesgo inherente a la infraestructura de minería y cambios en el protocolo Zcash.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Exposición al precio de ZEC y a la volatilidad del mercado de acciones tech · Verificador: Alta exposición a la volatilidad de ZEC y riesgos de ejecución de la IPO.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde España",
-    "weight": 8,
-    "value": 1.5,
-    "points": 1.2,
-    "why": "No hay canales de inversión directa para residentes españoles · Verificador: No hay acceso directo; requiere bróker internacional con acceso a Nasdaq.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Alta liquidez tras la cotización en Nasdaq · Verificador: Si llega a cotizar en Nasdaq, la liquidez es alta en mercado secundario.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-21T12:06:40Z",
-    "votoAccionistas": 1.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Fortitude\nCATEGORÍA: cripto · minería\nFECHA DE DESCUBRIMIENTO: 2026-11-21\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de revalorización si ZEC recupera valor y la empresa mejora su eficiencia minera.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: medio\nPLAZO: mediano a largo plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: exposición a Zcash a través de una empresa cotizada; potencial de revalorización tras la salida a bolsa\nMOTIVOS PARA DESCONFIAR: El marco regulatorio de criptomonedas y minería sigue siendo incierto en EE. UU. y Europa.; Ausencia de sitio web oficial y de documentación regulatoria pública (SEC filings).; El verificador tiene dudas: La información proviene de una fuente de noticias (The Block) que reporta una intención de salida a bolsa, pero no existe una web oficial de la empresa ni un registro público de la oferta (S-1 ante la SEC) a fecha de hoy. La inversión en acciones de empresas mineras extranjeras no está regulada por la CNMV ni bajo el marco MiCA, y el acceso depende exclusivamente de la oferta de brókers internacionales.; poca transparencia sobre el equipo y la estructura de costes\nCÓMO PARTICIPAR: 1. Abrir una cuenta en un bróker que opere en Nasdaq;; 2. Esperar a que Fortitude cotice tras la IPO;; 3. Comprar acciones mediante la plataforma del bróker;; 4. Monitorizar el precio de ZEC y los resultados operativos de la empresa.\nQUÉ PODRÍA HACERME PERDER EL DINERO: caída sostenida del precio de ZEC; problemas regulatorios que afecten a la minería de criptomonedas; obsolescencia del hardware minero; mal desempeño financiero tras la IPO\nFUENTES: https://www.theblock.co/news/business/2026-11-20-dcgs-zcash-miner-fortitude-clears-vote-nasdaq-listing-zec-retreats-all-time-high-444784",
-  "firstSeenAt": "2026-11-21T12:06:40Z",
-  "lastSeenAt": "2026-11-21T12:06:40Z",
-  "runId": "run-20261121-1206",
-  "aliases": [
-   "news-www-theblock-co-news-business-2026-11-20-dcgs-zcash-miner-fortitude-clears-vote-nasda"
   ]
  },
  {
@@ -47098,6 +47929,403 @@
   ]
  },
  {
+  "name": "Scaira – Programa de conexión de startups murcianas con la industria aeroespacial y de automoción",
+  "category": "startups",
+  "subcategory": "aeroespacial|automoción|aceleración",
+  "kind": "activa",
+  "description": "Programa europeo que conecta startups tecnológicas de la Región de Murcia con grandes empresas como Airbus y Renault, ofreciendo aceleración, asesoramiento especializado y acceso a inversores.",
+  "officialUrl": "https://scaira.eu/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no",
+  "spainNotes": "Gestionado por la Consejería de Empresa, Empleo y Economía Social de Murcia y el CEEIM; abierto a startups registradas en la región.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se menciona coste de participación; posible inversión propia de la startup para desarrollo.",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No hay salida financiera directa; el objetivo es validar la tecnología y captar inversión externa.",
+  "horizon": "corto plazo (6 meses de aceleración, programa hasta 31/12/2026)",
+  "deadline": "2026-12-31",
+  "potential": "alto para startups con soluciones en IA, datos y sostenibilidad aplicables a aeroespacial y automoción",
+  "difficulty": "media",
+  "timeNeeded": "compromiso de 6 meses de programa intensivo",
+  "subscores": {
+   "novedad": {
+    "v": 4.0,
+    "why": "Programa europeo que integra 12 organizaciones y conecta con Airbus y Renault · Verificador: El programa ha finalizado su ciclo de vida y no acepta nuevas candidaturas. · Discrepancia entre modelos (7 vs 4): se toma el valor bajo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 2.0,
+    "why": "23 candidaturas, 18 completaron el programa y se presentaron ante inversores europeos · Verificador: Al estar el programa en fase de cierre, el potencial de acceso es inexistente. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 7.0,
+    "why": "Sector aeroespacial y automoción europeo con retos de economía circular y reducción de emisiones · Verificador: El sector aeroespacial y automoción sigue siendo relevante, pero el programa ya no actúa como puente.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.0,
+    "why": "Coordinado por Aerospace Valley, incluye Info, CEEIM, universidades y centros tecnológicos · Verificador: Consorcio sólido liderado por Aerospace Valley y entidades regionales como CEEIM.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 2.0,
+    "why": "Financiado por FEDER, pero sin información de fondos directos para startups · Verificador: Financiación FEDER agotada al finalizar el proyecto. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 6.0,
+    "why": "Participación de startups de España, Francia y Portugal; 90 estudiantes en hackathon · Verificador: Red establecida de 18 startups y socios europeos, pero sin actividad abierta.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "Algunas startups validaron soluciones, pero aún sin adopción comercial significativa · Verificador: Resultados obtenidos por las startups participantes, pero sin nuevas incorporaciones.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "Existen otras aceleradoras europeas, pero este programa es único en la región de Murcia · Verificador: Programa único en su momento, ahora inactivo.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 7.0,
+    "why": "Tecnologías de IA y análisis de datos con riesgos técnicos moderados · Verificador: Riesgo moderado inherente a la innovación, pero sin riesgo de ejecución en el programa.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 8.5,
+    "why": "No se requiere inversión financiera directa por parte del participante · Verificador: No hay riesgo financiero al no haber posibilidad de participar.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 1.0,
+    "why": "Programa gestionado por entidad pública española · Verificador: No hay entrada posible al haber concluido el plazo. · Discrepancia entre modelos (8 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 2.0,
+    "why": "Salida depende de captación de inversión externa, incierta · Verificador: La salida del programa ya ha ocurrido para las startups seleccionadas. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "falta_participation_url",
+    "severity": "media",
+    "detail": "No se proporciona enlace directo para aplicar al programa"
+   },
+   {
+    "code": "deadline_cercano",
+    "severity": "alta",
+    "detail": "El programa cierra el 31 de diciembre de 2026, poco tiempo para presentar candidatura"
+   },
+   {
+    "code": "programa_finalizado",
+    "severity": "critica",
+    "detail": "El proyecto Scaira concluye oficialmente el 31/12/2026 y no hay convocatorias abiertas."
+   },
+   {
+    "code": "falta_participation_url",
+    "severity": "alta",
+    "detail": "No existe enlace de participación porque el programa ha cerrado su ciclo de captación."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El programa Scaira ha concluido oficialmente sus actividades de aceleración y el proyecto finaliza el 31/12/2026. No existen convocatorias abiertas ni mecanismos de participación vigentes a fecha de hoy, por lo que la oportunidad de participar es nula."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Acceso a grandes industriales como Airbus y Renault",
+   "Posibilidad de validar tecnología y captar inversión externa"
+  ],
+  "howToParticipate": [
+   "Contactar a la Consejería de Empresa de Murcia o al CEEIM para solicitar información de inscripción",
+   "Preparar pitch y documentación de la startup",
+   "Presentar la candidatura antes del 31/12/2026",
+   "Si es seleccionada, participar en el programa de aceleración de seis meses"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al tratarse de un programa de aceleración financiado por fondos públicos (Interreg), no requiere registro en CNMV ni MiCA.",
+   "sources": [
+    "https://www.interreg-sudoe.eu/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/actualidad/murcia-impulsa-la-conexion-de-las-startups-regionales-con-la-industria-aeroespacial-y-de-automocion-europea/"
+   },
+   {
+    "title": "SCAIRA Project Official Website",
+    "url": "https://scaira.eu/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "El programa Scaira ha concluido oficialmente sus actividades de aceleración y el proyecto finaliza el 31/12/2026. No existen convocatorias abiertas ni mecanismos de participación vigentes a fecha de hoy, por lo que la oportunidad de participar es nula.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 58
+  },
+  "discoveredAt": "2026-12-21",
+  "id": "web-scaira-eu",
+  "isNew": true,
+  "score": 20,
+  "rawScore": 47.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)",
+   "Tope 20: riesgo crítico (programa_finalizado)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "falta_participation_url",
+    "severity": "media",
+    "detail": "No se proporciona enlace directo para aplicar al programa"
+   },
+   {
+    "code": "deadline_cercano",
+    "severity": "alta",
+    "detail": "El programa cierra el 31 de diciembre de 2026, poco tiempo para presentar candidatura"
+   },
+   {
+    "code": "programa_finalizado",
+    "severity": "critica",
+    "detail": "El proyecto Scaira concluye oficialmente el 31/12/2026 y no hay convocatorias abiertas."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El programa Scaira ha concluido oficialmente sus actividades de aceleración y el proyecto finaliza el 31/12/2026. No existen convocatorias abiertas ni mecanismos de participación vigentes a fecha de hoy, por lo que la oportunidad de participar es nula."
+   }
+  ],
+  "evidenced": 7,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Programa europeo que integra 12 organizaciones y conecta con Airbus y Renault · Verificador: El programa ha finalizado su ciclo de vida y no acepta nuevas candidaturas. · Discrepancia entre modelos (7 vs 4): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 2.0,
+    "points": 2.4,
+    "why": "23 candidaturas, 18 completaron el programa y se presentaron ante inversores europeos · Verificador: Al estar el programa en fase de cierre, el potencial de acceso es inexistente. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Sector aeroespacial y automoción europeo con retos de economía circular y reducción de emisiones · Verificador: El sector aeroespacial y automoción sigue siendo relevante, pero el programa ya no actúa como puente.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.0,
+    "points": 7.0,
+    "why": "Coordinado por Aerospace Valley, incluye Info, CEEIM, universidades y centros tecnológicos · Verificador: Consorcio sólido liderado por Aerospace Valley y entidades regionales como CEEIM.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "Financiado por FEDER, pero sin información de fondos directos para startups · Verificador: Financiación FEDER agotada al finalizar el proyecto. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 6.0,
+    "points": 4.2,
+    "why": "Participación de startups de España, Francia y Portugal; 90 estudiantes en hackathon · Verificador: Red establecida de 18 startups y socios europeos, pero sin actividad abierta.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 5.0,
+    "points": 4.5,
+    "why": "Algunas startups validaron soluciones, pero aún sin adopción comercial significativa · Verificador: Resultados obtenidos por las startups participantes, pero sin nuevas incorporaciones.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 6.0,
+    "points": 3.0,
+    "why": "Existen otras aceleradoras europeas, pero este programa es único en la región de Murcia · Verificador: Programa único en su momento, ahora inactivo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Tecnologías de IA y análisis de datos con riesgos técnicos moderados · Verificador: Riesgo moderado inherente a la innovación, pero sin riesgo de ejecución en el programa.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 8.5,
+    "points": 8.5,
+    "why": "No se requiere inversión financiera directa por parte del participante · Verificador: No hay riesgo financiero al no haber posibilidad de participar.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Programa gestionado por entidad pública española · Verificador: No hay entrada posible al haber concluido el plazo. · Discrepancia entre modelos (8 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Salida depende de captación de inversión externa, incierta · Verificador: La salida del programa ya ha ocurrido para las startups seleccionadas. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": 218.8,
+  "alertText": "NOMBRE: Scaira – Programa de conexión de startups murcianas con la industria aeroespacial y de automoción\nCATEGORÍA: startups · aeroespacial|automoción|aceleración\nFECHA DE DESCUBRIMIENTO: 2026-12-21\nWEB OFICIAL: https://scaira.eu/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto para startups con soluciones en IA, datos y sostenibilidad aplicables a aeroespacial y automoción\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo (6 meses de aceleración, programa hasta 31/12/2026)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso a grandes industriales como Airbus y Renault; Posibilidad de validar tecnología y captar inversión externa\nMOTIVOS PARA DESCONFIAR: No se proporciona enlace directo para aplicar al programa; El programa cierra el 31 de diciembre de 2026, poco tiempo para presentar candidatura; El proyecto Scaira concluye oficialmente el 31/12/2026 y no hay convocatorias abiertas.; El verificador tiene dudas: El programa Scaira ha concluido oficialmente sus actividades de aceleración y el proyecto finaliza el 31/12/2026. No existen convocatorias abiertas ni mecanismos de participación vigentes a fecha de hoy, por lo que la oportunidad de participar es nula.\nCÓMO PARTICIPAR: Contactar a la Consejería de Empresa de Murcia o al CEEIM para solicitar información de inscripción; Preparar pitch y documentación de la startup; Presentar la candidatura antes del 31/12/2026; Si es seleccionada, participar en el programa de aceleración de seis meses\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/murcia-impulsa-la-conexion-de-las-startups-regionales-con-la-industria-aeroespacial-y-de-automocion-europea/ | https://scaira.eu/",
+  "firstSeenAt": "2026-12-21T21:10:47Z",
+  "lastSeenAt": "2026-12-21T21:10:47Z",
+  "runId": "run-20261221-2110",
+  "aliases": [
+   "news-elreferente-es-actualidad-murcia-impulsa-la-conexion-de-las-startups-regionales-con-l"
+  ]
+ },
+ {
   "name": "GateToken Launchpool",
   "category": "lanzamientos",
   "subcategory": "cripto",
@@ -48736,386 +49964,6 @@
   "runId": "run-20261215-1529",
   "aliases": [
    "web-news-google-com"
-  ]
- },
- {
-  "name": "Iniciativa de regulación de mercados de predicción (EE.UU.)",
-  "category": "cripto",
-  "subcategory": "regulación",
-  "kind": "pasiva",
-  "description": "El representante Sean Casten propone un programa de denuncias al DOJ para frenar el insider trading en los mercados de predicción. La medida busca mayor transparencia y podría afectar a plataformas cripto que operan en este segmento. Su aprobación aún está en proceso legislativo.",
-  "officialUrl": "https://www.congress.gov",
-  "participateUrl": null,
-  "country": "EE.UU.",
-  "spainAvailability": "no aplica",
-  "spainNotes": "Impacto indirecto en plataformas de predicción que operen en España, dependiendo de la adopción de la normativa EE.UU.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "No hay inversión directa requerida",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": false,
-  "liquidity": "no aplica",
-  "exitNotes": "No aplica",
-  "horizon": "corto-medio plazo (2027-2028)",
-  "deadline": null,
-  "potential": "moderado",
-  "difficulty": "baja",
-  "timeNeeded": "monitorizar cambios regulatorios y adaptar exposición",
-  "subscores": {
-   "novedad": {
-    "v": 7.0,
-    "why": "Rep. Sean Casten propone programa de denuncias al DOJ · Verificador: Propuesta legislativa reciente en EE.UU. sobre mercados de predicción.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 2.0,
-    "why": "Podría reducir fraude en mercados de predicción cripto · Verificador: Es un evento de riesgo, no una oportunidad de ganancia directa. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 5.5,
-    "why": "Los mercados de predicción cripto están en crecimiento · Verificador: Los mercados de predicción son un sector emergente pero bajo escrutinio.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 1.0,
-    "why": "No hay equipo asociado a la iniciativa · Verificador: No aplica, es una iniciativa legislativa gubernamental.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 0.5,
-    "why": "No se menciona financiación en la fuente · Verificador: No aplica, no es un proyecto de inversión.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 3.0,
-    "why": "Impulso político en EE.UU. · Verificador: Interés limitado a observadores de política cripto.",
-    "evidence": true
-   },
-   "adopcion": {
-    "v": 1.0,
-    "why": "Aún no se ha implementado la normativa · Verificador: Normativa en fase de propuesta, sin adopción real. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 4.5,
-    "why": "Otros legisladores podrían proponer alternativas regulatorias · Verificador: Otros marcos regulatorios (CFTC, SEC) compiten por jurisdicción.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 1.5,
-    "why": "Dependencia de aprobación legislativa y posibles cambios · Verificador: No hay riesgo técnico, es riesgo regulatorio.",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 1.5,
-    "why": "No implica inversión directa, riesgo financiero bajo · Verificador: No hay inversión directa, por tanto no hay riesgo de pérdida de capital.",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 2.0,
-    "why": "Impacto indirecto en plataformas españolas · Verificador: No es un servicio disponible, es una noticia regulatoria extranjera.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 0.5,
-    "why": "No hay salida de inversión asociada · Verificador: No aplica.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "La propuesta aún no está aprobada y su alcance es incierto"
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "alta",
-    "detail": "La propuesta puede alterar drásticamente el modelo de negocio de plataformas de predicción que operan globalmente."
-   },
-   {
-    "code": "not_an_investment",
-    "severity": "baja",
-    "detail": "La ficha se presenta como una oportunidad, pero es puramente informativa sobre regulación."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha describe una propuesta legislativa en EE.UU. que no constituye una oportunidad de inversión, sino un evento de riesgo regulatorio. La información sobre la disponibilidad en España es especulativa y no existe una entidad o plataforma que verificar bajo MiCA o CNMV, ya que es un proceso político."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Posible cambio regulatorio que afectará a los mercados de predicción cripto"
-  ],
-  "howToParticipate": [
-   "1. Seguir de cerca el avance del proyecto de ley en el Congreso EE.UU.; 2. Evaluar cómo las plataformas de predicción cripto que operan en España podrían verse afectadas; 3. Ajustar la exposición a dichos tokens o servicios según la evolución normativa"
-  ],
-  "lossCauses": [
-   "Cambios regulatorios adversos que limiten o prohíban la operativa de mercados de predicción"
-  ],
-  "earlySignals": [
-   "Debates y presentaciones del proyecto de ley en comités del Congreso"
-  ],
-  "signals": {},
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "No es un servicio financiero, sino una propuesta de ley. No requiere registro en CNMV ni MiCA.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "The Block",
-    "url": "https://www.theblock.co/news/regulation/2026-11-20-rep-casten-seeks-curb-prediction-market-insider-trading-doj-whistleblower-program-444779"
-   }
-  ],
-  "discoveredVia": "The Block",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La ficha describe una propuesta legislativa en EE.UU. que no constituye una oportunidad de inversión, sino un evento de riesgo regulatorio. La información sobre la disponibilidad en España es especulativa y no existe una entidad o plataforma que verificar bajo MiCA o CNMV, ya que es un proceso político.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 83
-  },
-  "discoveredAt": "2026-11-21",
-  "id": "web-congress-gov",
-  "isNew": true,
-  "score": 16,
-  "rawScore": 20.9,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-5 por 1 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "media",
-    "detail": "La propuesta aún no está aprobada y su alcance es incierto"
-   },
-   {
-    "code": "not_an_investment",
-    "severity": "baja",
-    "detail": "La ficha se presenta como una oportunidad, pero es puramente informativa sobre regulación."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha describe una propuesta legislativa en EE.UU. que no constituye una oportunidad de inversión, sino un evento de riesgo regulatorio. La información sobre la disponibilidad en España es especulativa y no existe una entidad o plataforma que verificar bajo MiCA o CNMV, ya que es un proceso político."
-   }
-  ],
-  "evidenced": 4,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Rep. Sean Casten propone programa de denuncias al DOJ · Verificador: Propuesta legislativa reciente en EE.UU. sobre mercados de predicción.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 2.0,
-    "points": 2.4,
-    "why": "Podría reducir fraude en mercados de predicción cripto · Verificador: Es un evento de riesgo, no una oportunidad de ganancia directa. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Los mercados de predicción cripto están en crecimiento · Verificador: Los mercados de predicción son un sector emergente pero bajo escrutinio.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 1.0,
-    "points": 1.0,
-    "why": "No hay equipo asociado a la iniciativa · Verificador: No aplica, es una iniciativa legislativa gubernamental.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 0.5,
-    "points": 0.3,
-    "why": "No se menciona financiación en la fuente · Verificador: No aplica, no es un proyecto de inversión.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Impulso político en EE.UU. · Verificador: Interés limitado a observadores de política cripto.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 1.0,
-    "points": 0.9,
-    "why": "Aún no se ha implementado la normativa · Verificador: Normativa en fase de propuesta, sin adopción real. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Otros legisladores podrían proponer alternativas regulatorias · Verificador: Otros marcos regulatorios (CFTC, SEC) compiten por jurisdicción.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 1.5,
-    "points": 1.2,
-    "why": "Dependencia de aprobación legislativa y posibles cambios · Verificador: No hay riesgo técnico, es riesgo regulatorio.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 1.5,
-    "points": 1.5,
-    "why": "No implica inversión directa, riesgo financiero bajo · Verificador: No hay inversión directa, por tanto no hay riesgo de pérdida de capital.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde España",
-    "weight": 8,
-    "value": 2.0,
-    "points": 1.6,
-    "why": "Impacto indirecto en plataformas españolas · Verificador: No es un servicio disponible, es una noticia regulatoria extranjera.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 0.5,
-    "points": 0.4,
-    "why": "No hay salida de inversión asociada · Verificador: No aplica.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Iniciativa de regulación de mercados de predicción (EE.UU.)\nCATEGORÍA: cripto · regulación\nFECHA DE DESCUBRIMIENTO: 2026-11-21\nWEB OFICIAL: https://www.congress.gov\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EE.UU.\nDISPONIBILIDAD EN ESPAÑA: no aplica\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: moderado\nPUNTUACIÓN: 16/100 · Descartar\nRIESGO: medio\nPLAZO: corto-medio plazo (2027-2028)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posible cambio regulatorio que afectará a los mercados de predicción cripto\nMOTIVOS PARA DESCONFIAR: La propuesta aún no está aprobada y su alcance es incierto; La ficha se presenta como una oportunidad, pero es puramente informativa sobre regulación.; El verificador tiene dudas: La ficha describe una propuesta legislativa en EE.UU. que no constituye una oportunidad de inversión, sino un evento de riesgo regulatorio. La información sobre la disponibilidad en España es especulativa y no existe una entidad o plataforma que verificar bajo MiCA o CNMV, ya que es un proceso político.\nCÓMO PARTICIPAR: 1. Seguir de cerca el avance del proyecto de ley en el Congreso EE.UU.; 2. Evaluar cómo las plataformas de predicción cripto que operan en España podrían verse afectadas; 3. Ajustar la exposición a dichos tokens o servicios según la evolución normativa\nQUÉ PODRÍA HACERME PERDER EL DINERO: Cambios regulatorios adversos que limiten o prohíban la operativa de mercados de predicción\nFUENTES: https://www.theblock.co/news/regulation/2026-11-20-rep-casten-seeks-curb-prediction-market-insider-trading-doj-whistleblower-program-444779",
-  "firstSeenAt": "2026-11-21T12:00:28Z",
-  "lastSeenAt": "2026-11-21T12:00:28Z",
-  "runId": "run-20261121-1200",
-  "aliases": [
-   "news-www-theblock-co-news-regulation-2026-11-20-rep-casten-seeks-curb-prediction-market-in"
   ]
  },
  {
@@ -56659,440 +57507,6 @@
   "aliases": [
    "web-okx-com-es-es-trade-spot"
   ]
- },
- {
-  "name": "Chainflip Bounty por robo de 122.9 BTC",
-  "category": "cripto",
-  "subcategory": "bounty",
-  "kind": "activa",
-  "description": "Chainflip ha anunciado un bounty del 10 % para quien devuelva los fondos robados tras el hurto de 122.9 BTC, ETH y stablecoins. La recompensa está disponible hasta el lunes siguiente al anuncio.",
-  "officialUrl": "https://chainflip.io/",
-  "participateUrl": null,
-  "country": "internacional",
-  "spainAvailability": "no_aplica",
-  "spainNotes": "No se ha encontrado información sobre elegibilidad específica para residentes en España.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "No se requiere inversión financiera, pero sí conocimientos técnicos avanzados.",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": false,
-  "liquidity": "nula",
-  "exitNotes": "No aplica, la participación consiste en la devolución de fondos y la solicitud de la recompensa.",
-  "horizon": "corto",
-  "deadline": "2026-11-23",
-  "potential": "alto pero incierto",
-  "difficulty": "alta",
-  "timeNeeded": "varios días a semanas, según la capacidad técnica del participante",
-  "subscores": {
-   "novedad": {
-    "v": 7.5,
-    "why": "Oferta de bounty del 10 % tras un gran robo · Verificador: Evento de seguridad reciente y de alto impacto en el ecosistema DeFi.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 1.0,
-    "why": "Recompensa monetaria significativa si se logra la devolución · Verificador: La probabilidad de éxito para un tercero es prácticamente nula; es una negociación entre el protocolo y el atacante. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 1.0,
-    "why": "No hay mercado asociado, solo un programa de recompensa · Verificador: No existe mercado, es una medida de mitigación de daños.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 0.0,
-    "why": "No se dispone de información sobre el equipo que gestiona el bounty · Verificador: Chainflip es un protocolo conocido, pero la gestión de este bounty es opaca. · Discrepancia entre modelos (0 vs 5): se toma el valor bajo.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 0.0,
-    "why": "No se ha divulgado financiación del programa más allá de la propia recompensa · Verificador: No es una inversión, es una pérdida operativa.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 1.0,
-    "why": "Escasa información sobre la comunidad que respalda la iniciativa · Verificador: La comunidad está en alerta por el impacto en la liquidez del protocolo.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 0.0,
-    "why": "No hay adopción de producto, es un evento puntual · Verificador: El evento afecta negativamente la adopción del protocolo.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 0.0,
-    "why": "No se identifican competidores directos en este bounty · Verificador: No aplica.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 9.0,
-    "why": "Requiere habilidades avanzadas de recuperación y posible interacción con fondos comprometidos · Verificador: Requiere habilidades de ciberseguridad forense y negociación con actores maliciosos.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 9.5,
-    "why": "No implica inversión de capital propio · Verificador: Riesgo legal extremo al interactuar con fondos robados (posible blanqueo de capitales).",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 0.0,
-    "why": "Desconocido si la oferta es válida para residentes españoles · Verificador: No es un servicio financiero regulado ni accesible.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 0.0,
-    "why": "No hay mecanismo de salida financiero más allá de la recompensa · Verificador: No hay mecanismo de salida.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "bounty_alto_requerimiento_tecnico",
-    "severity": "alta",
-    "detail": "La recompensa exige habilidades de hacking y recuperación de fondos, lo que implica alto riesgo legal y técnico."
-   },
-   {
-    "code": "informacion_oficial_limitada",
-    "severity": "media",
-    "detail": "La página oficial no es accesible (HTTP 403) y la información proviene de terceros."
-   },
-   {
-    "code": "riesgo_legal_extremo",
-    "severity": "critica",
-    "detail": "Intentar recuperar fondos robados sin autorización legal puede ser interpretado como complicidad o blanqueo de capitales bajo la normativa española (Código Penal)."
-   },
-   {
-    "code": "falta_de_canal_oficial",
-    "severity": "alta",
-    "detail": "No existe una plataforma oficial para participar; el bounty es una comunicación directa al atacante."
-   },
-   {
-    "code": "imposibilidad_de_ejecucion",
-    "severity": "alta",
-    "detail": "El bounty está dirigido al atacante, no al público general."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: Aunque el evento del robo es real y reportado por medios especializados, la naturaleza de un 'bounty' para un hacker es una negociación privada y no un producto financiero o inversión abierta al público. La falta de canales oficiales verificables y el riesgo legal extremo para cualquier participante hacen que esta oportunidad no sea apta para inversores minoristas."
-   }
-  ],
-  "distrust": [
-   "falta de información oficial verificable",
-   "incertidumbre sobre la elegibilidad de residentes en España"
-  ],
-  "whyInteresting": [
-   "potencial de recompensa económica significativa",
-   "evento reciente que genera atención en el ecosistema cripto"
-  ],
-  "howToParticipate": [
-   "Revisar los términos del bounty en la página oficial de Chainflip (si se habilita el acceso)",
-   "Preparar herramientas de análisis y rastreo de blockchain",
-   "Intentar identificar y devolver los fondos robados al protocolo",
-   "Presentar evidencia conforme a los requisitos para reclamar el 10 % antes del 2026-11-28"
-  ],
-  "lossCauses": [
-   "no cumplir los requisitos del bounty",
-   "ser detectado y sancionado por actividades ilegales",
-   "no lograr la devolución de fondos"
-  ],
-  "earlySignals": [
-   "anuncio del bounty en The Block",
-   "publicación de la pérdida de 122.9 BTC"
-  ],
-  "signals": {
-   "bountyOffered": 1
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "No es un producto financiero. La CNMV no regula programas de recompensas por recuperación de activos robados. La participación privada en este tipo de eventos conlleva riesgos legales graves.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "The Block",
-    "url": "https://www.theblock.co/news/defi/2026-11-22-chainflips-losses-climb-to-12-million-after-protocol-discloses-122-9-btc-theft-offers-hacker-bounty-444829"
-   }
-  ],
-  "discoveredVia": "The Block",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "Aunque el evento del robo es real y reportado por medios especializados, la naturaleza de un 'bounty' para un hacker es una negociación privada y no un producto financiero o inversión abierta al público. La falta de canales oficiales verificables y el riesgo legal extremo para cualquier participante hacen que esta oportunidad no sea apta para inversores minoristas.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 83
-  },
-  "discoveredAt": "2026-11-23",
-  "id": "web-chainflip-io",
-  "isNew": false,
-  "score": 1,
-  "rawScore": 20.6,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-20 por 4 riesgo(s) alto(s)"
-  ],
-  "critical": true,
-  "risk": "crítico",
-  "flags": [
-   {
-    "code": "bounty_alto_requerimiento_tecnico",
-    "severity": "alta",
-    "detail": "La recompensa exige habilidades de hacking y recuperación de fondos, lo que implica alto riesgo legal y técnico."
-   },
-   {
-    "code": "informacion_oficial_limitada",
-    "severity": "media",
-    "detail": "La página oficial no es accesible (HTTP 403) y la información proviene de terceros."
-   },
-   {
-    "code": "riesgo_legal_extremo",
-    "severity": "critica",
-    "detail": "Intentar recuperar fondos robados sin autorización legal puede ser interpretado como complicidad o blanqueo de capitales bajo la normativa española (Código Penal)."
-   },
-   {
-    "code": "falta_de_canal_oficial",
-    "severity": "alta",
-    "detail": "No existe una plataforma oficial para participar; el bounty es una comunicación directa al atacante."
-   },
-   {
-    "code": "imposibilidad_de_ejecucion",
-    "severity": "alta",
-    "detail": "El bounty está dirigido al atacante, no al público general."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: Aunque el evento del robo es real y reportado por medios especializados, la naturaleza de un 'bounty' para un hacker es una negociación privada y no un producto financiero o inversión abierta al público. La falta de canales oficiales verificables y el riesgo legal extremo para cualquier participante hacen que esta oportunidad no sea apta para inversores minoristas."
-   }
-  ],
-  "evidenced": 2,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 7.5,
-    "points": 6.0,
-    "why": "Oferta de bounty del 10 % tras un gran robo · Verificador: Evento de seguridad reciente y de alto impacto en el ecosistema DeFi.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 1.0,
-    "points": 1.2,
-    "why": "Recompensa monetaria significativa si se logra la devolución · Verificador: La probabilidad de éxito para un tercero es prácticamente nula; es una negociación entre el protocolo y el atacante. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 1.0,
-    "points": 0.8,
-    "why": "No hay mercado asociado, solo un programa de recompensa · Verificador: No existe mercado, es una medida de mitigación de daños.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No se dispone de información sobre el equipo que gestiona el bounty · Verificador: Chainflip es un protocolo conocido, pero la gestión de este bounty es opaca. · Discrepancia entre modelos (0 vs 5): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No se ha divulgado financiación del programa más allá de la propia recompensa · Verificador: No es una inversión, es una pérdida operativa.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 1.0,
-    "points": 0.7,
-    "why": "Escasa información sobre la comunidad que respalda la iniciativa · Verificador: La comunidad está en alerta por el impacto en la liquidez del protocolo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No hay adopción de producto, es un evento puntual · Verificador: El evento afecta negativamente la adopción del protocolo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No se identifican competidores directos en este bounty · Verificador: No aplica.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Requiere habilidades avanzadas de recuperación y posible interacción con fondos comprometidos · Verificador: Requiere habilidades de ciberseguridad forense y negociación con actores maliciosos.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 9.5,
-    "points": 9.5,
-    "why": "No implica inversión de capital propio · Verificador: Riesgo legal extremo al interactuar con fondos robados (posible blanqueo de capitales).",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Desconocido si la oferta es válida para residentes españoles · Verificador: No es un servicio financiero regulado ni accesible.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No hay mecanismo de salida financiero más allá de la recompensa · Verificador: No hay mecanismo de salida.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {},
-   "label": "Estable",
-   "since": "2026-11-22T19:51:12Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-21T15:43:17Z",
-    "priceDropPercent": -34.0
-   },
-   {
-    "t": "2026-11-22T19:51:12Z",
-    "priceDropPercent": -34.0
-   },
-   {
-    "t": "2026-11-23T01:50:15Z",
-    "bountyOffered": 1.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": "Riesgo crítico: no se notifica como oportunidad"
-  },
-  "hoursLeft": -1.8,
-  "alertText": "NOMBRE: Chainflip Bounty por robo de 122.9 BTC\nCATEGORÍA: cripto · bounty\nFECHA DE DESCUBRIMIENTO: 2026-11-23\nWEB OFICIAL: https://chainflip.io/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: internacional\nDISPONIBILIDAD EN ESPAÑA: no_aplica\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto pero incierto\nPUNTUACIÓN: 1/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: potencial de recompensa económica significativa; evento reciente que genera atención en el ecosistema cripto\nMOTIVOS PARA DESCONFIAR: La recompensa exige habilidades de hacking y recuperación de fondos, lo que implica alto riesgo legal y técnico.; La página oficial no es accesible (HTTP 403) y la información proviene de terceros.; Intentar recuperar fondos robados sin autorización legal puede ser interpretado como complicidad o blanqueo de capitales bajo la normativa española (Código Penal).; No existe una plataforma oficial para participar; el bounty es una comunicación directa al atacante.; El bounty está dirigido al atacante, no al público general.; El verificador tiene dudas: Aunque el evento del robo es real y reportado por medios especializados, la naturaleza de un 'bounty' para un hacker es una negociación privada y no un producto financiero o inversión abierta al público. La falta de canales oficiales verificables y el riesgo legal extremo para cualquier participante hacen que esta oportunidad no sea apta para inversores minoristas.; falta de información oficial verificable; incertidumbre sobre la elegibilidad de residentes en España\nCÓMO PARTICIPAR: Revisar los términos del bounty en la página oficial de Chainflip (si se habilita el acceso); Preparar herramientas de análisis y rastreo de blockchain; Intentar identificar y devolver los fondos robados al protocolo; Presentar evidencia conforme a los requisitos para reclamar el 10 % antes del 2026-11-28\nQUÉ PODRÍA HACERME PERDER EL DINERO: no cumplir los requisitos del bounty; ser detectado y sancionado por actividades ilegales; no lograr la devolución de fondos\nFUENTES: https://www.theblock.co/news/defi/2026-11-22-chainflips-losses-climb-to-12-million-after-protocol-discloses-122-9-btc-theft-offers-hacker-bounty-444829",
-  "firstSeenAt": "2026-11-21T15:43:17Z",
-  "lastSeenAt": "2026-11-23T01:50:15Z",
-  "runId": "run-20261123-0150",
-  "aliases": [
-   "news-www-theblock-co-news-defi-2026-11-21-chainflips-flip-drops-34-after-attacker-drains-4",
-   "news-www-theblock-co-news-defi-2026-11-22-chainflips-losses-climb-to-12-million-after-prot"
-  ],
-  "actionable": false,
-  "profitPath": ""
  },
  {
   "name": "Aster Token airdrop (Pulso)",

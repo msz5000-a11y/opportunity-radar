@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:56:51Z",
+ "generatedAt": "2026-12-21T21:13:43Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,9 +40,36 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 158,
+ "studied": 159,
  "selected": [],
  "nearMisses": [
+  {
+   "id": "web-comunidad-madrid",
+   "name": "Asesoramiento gratuito Comunidad de Madrid",
+   "category": "negocio",
+   "score": 76,
+   "adjustedScore": 76,
+   "risk": "medio",
+   "officialUrl": "https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": true,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 8,
+   "failed": [
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": true
+  },
   {
    "id": "web-blablacar-es",
    "name": "BlaBlaCar integra venta de billetes OUIGO",
@@ -151,34 +178,6 @@
     "Vía clara y legal para ganar dinero"
    ],
    "hasManual": true
-  },
-  {
-   "id": "web-lidl-es",
-   "name": "Miniimpresora Tronic 14,99 € (Lidl)",
-   "category": "ia_tecnologia",
-   "score": 50,
-   "adjustedScore": 50,
-   "risk": "medio",
-   "officialUrl": "https://www.lidl.es",
-   "minEntry": 14.99,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": false
   }
  ],
  "manuals": {
@@ -612,6 +611,64 @@
    "webLeida": false,
    "generadoEn": "2026-12-19T17:13:17Z",
    "fichaScore": 72
+  },
+  "web-comunidad-madrid": {
+   "segundaOpinion": {
+    "veredicto": "confirmada",
+    "motivo": "Servicio gratuito sin coste para beneficiarios",
+    "contradicciones": []
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "No hay retorno económico directo, solo asesoría gratuita"
+   },
+   "resumen": "Servicio gratuito de asesoría y mentoría para emprendedores en la Comunidad de Madrid, con hasta 10 horas de apoyo en finanzas, fiscalidad, tecnología, legal, RR.HH., marketing y comunicación.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar requisitos de elegibilidad",
+    "Confirmar disponibilidad de plazas y fechas",
+    "Revisar que la solicitud esté completa"
+   ],
+   "pasos": [
+    {
+     "titulo": "Acceder al portal",
+     "detalle": "Ir a https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores y registrarse",
+     "tiempo": "1-2 días"
+    },
+    {
+     "titulo": "Presentar solicitud",
+     "detalle": "Completar formulario indicando fase del proyecto y necesidades",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Esperar selección",
+     "detalle": "Espera de valoración por parte del equipo de asesores",
+     "tiempo": "1-2 semanas"
+    },
+    {
+     "titulo": "Coordinar sesiones",
+     "detalle": "Programar sesiones presenciales o virtuales",
+     "tiempo": "10 horas totales (1-2 h cada sesión)"
+    }
+   ],
+   "planDeSalida": "No aplica, ya que no hay inversión; se puede abandonar en cualquier momento si no se recibe la mentoría",
+   "senalesDeAlarma": [
+    "No ser seleccionado",
+    "Horas insuficientes",
+    "Falta de seguimiento"
+   ],
+   "erroresTipicos": [
+    "No preparar la solicitud con detalle",
+    "No seguir recomendaciones",
+    "No aprovechar las sesiones"
+   ],
+   "fiscalidad": "No hay ingresos, por lo que no afecta al IRPF; las recomendaciones pueden implicar gastos futuros que deben declararse",
+   "tiempoNecesario": "varias semanas para solicitar y recibir mentoría; 10 horas de mentoría en total",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": false,
+   "generadoEn": "2026-12-21T21:13:46Z",
+   "fichaScore": 76
   }
  },
  "ai": {
@@ -622,7 +679,7 @@
   }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-21T10:56:57Z",
-  "status": 200
+  "at": "2026-12-21T21:13:46Z",
+  "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)"
  }
 }
