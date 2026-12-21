@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-21T01:20:40Z",
- "checkedAt": "2026-12-21T01:20:40Z",
- "attemptedAt": "2026-12-21T01:20:40Z",
+ "generatedAt": "2026-12-21T05:31:34Z",
+ "checkedAt": "2026-12-21T05:31:34Z",
+ "attemptedAt": "2026-12-21T05:31:34Z",
  "spend": {
   "date": "2026-12-21",
   "usd": 0.0
@@ -219,46 +219,97 @@
     "extra": 20
    },
    "casa": {
-    "generatedAt": "2026-12-21T01:20:40Z",
-    "checkedAt": "2026-12-21T01:20:40Z",
+    "generatedAt": "2026-12-21T05:31:34Z",
+    "checkedAt": "2026-12-21T05:31:34Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.8-flash",
+    "model": "gemini-3.6-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 1,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "Se han descartado ideas previas como repostería, kits sensoriales o tours virtuales para centrarse en muñecos terapéuticos con cuentos (niños), aceites y salsas picantes artesanales valencianas (cocina) y outdoor staging para chalés (inmobiliaria/diseño).",
+    "nota": "He descartado negocios que exigieran inversión en local comercial o compra masiva de inventario para centrarme exclusivamente en servicios e ideas de rápida validación desde casa con tus habilidades.",
     "oportunidades_locales": [
      {
-      "titulo": "Bonos Comercio Riba-roja",
-      "que_es": "Campaña municipal de bonos de consumo en el comercio de proximidad de Riba-roja de Túria que duplica el poder de compra de los vecinos, útil para comprar suministros o dar a conocer productos en tiendas adheridas.",
+      "titulo": "Bonos Comercio Local Riba-roja de Túria",
+      "que_es": "Programa municipal de bonos compra que puedes utilizar para adquirir ingredientes o materiales promocionales en comercios de tu municipio.",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      },
      {
-      "titulo": "Plataforma Relevo de la Generalitat Valenciana y CEEI Valencia",
-      "que_es": "Iniciativa autonómica que pone en contacto a emprendedores con oportunidades de negocio locales y asesoramiento para emprender con respaldo institucional.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
+      "titulo": "Summit Emprende CV",
+      "que_es": "Encuentro del ecosistema emprendedor valenciano organizado por la Generalitat para conectar con mentorías, eventos de networking y ayudas autonómicas.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
      },
      {
-      "titulo": "Mercado Artesano Russafira y Circuitos de Diseño de Valencia",
-      "que_es": "Feria de artesanía y diseño local en Valencia ideal para validar productos infantiles y gourmet directamente con clientes finales sin grandes costes fijos.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBjMnh1T0x1YWFMSUtzOVRmUHN4QWRzZHZ6c3Y3MlRnbGdjS2xOMmRpVnhUVy1pUF9WQkR3U0RsOFo2OFJzOHpmdFltUURCWHg1aTNsZ0NxSVlpYUxYS2Nmc0Nsb0JydGtLVG9TN29veWw2RnByN1NkMGt0UHR6dFZlelFsQXpIZEt5VnRzZFozQQ?oc=5"
+      "titulo": "Plataforma Relevo CEEI Valencia",
+      "que_es": "Iniciativa pública que conecta a nuevos emprendedores con apoyo técnico y recursos para consolidar proyectos desde casa en la provincia de Valencia.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "cc7b27a40",
+      "fecha": "2026-12-21T05:31:34Z",
+      "nueva": true,
+      "titulo": "Creación y Venta Digital de Cuentos e Ilustraciones Personalizadas para Niños",
+      "gancho": "Diseña cuentos ilustrados digitales donde los más pequeños son los protagonistas de sus propias aventuras.",
+      "que_es": "Creación desde casa de libritos digitales e ilustraciones personalizadas para regalo de cumpleaños o bautizos. El cliente envía la foto y nombre del niño, y tú montas el cuento usando plantillas de arte y diseño.",
+      "casos": [
+       {
+        "quien": "www.techtimes.co.uk",
+        "pais": "",
+        "resultado": "NASA Engineer Started $200 Side Hustle From Her Bedroom, Now Earns More Than Her Six-Figure Salary",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSkRPV3pxMWFPZlVNYnpVLVUtUHl6MVRnWGgxWDg5OU5zZTVUdWVpTHZ2dU1sRUxpRFNzNGZZaDdwaGdxTGZxdm9FTHdIekFNdGFTSEZQMllEZmhFTGJ4RXdSUnZBX2dTN09mSV9yc0RwTkEzdGhiUUJoWFNrd2R3aDJQbHZ2bG8?oc=5",
+        "resultado_es": "Ingeniera de la NASA empezó un negocio de $200 desde su habitación y ahora gana más que su sueldo de seis cifras"
+       }
+      ],
+      "por_que_tu": "Combina perfectamente tus habilidades en arte, diseño e interés en el mundo infantil para crear regalos con alto valor emocional.",
+      "como_empezar": [
+       "Semana 1: Crea 3 plantillas de historias temáticas (el espacio, la selva, el bosque mágico) en Canva o Photoshop.",
+       "Semana 2: Prepara una muestra digital con la foto del hijo de un familiar y publícala como portafolio.",
+       "Semana 3: Abre tu tienda online en Etsy o Instagram ofreciendo la versión digital en PDF o versión impresa bajo demanda (POD).",
+       "Semana 4: Promociona en redes sociales mediante vídeos del proceso de creación del cuento."
+      ],
+      "coste_inicial": "30 € (suscripción básica de software de diseño/IA artística y dominio web si decides crearlo)",
+      "herramientas": [
+       "Canva Pro / Midjourney / Photoshop",
+       "Etsy o Shopify",
+       "Printful / Gelato para impresión bajo demanda (opcional)"
+      ],
+      "precio": "Cuento en PDF listo para imprimir: 19 € | Cuento impreso encuadernado: 39 €",
+      "primeras_clientas": [
+       "Comunidades infantiles online, grupos de crianzas y perfiles de maternidad en Instagram",
+       "Anuncios en grupos de Facebook locales para regalos de cumpleaños y bautizos"
+      ],
+      "ingresos_posibles": "Estimación: 300 € - 700 €/mes vendiendo de 15 a 30 cuentos/láminas al mes por internet",
+      "horas_semana": "8-10 horas ajustables",
+      "tramites": [
+       "Protección de datos (RGPD) al manipular fotos de menores recibidas de los clientes",
+       "Propiedad intelectual de las plantillas e ilustraciones usadas"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Retrasos en entregas de imprenta externa (evitable vendiendo primero en formato digital PDF)"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "niños",
+       "arte",
+       "diseño"
+      ]
+     },
+     {
       "id": "ca3ef500c",
       "fecha": "2026-12-21T01:20:40Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Elaboración y Venta de Aceites Picantes Infusionados y Salsas Fermentadas Gourmet de Autor",
       "gancho": "Convierte la pasión por la cocina en botes gourmet de aceites aromatizados con cítricos valencianos y chiles artesanales.",
       "que_es": "Creación artesanal de condimentos y aceites de oliva virgen extra infusionados con guindillas locales, piel de naranja valenciana y hierbas mediterráneas, envasados con diseño cuidado. Se comercializan para regalos gastronómicos, barbacoas gourmet, restaurantes locales y amantes del picante suave y aromático.",
@@ -313,7 +364,7 @@
      {
       "id": "c27078b46",
       "fecha": "2026-12-21T01:20:40Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Consultoría y Diseño de 'Outdoor Staging': Transformación Rápida de Terrazas y Patios de Chalés",
       "gancho": "Ayuda a propietarios y agentes inmobiliarios a revalorizar terrazas y parcelas de chalés con estilismo rápido y lista de compra.",
       "que_es": "Servicio de diseño y estilismo exterior ('outdoor staging') para chalés, adosados y áticos en venta o alquiler en Camp de Túria y Valencia. Sin realizar reformas pesadas, diseñas la distribución óptima de zonas chill-out, iluminación solar, plantas mediterráneas de bajo mantenimiento y mobiliario accesible, entregando un dossier visual y catálogo de compras.",
@@ -2306,61 +2357,6 @@
        "arte",
        "diseño"
       ]
-     },
-     {
-      "id": "cf6e70f7b",
-      "fecha": "2026-12-15T22:40:18Z",
-      "nueva": false,
-      "titulo": "Servicio de Concierge y Organización Express de Mudanzas para Transiciones Personales y Separaciones",
-      "gancho": "Ofrece gestión integral, inventario y estilismo de nuevo hogar para personas en procesos de separación o cambios de vida.",
-      "que_es": "Un servicio personalizado que ayuda a personas en proceso de divorcio, separación o cambio repentino de residencia a empaquetar, coordinar la mudanza, vender o donar lo sobrante y dejar organizado y decorado su nuevo espacio desde el primer día.",
-      "casos": [
-       {
-        "quien": "MoneyWise.com",
-        "pais": "",
-        "resultado": "Women are paying a 29-year-old to move them out after breakups — her side hustle now brings in $13K/month",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREUwbDRwY1FPTmxwaXFmQ01PM2NVNjJIb1BLQVYyZjRZbXIzeldubnZSeVZrYV9SUVhZcEFybTNCOHJIWDRXWWlHWXRJLWFJNGlJVEhOcU9CcDlGOXlXbXVxa255dDBITWhfQlo5NU9wSmdPNVE2d2FJaGFRbFg3STJKbTJfaFFsbGpVU2IwX0Jya1BkbWZVUUJ1RHZiWVltbmVXRzRB?oc=5",
-        "resultado_es": "Mujeres pagan a una joven de 29 años para mudarse tras rupturas — su negocio genera $13K/mes"
-       }
-      ],
-      "por_que_tu": "Tu bagaje en el sector inmobiliario y tus nociones de diseño de interiores te permiten empatizar con el cliente y optimizar la puesta a punto del nuevo hogar de forma eficiente.",
-      "como_empezar": [
-       "Semana 1: Define los 3 paquetes de servicio (Básico: embalaje e inventario; Completo: coordinación + montaje; Premium: diseño e interiorismo del nuevo hogar).",
-       "Semana 2: Crea un folleto digital y una landing page limpia resaltando la discreción y el apoyo profesional.",
-       "Semana 3: Establece alianzas con abogados de familia, mediadores matrimoniales y agencias inmobiliarias de la zona de Valencia.",
-       "Semana 4: Publica artículos o consejos prácticos de reorganización tras rupturas en redes profesionales como LinkedIn e Instagram."
-      ],
-      "coste_inicial": "90 € (material de marketing digital, plantillas de contrato de prestación de servicios e insumos básicos de etiquetado).",
-      "herramientas": [
-       "WhatsApp Business",
-       "Canva",
-       "Google Workspace (inventarios compartidos)",
-       "Contrato digital signatario"
-      ],
-      "precio": "Desde 350 € por servicio básico de empaquetado y coordinación; hasta 900 € por gestión integral de transición y estilismo de vivienda.",
-      "primeras_clientas": [
-       "Contactos en despachos de abogados de familia y gestorías en Valencia y área metropolitana.",
-       "Red de agentes inmobiliarios locales que gestionan contratos de alquiler o venta tras divorcios."
-      ],
-      "ingresos_posibles": "Estimación de 700 € a 1.400 €/mes realizando entre 2 y 4 servicios al mes.",
-      "horas_semana": "10-15 horas por proyecto puntual.",
-      "tramites": [
-       "Alta en el censo de empresarios (IAE) y Régimen Especial de Trabajadores Autónomos.",
-       "Contrato firmado de confidencialidad y prestación de servicios con cláusula de protección de datos (RGPD).",
-       "Seguro de Responsabilidad Civil General para cubrir eventuales daños durante la manipulación de enseres."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Carga emocional intensa de los clientes durante la intervención.",
-       "Daños accidentales en objetos personales durante el traslado.",
-       "Gestión de picos irregulares de demanda."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "inmobiliaria",
-       "diseño",
-       "otros"
-      ]
      }
     ]
    },
@@ -2522,7 +2518,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 22,
+   "n": 21,
    "err": null
   }
  },
