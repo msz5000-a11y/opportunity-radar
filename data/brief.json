@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-21T07:56:06Z",
- "checkedAt": "2026-12-21T17:43:13Z",
- "attemptedAt": "2026-12-21T17:43:13Z",
+ "generatedAt": "2026-12-21T21:34:02Z",
+ "checkedAt": "2026-12-21T21:34:02Z",
+ "attemptedAt": "2026-12-21T21:34:02Z",
  "spend": {
   "date": "2026-12-21",
   "usd": 0.0
@@ -284,37 +284,195 @@
     "extra": 20
    },
    "casa": {
-    "generatedAt": "2026-12-21T07:56:06Z",
-    "checkedAt": "2026-12-21T17:43:13Z",
+    "generatedAt": "2026-12-21T21:34:02Z",
+    "checkedAt": "2026-12-21T21:34:02Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
-    "provider": "groq",
-    "model": "openai/gpt-oss-120b",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 0,
-    "descartadas": 3,
+    "nuevas": 3,
+    "descartadas": 0,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 3,
+     "sin_caso": 0,
      "vacia": 0
     },
-    "nota": "",
+    "nota": "He descartado ideas de trading y multinivel por tu perfil de riesgo bajo y he priorizado negocios que aprovechan tus habilidades creativas y locales en Valencia.",
     "oportunidades_locales": [
      {
-      "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
-      "que_es": "Programa municipal de bonos para impulsar las compras en el comercio local. Puedes utilizarlo para visibilizar tus productos artesanos o colaborar con comercios adheridos.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
+      "titulo": "Relevo - CEEI Valencia",
+      "que_es": "Plataforma que conecta a empresarios que traspasan su negocio con emprendedores, ideal para encontrar un local o base de operaciones ya montada.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
      },
      {
-      "titulo": "Summit Emprende CV",
-      "que_es": "Encuentro del ecosistema emprendedor en la Comunitat Valenciana ideal para hacer networking, conocer programas de apoyo y presentar servicios a otros profesionales.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
+      "titulo": "Bonos Riba-roja",
+      "que_es": "Programa municipal que duplica el poder de compra, útil para adquirir materiales de decoración o ingredientes para tus servicios a menor coste.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
+     {
+      "id": "c2b29b712",
+      "fecha": "2026-12-21T21:34:02Z",
+      "nueva": true,
+      "titulo": "Organización de 'Fiestas de Cumpleaños en Casa' con Kits de Actividades Temáticas",
+      "gancho": "Crea experiencias inolvidables para niños sin que los padres tengan que planificar nada.",
+      "que_es": "Diseñas y envías kits completos (decoración, juegos, materiales de manualidades y guía paso a paso) para fiestas infantiles temáticas. Es un negocio de 'fiesta en una caja' que permite a los padres organizar eventos profesionales en casa.",
+      "casos": [
+       {
+        "quien": "Yahoo Finance Australia",
+        "pais": "",
+        "resultado": "Mum turns spare bedroom into base for $2,000 side hustle as Aussies search for extra income",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWHhqVE40V3NSMk9SVjhfUk1QMDJqeUUyX253RGo2a3cwcXJxaUtrX2pPWHlKeW42VGY2OW5XNEtQa1JicWJtajlBWU9KV2J5c2pnX2Q0YWl2aXRZaVRLaFBXSUdnSXc3cHZ0NEhPLTZCZF9VaUtQMG55Qms5R1pIdDlZT3NoazRiNmNUMDZ0bkNacE1ZWkdBaFByYWthZmhZWVhzUkFadjI4T0NXSW1SWHVRU3Q3SGx4SnB5bmMyMFJ4MkxMdlhGbGxjNnNXbTdyREpQcg?oc=5"
+       }
+      ],
+      "por_que_tu": "Aprovecha tu experiencia con niños y tu habilidad en diseño para crear kits visualmente atractivos y educativos.",
+      "como_empezar": [
+       "Semana 1: Define 3 temáticas (ej. piratas, espacio, hadas) y diseña el contenido del kit.",
+       "Semana 2: Compra materiales al por mayor y crea prototipos. Haz fotos profesionales.",
+       "Semana 3: Crea una cuenta de Instagram/TikTok mostrando el 'unboxing' del kit.",
+       "Semana 4: Lanza en grupos de Facebook de Riba-roja y Valencia."
+      ],
+      "coste_inicial": "150 € - 200 € (materiales, packaging y publicidad inicial).",
+      "herramientas": [
+       "Canva (diseño de guías)",
+       "Instagram/TikTok",
+       "WhatsApp Business"
+      ],
+      "precio": "40 € - 70 € por kit, dependiendo de la complejidad.",
+      "primeras_clientas": [
+       "Grupos de madres en Facebook de Riba-roja",
+       "Colegios y AMPAs locales",
+       "Instagram local con hashtags #RibaRoja #FiestasInfantiles"
+      ],
+      "ingresos_posibles": "Estimación de 300-600 €/mes al inicio, basándose en la venta de 10-15 kits mensuales.",
+      "horas_semana": "10-15 horas.",
+      "tramites": [
+       "Alta en Hacienda (modelo 036/037)",
+       "Seguridad Social (autónomos)",
+       "Cumplimiento RGPD para datos de clientes"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Baja demanda estacional",
+       "Gestión de stock de materiales",
+       "Logística de envíos"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "niños",
+       "diseño"
+      ]
+     },
+     {
+      "id": "c07075d11",
+      "fecha": "2026-12-21T21:34:02Z",
+      "nueva": true,
+      "titulo": "Elaboración de 'Batch Cooking' Saludable para Familias Ocupadas",
+      "gancho": "Cocina una vez, alimenta a toda la familia toda la semana con menús saludables.",
+      "que_es": "Ofreces un servicio de cocina por encargo donde preparas menús semanales equilibrados (batch cooking) para familias de tu zona. Entregas los platos en envases listos para calentar.",
+      "casos": [
+       {
+        "quien": "Pequenas Empresas & Grandes Negócios",
+        "pais": "",
+        "resultado": "Aos 50 anos, ela criou negócio na cozinha de casa e hoje fatura R$ 157 milhões por ano",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb25wcVM0SVhnRUJXMzNsdi1kcHMxNWJIanhFQnpsdFBHZExVOERNbm5GNDc5M3B0bGZJZzRpTFRsemVtNkdvU3FDaWpiVlBNV0FWS1ZaNGhSOGZPOXVtTTFxdHkxZERWOTRFX0hVMWlEajNVUDIyVy05ZkZnRHozcTBtUS1yQ3hxSUUwdVVGejlRS2ZtWllTcUsyNjhXM3V5d0ZZUkJqRnpnVXRiSnRMXzgxU1RBT0lXT0FNUVA4aEkxa2J3MnZaRWdmUGNOZlRFaTVLUm9RMVFfdEs1RzlxYXdtR3lxYXhYaWlKS1BpdHgwQdIBgAJBVV95cUxNQUZuQ1JaUTlENF9KcnVlSEhOY0hYaGlqMmpaQl9pNVFxbktaaDRjQXVMUzFfbmp4QjdxcXc5cGp2TlU1a0FHNWl4eWpVMmtBWElSTXZDVExBd3Z5ek9jNGg0MkI5UEY4cmtsazRtSWhrQVl0M1QzRmtraGd5RWY3VzlkMjc5a01rWjNsdWR0VjJsNklCME9Ydm93Mkt6SS1CUlpjdjRjYVpiQURFV1l4T0VrYmo4bGZwczRFd3BCMXdobzRIZ0hGVkhKQ003YzJIS2UtN1V2NG9lNjJsdmJ4QnlMblZPSVRqTVJrYjc3V2M4OWpjQVdCN29HRHBRSlpa?oc=5"
+       }
+      ],
+      "por_que_tu": "Tu interés en la cocina y la necesidad de las familias de Riba-roja de comer sano sin tiempo.",
+      "como_empezar": [
+       "Semana 1: Define un menú semanal de 5 platos. Calcula costes y márgenes.",
+       "Semana 2: Obtén el carnet de manipulador de alimentos (obligatorio).",
+       "Semana 3: Publica el menú en redes sociales y grupos de vecinos.",
+       "Semana 4: Realiza los primeros pedidos bajo reserva."
+      ],
+      "coste_inicial": "250 € (envases, ingredientes iniciales, publicidad).",
+      "herramientas": [
+       "WhatsApp Business",
+       "Instagram",
+       "Báscula de cocina"
+      ],
+      "precio": "100 € - 150 € por pack semanal familiar.",
+      "primeras_clientas": [
+       "Vecinos de Riba-roja",
+       "Grupos de WhatsApp de padres del colegio",
+       "Publicidad en grupos de Facebook locales"
+      ],
+      "ingresos_posibles": "Estimación de 400-800 €/mes, dependiendo de la capacidad de tu cocina.",
+      "horas_semana": "12-16 horas (concentradas en 1-2 días de cocina).",
+      "tramites": [
+       "Carnet de manipulador de alimentos",
+       "Alta en Hacienda",
+       "Cumplimiento de normativa sanitaria local (consulta en el Ayuntamiento)"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Normativa sanitaria estricta",
+       "Gestión de alérgenos",
+       "Caducidad de productos"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "cocina"
+      ]
+     },
+     {
+      "id": "ce26260f1",
+      "fecha": "2026-12-21T21:34:02Z",
+      "nueva": true,
+      "titulo": "Servicio de 'Home Staging' para Alquileres Vacacionales",
+      "gancho": "Transforma propiedades vacías en espacios irresistibles para turistas y aumenta su precio de alquiler.",
+      "que_es": "Utilizas tus conocimientos en diseño e inmobiliaria para preparar pisos de alquiler vacacional. Compras elementos decorativos clave, organizas el espacio y realizas fotos profesionales para los anuncios.",
+      "casos": [
+       {
+        "quien": "MoneyWise.com",
+        "pais": "",
+        "resultado": "Women are paying a 29-year-old to move them out after breakups — her side hustle now brings in $13K/month",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREUwbDRwY1FPTmxwaXFmQ01PM2NVNjJIb1BLQVYyZjRZbXIzeldubnZSeVZrYV9SUVhZcEFybTNCOHJIWDRXWWlHWXRJLWFJNGlJVEhOcU9CcDlGOXlXbXVxa255dDBITWhfQlo5NU9wSmdPNVE2d2FJaGFRbFg3STJKbTJfaFFsbGpVU2IwX0Jya1BkbWZVUUJ1RHZiWVltbmVXRzRB?oc=5",
+        "resultado_es": "Mujeres pagan a una joven de 29 años para mudarse tras rupturas — su negocio genera $13K/mes"
+       }
+      ],
+      "por_que_tu": "Combina tus dos grandes pasiones: inmobiliaria y diseño, con un mercado en auge en Valencia.",
+      "como_empezar": [
+       "Semana 1: Crea un portafolio digital (puedes usar tu propia casa o la de un amigo).",
+       "Semana 2: Contacta con propietarios de pisos turísticos en Riba-roja y alrededores.",
+       "Semana 3: Ofrece una auditoría gratuita de su anuncio actual.",
+       "Semana 4: Cierra el primer contrato de 'puesta a punto'."
+      ],
+      "coste_inicial": "200 € (pequeños elementos decorativos, transporte, material de marketing).",
+      "herramientas": [
+       "Cámara de móvil de alta calidad",
+       "Canva (para crear propuestas)",
+       "LinkedIn/Instagram"
+      ],
+      "precio": "150 € - 300 € por proyecto (decoración + fotos).",
+      "primeras_clientas": [
+       "Propietarios en Airbnb/Booking en Valencia",
+       "Inmobiliarias locales que gestionan alquileres",
+       "Grupos de inversores inmobiliarios"
+      ],
+      "ingresos_posibles": "Estimación de 500-1000 €/mes, según número de proyectos.",
+      "horas_semana": "8-12 horas.",
+      "tramites": [
+       "Alta en Hacienda",
+       "Seguro de responsabilidad civil (recomendado)"
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Dependencia de la demanda turística",
+       "Dificultad para convencer a propietarios",
+       "Gestión de expectativas del cliente"
+      ],
+      "confianza": "alta",
+      "temas": [
+       "inmobiliaria",
+       "diseño"
+      ]
+     },
      {
       "id": "cc128c7bf",
       "fecha": "2026-12-21T07:56:06Z",
@@ -2251,170 +2409,6 @@
       "temas": [
        "inmobiliaria",
        "diseño"
-      ]
-     },
-     {
-      "id": "c83c9d486",
-      "fecha": "2026-12-16T02:37:25Z",
-      "nueva": false,
-      "titulo": "Elaboración y Venta por Encargo de Repostería Creativa y Mesas Dulces Artesanales para Celebraciones y Eventos",
-      "gancho": "Prepara repostería y salados personalizados desde casa para bodas, cumpleaños y cafeterías de la zona.",
-      "que_es": "Servicio artesanal de repostería bajo pedido (tartas de diseño, galletas decoradas y bizcochos caseros) orientado a celebraciones familiares y pequeños eventos. Se complementa con el suministro regular de repostería artesana a cafeterías locales que no disponen de obrador propio.",
-      "casos": [
-       {
-        "quien": "Journal Online",
-        "pais": "",
-        "resultado": "From home-based business to café success: Mr. Grey Doughnuts thrives through DOST innovation",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeUlkMXpob1h1bVFXRDdCUTUwejBjOFdaVHkySFNNQ3JVVC1VNnh4Qm9UcnVoNUJodDduWVptcEdFTmRsSU1qbGtwWkplUmRSQzdmQktwMFRQR2txeV9UMUNJZWx1Tzl2b2JJdXp0czRZYTNSSUhOa3JwOEliWUMweFJTamMyamNET3FTNEJmcS1rRmZOYnBjYjNlai1ZSDI4Z1ZlZE51SFBBbHM2ZVpTUzBBOGE?oc=5",
-        "resultado_es": "De negocio en casa al éxito de café: Mr. Grey Doughnuts prospera con la innovación DOST"
-       }
-      ],
-      "por_que_tu": "Unifica tu pasión por la cocina y el diseño visual creando postres estéticos que destacan tanto en foto como en el plato.",
-      "como_empezar": [
-       "Semana 1: Obtener el carné de manipulador de alimentos, tramitar la inscripción sanitaria correspondiente y diseñar un catálogo digital con 5 productos estrella.",
-       "Semana 2: Preparar muestras, fotografiarlas con luz natural y abrir el perfil comercial en Instagram y WhatsApp Business.",
-       "Semana 3: Visitar cafeterías locales de Riba-roja de Túria para ofrecer degustaciones y cerrar acuerdos de suministro semanal.",
-       "Semana 4: Promocionar en redes sociales y grupos locales el servicio de tartas y mesas dulces para eventos del fin de semana."
-      ],
-      "coste_inicial": "150 € - 250 € (materia prima inicial, envases aptos para uso alimentario, etiquetas personalizadas y tasas sanitarias básicas).",
-      "herramientas": [
-       "Canva para el catálogo digital",
-       "Instagram y WhatsApp Business",
-       "Horno y utensilios de cocina habituales",
-       "Báscula de precisión y moldes"
-      ],
-      "precio": "Tartas personalizadas desde 35 € a 60 € por unidad; packs de mesas dulces desde 120 €; porciones para cafeterías a 1,80 € - 2,50 €.",
-      "primeras_clientas": [
-       "Ofrecer muestras gratuitas a 3 cafeterías de Riba-roja de Túria para pedidos recurrentes.",
-       "Publicar fotos atractivas del proceso de horneado en grupos locales de Facebook y WhatsApp.",
-       "Contactar con organizadores de eventos locales y salas de cumpleaños de la zona."
-      ],
-      "ingresos_posibles": "Estimación prudente de 400 € a 900 €/mes al inicio vendiendo 3-4 tartas de fin de semana y abasteciendo a 2 cafeterías de la zona.",
-      "horas_semana": "10 - 15 horas semanales (concentradas a finales de semana).",
-      "tramites": [
-       "Carné de manipulador de alimentos",
-       "Inscripción en el Registro de Empresas Alimentarias de la Comunitat Valenciana para cocina doméstica",
-       "Alta en el RETA (autónomos) con Tarifa Plana reducida y epígrafe IAE de elaboración de productos de pastelería",
-       "Etiquetado obligatorio con desglose de alérgenos (Reglamento UE 1169/2011)"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Caducidad de insumos si no se trabaja bajo pedido estricto",
-       "Limitación de volumen al usar la cocina doméstica",
-       "Inspecciones iniciales para la adecuación sanitaria"
-      ],
-      "confianza": "alta",
-      "temas": [
-       "cocina",
-       "diseño"
-      ]
-     },
-     {
-      "id": "cf499bf51",
-      "fecha": "2026-12-16T02:37:25Z",
-      "nueva": false,
-      "titulo": "Creación y Venta de Kits de Arroz Teñido y Masas Sensoriales Orgánicas para Estimulación Infantil",
-      "gancho": "Comercializa materiales de juego sensorial hechos a mano en casa con ingredientes naturales e hipoalergénicos.",
-      "que_es": "Fabricación y comercialización de lotes de arroz teñido con colorantes alimentarios, masas de modelar artesanales y utensilios de madera para el desarrollo sensorial de niños pequeños. Se venden por internet en kits temáticos y como material didáctico para escuelas infantiles y familias.",
-      "casos": [
-       {
-        "quien": "People.com",
-        "pais": "",
-        "resultado": "Mom of 2 Started Selling Dyed Rice from Her Kitchen, Then Made Over $6K in a Single Month (Exclusive)",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbThybGprRjNrOXBXTUs2WlpCYWM2T20yZ3pZdkFfZnkxUlhtUUNEQmRsb2FYUzBVRzNHVTVGdE9ZdzZvUlFxckpNeEVPMTNpTmVsY2ppQXdvT2x4eEJTN0RkV0M0dzB2azVULUUwWDZsTXlGR1hVUEszeFQwcV93ckRMUDF6cHZZY1duRW1Db1hrSzlvX1E?oc=5"
-       }
-      ],
-      "por_que_tu": "Combina tu afición por los niños, la cocina (uso de técnicas de teñido con colorantes alimentarios) y el diseño en un producto didáctico en auge.",
-      "como_empezar": [
-       "Semana 1: Perfeccionar las recetas de masas orgánicas y el secado del arroz teñido con ingredientes 100 % seguros.",
-       "Semana 2: Diseñar packaging respetuoso con el medio ambiente, manuales de juego e identidad gráfica en Canva.",
-       "Semana 3: Abrir tienda online en Etsy/Shopify y publicar vídeos en Instagram/TikTok mostrando el uso táctil de los kits.",
-       "Semana 4: Contactar con escuelas infantiles locales y enviar muestras a creadoras de contenido sobre crianza respetuosa."
-      ],
-      "coste_inicial": "100 € - 180 € (arroz, colorantes alimentarios, harinas, tarros/bolsas de tela, packaging y sobres para envío).",
-      "herramientas": [
-       "Plataforma Etsy o Shopify",
-       "Instagram y TikTok",
-       "Envases de cierre hermético",
-       "Canva para etiquetas y fichas"
-      ],
-      "precio": "Kits individuales a 15 € - 22 €; cajas temáticas completas con accesorios de madera a 30 € - 45 €.",
-      "primeras_clientas": [
-       "Publicar demostraciones en Reels/TikTok dirigidas a madres y padres que buscan alternativas de juego sin pantallas.",
-       "Presentar el material en escuelas infantiles y ludotecas de la comarca de Camp de Túria.",
-       "Vender mediante la plataforma Etsy con envíos a toda España."
-      ],
-      "ingresos_posibles": "Estimación de 300 € a 800 €/mes vendiendo entre 15 y 30 kits mensuales online.",
-      "horas_semana": "8 - 12 horas semanales.",
-      "tramites": [
-       "Cumplimiento de las pautas de la Directiva de Seguridad de los Juguetes (marcado CE o indicación explícita de material didáctico supervisado)",
-       "Alta en el RETA (autónomos) con Tarifa Plana y epígrafe IAE de comercio minorista de artículos didácticos",
-       "Etiquetado claro sobre edad recomendada y necesidad de supervisión de un adulto"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Deterioro por humedad si el arroz o la masa no están bien deshidratados",
-       "Elevados costes de envío en ventas de unidades sueltas",
-       "Competencia de juguetes sintéticos de bajo coste"
-      ],
-      "confianza": "alta",
-      "temas": [
-       "niños",
-       "diseño",
-       "cocina"
-      ]
-     },
-     {
-      "id": "c2504a2f1",
-      "fecha": "2026-12-16T02:37:25Z",
-      "nueva": false,
-      "titulo": "Diseño y Venta de Elementos de Decoración Artesanal Eco-friendly y Arte Textil Sostenible",
-      "gancho": "Crea piezas decorativas y cuadros botánicos sostenibles hechos a mano para hogares y tiendas de decoración.",
-      "que_es": "Creación de objetos de decoración de interiores utilizando materiales naturales y reciclados (cuadros en relieve botánico, tapices y objetos decorativos artesanales). Se comercializan a través de internet y en tiendas de decoración independientes de la Comunitat Valenciana.",
-      "casos": [
-       {
-        "quien": "Business Insider",
-        "pais": "",
-        "resultado": "How an Interior Designer Started an Eco-Friendly Product Side Hustle",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1V5QUNYSHhiZDFpQW5sRTljTnprd0N2Z3hGM1Y5My1rRVRKT1Z0UjRrcDlEaVF0ZkxEb0FRZG9aUlRoNUdNUktaaFRwLWh0cmMzZXlsaF9hSG9Ja1ZhekV3a1VBVHJqX1ZSZWRlc25QemFOcXpNX0dxMzhrTTlNSHYzeDI1YkQ1TWFMQktUeFllb2xMbVpGRVhhelQyQzV5TzZR?oc=5"
-       }
-      ],
-      "por_que_tu": "Te permite volcar tus competencias en arte y diseño en la elaboración de objetos físicos con alto valor percibido sin salir de casa.",
-      "como_empezar": [
-       "Semana 1: Elaborar un catálogo inicial de 6 piezas decorativas exclusivas (cuadros texturizados con lino y materiales orgánicos).",
-       "Semana 2: Tomar fotografías profesionales de las piezas integradas en ambientes del hogar.",
-       "Semana 3: Abrir tienda en Etsy y crear perfiles en Instagram y Pinterest para posicionar la marca.",
-       "Semana 4: Presentar el catálogo en comercios de interiorismo y regalos de Valencia para venta en depósito o al por mayor."
-      ],
-      "coste_inicial": "120 € - 220 € (materia prima: bastidores, lino, escayola/pastas naturales, tintes orgánicos y materiales de protección para envíos).",
-      "herramientas": [
-       "Etsy o tienda online propia",
-       "Instagram y Pinterest",
-       "Materiales de bellas artes y packaging resistente"
-      ],
-      "precio": "Piezas decorativas y cuadros entre 40 € y 120 € según dimensiones y nivel de detalle.",
-      "primeras_clientas": [
-       "Anuncios en Instagram orientados a público local interesado en decoración mediterránea y sostenible.",
-       "Dejar piezas en depósito en 2-3 tiendas de decoración de Valencia ciudad.",
-       "Participar en ferias de artesanía y mercados locales como Russafira."
-      ],
-      "ingresos_posibles": "Estimación de 350 € a 900 €/mes vendiendo entre 5 y 10 piezas mensuales.",
-      "horas_semana": "10 - 14 horas semanales.",
-      "tramites": [
-       "Alta en RETA con Tarifa Plana de autónomos (epígrafe IAE de creación artística o elaboración de artículos de decoración)",
-       "Gestión de IVA (21%) en las ventas e inscripción en el censo tributario",
-       "Cumplimiento de la Ley de Servicios de la Sociedad de la Información (LSSI) y LOPDGDD para la venta online"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Tiempo elevado de elaboración artesanal por pieza",
-       "Riesgo de desperfectos en el transporte si el embalaje no está reforzado",
-       "Variación estacional de la demanda"
-      ],
-      "confianza": "alta",
-      "temas": [
-       "diseño",
-       "arte"
       ]
      }
     ]
