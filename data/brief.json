@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-21T05:31:34Z",
- "checkedAt": "2026-12-21T05:31:34Z",
- "attemptedAt": "2026-12-21T05:31:34Z",
+ "generatedAt": "2026-12-21T07:56:06Z",
+ "checkedAt": "2026-12-21T07:56:06Z",
+ "attemptedAt": "2026-12-21T07:56:06Z",
  "spend": {
   "date": "2026-12-21",
   "usd": 0.0
@@ -33,13 +33,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-20T09:53:59Z",
-   "checkedAt": "2026-12-20T09:53:59Z",
+   "generatedAt": "2026-12-21T07:56:06Z",
+   "checkedAt": "2026-12-21T07:56:06Z",
    "ok": true,
    "error": null,
-   "fingerprint": "9ecf21bad6ade54f",
+   "fingerprint": "24f4e3e081bd0fd6",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.6-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -48,34 +48,35 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 10,
+    "startups": 9,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
     "extra": 20
    },
-   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
-   "descartado": "Descartamos las acciones de transporte marítimo por ser cíclicas en techos operativos, las biotechs por plazo excesivo y todas las criptomonedas del pulso por volatilidad especulativa.",
+   "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
+   "descartado": "Se han descartado movimientos especulativos en criptomonedas (STRK, SKYAI, BTW) por exceder la tolerancia de riesgo y requerir trading activo, así como startups en plataformas sin regulación aplicable.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st1",
+       "ref": "st4",
        "titulo": "Bono Microwd 2026 (Startupxplore)",
-       "resumen": "Bono corporativo con cupón anual del 10 % emitido por Microwd en la plataforma regulada Startupxplore.",
-       "por_que": "Encaja exactamente con tu límite de 1.000 € por inversión y ofrece rentabilidad predecible sin la volatilidad extrema ni la iliquidez a 10 años del capital riesgo biotecnológico.",
+       "resumen": "Emisión de renta fija (bono) al 10 % de interés anual respaldada por microcréditos con impacto social en Latinoamérica.",
+       "por_que": "Ofrece un rendimiento prefijado del 10 % en una plataforma regulada (Startupxplore) ajustándose exactamente a tu ticket máximo de 1.000 €.",
        "pasos": [
-        "Regístrate y verifica tu perfil de inversor en la plataforma regulada Startupxplore.",
-        "Descarga y revisa el folleto de emisión del bono y las cuentas auditadas de Microwd.",
-        "Suscribe el ticket mínimo de 1.000 € antes del cierre de la ronda."
+        "Registrarse y verificar identidad en Startupxplore desde el navegador del móvil.",
+        "Revisar el folleto informativo y los términos del bono de Microwd.",
+        "Suscribir el importe deseado (mínimo 1.000 €).",
+        "Cobrar los intereses periódicos según las condiciones del bono."
        ],
-       "coste": "1.000 € (ticket mínimo)",
+       "coste": "1.000 €",
        "plazo": "2028-03-02",
-       "potencial": "Cupón fijo del 10 % anual sobre el capital invertido hasta vencimiento.",
+       "potencial": "Cupón anual del 10 % de rentabilidad en renta fija",
        "riesgos": [
-        "Riesgo de crédito e impago de la entidad emisora.",
-        "Iliquidez del capital hasta la fecha de amortización del bono.",
-        "Exposición al riesgo cambiario y operativo en microfinanzas."
+        "Riesgo de impago de la cartera de microcréditos",
+        "Falta de liquidez antes del vencimiento del bono",
+        "Riesgo operativo de la entidad emisora"
        ],
        "confianza": "media",
        "datos": {
@@ -83,44 +84,79 @@
         "Ticket mínimo": "1.000 €",
         "Tipo": "bono",
         "Cierre": "2028-03-02",
-        "Completado": "21.7 %",
-        "Tipo de activo": "Bono corporativo",
+        "Completado": "22.3 %",
+        "Tipo de activo": "Bono (Renta Fija)",
         "Cupón anual": "10 %"
        },
        "fuentes": [
         "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
        ],
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+      },
+      {
+       "ref": "st7",
+       "titulo": "MSInsight (Capital Cell)",
+       "resumen": "Plataforma de diagnóstico de precisión mediante IA para identificar pacientes con cáncer aptos para inmunoterapia.",
+       "por_que": "Permite entrar en el sector biomédico/IA con valoración previa ajustada (4.6 M€) a través de una PFP autorizada por la CNMV.",
+       "pasos": [
+        "Crear cuenta en Capital Cell y completar la acreditación.",
+        "Estudiar la presentación clínica y previsiones de salida (2029).",
+        "Realizar la aportación con tarjeta o transferencia móvil."
+       ],
+       "coste": "1.000 €",
+       "plazo": "quedan 54 días",
+       "potencial": "Multiplicador del capital en caso de venta a multinacional diagnóstica en 2029",
+       "riesgos": [
+        "Riesgo de iliquidez total (startup early-stage)",
+        "Dependencia de validación reglamentaria en salud",
+        "Dilución en futuras rondas de financiación"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Plataforma": "Capital Cell",
+        "Ticket mínimo": "1.000 €",
+        "Tipo": "acciones",
+        "Cierre": "quedan 54 días",
+        "Completado": "65.5 %",
+        "Sector": "Diagnóstico / IA",
+        "Valoración pre-money": "4,6 M€"
+       },
+       "fuentes": [
+        "https://capitalcell.com/campaign/msinsight/"
+       ],
+       "enlace": "https://capitalcell.com/campaign/msinsight/"
       }
      ],
-     "nota": "Descartamos las rondas de biotecnología (Myogene, Detera, MSInsight) porque comprometer el 50 % de tus ahorros en activos ilíquidos a 8 años con alto riesgo de pérdida total no encaja en tu perfil de riesgo medio."
+     "nota": "Rondas seleccionadas exclusivamente en plataformas españolas reguladas por la CNMV con ticket de entrada accesible para tu capital."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl17",
-       "titulo": "Agencia de optimización para motores de IA (AEO)",
-       "resumen": "Servicio B2B enfocado en auditar y posicionar marcas para que aparezcan recomendadas en ChatGPT, Perplexity y resúmenes de Google.",
-       "por_que": "AEO Engine factura más de 190.000 $ al mes en EE. UU. En España casi ninguna agencia lo ofrece aún y puedes gestionarlo desde el móvil con prompts estructurados y un freelance para la web.",
+       "ref": "cl18",
+       "titulo": "Agencia / SaaS de Optimización para Motores de IA (AEO)",
+       "resumen": "Servicio de auditoría y posicionamiento de marcas para lograr ser recomendados en ChatGPT, Perplexity y Gemini.",
+       "por_que": "Basado en el éxito verificado de AEO Engine (225k $/mes). En España apenas existen agencias especializadas en AEO para pymes y marcas locales.",
        "pasos": [
-        "Crea una landing sencilla con Carrd o Framer orientada a pymes españolas.",
-        "Diseña una auditoría básica consultando manualmente marcas en ChatGPT y Perplexity.",
-        "Contacta por LinkedIn con directores de marketing ofreciendo una auditoría de visibilidad en IA gratuita."
+        "Crear una oferta sencilla de auditoría AEO para pymes locales usando herramientas sin código (Make/n8n) e IA.",
+        "Lanzar una landing page en Carrd o Framer desde el móvil para captar los primeros clientes.",
+        "Ejecutar los análisis consultando las respuestas de las principales IAs sobre cada cliente.",
+        "Subcontratar desarrollos específicos a un freelance en Fiverr o Workana si hace falta automatizar."
        ],
-       "coste": "300 - 800 € (dominio, web y suscripciones de IA)",
+       "coste": "300 - 800 € (dominio, herramientas no-code y pequeñas pruebas de captación)",
        "plazo": "sin plazo",
-       "potencial": "Cuotas mensuales recurrentes de 300 € a 1.200 € por cliente B2B.",
+       "potencial": "Ingresos recurrentes cobrando 150-500 €/mes por cliente en España",
        "riesgos": [
-        "Opacidad en los cambios de respuesta de los modelos de IA.",
-        "Necesidad de educar al cliente español sobre el valor del AEO.",
-        "Competencia futura de agencias SEO tradicionales."
+        "Cambios de algoritmos en los modelos de lenguaje (LLMs)",
+        "Necesidad de esfuerzo comercial para educar al cliente local",
+        "Competencia creciente de agencias SEO tradicionales"
        ],
        "confianza": "alta",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "230.553 $",
-        "Ingresos del modelo original": "230.553 $ / mes",
-        "Tipo de servicio": "SaaS / Agencia de servicios"
+        "Ingresos 30 días": "225.553 $",
+        "Referencia internacional": "AEO Engine ($194k MRR)",
+        "Dificultad técnica": "Baja (ejecución no-code + IA)",
+        "Mercado objetivo": "Pymes y e-commerce en España"
        },
        "fuentes": [
         "https://trustmrr.com/startup/aeo-engine"
@@ -129,51 +165,80 @@
       },
       {
        "ref": "cl16",
-       "titulo": "Plataforma de microvídeos y clipping para creadores y marcas",
-       "resumen": "Red que conecta podcasts y marcas con editores jóvenes para recortar momentos clave y viralizarlos en TikTok y Reels a éxito.",
-       "por_que": "Clipster factura 243.000 $ al mes; en el mercado hispanohablante hay enorme demanda de contenido corto y puedes intermediar el servicio usando solo WhatsApp, Tally y Airtable desde el móvil.",
+       "titulo": "Servicio de Prospección Automatizada por DM de Instagram",
+       "resumen": "Plataforma o servicio gestionado para enviar secuencias de mensajes de prospección automatizada en Instagram a clientes potenciales.",
+       "por_que": "Replica InstaDM ($2.5k ingresos, +399 % crecimiento). Negocios locales y agencias en España demandan captar clientes directos sin dedicar horas al móvil.",
        "pasos": [
-        "Monta un formulario gratuito en Tally para captar editores de vídeo interesados en cobrar por visualizaciones.",
-        "Cierra tu primer acuerdo con un podcaster o ecommerce local para gestionar sus clips.",
-        "Reparte el contenido bruto y liquida comisiones según las métricas logradas."
+        "Diseñar secuencias de prospección utilizando herramientas como ManyChat o flujos no-code sobre la API de Instagram.",
+        "Ofrecer el paquete a agencias de marketing o negocios locales como servicio gestionado.",
+        "Cobrar una tarifa fija mensual por la configuración y mantenimiento."
        ],
-       "coste": "200 - 500 € (herramientas no-code y branding básico)",
+       "coste": "200 - 500 €",
        "plazo": "sin plazo",
-       "potencial": "Margen del 25 % al 40 % sobre el presupuesto de marketing de cada campaña.",
+       "potencial": "Cobro recurrente de 200 a 400 € al mes por cliente",
        "riesgos": [
-        "Variabilidad de los algoritmos de TikTok e Instagram.",
-        "Rotación frecuente de los creadores y editores freelance.",
-        "Gestión del control de calidad del contenido entregado."
+        "Restricciones de políticas de spam en plataformas de Meta",
+        "Cambios en las APIs oficiales de red social",
+        "Fidelización de clientes según la conversión de ventas"
        ],
        "confianza": "media",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "243.379 $",
-        "Ingresos del modelo original": "243.379 $ / mes",
-        "Dificultad técnica": "Baja (ejecutable sin programar)"
+        "Ingresos 30 días": "2.550 $",
+        "Modelo original": "InstaDM",
+        "Ejecución": "No-code (ManyChat / Make)",
+        "Inversión inicial": "Muy baja"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/clipster"
+        "https://trustmrr.com/startup/instadm"
        ],
-       "enlace": "https://trustmrr.com/startup/clipster"
+       "enlace": "https://trustmrr.com/startup/instadm"
       }
      ],
-     "nota": "Seleccionados modelos de servicio B2B con tracción verificada que no requieren programar ni disponer de ordenador para la fase inicial."
+     "nota": "Propuestas validadas comercialmente fuera que puedes operar con herramientas no-code y coordinación desde el móvil."
     },
     "accion": {
      "picks": [],
-     "nota": "Descartamos todas las acciones del radar hoy: el mercado general está en fase correctiva (SPY por debajo de su media de 200 sesiones) y los candidatos son en su mayoría navieras y petroleras cíclicas con riesgo de trampa de valor tras máximos de beneficios."
+     "nota": "Es una empresa del sector naviero cíclico; respeta estrictamente la gestión de riesgo con el stop loss configurado."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No constan hoy convocatorias estatales o de la Comunitat Valenciana abiertas en concurrencia competitiva que encajen para iniciar actividad como persona física o autónomo con este perfil."
+     "nota": "No constan convocatorias abiertas de concurrencia competitiva registradas hoy en el radar para personas físicas o autónomos en la Comunitat Valenciana o ámbito estatal."
     },
     "extra": {
-     "picks": [],
-     "nota": "Se han descartado todas las alertas del pulso (subidas en tokens como VIRTUAL, ENA o WLD) por tratarse de operativa de trading especulativo y alta volatilidad contraria a tus preferencias de inversión."
+     "picks": [
+      {
+       "ref": "in:NMM:2026-W52",
+       "titulo": "Compras de directivos (Insiders) en Navios Maritime Partners (NMM)",
+       "resumen": "Los directivos de la naviera Navios Maritime Partners han adquirido 5,0 M$ en acciones de la propia compañía en los últimos 30 días.",
+       "por_que": "Las compras sustanciales por parte del equipo directivo con su propio patrimonio suelen ser una fuerte señal de infravaloración interna del negocio.",
+       "pasos": [
+        "Revisar los informes de transacciones de insiders de NMM.",
+        "Analizar si la cotización (91,61 USD) ofrece buen punto de entrada sin perseguir el precio."
+       ],
+       "coste": "Según importe de inversión deseado",
+       "plazo": "sin plazo",
+       "potencial": "Señales de convicción interna previa a revisiones alcistas",
+       "riesgos": [
+        "Sector transporte marítimo expuesto a ciclos económicos",
+        "Riesgo de mercado global"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Volumen invertido por directivos": "5,0 M$",
+        "Período": "Últimos 30 días",
+        "Ticker": "NMM"
+       },
+       "fuentes": [
+        "https://finance.yahoo.com/quote/NMM/insider-transactions"
+       ],
+       "enlace": "https://finance.yahoo.com/quote/NMM/insider-transactions"
+      }
+     ],
+     "nota": "Señales institucionales y de mercado alineadas con un perfil de inversión en bolsa meditado."
     }
    },
-   "descartados_por_validacion": 0
+   "descartados_por_validacion": 1
   },
   "ella": {
    "profile": {
@@ -198,7 +263,7 @@
     "start_tab": "casa"
    },
    "generatedAt": "2026-12-20T09:53:59Z",
-   "checkedAt": "2026-12-20T09:53:59Z",
+   "checkedAt": "2026-12-21T07:56:06Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -219,8 +284,8 @@
     "extra": 20
    },
    "casa": {
-    "generatedAt": "2026-12-21T05:31:34Z",
-    "checkedAt": "2026-12-21T05:31:34Z",
+    "generatedAt": "2026-12-21T07:56:06Z",
+    "checkedAt": "2026-12-21T07:56:06Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -235,30 +300,77 @@
      "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He descartado negocios que exigieran inversión en local comercial o compra masiva de inventario para centrarme exclusivamente en servicios e ideas de rápida validación desde casa con tus habilidades.",
+    "nota": "He buscado opciones con muy bajo capital inicial centradas en niños, cocina artesana y servicios digitales B2B, descartando modelos con alto inventario o locales físicos.",
     "oportunidades_locales": [
      {
-      "titulo": "Bonos Comercio Local Riba-roja de Túria",
-      "que_es": "Programa municipal de bonos compra que puedes utilizar para adquirir ingredientes o materiales promocionales en comercios de tu municipio.",
+      "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
+      "que_es": "Programa municipal de bonos para impulsar las compras en el comercio local. Puedes utilizarlo para visibilizar tus productos artesanos o colaborar con comercios adheridos.",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      },
      {
       "titulo": "Summit Emprende CV",
-      "que_es": "Encuentro del ecosistema emprendedor valenciano organizado por la Generalitat para conectar con mentorías, eventos de networking y ayudas autonómicas.",
+      "que_es": "Encuentro del ecosistema emprendedor en la Comunitat Valenciana ideal para hacer networking, conocer programas de apoyo y presentar servicios a otros profesionales.",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
-     },
-     {
-      "titulo": "Plataforma Relevo CEEI Valencia",
-      "que_es": "Iniciativa pública que conecta a nuevos emprendedores con apoyo técnico y recursos para consolidar proyectos desde casa en la provincia de Valencia.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "cc128c7bf",
+      "fecha": "2026-12-21T07:56:06Z",
+      "nueva": true,
+      "titulo": "Servicio de Redacción y Marca Personal en LinkedIn para Profesionales Inmobiliarios y de Reformas",
+      "gancho": "Gestiona los perfiles y contenidos en LinkedIn de agentes e interioristas para ayudarles a captar clientes.",
+      "que_es": "Es un servicio de consultoría y redacción B2B desde casa. Creas publicaciones, artículos y optimizas la biografía de agentes inmobiliarios, arquitectos e interioristas en LinkedIn, posicionándolos como referentes del sector sin que ellos tengan que invertir horas escribiendo.",
+      "casos": [
+       {
+        "quien": "Entrepreneur",
+        "pais": "",
+        "resultado": "I Turned a Simple Observation Into a LinkedIn-Based Side Hustle That Makes $9,000 to $12,000 a Month",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHJNalhlWXcwbFRWRFNOb0NHZ0tQWnFJWkJaRWhCR3NRaDNSVzVUTHc0MjFQVTNseXRKalM4WXBHNHp6Y1RRalVCTDBxenpRdzZ2eC1KUENFWUJfaW9CY29BZXBiZV94V0RnbXJjcHdhc19HTjBBa0lCblM2bzYweW1GTzY5V09PcVlIa24yVG5nRnVhNnlRazM5LTlJM2k2eXFFaVVFWnROdDJEVEVNLVRTQk1QMGloQjBpUjRqMmlDQjdFZEc3YVZ3VG9ONG5aR1hz?oc=5"
+       }
+      ],
+      "por_que_tu": "Utilizas tu experiencia previa en el sector inmobiliario y el diseño para ofrecer un servicio digital altamente especializado.",
+      "como_empezar": [
+       "Semana 1: Optimiza tu propio perfil de LinkedIn enfocándolo a servicios de contenido inmobiliario.",
+       "Semana 2: Prepara 3 plantillas de casos de estudio o análisis del mercado inmobiliario valenciano.",
+       "Semana 3: Contacta por mensaje privado a 20 agentes e interioristas ofreciendo una auditoría gratuita de su perfil.",
+       "Semana 4: Cierra tus primeras 2 mensualidades de servicio con clientes que buscan delegar su comunicación."
+      ],
+      "coste_inicial": "0 € - 30 € (cuenta de LinkedIn y herramientas opcionales de programación).",
+      "herramientas": [
+       "LinkedIn",
+       "Canva para carruseles visuales",
+       "ChatGPT para lluvia de ideas de contenidos"
+      ],
+      "precio": "250 € a 450 € al mes por cliente (incluye 8 a 12 publicaciones mensuales + optimización de perfil).",
+      "primeras_clientas": [
+       "Agentes inmobiliarios independientes en Valencia y la comarca del Camp de Túria.",
+       "Estudios de arquitectura o interiorismo locales que necesitan visibilidad B2B."
+      ],
+      "ingresos_posibles": "Estimación prudente: 500 € a 1.200 €/mes gestionando entre 2 y 4 clientes recurrentes.",
+      "horas_semana": "10 - 15 horas.",
+      "tramites": [
+       "Alta en autónomos (RETA) con tarifa plana / cuota cero valenciana.",
+       "Alta en IAE (epígrafe 844 o 751 servicios publicitarios/relaciones públicas).",
+       "Contratos de prestación de servicios con cláusula de confidencialidad."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Necesidad de constancia en el cierre de clientes B2B.",
+       "Ajuste de tono de voz a la personalidad de cada profesional.",
+       "Gestión de expectativas sobre el retorno a medio plazo."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "inmobiliaria",
+       "diseño"
+      ]
+     },
+     {
       "id": "cc7b27a40",
       "fecha": "2026-12-21T05:31:34Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Creación y Venta Digital de Cuentos e Ilustraciones Personalizadas para Niños",
       "gancho": "Diseña cuentos ilustrados digitales donde los más pequeños son los protagonistas de sus propias aventuras.",
       "que_es": "Creación desde casa de libritos digitales e ilustraciones personalizadas para regalo de cumpleaños o bautizos. El cliente envía la foto y nombre del niño, y tú montas el cuento usando plantillas de arte y diseño.",
@@ -2304,59 +2416,6 @@
        "diseño",
        "arte"
       ]
-     },
-     {
-      "id": "c2471cd4b",
-      "fecha": "2026-12-15T22:40:18Z",
-      "nueva": false,
-      "titulo": "Creación y Venta Digital de Cuadernos de Aprendizaje Artístico Gamificado para Niños",
-      "gancho": "Diseña guías y cuadernos interactivos de arte y manualidades imprimibles que combinan creatividad y juego.",
-      "que_es": "Creas recursos pedagógicos digitales e ilustrados (cuadernos de dibujo, retos creativos diarios y misiones de arte en familia) para descargar e imprimir en casa. Los comercializas globalmente en tiendas digitales y en formato impreso para escuelas o talleres de tu zona.",
-      "casos": [
-       {
-        "quien": "Codédex",
-        "pais": "",
-        "resultado": "Ingresos verificados en TrustMRR: 76.294 $ en 30 días",
-        "url": "https://trustmrr.com/startup/codedex"
-       }
-      ],
-      "por_que_tu": "Une tu vocación por el arte, el diseño gráfico y el sector infantil para crear un producto digital escalable que no requiere estocaje.",
-      "como_empezar": [
-       "Semana 1: Diseña tu primer paquete digital de 20 páginas de retos artísticos gamificados para niños de 5 a 10 años en Canva o Illustrator.",
-       "Semana 2: Abre tu tienda digital gratuita en Gumroad o Etsy y sube el archivo PDF en alta resolución con previsualizaciones llamativas.",
-       "Semana 3: Graba vídeos cortos mostrando a niños completando las actividades y súbelos a Instagram Reels y Pinterest.",
-       "Semana 4: Ofrece un kit de prueba gratuito a cambio del correo electrónico para crear tu lista de familias interesadas."
-      ],
-      "coste_inicial": "40 € (registro de dominio propio y pruebas de impresión en papelería local).",
-      "herramientas": [
-       "Canva o Adobe Illustrator",
-       "Gumroad / Etsy",
-       "Pinterest / Instagram",
-       "ChatGPT para ideas de guiones educativos"
-      ],
-      "precio": "8 € a 15 € por kit imprimible digital en PDF; 25 € por el paquete semestral de actividades.",
-      "primeras_clientas": [
-       "Comunidades y grupos de familias sobre educación consciente y ocio infantil en España y Latinoamérica.",
-       "Promoción directa en AMPAs y escuelas infantiles de la comarca de Camp de Túria."
-      ],
-      "ingresos_posibles": "Estimación de 300 € a 600 €/mes vendiendo entre 30 y 50 descargas al mes con crecimiento orgánico digital.",
-      "horas_semana": "8-10 horas semanales.",
-      "tramites": [
-       "Alta en Autónomos cuando los ingresos sean habituales aprovechando la tarifa reducida.",
-       "Registro de propiedad intelectual de las ilustraciones y textos creativos (Safe Creative o Registro de la Propiedad Intelectual).",
-       "Cumplimiento de la Ley de Servicios de la Sociedad de la Información (LSSI) y RGPD en la web de venta."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Copia o redistribución no autorizada del PDF digital.",
-       "Necesidad de mantener constancia en la creación de contenido en redes para atraer tráfico."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "niños",
-       "arte",
-       "diseño"
-      ]
      }
     ]
    },
@@ -2393,13 +2452,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-20T09:53:59Z",
-   "checkedAt": "2026-12-20T09:53:59Z",
+   "generatedAt": "2026-12-21T07:56:06Z",
+   "checkedAt": "2026-12-21T07:56:06Z",
    "ok": true,
    "error": null,
-   "fingerprint": "2f6d0f77039cd80f",
+   "fingerprint": "813b5538daddff3c",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -2408,101 +2467,212 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 10,
+    "startups": 9,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
     "extra": 20
    },
-   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
-   "descartado": "Discarded speculative crypto momentum tokens, high-capex AI startups, and tanker stocks trading at cyclical peak earnings without technical breakout confirmations.",
+   "resumen": "Today for you: 1 open round that fits you, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
+   "descartado": "Discarded all crypto assets (Starknet, SkyAI, Bitway, Ondo) due to high volatility and your explicit avoidance of memecoins and day trading.",
    "secciones": {
     "startups": {
-     "picks": [],
-     "nota": "Egypt lacks regulated retail equity crowdfunding platforms for individual investors. The radar deals are Spanish/EU offerings with €1,000 minimum tickets (exceeding your $1,000 maximum ticket when converted to USD) and significant currency/regulatory friction for Egyptian residents."
+     "picks": [
+      {
+       "ref": "st4",
+       "titulo": "Bono Microwd 2026",
+       "resumen": "Fixed-income bond focused on social impact lending.",
+       "por_que": "It is a regulated instrument with a clear 10% coupon, suitable for your capital and risk profile.",
+       "pasos": [
+        "Review the prospectus on Startupxplore",
+        "Verify your investor profile",
+        "Allocate capital within your $1,000 limit"
+       ],
+       "coste": "1000 USD",
+       "plazo": "2028-03-02",
+       "potencial": "10% annual return",
+       "riesgos": [
+        "Credit risk of the underlying loans",
+        "Liquidity risk",
+        "Platform dependency"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Platform": "Startupxplore",
+        "Minimum ticket": "1.000 €",
+        "Type": "bono",
+        "Closes": "2028-03-02",
+        "Funded": "22.3 %",
+        "Ticket mínimo": "1000 USD",
+        "Tipo": "Bono"
+       },
+       "fuentes": [
+        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+       ],
+       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+      }
+     ],
+     "nota": "Most equity startups listed are in the EU and carry high risk/illiquidity. I have excluded them to protect your capital. Only the Microwd bond offers a structured, lower-risk profile."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl2",
-       "titulo": "Class54 — Offline-First Exam Prep App",
-       "resumen": "A mobile edtech app providing practice test banks and simulated exams built to work fully offline to save mobile data.",
-       "por_que": "Egypt has a massive tutoring and exam-prep market (Thanaweya Amma), where students frequently need reliable study tools without burning expensive mobile data.",
+       "ref": "cl11",
+       "titulo": "HeyBreez",
+       "resumen": "Bilingual (Arabic-English) voice AI for customer service automation.",
+       "por_que": "Directly addresses the Egyptian market's need for efficient, bilingual customer support automation.",
        "pasos": [
-        "Gather past national curriculum test questions and model answers for key secondary subjects.",
-        "Build an offline-first MVP using Flutter or React Native with local SQLite storage.",
-        "Distribute through high school Facebook and Telegram study communities.",
-        "Monetize through micro-payments via Vodafone Cash or Fawry for complete answer keys."
+        "Research local demand among Egyptian BPOs",
+        "Develop a prototype using existing voice AI APIs",
+        "Test with local SMEs"
        ],
-       "coste": "$500 - $2,500 for MVP development and content digitisation",
+       "coste": "1500 - 5000 USD",
        "plazo": "sin plazo",
-       "potencial": "Recurring seasonal subscription revenue from students preparing for national exams.",
+       "potencial": "High scalability in the MENA region",
        "riesgos": [
-        "Sharp drop in revenue outside of active exam seasons",
-        "Content leakage via PDFs and social media groups",
-        "Periodic changes to official national curriculum formats"
+        "High competition from global players",
+        "Technical complexity of Arabic dialects",
+        "Customer acquisition costs"
        ],
-       "confianza": "media",
+       "confianza": "alta",
        "datos": {
         "Source": "Ideas del radar",
-        "Origin": "Nigeria",
-        "Estimated MVP cost": "$500 - $2,500",
-        "Model": "Offline-first edtech",
-        "Target users": "Egyptian secondary & university students"
+        "Origin": "UAE",
+        "Sector": "SaaS / AI"
        },
        "fuentes": [
-        "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
+        "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
        ],
-       "enlace": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
+       "enlace": "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
       },
       {
-       "ref": "cl6",
-       "titulo": "Calculate Fuel — Trip Profit Calculator for Gig Drivers",
-       "resumen": "A utility app that calculates vehicle fuel cost and net earnings before drivers accept a delivery or ride-hailing gig.",
-       "por_que": "Recent fuel price revisions in Egypt make it essential for Uber, InDrive, and delivery couriers to quickly check whether a fare is profitable before accepting it.",
+       "ref": "cl8",
+       "titulo": "Idea to Market (Vibe Coding)",
+       "resumen": "Platform to generate MVPs from natural language in Arabic.",
+       "por_que": "Lowers the barrier for non-technical founders in Egypt to build software.",
        "pasos": [
-        "Interview drivers in Cairo or Alexandria to map out average vehicle consumption and commission structures.",
-        "Build a lightweight PWA using FlutterFlow or Bubble with preset fuel prices and car models.",
-        "Share the tool inside driver WhatsApp and Facebook groups as a free utility.",
-        "Introduce premium vehicle expense tracking and local auto service sponsorships."
+        "Partner with a local technical lead",
+        "Build a wrapper around existing LLM APIs",
+        "Focus on the Arabic-speaking entrepreneur segment"
        ],
-       "coste": "$500 - $1,500 using no-code or a lightweight web app",
+       "coste": "5000 - 10000 USD",
        "plazo": "sin plazo",
-       "potencial": "High organic adoption in gig communities, monetised via freemium tools and automotive sponsorships.",
+       "potencial": "High demand for rapid prototyping",
        "riesgos": [
-        "Reluctance of gig workers to pay upfront software fees",
-        "InDrive and Uber UI/fare structure modifications",
-        "Simplicity of tool allows basic Excel alternatives"
+        "Platform dependency on AI providers",
+        "Execution risk",
+        "Market adoption"
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
-        "Origin": "Kenya",
-        "Estimated MVP cost": "$500 - $1,500",
-        "Platform": "Mobile PWA / no-code",
-        "Target market": "Ride-hailing and delivery couriers"
+        "Sector": "SaaS / Dev Tools"
        },
        "fuentes": [
-        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+        "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
        ],
-       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+       "enlace": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
       }
      ],
-     "nota": "Selected two lean software concepts with proven demand in emerging markets that solve acute local pain points (expensive mobile data and volatile fuel costs) well within your budget."
+     "nota": "These models are proven in the MENA region and have high relevance for the Egyptian market."
     },
     "accion": {
      "picks": [],
-     "nota": "No actionable breakout setups today. The radar is dominated by tanker and marine shipping companies (STNG, LPG, TNK, INSW, TRMD) that appear cheap by P/E but carry high cyclical peak-earnings risk, while the broad market (SPY) remains below its 200-day moving average."
+     "nota": "Energy shipping stocks are currently undervalued relative to their cash flow, but they are cyclical. Do not over-allocate."
     },
     "extra": {
-     "picks": [],
-     "nota": "All current pulse opportunities consist of speculative crypto day-trading spikes and local Spanish regional subsidies, both of which conflict directly with your preferences."
+     "picks": [
+      {
+       "ref": "in:NMM:2026-W52",
+       "titulo": "Insider Buying in NMM",
+       "resumen": "Significant insider buying in Navios Maritime Partners.",
+       "por_que": "Insider confidence is a strong signal of potential future performance.",
+       "pasos": [
+        "Review NMM's latest quarterly report",
+        "Compare with other shipping sector peers"
+       ],
+       "coste": "Variable",
+       "plazo": "sin plazo",
+       "potencial": "Long-term value appreciation",
+       "riesgos": [
+        "Sector-specific downturns",
+        "Management alignment risk"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Señal": "Insider buying"
+       },
+       "fuentes": [
+        "https://finance.yahoo.com/quote/NMM/insider-transactions"
+       ],
+       "enlace": "https://finance.yahoo.com/quote/NMM/insider-transactions"
+      }
+     ],
+     "nota": "Only one extra opportunity selected; avoid the crypto volatility mentioned in the pulse."
     }
    },
-   "descartados_por_validacion": 0
+   "descartados_por_validacion": 1
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 0,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 64,
+    "sin_relacion": 38,
+    "directa": 7,
+    "no_para_ti": 10,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2520,6 +2690,12 @@
    "ok": true,
    "n": 21,
    "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
