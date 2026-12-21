@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:31:34Z",
+ "generatedAt": "2026-12-21T10:56:51Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -125,14 +125,14 @@
    "hasManual": true
   },
   {
-   "id": "web-lidl-es",
-   "name": "Miniimpresora Tronic 14,99 € (Lidl)",
-   "category": "ia_tecnologia",
-   "score": 50,
-   "adjustedScore": 50,
-   "risk": "medio",
-   "officialUrl": "https://www.lidl.es",
-   "minEntry": 14.99,
+   "id": "web-icex-es",
+   "name": "Rising Up in Spain",
+   "category": "startups",
+   "score": 57,
+   "adjustedScore": 57,
+   "risk": "bajo",
+   "officialUrl": "https://www.icex.es/es/todos-nuestros-servicios/programas-y-servicios-de-apoyo/rising-up-in-spain",
+   "minEntry": 0,
    "canLoseAll": false,
    "checks": {
     "nota": false,
@@ -150,17 +150,17 @@
     "Nota del radar de 70/100 o más",
     "Vía clara y legal para ganar dinero"
    ],
-   "hasManual": false
+   "hasManual": true
   },
   {
-   "id": "web-rayneo-com",
-   "name": "Gafas AR/XR RayNeo GT (oferta 279 €)",
+   "id": "web-lidl-es",
+   "name": "Miniimpresora Tronic 14,99 € (Lidl)",
    "category": "ia_tecnologia",
-   "score": 49,
-   "adjustedScore": 49,
+   "score": 50,
+   "adjustedScore": 50,
    "risk": "medio",
-   "officialUrl": "https://www.rayneo.com/",
-   "minEntry": 279,
+   "officialUrl": "https://www.lidl.es",
+   "minEntry": 14.99,
    "canLoseAll": false,
    "checks": {
     "nota": false,
@@ -311,21 +311,61 @@
   },
   "web-icex-es": {
    "segundaOpinion": {
-    "veredicto": "dudosa",
-    "motivo": "Los costes de participación no están especificados, por lo que no se puede confirmar si se ajusta al presupuesto máximo de 2000 €",
-    "contradicciones": [
-     "La ficha indica costos máximos de 0 € pero también señala que los costes dependen de cada acción y no se especifican"
-    ]
+    "veredicto": "confirmada",
+    "motivo": "Programa activo con soporte gratuito y sin costes de participación",
+    "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "El programa ofrece apoyo institucional y acceso a eventos, pero no genera ingresos directos; el beneficio es indirecto a través de oportunidades de negocio."
+    "explicacion": "El programa no ofrece recompensas monetarias; el beneficio es el acceso a redes y apoyo para crecer"
    },
+   "resumen": "Programa de ICEX que ayuda a startups internacionales a establecerse en España mediante asesoramiento, formación y networking, sin coste de participación.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar que la startup cumpla con los requisitos de ICEX (startup internacional, con potencial de crecimiento)",
+    "Revisar la convocatoria actual y fechas de aplicación",
+    "Confirmar que la empresa no necesita financiamiento externo para participar"
+   ],
+   "pasos": [
+    {
+     "titulo": "Visitar la página oficial",
+     "detalle": "Acceder a https://www.icex.es/es/todos-nuestros-servicios/programas-y-servicios-de-apoyo/rising-up-in-spain y leer requisitos",
+     "tiempo": "1 hora"
+    },
+    {
+     "titulo": "Completar formulario de solicitud",
+     "detalle": "Rellenar el formulario disponible en la convocatoria",
+     "tiempo": "2 horas"
+    },
+    {
+     "titulo": "Esperar selección",
+     "detalle": "Esperar la fase de selección y, si se es aceptado, participar en las actividades del programa",
+     "tiempo": "1‑2 meses"
+    },
+    {
+     "titulo": "Aprovechar recursos",
+     "detalle": "Participar activamente en las sesiones de networking, formación y asesoramiento",
+     "tiempo": "varios meses de seguimiento"
+    }
+   ],
+   "planDeSalida": "No hay salida financiera directa; la salida se produce si la startup logra atraer inversión o crecer y vender tras el periodo de internacionalización.",
+   "senalesDeAlarma": [
+    "No ser seleccionado",
+    "Falta de recursos internos para aprovechar el programa",
+    "Cambios en la política de ICEX que reduzcan apoyo"
+   ],
+   "erroresTipicos": [
+    "No preparar un plan de negocio sólido antes de aplicar",
+    "No aprovechar las sesiones de networking",
+    "No seguir el programa de forma activa"
+   ],
+   "fiscalidad": "Como residente en España, los ingresos generados por la internacionalización no se gravan directamente por el programa; cualquier ingreso futuro se declara en IRPF. Se recomienda consultar con un asesor fiscal.",
+   "tiempoNecesario": "dedicación total estimada de 3‑6 meses de trabajo activo, más seguimiento continuo",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": true,
-   "generadoEn": "2026-12-19T09:29:04Z",
-   "fichaScore": 68
+   "generadoEn": "2026-12-21T10:56:57Z",
+   "fichaScore": 57
   },
   "web-sodercan-es": {
    "segundaOpinion": {
@@ -575,12 +615,14 @@
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-21T00:31:34Z",
+  "at": "2026-12-21T10:56:57Z",
   "status": 200
  }
 }
