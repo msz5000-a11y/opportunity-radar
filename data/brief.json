@@ -1,10 +1,10 @@
 {
  "version": 2,
  "generatedAt": "2026-12-22T19:35:59Z",
- "checkedAt": "2026-12-22T19:35:59Z",
- "attemptedAt": "2026-12-22T19:35:59Z",
+ "checkedAt": "2026-12-22T23:00:49Z",
+ "attemptedAt": "2026-12-22T23:00:49Z",
  "spend": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "usd": 0.0
  },
  "profiles": {
@@ -187,22 +187,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-22T19:35:59Z",
-    "checkedAt": "2026-12-22T19:35:59Z",
+    "checkedAt": "2026-12-22T23:00:49Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.8-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "Se han descartado ideas anteriores como repostería tradicional, batch cooking, kits de fiestas infantiles y home staging genérico para priorizar modelos de suscripción postal sin pantallas, producto gourmet seco de alta caducidad y servicios B2B para agencias inmobiliarias locales.",
+    "nota": "He descartado ideas de venta de comida preparada a gran escala por la complejidad de la normativa sanitaria en España, enfocándome en servicios creativos y digitales que requieren menos trámites iniciales.",
     "oportunidades_locales": [
      {
       "titulo": "Plataforma Relevo de la Generalitat y CEEI Valencia para emprendedores",
@@ -225,7 +225,7 @@
      {
       "id": "ccfd916e0",
       "fecha": "2026-12-22T19:35:59Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Granola gourmet artesana de autor con frutos secos locales y venta online",
       "gancho": "Bolsas de granola prémium horneada a fuego lento con almendra valenciana para desayunos saludables y cestas de regalo.",
       "que_es": "Elaboras mezclas exclusivas de granola artesanal sin azúcares refinados, usando ingredientes mediterráneos como almendra Marcona, miel de azahar local, copos de avena integrales y especias. La vendes online en bolsas compostables con un diseño prémium y en paquetes degustación para cafeterías de especialidad y hoteles boutique de la zona.",
@@ -279,7 +279,7 @@
      {
       "id": "c71ba22b3",
       "fecha": "2026-12-22T19:35:59Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de retratos artísticos de casas para regalos de cierre de agencias inmobiliarias",
       "gancho": "Ilustraciones personalizadas y enmarcadas de la nueva vivienda que los agentes regalan a los compradores el día de la firma.",
       "que_es": "Ofreces a inmobiliarias locales y agentes independientes un servicio B2B de retratos ilustrados de fachadas y chalés ('Home Portraits'). Transformas fotos de la vivienda vendida en acuarelas digitales o láminas artísticas elegantes, listas para enmarcar con una dedicatoria personalizada, resolviendo el dilema del agente sobre qué regalar a los clientes para conseguir recomendaciones.",
@@ -2509,7 +2509,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 21,
+   "n": 19,
    "err": null
   }
  },
