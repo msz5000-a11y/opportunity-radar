@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-21T23:50:50Z",
- "checkedAt": "2026-12-22T05:06:06Z",
- "attemptedAt": "2026-12-22T05:06:06Z",
+ "generatedAt": "2026-12-22T06:40:29Z",
+ "checkedAt": "2026-12-22T06:40:29Z",
+ "attemptedAt": "2026-12-22T06:40:29Z",
  "spend": {
   "date": "2026-12-22",
   "usd": 0.0
@@ -33,13 +33,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-21T07:56:06Z",
-   "checkedAt": "2026-12-21T07:56:06Z",
+   "generatedAt": "2026-12-22T06:40:29Z",
+   "checkedAt": "2026-12-22T06:40:29Z",
    "ok": true,
    "error": null,
-   "fingerprint": "24f4e3e081bd0fd6",
+   "fingerprint": "9295b94a967c33bb",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.8-flash",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -52,193 +52,95 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 20
+    "extra": 12
    },
-   "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
-   "descartado": "Se han descartado movimientos especulativos en criptomonedas (STRK, SKYAI, BTW) por exceder la tolerancia de riesgo y requerir trading activo, así como startups en plataformas sin regulación aplicable.",
+   "resumen": "Hoy para ti: ninguna ronda que encaje, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
+   "descartado": "Descartadas todas las acciones del radar por ser trampas de valor en cíclicas navieras con el mercado en corrección, y las startups por exigir un ticket mínimo del 50 % de tu patrimonio.",
    "secciones": {
     "startups": {
-     "picks": [
-      {
-       "ref": "st4",
-       "titulo": "Bono Microwd 2026 (Startupxplore)",
-       "resumen": "Emisión de renta fija (bono) al 10 % de interés anual respaldada por microcréditos con impacto social en Latinoamérica.",
-       "por_que": "Ofrece un rendimiento prefijado del 10 % en una plataforma regulada (Startupxplore) ajustándose exactamente a tu ticket máximo de 1.000 €.",
-       "pasos": [
-        "Registrarse y verificar identidad en Startupxplore desde el navegador del móvil.",
-        "Revisar el folleto informativo y los términos del bono de Microwd.",
-        "Suscribir el importe deseado (mínimo 1.000 €).",
-        "Cobrar los intereses periódicos según las condiciones del bono."
-       ],
-       "coste": "1.000 €",
-       "plazo": "2028-03-02",
-       "potencial": "Cupón anual del 10 % de rentabilidad en renta fija",
-       "riesgos": [
-        "Riesgo de impago de la cartera de microcréditos",
-        "Falta de liquidez antes del vencimiento del bono",
-        "Riesgo operativo de la entidad emisora"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Plataforma": "Startupxplore",
-        "Ticket mínimo": "1.000 €",
-        "Tipo": "bono",
-        "Cierre": "2028-03-02",
-        "Completado": "22.3 %",
-        "Tipo de activo": "Bono (Renta Fija)",
-        "Cupón anual": "10 %"
-       },
-       "fuentes": [
-        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-       ],
-       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-      },
-      {
-       "ref": "st7",
-       "titulo": "MSInsight (Capital Cell)",
-       "resumen": "Plataforma de diagnóstico de precisión mediante IA para identificar pacientes con cáncer aptos para inmunoterapia.",
-       "por_que": "Permite entrar en el sector biomédico/IA con valoración previa ajustada (4.6 M€) a través de una PFP autorizada por la CNMV.",
-       "pasos": [
-        "Crear cuenta en Capital Cell y completar la acreditación.",
-        "Estudiar la presentación clínica y previsiones de salida (2029).",
-        "Realizar la aportación con tarjeta o transferencia móvil."
-       ],
-       "coste": "1.000 €",
-       "plazo": "quedan 54 días",
-       "potencial": "Multiplicador del capital en caso de venta a multinacional diagnóstica en 2029",
-       "riesgos": [
-        "Riesgo de iliquidez total (startup early-stage)",
-        "Dependencia de validación reglamentaria en salud",
-        "Dilución en futuras rondas de financiación"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Plataforma": "Capital Cell",
-        "Ticket mínimo": "1.000 €",
-        "Tipo": "acciones",
-        "Cierre": "quedan 54 días",
-        "Completado": "65.5 %",
-        "Sector": "Diagnóstico / IA",
-        "Valoración pre-money": "4,6 M€"
-       },
-       "fuentes": [
-        "https://capitalcell.com/campaign/msinsight/"
-       ],
-       "enlace": "https://capitalcell.com/campaign/msinsight/"
-      }
-     ],
-     "nota": "Rondas seleccionadas exclusivamente en plataformas españolas reguladas por la CNMV con ticket de entrada accesible para tu capital."
+     "picks": [],
+     "nota": "Descartadas todas. Las rondas abiertas reguladas (Capital Cell y Startupxplore) exigen un ticket mínimo de 1.000 €, lo que supondría comprometer el 50 % de tu capital total (2.000 €) en un único activo ilíquido y de alto riesgo, incompatible con un perfil de riesgo medio."
     },
     "clonar": {
      "picks": [
       {
        "ref": "cl18",
-       "titulo": "Agencia / SaaS de Optimización para Motores de IA (AEO)",
-       "resumen": "Servicio de auditoría y posicionamiento de marcas para lograr ser recomendados en ChatGPT, Perplexity y Gemini.",
-       "por_que": "Basado en el éxito verificado de AEO Engine (225k $/mes). En España apenas existen agencias especializadas en AEO para pymes y marcas locales.",
+       "titulo": "Agencia de AEO (Optimización para respuestas en Inteligencia Artificial)",
+       "resumen": "Servicio que audita y posiciona a marcas y negocios locales para que aparezcan recomendados cuando los usuarios consultan en ChatGPT, Perplexity o Google AI.",
+       "por_que": "AEO Engine factura más de 220.000 $/mes en EE. UU. En España casi ninguna pyme sabe cómo auditar su presencia en IA y puedes gestionarlo íntegramente desde el móvil testeando prompts.",
        "pasos": [
-        "Crear una oferta sencilla de auditoría AEO para pymes locales usando herramientas sin código (Make/n8n) e IA.",
-        "Lanzar una landing page en Carrd o Framer desde el móvil para captar los primeros clientes.",
-        "Ejecutar los análisis consultando las respuestas de las principales IAs sobre cada cliente.",
-        "Subcontratar desarrollos específicos a un freelance en Fiverr o Workana si hace falta automatizar."
+        "Prueba consultas de servicios en ChatGPT y Perplexity sobre negocios de Valencia para detectar ausencias.",
+        "Prepara informes sencillos en PDF desde el móvil mostrando a los dueños qué dice la IA de ellos.",
+        "Ofrece optimizar sus menciones en directorios y notas de prensa para que la IA los cite.",
+        "Cobra una cuota mensual o por auditoría de presencia."
        ],
-       "coste": "300 - 800 € (dominio, herramientas no-code y pequeñas pruebas de captación)",
+       "coste": "0 € - 50 € (suscripción a herramientas de IA en el móvil)",
        "plazo": "sin plazo",
-       "potencial": "Ingresos recurrentes cobrando 150-500 €/mes por cliente en España",
+       "potencial": "Ingresos recurrentes cobrando entre 150 € y 300 € al mes por cliente pyme",
        "riesgos": [
-        "Cambios de algoritmos en los modelos de lenguaje (LLMs)",
-        "Necesidad de esfuerzo comercial para educar al cliente local",
-        "Competencia creciente de agencias SEO tradicionales"
+        "Los algoritmos de recomendación de los LLM cambian constantemente.",
+        "Dificultad inicial para que las pymes tradicionales entiendan el valor del AEO frente al SEO clásico."
        ],
-       "confianza": "alta",
+       "confianza": "media",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "225.553 $",
-        "Referencia internacional": "AEO Engine ($194k MRR)",
-        "Dificultad técnica": "Baja (ejecución no-code + IA)",
-        "Mercado objetivo": "Pymes y e-commerce en España"
+        "Ingresos 30 días": "224.055 $",
+        "Tracción del modelo original": "224.055 $ facturados en 30 días",
+        "Dificultad técnica": "Baja (sin código, solo móvil)"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/aeo-engine"
+        "https://trustmrr.com/startup/aeo-engine",
+        "https://www.ycombinator.com/companies/mogura"
        ],
        "enlace": "https://trustmrr.com/startup/aeo-engine"
       },
       {
-       "ref": "cl16",
-       "titulo": "Servicio de Prospección Automatizada por DM de Instagram",
-       "resumen": "Plataforma o servicio gestionado para enviar secuencias de mensajes de prospección automatizada en Instagram a clientes potenciales.",
-       "por_que": "Replica InstaDM ($2.5k ingresos, +399 % crecimiento). Negocios locales y agencias en España demandan captar clientes directos sin dedicar horas al móvil.",
+       "ref": "cl4",
+       "titulo": "Canales temáticos automatizados con personajes IA (Modelo Fly Media)",
+       "resumen": "Creación de canales en TikTok, Reels y YouTube Shorts protagonizados por avatares generados por IA que cuentan historias o divulgan curiosidades.",
+       "por_que": "Fly Media levantó 10 M$ con casi 2.000 millones de visitas. No necesitas ordenador ni cámara: se gestiona con apps móviles de generación de vídeo, voz y edición rápida.",
        "pasos": [
-        "Diseñar secuencias de prospección utilizando herramientas como ManyChat o flujos no-code sobre la API de Instagram.",
-        "Ofrecer el paquete a agencias de marketing o negocios locales como servicio gestionado.",
-        "Cobrar una tarifa fija mensual por la configuración y mantenimiento."
+        "Elige un nicho con alta retención (historias virales, curiosidades históricas o finanzas básicas).",
+        "Genera guiones y avatares con apps móviles de IA (ChatGPT, ElevenLabs y CapCut).",
+        "Publica 1-2 vídeos verticales al día para medir tracción de audiencia.",
+        "Monetiza con fondos de creadores, colaboraciones con marcas locales o afiliación."
        ],
-       "coste": "200 - 500 €",
+       "coste": "0 € - 40 € al mes en suscripciones de apps móviles",
        "plazo": "sin plazo",
-       "potencial": "Cobro recurrente de 200 a 400 € al mes por cliente",
+       "potencial": "Monetización orgánica a partir de los 10.000 seguidores en redes sociales",
        "riesgos": [
-        "Restricciones de políticas de spam en plataformas de Meta",
-        "Cambios en las APIs oficiales de red social",
-        "Fidelización de clientes según la conversión de ventas"
+        "Dependencia de los cambios de algoritmo y políticas de contenido IA en TikTok y Meta.",
+        "Saturación de contenido de baja calidad si los guiones no son originales."
        ],
        "confianza": "media",
        "datos": {
-        "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "2.550 $",
-        "Modelo original": "InstaDM",
-        "Ejecución": "No-code (ManyChat / Make)",
-        "Inversión inicial": "Muy baja"
+        "Fuente": "Ideas del radar",
+        "País de origen": "Brasil",
+        "Tracción del modelo original": "10 M$ de financiación y >5,8 M de seguidores",
+        "Dificultad técnica": "Nula (solo apps móviles)"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/instadm"
+        "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
        ],
-       "enlace": "https://trustmrr.com/startup/instadm"
+       "enlace": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
       }
      ],
-     "nota": "Propuestas validadas comercialmente fuera que puedes operar con herramientas no-code y coordinación desde el móvil."
+     "nota": "Ideas filtradas para ejecutar sin programar y sin ordenador, aprovechando herramientas móviles gratuitas o de bajo coste."
     },
     "accion": {
      "picks": [],
-     "nota": "Es una empresa del sector naviero cíclico; respeta estrictamente la gestión de riesgo con el stop loss configurado."
+     "nota": "Descartadas todas. El S&P 500 cotiza por debajo de su media de 200 sesiones (modo sin riesgo). Además, las acciones filtradas (STNG, LPG, TNK, TRMD) pertenecen al sector naviero/petrolero cíclico: sus PER bajos (3-4x) coinciden con picos de ciclo y presentan alto riesgo de trampa de valor."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No constan convocatorias abiertas de concurrencia competitiva registradas hoy en el radar para personas físicas o autónomos en la Comunitat Valenciana o ámbito estatal."
+     "nota": "La Base de Datos Nacional de Subvenciones no registra hoy convocatorias competitivas activas para emprendedores o personas físicas en la Comunitat Valenciana que encajen con tu perfil."
     },
     "extra": {
-     "picks": [
-      {
-       "ref": "in:NMM:2026-W52",
-       "titulo": "Compras de directivos (Insiders) en Navios Maritime Partners (NMM)",
-       "resumen": "Los directivos de la naviera Navios Maritime Partners han adquirido 5,0 M$ en acciones de la propia compañía en los últimos 30 días.",
-       "por_que": "Las compras sustanciales por parte del equipo directivo con su propio patrimonio suelen ser una fuerte señal de infravaloración interna del negocio.",
-       "pasos": [
-        "Revisar los informes de transacciones de insiders de NMM.",
-        "Analizar si la cotización (91,61 USD) ofrece buen punto de entrada sin perseguir el precio."
-       ],
-       "coste": "Según importe de inversión deseado",
-       "plazo": "sin plazo",
-       "potencial": "Señales de convicción interna previa a revisiones alcistas",
-       "riesgos": [
-        "Sector transporte marítimo expuesto a ciclos económicos",
-        "Riesgo de mercado global"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Volumen invertido por directivos": "5,0 M$",
-        "Período": "Últimos 30 días",
-        "Ticker": "NMM"
-       },
-       "fuentes": [
-        "https://finance.yahoo.com/quote/NMM/insider-transactions"
-       ],
-       "enlace": "https://finance.yahoo.com/quote/NMM/insider-transactions"
-      }
-     ],
-     "nota": "Señales institucionales y de mercado alineadas con un perfil de inversión en bolsa meditado."
+     "picks": [],
+     "nota": "Las alertas del pulso corresponden a caídas bruscas de criptomonedas (ONDO, Bitway) o movimientos intradía volátiles, excluidos expresamente por tu tolerancia al riesgo."
     }
    },
-   "descartados_por_validacion": 1
+   "descartados_por_validacion": 0
   },
   "ella": {
    "profile": {
@@ -262,13 +164,13 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-20T09:53:59Z",
-   "checkedAt": "2026-12-21T07:56:06Z",
+   "generatedAt": "2026-12-22T06:40:29Z",
+   "checkedAt": "2026-12-22T06:40:29Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -277,11 +179,11 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 10,
+    "startups": 9,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 20
+    "extra": 12
    },
    "casa": {
     "generatedAt": "2026-12-21T23:50:50Z",
@@ -2420,11 +2322,11 @@
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "Se han omitido las demás categorías por no estar solicitadas en tu perfil y no se añaden ayudas genéricas al no haber convocatorias activas comprobadas.",
+   "descartado": "He descartado todas las secciones excepto ayudas por tu petición expresa y no he incluido ninguna ayuda al no haber convocatorias vigentes que cumplan los requisitos.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "No constan convocatorias abiertas en este momento en el radar de la BDNS dirigidas a personas físicas o nuevo emprendimiento en tu municipio o comunidad autónoma."
+     "nota": "Actualmente no hay convocatorias abiertas en la BDNS para autónomos o emprendedores en la Comunitat Valenciana que encajen con tu perfil. Te recomiendo revisar el portal 'GVA Emprende' a partir de enero de 2027 para las nuevas líneas del IVACE."
     }
    },
    "descartados_por_validacion": 0
@@ -2452,11 +2354,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-21T07:56:06Z",
-   "checkedAt": "2026-12-21T07:56:06Z",
+   "generatedAt": "2026-12-22T06:40:29Z",
+   "checkedAt": "2026-12-22T06:40:29Z",
    "ok": true,
    "error": null,
-   "fingerprint": "813b5538daddff3c",
+   "fingerprint": "d1177f447e1369c8",
    "provider": "gemini",
    "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
@@ -2471,74 +2373,42 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 20
+    "extra": 12
    },
-   "resumen": "Today for you: 1 open round that fits you, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
-   "descartado": "Discarded all crypto assets (Starknet, SkyAI, Bitway, Ondo) due to high volatility and your explicit avoidance of memecoins and day trading.",
+   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
+   "descartado": "Discarded all crypto trading opportunities (ONDO, Bitway) due to high volatility and your 'avoid' list regarding day trading.",
    "secciones": {
     "startups": {
-     "picks": [
-      {
-       "ref": "st4",
-       "titulo": "Bono Microwd 2026",
-       "resumen": "Fixed-income bond focused on social impact lending.",
-       "por_que": "It is a regulated instrument with a clear 10% coupon, suitable for your capital and risk profile.",
-       "pasos": [
-        "Review the prospectus on Startupxplore",
-        "Verify your investor profile",
-        "Allocate capital within your $1,000 limit"
-       ],
-       "coste": "1000 USD",
-       "plazo": "2028-03-02",
-       "potencial": "10% annual return",
-       "riesgos": [
-        "Credit risk of the underlying loans",
-        "Liquidity risk",
-        "Platform dependency"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Platform": "Startupxplore",
-        "Minimum ticket": "1.000 €",
-        "Type": "bono",
-        "Closes": "2028-03-02",
-        "Funded": "22.3 %",
-        "Ticket mínimo": "1000 USD",
-        "Tipo": "Bono"
-       },
-       "fuentes": [
-        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-       ],
-       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-      }
-     ],
-     "nota": "Most equity startups listed are in the EU and carry high risk/illiquidity. I have excluded them to protect your capital. Only the Microwd bond offers a structured, lower-risk profile."
+     "picks": [],
+     "nota": "No startups found in regulated platforms that meet your criteria. Most listed platforms are EU-based and lack specific regulatory alignment for Egyptian retail investors."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl11",
-       "titulo": "HeyBreez",
-       "resumen": "Bilingual (Arabic-English) voice AI for customer service automation.",
-       "por_que": "Directly addresses the Egyptian market's need for efficient, bilingual customer support automation.",
+       "ref": "cl12",
+       "titulo": "HeyBreez (Voice AI for Customer Service)",
+       "resumen": "Bilingual (Arabic-English) voice AI platform automating customer service calls.",
+       "por_que": "High relevance for the Egyptian market where Arabic-English bilingual support is critical for enterprise efficiency.",
        "pasos": [
-        "Research local demand among Egyptian BPOs",
-        "Develop a prototype using existing voice AI APIs",
-        "Test with local SMEs"
+        "Validate demand with local SMEs or call centers.",
+        "Build a prototype using existing Voice AI APIs (e.g., OpenAI, ElevenLabs).",
+        "Focus on a specific niche like e-commerce or logistics support.",
+        "Market as a cost-saving tool for high-volume call centers."
        ],
-       "coste": "1500 - 5000 USD",
+       "coste": "1000 - 5000 USD",
        "plazo": "sin plazo",
-       "potencial": "High scalability in the MENA region",
+       "potencial": "High; solves a major operational pain point in Egypt.",
        "riesgos": [
-        "High competition from global players",
-        "Technical complexity of Arabic dialects",
-        "Customer acquisition costs"
+        "High competition from global players.",
+        "Technical complexity of Arabic dialect processing.",
+        "Customer acquisition costs."
        ],
        "confianza": "alta",
        "datos": {
         "Source": "Ideas del radar",
         "Origin": "UAE",
-        "Sector": "SaaS / AI"
+        "Sector": "SaaS / AI",
+        "MVP Cost": "1000-5000 USD"
        },
        "fuentes": [
         "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
@@ -2546,27 +2416,29 @@
        "enlace": "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
       },
       {
-       "ref": "cl8",
-       "titulo": "Idea to Market (Vibe Coding)",
-       "resumen": "Platform to generate MVPs from natural language in Arabic.",
-       "por_que": "Lowers the barrier for non-technical founders in Egypt to build software.",
+       "ref": "cl9",
+       "titulo": "Idea to Market (Vibe Coding Platform)",
+       "resumen": "Platform that generates MVPs from natural language prompts (Arabic/English).",
+       "por_que": "Empowers local non-technical entrepreneurs in Egypt to build software, lowering the barrier to entry.",
        "pasos": [
-        "Partner with a local technical lead",
-        "Build a wrapper around existing LLM APIs",
-        "Focus on the Arabic-speaking entrepreneur segment"
+        "Partner with local developers to build a wrapper around existing LLMs.",
+        "Create a simple UI for prompt-to-code generation.",
+        "Market to local university students and early-stage founders.",
+        "Monetize via subscription or per-project fee."
        ],
-       "coste": "5000 - 10000 USD",
+       "coste": "10000 - 60000 USD",
        "plazo": "sin plazo",
-       "potencial": "High demand for rapid prototyping",
+       "potencial": "High; taps into the growing digital entrepreneurship ecosystem.",
        "riesgos": [
-        "Platform dependency on AI providers",
-        "Execution risk",
-        "Market adoption"
+        "High development costs.",
+        "Dependency on underlying AI model performance.",
+        "Market saturation."
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
-        "Sector": "SaaS / Dev Tools"
+        "Sector": "SaaS / DevTools",
+        "MVP Cost": "10000-60000 USD"
        },
        "fuentes": [
         "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
@@ -2574,64 +2446,124 @@
        "enlace": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
       }
      ],
-     "nota": "These models are proven in the MENA region and have high relevance for the Egyptian market."
+     "nota": "Cloning these models requires a focus on localizing the language and payment infrastructure."
     },
     "accion": {
      "picks": [],
-     "nota": "Energy shipping stocks are currently undervalued relative to their cash flow, but they are cyclical. Do not over-allocate."
+     "nota": "Energy shipping stocks are cyclical; do not over-allocate."
     },
     "extra": {
      "picks": [
       {
-       "ref": "in:NMM:2026-W52",
-       "titulo": "Insider Buying in NMM",
-       "resumen": "Significant insider buying in Navios Maritime Partners.",
-       "por_que": "Insider confidence is a strong signal of potential future performance.",
+       "ref": "n:b3d4c26ccc21",
+       "titulo": "Gate.io Security Reimbursement",
+       "resumen": "Reimbursement program for losses in old wallet approvals.",
+       "por_que": "If you have historical crypto losses, this is a direct way to recover capital without new investment.",
        "pasos": [
-        "Review NMM's latest quarterly report",
-        "Compare with other shipping sector peers"
+        "Check if your past wallet activity qualifies.",
+        "Follow official instructions on Gate.io.",
+        "Do not share private keys with anyone."
        ],
-       "coste": "Variable",
+       "coste": "0 USD",
        "plazo": "sin plazo",
-       "potencial": "Long-term value appreciation",
+       "potencial": "Recovery of lost funds.",
        "riesgos": [
-        "Sector-specific downturns",
-        "Management alignment risk"
+        "Phishing scams mimicking official programs.",
+        "Eligibility criteria."
        ],
        "confianza": "media",
        "datos": {
-        "Señal": "Insider buying"
+        "Type": "Recovery"
        },
        "fuentes": [
-        "https://finance.yahoo.com/quote/NMM/insider-transactions"
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUllwZGo5ekdyYTNYR1FaWWlRU25qTlFnMGlGanE0ckI3MUpkZGpMNmtUak9ma0lYdm9Bd3FBNGJIR3FlaGpqMjVMTWdiWXhDaHc0WEF4TVhsbmVwNnFENkZoR1lPQkpFTnIxSlJmVGJzTTdJZUlrVG1BN2dzYndPTkItZkU4bnRiR2QwcFE2RVd5RjI0RTA0?oc=5"
        ],
-       "enlace": "https://finance.yahoo.com/quote/NMM/insider-transactions"
+       "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUllwZGo5ekdyYTNYR1FaWWlRU25qTlFnMGlGanE0ckI3MUpkZGpMNmtUak9ma0lYdm9Bd3FBNGJIR3FlaGpqMjVMTWdiWXhDaHc0WEF4TVhsbmVwNnFENkZoR1lPQkpFTnIxSlJmVGJzTTdJZUlrVG1BN2dzYndPTkItZkU4bnRiR2QwcFE2RVd5RjI0RTA0?oc=5"
       }
      ],
-     "nota": "Only one extra opportunity selected; avoid the crypto volatility mentioned in the pulse."
+     "nota": "Ignore the ONDO/crypto volatility; it is too speculative for your risk profile."
     }
    },
    "descartados_por_validacion": 1
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 0,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 53,
+    "sin_relacion": 34,
+    "directa": 7,
+    "no_para_ti": 7,
+    "cerradas": 5,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
    "err": null,
    "filtro": {
-    "encontradas": 65,
-    "sin_relacion": 38,
-    "directa": 8,
-    "no_para_ti": 8,
-    "cerradas": 7,
+    "encontradas": 53,
+    "sin_relacion": 34,
+    "directa": 7,
+    "no_para_ti": 7,
+    "cerradas": 5,
     "abiertas": 0
    }
   },
-  "casa_historias_ella": {
+  "ayudas_eg": {
    "ok": true,
-   "n": 21,
-   "err": null
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
