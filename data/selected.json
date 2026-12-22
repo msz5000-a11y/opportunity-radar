@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T10:32:59Z",
+ "generatedAt": "2026-12-22T19:32:45Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 159,
+ "studied": 161,
  "selected": [],
  "nearMisses": [
   {
@@ -98,33 +98,6 @@
    "hasManual": true
   },
   {
-   "id": "web-traderepublic-com",
-   "name": "Cuenta Conjunta Trade Republic 2,53% TAE",
-   "category": "lanzamientos",
-   "score": 68,
-   "adjustedScore": 68,
-   "risk": "medio",
-   "officialUrl": "https://traderepublic.com/es-es",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": true,
-    "vigente": true
-   },
-   "passed": 8,
-   "failed": [
-    "Nota del radar de 70/100 o más"
-   ],
-   "hasManual": true
-  },
-  {
    "id": "web-sodercan-es",
    "name": "Xtela – Programa de retos tecnológicos para startups de Cantabria",
    "category": "startups",
@@ -148,6 +121,34 @@
    "passed": 8,
    "failed": [
     "Nota del radar de 70/100 o más"
+   ],
+   "hasManual": true
+  },
+  {
+   "id": "web-cardano-org",
+   "name": "Retiro de delegación de EMURGO y Yoroi en Cardano",
+   "category": "cripto",
+   "score": 59,
+   "adjustedScore": 59,
+   "risk": "bajo",
+   "officialUrl": "https://cardano.org",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
    ],
    "hasManual": true
   },
@@ -181,76 +182,6 @@
   }
  ],
  "manuals": {
-  "web-traderepublic-com": {
-   "segundaOpinion": {
-    "veredicto": "confirmada",
-    "motivo": "Producto regulado, sin comisiones y disponible para residentes en España",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": true,
-    "explicacion": "Depositar fondos y ganar 2,53 % TAE sin comisiones"
-   },
-   "resumen": "Cuenta conjunta gratuita de Trade Republic con 2,53 % TAE sin comisiones, disponible en España.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar disponibilidad en España",
-    "Confirmar registro en CNMV",
-    "Revisar que no haya comisiones ocultas",
-    "Comprobar que el TAE es variable",
-    "Asegurarse de cumplir requisitos de verificación de identidad"
-   ],
-   "pasos": [
-    {
-     "titulo": "Acceder a la web",
-     "detalle": "Abrir https://traderepublic.com/es-es",
-     "tiempo": "5 min"
-    },
-    {
-     "titulo": "Registrarse",
-     "detalle": "Crear cuenta con correo y datos personales",
-     "tiempo": "10 min"
-    },
-    {
-     "titulo": "Verificar identidad",
-     "detalle": "Subir documentos y esperar confirmación",
-     "tiempo": "15 min"
-    },
-    {
-     "titulo": "Seleccionar cuenta conjunta",
-     "detalle": "Elegir la opción de cuenta conjunta gratuita",
-     "tiempo": "5 min"
-    },
-    {
-     "titulo": "Depositar fondos",
-     "detalle": "Transferir dinero a la cuenta",
-     "tiempo": "5 min"
-    },
-    {
-     "titulo": "Confirmar activación",
-     "detalle": "Verificar que la cuenta aparece activa en el panel",
-     "tiempo": "5 min"
-    }
-   ],
-   "planDeSalida": "Cuando quieras retirar, haz una transferencia a tu cuenta bancaria; no hay penalizaciones ni comisiones",
-   "senalesDeAlarma": [
-    "Reducción del TAE",
-    "Aparición de comisiones ocultas",
-    "Cierre del producto"
-   ],
-   "erroresTipicos": [
-    "No comprobar disponibilidad en España",
-    "Ignorar que el TAE es variable",
-    "No leer los términos de servicio"
-   ],
-   "fiscalidad": "Los intereses se consideran rendimientos del capital mobiliario y tributan en la base del ahorro del IRPF; confirmar con asesor fiscal",
-   "tiempoNecesario": "30 min iniciales, 5 min al mes",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": true,
-   "generadoEn": "2026-12-16T08:44:45Z",
-   "fichaScore": 68
-  },
   "web-spri-eus": {
    "segundaOpinion": {
     "veredicto": "rechazada",
@@ -448,53 +379,54 @@
   "web-busup-com": {
    "segundaOpinion": {
     "veredicto": "rechazada",
-    "motivo": "No existe forma directa de inversión con capital propio.",
+    "motivo": "No existe canal de inversión directa para particulares.",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "La startup no ofrece participación accionarial ni recompensas a inversores."
+    "explicacion": "La financiación de BUSUP es deuda de BBVA Spark; no hay mecanismo para que un inversor individual obtenga retorno económico."
    },
-   "resumen": "Busup es una startup española que gestiona la movilidad corporativa con rutas de autobús flexibles y utiliza IA para optimizar el transporte de empleados. Ha recibido financiación de BBVA Spark para expandirse en EE. UU.",
+   "resumen": "Busup es una startup española que gestiona la movilidad corporativa con rutas de autobús flexibles y utiliza IA para optimizar el transporte de empleados. Ha recibido 3,5 M€ de BBVA Spark en forma de deuda para expandirse en EE. UU.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Verificar que la información de la ficha sea correcta revisando las fuentes citadas",
-    "Confirmar que no existe una plataforma de inversión abierta para participar",
-    "Consultar con un asesor financiero si hay alguna forma de participar indirectamente"
+    "Verificar que no exista ninguna oferta de participación accionarial o de deuda para inversores minoristas.",
+    "Confirmar en la web oficial y en comunicados que la financiación es deuda y no capital.",
+    "Revisar si la empresa anuncia futuras rondas abiertas a inversores.",
+    "Consultar con un asesor financiero si se dispone de un vehículo de inversión que pueda participar en rondas de deuda."
    ],
    "pasos": [
     {
      "titulo": "Seguir comunicados oficiales",
-     "detalle": "Acceder al sitio web y leer los comunicados de prensa y actualizaciones",
-     "tiempo": "1 día"
+     "detalle": "Suscribirse al boletín de la web oficial y revisar la sección de prensa para detectar nuevas rondas de financiación.",
+     "tiempo": "1–2 h al mes"
     },
     {
-     "titulo": "Monitorizar rondas de inversión",
-     "detalle": "Revisar plataformas de venture capital y noticias de financiación",
-     "tiempo": "1 día"
+     "titulo": "Monitorizar plataformas de venture capital",
+     "detalle": "Buscar menciones de BUSUP en plataformas como Crunchbase, PitchBook o AngelList para identificar oportunidades de inversión futura.",
+     "tiempo": "1–2 h al mes"
     },
     {
      "titulo": "Contactar fondos de inversión",
-     "detalle": "Enviar un correo a fondos que hayan participado en rondas anteriores",
-     "tiempo": "1 día"
+     "detalle": "En caso de que se anuncie una ronda abierta, contactar a fondos que ya hayan invertido en BUSUP para solicitar información sobre la posibilidad de participar.",
+     "tiempo": "2–3 h"
     }
    ],
-   "planDeSalida": "No aplica, ya que no hay inversión.",
+   "planDeSalida": "No aplica, ya que no se realiza inversión.",
    "senalesDeAlarma": [
-    "No hay forma de participar con capital propio",
-    "No se ofrece participación accionarial ni recompensas",
-    "No se publica información de salida"
+    "No hay forma de invertir directamente; cualquier anuncio de oferta pública debe ser verificado con la CNMV.",
+    "Si la empresa cambia su modelo de financiación a capital abierto, se debe evaluar la legalidad y riesgos."
    ],
    "erroresTipicos": [
-    "Intentar invertir en una startup sin forma de participación",
-    "Confundir la financiación de deuda con oportunidad de inversión"
+    "Intentar invertir sin canal oficial.",
+    "Asumir que la deuda de BBVA Spark implica participación accionarial.",
+    "Invertir en fondos sin autorización para participar en rondas de deuda."
    ],
-   "fiscalidad": "No hay ingresos por inversión, por lo que no hay implicaciones fiscales. Si se participara indirectamente, habría que declarar según IRPF. Se recomienda confirmar con un asesor.",
-   "tiempoNecesario": "Bajo, solo tiempo de seguimiento",
+   "fiscalidad": "No aplica, ya que no se realiza inversión ni se generan ingresos.",
+   "tiempoNecesario": "Bajo, solo tiempo de seguimiento mensual",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": true,
-   "generadoEn": "2026-12-15T15:34:48Z",
+   "generadoEn": "2026-12-22T19:32:48Z",
    "fichaScore": 60
   },
   "web-biomixing-es": {
@@ -669,15 +601,77 @@
    "webLeida": false,
    "generadoEn": "2026-12-21T21:13:46Z",
    "fichaScore": 76
+  },
+  "web-cardano-org": {
+   "segundaOpinion": {
+    "veredicto": "confirmada",
+    "motivo": "La acción de re‑delegar ADA es necesaria para evitar la pérdida de recompensas y mantener el derecho a voto, y no implica riesgo de pérdida de capital.",
+    "contradicciones": []
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "No genera ingresos adicionales, solo evita la pérdida de recompensas de staking."
+   },
+   "resumen": "EMURGO y Yoroi han dejado de ser delegados de voto en Cardano, por lo que los holders deben re‑delegar su ADA a otro pool para seguir recibiendo recompensas y derechos de voto. Re‑delegar evita la pérdida de ingresos de staking y mantiene la participación en la gobernanza.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar que tu wallet (Daedalus, Yoroi, Nami, etc.) esté actualizado y sea compatible con Cardano.",
+    "Confirmar que posees ADA suficiente para cubrir la tarifa de transacción (≈0,5 €).",
+    "Comprobar que los pools EMURGO y Yoroi ya no están activos o que no producirán recompensas.",
+    "Tener a mano el ID del pool al que deseas delegar."
+   ],
+   "pasos": [
+    {
+     "titulo": "Abrir wallet",
+     "detalle": "Inicia tu wallet compatible con Cardano (Daedalus, Yoroi, Nami, etc.).",
+     "tiempo": "1 min"
+    },
+    {
+     "titulo": "Ir a delegación",
+     "detalle": "En la sección de staking, selecciona la opción de delegar ADA.",
+     "tiempo": "1 min"
+    },
+    {
+     "titulo": "Elegir nuevo pool",
+     "detalle": "Busca un pool diferente a EMURGO o Yoroi y selecciona el que prefieras.",
+     "tiempo": "1 min"
+    },
+    {
+     "titulo": "Confirmar transacción",
+     "detalle": "Revisa la tarifa y confirma la delegación. La transacción se procesa en la red Cardano.",
+     "tiempo": "2 min"
+    }
+   ],
+   "planDeSalida": "No hay salida de beneficios, solo mantener recompensas. Puedes re‑delegar a cualquier pool en cualquier momento sin penalización.",
+   "senalesDeAlarma": [
+    "No re‑delegar antes de que los pools EMURGO/Yoroi dejen de producir recompensas.",
+    "Transacción fallida o cancelada.",
+    "Pérdida de ADA por hack o error de wallet."
+   ],
+   "erroresTipicos": [
+    "Olvidar re‑delegar antes del cierre de los pools.",
+    "Seleccionar el mismo pool EMURGO/Yoroi por error.",
+    "Usar una wallet no compatible con Cardano.",
+    "No confirmar la transacción y perder la tarifa."
+   ],
+   "fiscalidad": "Las recompensas de staking se consideran ingresos en el IRPF y deben declararse. No hay ganancia de capital, pero sí ingresos sujetos a tributación. Se recomienda confirmar con un asesor fiscal.",
+   "tiempoNecesario": "5‑10 min",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": true,
+   "generadoEn": "2026-12-22T19:32:50Z",
+   "fichaScore": 59
   }
  },
  "ai": {
-  "used": 0,
+  "used": 2,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 2
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-22T10:32:59Z",
+  "at": "2026-12-22T19:32:50Z",
   "status": 200
  }
 }

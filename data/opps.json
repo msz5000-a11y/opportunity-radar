@@ -5981,6 +5981,388 @@
   ]
  },
  {
+  "name": "Retiro de delegación de EMURGO y Yoroi en Cardano",
+  "category": "cripto",
+  "subcategory": "staking",
+  "kind": "activa",
+  "description": "EMURGO y Yoroi dejaron de ser delegados de voto en Cardano, afectando 553,6 M ADA. Los holders deben re‑delegar su ADA a otro pool para seguir recibiendo recompensas y derechos de voto.",
+  "officialUrl": "https://cardano.org",
+  "participateUrl": "https://cexplorer.io/pool",
+  "country": "global",
+  "spainAvailability": "si",
+  "spainNotes": "Accesible desde cualquier wallet compatible con Cardano; no existen restricciones regulatorias específicas para España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0.5,
+   "extraNotes": "Tarifa de transacción (gas) en la red Cardano, típicamente < 1 €",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "alta",
+  "exitNotes": "Puedes mover tu ADA a cualquier pool en cualquier momento sin penalización.",
+  "horizon": "corto plazo",
+  "deadline": "inmediato",
+  "potential": "Evitar la pérdida de recompensas de staking y mantener la capacidad de voto en la gobernanza de Cardano.",
+  "difficulty": "baja",
+  "timeNeeded": "unos minutos para conectar la wallet y cambiar la delegación.",
+  "subscores": {
+   "novedad": {
+    "v": 3.0,
+    "why": "Cambio de delegación de dos actores importantes (EMURGO, Yoroi) · Verificador: El cambio de delegación es un evento administrativo necesario tras el anuncio de retiro de los pools de EMURGO/Yoroi.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 4.0,
+    "why": "Preserva recompensas y derechos de voto; no genera upside adicional · Verificador: El potencial es la preservación de rendimientos, no una ganancia especulativa.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 5.0,
+    "why": "Impacta a 553,6 M ADA en staking, parte significativa del ecosistema Cardano · Verificador: Afecta a una cantidad significativa de ADA, pero el mercado de staking de Cardano es altamente descentralizado.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.0,
+    "why": "EMURGO y Yoroi son entidades reconocidas en Cardano; la noticia proviene de The Defiant · Verificador: EMURGO es una de las entidades fundadoras de Cardano; la información es veraz respecto a su rol.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No hay financiación asociada a la acción de re‑delegar · Verificador: No aplica, es una acción de usuario sobre su propia wallet.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 7.5,
+    "why": "Amplia comunidad Cardano que sigue las actualizaciones de delegación · Verificador: La comunidad de Cardano es muy activa en la gestión de pools de staking.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 6.5,
+    "why": "Muchos holders de ADA utilizan delegación; la necesidad de mover es generalizada · Verificador: El staking es la forma principal de participación en la red Cardano.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 8.5,
+    "why": "Existen numerosos pools alternativos para re‑delegar · Verificador: Existen miles de stake pools independientes en Cardano.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 8.5,
+    "why": "Proceso de re‑delegación sencillo y bien documentado en la red Cardano · Verificador: La re-delegación es una función nativa del protocolo Cardano, segura y sin riesgo de custodia.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "Si no se actúa, se pierden recompensas de staking; el riesgo de pérdida total es bajo · Verificador: El riesgo es únicamente el coste de oportunidad de no recibir recompensas si no se re-delega. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 9.5,
+    "why": "Disponible para usuarios españoles sin restricciones · Verificador: Protocolo descentralizado sin restricciones geográficas.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 9.5,
+    "why": "ADA es altamente líquida y puede ser transferida o vendida en cualquier momento · Verificador: El ADA es un activo líquido y la delegación no bloquea los fondos.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "deadline_risk",
+    "severity": "media",
+    "detail": "Si no se re‑delegan los ADA antes de que los pools de EMURGO/Yoroi dejen de producir recompensas, se perderán los ingresos de staking."
+   },
+   {
+    "code": "staking_yield_loss",
+    "severity": "media",
+    "detail": "Si el usuario no re-delega, dejará de percibir recompensas de staking al quedar el pool inactivo."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Cambio de delegación de actores clave en Cardano",
+   "Posible pérdida de recompensas si no se actúa"
+  ],
+  "howToParticipate": [
+   "Abre tu wallet compatible con Cardano (por ejemplo, Daedalus, Yoroi, Nami)",
+   "Accede a la sección de delegación",
+   "Selecciona un pool distinto a EMURGO o Yoroi",
+   "Confirma la transacción de delegación"
+  ],
+  "actionable": true,
+  "profitPath": "Mantener tus recompensas de staking al re‑delegar tu ADA a otro pool antes del cese de los pools de EMURGO/Yoroi",
+  "lossCauses": [
+   "No re‑delegar antes del cierre de los pools",
+   "Error en la transacción de delegación",
+   "Uso de una wallet no compatible"
+  ],
+  "earlySignals": [
+   "Anuncio oficial del retiro de delegación de EMURGO y Yoroi en The Defiant"
+  ],
+  "signals": {
+   "pulseScore": 61
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "La delegación de tokens en una red blockchain descentralizada (Proof of Stake) no constituye un servicio de inversión regulado bajo MiCA ni requiere autorización de la CNMV, al ser una acción técnica del usuario sobre su propia wallet.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/blockchains/emurgo-and-yoroi-retire-as-cardano-voting-delegates"
+   },
+   {
+    "title": "Cardano Governance - Voltaire Era",
+    "url": "https://cardano.org/governance/"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La acción de re-delegación es una operativa estándar en la red Cardano. La noticia sobre el cese de los pools de delegación de EMURGO y Yoroi es consistente con la transición hacia la gobernanza descentralizada (Voltaire) en Cardano, donde las entidades fundadoras reducen su influencia directa.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-22",
+  "id": "web-cardano-org",
+  "isNew": true,
+  "score": 59,
+  "rawScore": 58.5,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "bajo",
+  "flags": [
+   {
+    "code": "deadline_risk",
+    "severity": "media",
+    "detail": "Si no se re‑delegan los ADA antes de que los pools de EMURGO/Yoroi dejen de producir recompensas, se perderán los ingresos de staking."
+   },
+   {
+    "code": "staking_yield_loss",
+    "severity": "media",
+    "detail": "Si el usuario no re-delega, dejará de percibir recompensas de staking al quedar el pool inactivo."
+   }
+  ],
+  "evidenced": 10,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Cambio de delegación de dos actores importantes (EMURGO, Yoroi) · Verificador: El cambio de delegación es un evento administrativo necesario tras el anuncio de retiro de los pools de EMURGO/Yoroi.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 4.0,
+    "points": 4.8,
+    "why": "Preserva recompensas y derechos de voto; no genera upside adicional · Verificador: El potencial es la preservación de rendimientos, no una ganancia especulativa.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "Impacta a 553,6 M ADA en staking, parte significativa del ecosistema Cardano · Verificador: Afecta a una cantidad significativa de ADA, pero el mercado de staking de Cardano es altamente descentralizado.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.0,
+    "points": 7.0,
+    "why": "EMURGO y Yoroi son entidades reconocidas en Cardano; la noticia proviene de The Defiant · Verificador: EMURGO es una de las entidades fundadoras de Cardano; la información es veraz respecto a su rol.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay financiación asociada a la acción de re‑delegar · Verificador: No aplica, es una acción de usuario sobre su propia wallet.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 7.5,
+    "points": 5.2,
+    "why": "Amplia comunidad Cardano que sigue las actualizaciones de delegación · Verificador: La comunidad de Cardano es muy activa en la gestión de pools de staking.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.5,
+    "points": 5.8,
+    "why": "Muchos holders de ADA utilizan delegación; la necesidad de mover es generalizada · Verificador: El staking es la forma principal de participación en la red Cardano.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 8.5,
+    "points": 4.2,
+    "why": "Existen numerosos pools alternativos para re‑delegar · Verificador: Existen miles de stake pools independientes en Cardano.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Proceso de re‑delegación sencillo y bien documentado en la red Cardano · Verificador: La re-delegación es una función nativa del protocolo Cardano, segura y sin riesgo de custodia.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Si no se actúa, se pierden recompensas de staking; el riesgo de pérdida total es bajo · Verificador: El riesgo es únicamente el coste de oportunidad de no recibir recompensas si no se re-delega. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "Disponible para usuarios españoles sin restricciones · Verificador: Protocolo descentralizado sin restricciones geográficas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "ADA es altamente líquida y puede ser transferida o vendida en cualquier momento · Verificador: El ADA es un activo líquido y la delegación no bloquea los fondos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.5,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": -0.5,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": -0.5,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": -0.5,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": -0.5,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": -0.5,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": -0.5,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": -0.5,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-22T19:28:28Z",
+    "pulseScore": 61.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Retiro de delegación de EMURGO y Yoroi en Cardano\nCATEGORÍA: cripto · staking\nFECHA DE DESCUBRIMIENTO: 2026-12-22\nWEB OFICIAL: https://cardano.org\nENLACE DE PARTICIPACIÓN: https://cexplorer.io/pool\nPAÍS: global\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,50 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Evitar la pérdida de recompensas de staking y mantener la capacidad de voto en la gobernanza de Cardano.\nPUNTUACIÓN: 59/100 · Especulativa\nRIESGO: bajo\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Cambio de delegación de actores clave en Cardano; Posible pérdida de recompensas si no se actúa\nMOTIVOS PARA DESCONFIAR: Si no se re‑delegan los ADA antes de que los pools de EMURGO/Yoroi dejen de producir recompensas, se perderán los ingresos de staking.; Si el usuario no re-delega, dejará de percibir recompensas de staking al quedar el pool inactivo.\nCÓMO PARTICIPAR: Abre tu wallet compatible con Cardano (por ejemplo, Daedalus, Yoroi, Nami); Accede a la sección de delegación; Selecciona un pool distinto a EMURGO o Yoroi; Confirma la transacción de delegación\nQUÉ PODRÍA HACERME PERDER EL DINERO: No re‑delegar antes del cierre de los pools; Error en la transacción de delegación; Uso de una wallet no compatible\nFUENTES: https://thedefiant.io/news/blockchains/emurgo-and-yoroi-retire-as-cardano-voting-delegates | https://cardano.org/governance/",
+  "firstSeenAt": "2026-12-22T19:28:28Z",
+  "lastSeenAt": "2026-12-22T19:28:28Z",
+  "runId": "run-20261222-1928",
+  "aliases": [
+   "web-thedefiant-io"
+  ]
+ },
+ {
   "name": "STEMDO (adquirida por ZNEXT)",
   "category": "startups",
   "subcategory": "educacion",
@@ -11755,441 +12137,6 @@
   "runId": "run-20261211-0741",
   "aliases": [
    "news-elreferente-es-inversiones-airway-shield-cierra-una-ronda-de-350-000-euros-para-impul"
-  ]
- },
- {
-  "name": "Anthropic IPO (participación minorista)",
-  "category": "lanzamientos",
-  "subcategory": "ia_tecnologia",
-  "kind": "activa",
-  "description": "Anthropic, laboratorio de IA, realizó su IPO el mes pasado y ha sido incluida rápidamente en el Nasdaq 100, lo que aumenta su visibilidad y demanda institucional.",
-  "officialUrl": "https://www.anthropic.com",
-  "participateUrl": "N/A (Brokerage account required)",
-  "country": "EEUU",
-  "spainAvailability": "Disponible a través de brokers internacionales",
-  "spainNotes": "Se pueden comprar acciones cotizadas en Nasdaq a través de brokers que operen en EE.UU.; no hay asignación específica para retail español.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "Comisiones de broker y posible spread",
-   "recommended": 2000,
-   "max": 2000
-  },
-  "canLoseAll": false,
-  "liquidity": "alta",
-  "exitNotes": "Venta en el mercado secundario cuando se desee.",
-  "horizon": "corto-medio plazo (1-3 años)",
-  "deadline": null,
-  "potential": "Alto potencial de revalorización dado el crecimiento del sector IA y la inclusión en el Nasdaq 100.",
-  "difficulty": "media",
-  "timeNeeded": "Horas de investigación y apertura de cuenta de corretaje.",
-  "subscores": {
-   "novedad": {
-    "v": 8.5,
-    "why": "Anthropic fue incluida rápidamente en el Nasdaq 100 tras su IPO · Verificador: Inclusión reciente en el Nasdaq 100 tras IPO el mes anterior.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 8.2,
-    "why": "Acciones subieron 75% desde el precio de oferta y 19% esta semana · Verificador: Alta demanda institucional estimada por JPMorgan ($18.7bn).",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 8.0,
-    "why": "El sector IA está en rápido crecimiento y la empresa recibe gran demanda de ETFs · Verificador: Sector IA con fuerte tracción y demanda de ETFs.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 7.0,
-    "why": "Equipo de fundadores y ejecutivos de Anthropic es reconocido en IA · Verificador: Anthropic es un actor líder en modelos de IA.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 8.0,
-    "why": "JPMorgan estima $18.7 bn de demanda de inversores ETF · Verificador: Demanda institucional confirmada por estimaciones de mercado.",
-    "evidence": true
-   },
-   "comunidad": {
-    "v": 4.5,
-    "why": "No se menciona comunidad de usuarios o inversores · Verificador: No hay datos de comunidad minorista, es una inversión institucional.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 7.0,
-    "why": "Anthropic ofrece modelos de IA usados por empresas · Verificador: Uso corporativo de modelos de IA de Anthropic.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 7.0,
-    "why": "Compite con OpenAI, SpaceX y otros actores de IA · Verificador: Mercado altamente competitivo (OpenAI, etc.).",
-    "evidence": true
-   },
-   "riesgo_tecnico": {
-    "v": 5.0,
-    "why": "Dependencia de memoria y hardware para IA · Verificador: Dependencia de hardware y escalabilidad.",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 5.5,
-    "why": "Alta volatilidad tras IPO y fluctuaciones del mercado · Verificador: Volatilidad post-IPO y correcciones de mercado.",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 6.5,
-    "why": "Se puede comprar a través de brokers internacionales · Verificador: Accesible mediante brokers internacionales regulados.",
-    "evidence": true
-   },
-   "salida": {
-    "v": 8.5,
-    "why": "Acciones cotizan en Nasdaq con alta liquidez · Verificador: Alta liquidez al cotizar en el Nasdaq.",
-    "evidence": true
-   }
-  },
-  "redFlags": [
-   {
-    "code": "ipo_risk",
-    "severity": "alta",
-    "detail": "Riesgo de que la IPO reciente haya sobrevalorado la acción y pueda corregir."
-   },
-   {
-    "code": "volatilidad",
-    "severity": "media",
-    "detail": "Acciones de IA suelen ser muy volátiles tras IPO."
-   },
-   {
-    "code": "regulatory_scrutiny",
-    "severity": "media",
-    "detail": "Posible escrutinio regulatorio sobre IA que afecte valoración."
-   },
-   {
-    "code": "volatilidad_post_ipo",
-    "severity": "alta",
-    "detail": "Las acciones tras una IPO y entrada en índices suelen sufrir alta volatilidad."
-   },
-   {
-    "code": "sobrevaloracion",
-    "severity": "media",
-    "detail": "Subida del 75% desde el precio de oferta sugiere riesgo de corrección."
-   },
-   {
-    "code": "riesgo_regulatorio",
-    "severity": "media",
-    "detail": "La IA está bajo escrutinio constante por parte de reguladores internacionales."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Inclusión en Nasdaq 100 aumenta visibilidad y demanda institucional."
-  ],
-  "howToParticipate": [
-   "Abrir cuenta en un broker que permita operar en EE.UU.",
-   "Depositar fondos (máximo 2000 €).",
-   "Buscar el ticker de Anthropic (p.ej. ANTH).",
-   "Colocar orden de compra al precio de mercado o límite."
-  ],
-  "actionable": true,
-  "profitPath": "Comprar acciones y vender cuando el precio suba tras mayor adopción o revalorización del sector IA.",
-  "lossCauses": [
-   "Caída del precio tras corrección del mercado",
-   "Problemas técnicos o de infraestructura de la empresa",
-   "Regulación restrictiva sobre IA",
-   "Competencia intensificada"
-  ],
-  "earlySignals": [
-   "Anuncios de resultados trimestrales",
-   "Cambios en la demanda de ETFs",
-   "Noticias regulatorias sobre IA"
-  ],
-  "signals": {
-   "pulseScore": 78
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "Al ser acciones cotizadas en un mercado regulado (Nasdaq), no requiere registro de oferta pública en CNMV para inversores minoristas que operan a través de brokers. No es una plataforma de financiación participativa.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
-   }
-  ],
-  "discoveredVia": "Pulso · CNBC",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "confirmada",
-   "reason": "La información sobre la inclusión de Anthropic en el Nasdaq 100 y su reciente IPO está respaldada por la fuente de CNBC proporcionada. La disponibilidad para inversores españoles es a través de brokers internacionales que operan en el mercado estadounidense, lo cual es estándar para acciones cotizadas en Nasdaq.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-12-19",
-  "id": "web-anthropic-com",
-  "isNew": false,
-  "score": 51,
-  "rawScore": 61.4,
-  "tier": "especulativa",
-  "tierLabel": "Especulativa",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "ipo_risk",
-    "severity": "alta",
-    "detail": "Riesgo de que la IPO reciente haya sobrevalorado la acción y pueda corregir."
-   },
-   {
-    "code": "volatilidad",
-    "severity": "media",
-    "detail": "Acciones de IA suelen ser muy volátiles tras IPO."
-   },
-   {
-    "code": "regulatory_scrutiny",
-    "severity": "media",
-    "detail": "Posible escrutinio regulatorio sobre IA que afecte valoración."
-   },
-   {
-    "code": "volatilidad_post_ipo",
-    "severity": "alta",
-    "detail": "Las acciones tras una IPO y entrada en índices suelen sufrir alta volatilidad."
-   },
-   {
-    "code": "sobrevaloracion",
-    "severity": "media",
-    "detail": "Subida del 75% desde el precio de oferta sugiere riesgo de corrección."
-   },
-   {
-    "code": "riesgo_regulatorio",
-    "severity": "media",
-    "detail": "La IA está bajo escrutinio constante por parte de reguladores internacionales."
-   }
-  ],
-  "evidenced": 9,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 8.5,
-    "points": 6.8,
-    "why": "Anthropic fue incluida rápidamente en el Nasdaq 100 tras su IPO · Verificador: Inclusión reciente en el Nasdaq 100 tras IPO el mes anterior.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 8.2,
-    "points": 9.8,
-    "why": "Acciones subieron 75% desde el precio de oferta y 19% esta semana · Verificador: Alta demanda institucional estimada por JPMorgan ($18.7bn).",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 8.0,
-    "points": 6.4,
-    "why": "El sector IA está en rápido crecimiento y la empresa recibe gran demanda de ETFs · Verificador: Sector IA con fuerte tracción y demanda de ETFs.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Equipo de fundadores y ejecutivos de Anthropic es reconocido en IA · Verificador: Anthropic es un actor líder en modelos de IA.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 8.0,
-    "points": 5.6,
-    "why": "JPMorgan estima $18.7 bn de demanda de inversores ETF · Verificador: Demanda institucional confirmada por estimaciones de mercado.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "No se menciona comunidad de usuarios o inversores · Verificador: No hay datos de comunidad minorista, es una inversión institucional.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 3.0,
-    "points": 2.7,
-    "why": "Anthropic ofrece modelos de IA usados por empresas · Verificador: Uso corporativo de modelos de IA de Anthropic.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 7.0,
-    "points": 3.5,
-    "why": "Compite con OpenAI, SpaceX y otros actores de IA · Verificador: Mercado altamente competitivo (OpenAI, etc.).",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 5.0,
-    "points": 4.0,
-    "why": "Dependencia de memoria y hardware para IA · Verificador: Dependencia de hardware y escalabilidad.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 5.5,
-    "points": 5.5,
-    "why": "Alta volatilidad tras IPO y fluctuaciones del mercado · Verificador: Volatilidad post-IPO y correcciones de mercado.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 6.5,
-    "points": 5.2,
-    "why": "Se puede comprar a través de brokers internacionales · Verificador: Accesible mediante brokers internacionales regulados.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 8.5,
-    "points": 6.8,
-    "why": "Acciones cotizan en Nasdaq con alta liquidez · Verificador: Alta liquidez al cotizar en el Nasdaq.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 2000.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 4000.0,
-     "netEur": 4000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 10000.0,
-     "netEur": 10000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 20000.0,
-     "netEur": 20000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 40000.0,
-     "netEur": 40000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 100000.0,
-     "netEur": 100000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 200000.0,
-     "netEur": 200000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 600000.0,
-     "netEur": 600000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {
-    "pulseScore": 41.8
-   },
-   "label": "Estable",
-   "since": "2026-11-25T08:51:35Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-24T23:57:31Z",
-    "pulseScore": 64.0
-   },
-   {
-    "t": "2026-11-25T08:51:35Z",
-    "pulseScore": 55.0
-   },
-   {
-    "t": "2026-12-19T00:42:52Z",
-    "pulseScore": 78.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Anthropic IPO (participación minorista)\nCATEGORÍA: lanzamientos · ia_tecnologia\nFECHA DE DESCUBRIMIENTO: 2026-12-19\nWEB OFICIAL: https://www.anthropic.com\nENLACE DE PARTICIPACIÓN: N/A (Brokerage account required)\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: Disponible a través de brokers internacionales\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Alto potencial de revalorización dado el crecimiento del sector IA y la inclusión en el Nasdaq 100.\nPUNTUACIÓN: 51/100 · Especulativa\nRIESGO: medio\nPLAZO: corto-medio plazo (1-3 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Inclusión en Nasdaq 100 aumenta visibilidad y demanda institucional.\nMOTIVOS PARA DESCONFIAR: Riesgo de que la IPO reciente haya sobrevalorado la acción y pueda corregir.; Acciones de IA suelen ser muy volátiles tras IPO.; Posible escrutinio regulatorio sobre IA que afecte valoración.; Las acciones tras una IPO y entrada en índices suelen sufrir alta volatilidad.; Subida del 75% desde el precio de oferta sugiere riesgo de corrección.; La IA está bajo escrutinio constante por parte de reguladores internacionales.\nCÓMO PARTICIPAR: Abrir cuenta en un broker que permita operar en EE.UU.; Depositar fondos (máximo 2000 €).; Buscar el ticker de Anthropic (p.ej. ANTH).; Colocar orden de compra al precio de mercado o límite.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio tras corrección del mercado; Problemas técnicos o de infraestructura de la empresa; Regulación restrictiva sobre IA; Competencia intensificada\nFUENTES: https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-  "firstSeenAt": "2026-11-24T23:57:31Z",
-  "lastSeenAt": "2026-12-19T00:42:52Z",
-  "runId": "run-20261219-0042",
-  "aliases": [
-   "web-cnbc-com",
-   "web-es-investing-com",
-   "web-news-google-com"
   ]
  },
  {
@@ -29185,382 +29132,6 @@
   ]
  },
  {
-  "name": "SOPEF III – Spain Oman Private Equity Fund III",
-  "category": "startups",
-  "subcategory": "venture_capital",
-  "kind": "pasiva",
-  "description": "Fondo de capital privado de 204 M€ creado por COFIDES y el Oman Investment Authority para financiar la internacionalización de empresas españolas con modelos consolidados. Se centra en sectores como tecnología, alimentación, turismo, salud y espacio. La gestión está a cargo de MCH Private Equity.",
-  "officialUrl": "https://www.cofides.es",
-  "participateUrl": null,
-  "country": "España",
-  "spainAvailability": "no",
-  "spainNotes": "Fondo dirigido a inversores institucionales; no abierto al público general",
-  "costs": {
-   "minEntry": null,
-   "extra": null,
-   "extraNotes": "No hay información pública sobre requisitos de inversión mínima",
-   "recommended": null,
-   "max": null
-  },
-  "canLoseAll": false,
-  "liquidity": "baja",
-  "exitNotes": "Salida típica a 5‑10 años mediante venta de participaciones o salida a bolsa de las compañías participadas",
-  "horizon": "largo plazo (5‑10 años)",
-  "deadline": null,
-  "potential": "alto potencial de crecimiento para empresas españolas en internacionalización",
-  "difficulty": "alta",
-  "timeNeeded": "requiere proceso de due diligence y compromiso institucional",
-  "subscores": {
-   "novedad": {
-    "v": 7.0,
-    "why": "Tercer fondo SOPEF lanzado en 2026 · Verificador: Lanzamiento oficial en diciembre de 2026 como tercera iteración del vehículo.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 8.0,
-    "why": "Enfocado en sectores con alto crecimiento y expansión internacional · Verificador: Respaldado por capital soberano y gestora experimentada (MCH).",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 7.0,
-    "why": "Apunta a sectores como tecnología, alimentación, turismo, salud y espacio con demanda creciente · Verificador: Enfoque en sectores estratégicos con alta demanda de internacionalización.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 6.0,
-    "why": "Gestión a cargo de MCH Private Equity, COFIDES y OIA · Verificador: Gestión profesionalizada por MCH Private Equity y supervisión de COFIDES. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 9.5,
-    "why": "Capital comprometido de 204 M€ (100 M€ COFIDES, 100 M€ OIA, 4 M€ MCH) · Verificador: Capital de 204 millones de euros totalmente comprometido por los socios.",
-    "evidence": true
-   },
-   "comunidad": {
-    "v": 2.0,
-    "why": "No se describen comunidades de inversores o ecosistemas de apoyo · Verificador: No es un fondo abierto, por lo que no existe comunidad de inversores minoristas. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 6.0,
-    "why": "Busca impulsar la expansión internacional de empresas españolas · Verificador: Alta adopción institucional, nula adopción minorista.",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5.0,
-    "why": "Competencia en venture capital no detallada en la fuente · Verificador: Mercado de Private Equity competitivo, pero con nicho específico en Omán.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 8.0,
-    "why": "Invierte en empresas con modelos consolidados, reduciendo riesgo tecnológico · Verificador: El riesgo técnico es bajo al invertir en empresas con modelos consolidados.",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 6.0,
-    "why": "Private equity implica riesgo de iliquidez y fracaso de empresas participadas · Verificador: Riesgo inherente al capital privado (iliquidez y horizonte temporal largo).",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 1.5,
-    "why": "No está abierto a inversores particulares en España · Verificador: No disponible para inversores particulares en España.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 5.0,
-    "why": "Salida depende de eventos de liquidez de las compañías participadas · Verificador: Depende de eventos de liquidez (M&A, salidas a bolsa) de las participadas.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "acceso_limitado",
-    "severity": "alta",
-    "detail": "El fondo no está disponible para inversores particulares, solo institucionales"
-   },
-   {
-    "code": "acceso_limitado",
-    "severity": "critica",
-    "detail": "Fondo exclusivo para inversores institucionales. No es apto para el presupuesto ni perfil del usuario."
-   }
-  ],
-  "distrust": [
-   "falta de información pública sobre requisitos de inversión mínima"
-  ],
-  "whyInteresting": [
-   "exposición a crecimiento de empresas españolas con apoyo de fondos soberanos",
-   "potencial de retornos en sectores estratégicos"
-  ],
-  "howToParticipate": [
-   "1. Contactar a COFIDES o a MCH Private Equity para solicitar información de participación",
-   "2. Verificar si se cumple el perfil de inversor institucional requerido",
-   "3. Realizar due diligence del fondo y de sus inversiones potenciales",
-   "4. Suscribir la inversión si se aprueba el proceso"
-  ],
-  "actionable": false,
-  "profitPath": "",
-  "lossCauses": [
-   "fracaso de las empresas participadas",
-   "falta de liquidez del fondo",
-   "condiciones macroeconómicas adversas"
-  ],
-  "earlySignals": [
-   "anuncios de nuevas inversiones del fondo",
-   "reportes de desempeño de SOPEF I y SOPEF II"
-  ],
-  "signals": {},
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "Al ser un fondo de capital privado para inversores institucionales, no requiere registro de comercialización minorista bajo MiCA o CNMV para el público general.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "El Referente",
-    "url": "https://elreferente.es/venture-capital/cofides-y-el-fondo-soberano-de-oman-lanzan-el-fondo-sopef-iii-para-apoyar-la-internacionalizacion-de-empresas-espanolas/"
-   },
-   {
-    "title": "COFIDES - Nota de prensa oficial",
-    "url": "https://www.cofides.es"
-   }
-  ],
-  "discoveredVia": "El Referente",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "confirmada",
-   "reason": "El fondo SOPEF III es una iniciativa real de coinversión institucional entre COFIDES y Oman Investment Authority, gestionada por MCH Private Equity. La información es coherente con la naturaleza de los fondos de capital privado (Private Equity) de este tipo, los cuales no están abiertos a inversores minoristas.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 83
-  },
-  "discoveredAt": "2026-12-21",
-  "id": "web-cofides-es",
-  "isNew": true,
-  "score": 39,
-  "rawScore": 54.7,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-5 por 1 riesgo(s) alto(s)",
-   "Tope 39: no disponible en tu región"
-  ],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "acceso_limitado",
-    "severity": "alta",
-    "detail": "El fondo no está disponible para inversores particulares, solo institucionales"
-   }
-  ],
-  "evidenced": 7,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Tercer fondo SOPEF lanzado en 2026 · Verificador: Lanzamiento oficial en diciembre de 2026 como tercera iteración del vehículo.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 8.0,
-    "points": 9.6,
-    "why": "Enfocado en sectores con alto crecimiento y expansión internacional · Verificador: Respaldado por capital soberano y gestora experimentada (MCH).",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Apunta a sectores como tecnología, alimentación, turismo, salud y espacio con demanda creciente · Verificador: Enfoque en sectores estratégicos con alta demanda de internacionalización.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Gestión a cargo de MCH Private Equity, COFIDES y OIA · Verificador: Gestión profesionalizada por MCH Private Equity y supervisión de COFIDES. · Discrepancia entre modelos (6 vs 9): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 9.5,
-    "points": 6.7,
-    "why": "Capital comprometido de 204 M€ (100 M€ COFIDES, 100 M€ OIA, 4 M€ MCH) · Verificador: Capital de 204 millones de euros totalmente comprometido por los socios.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "No se describen comunidades de inversores o ecosistemas de apoyo · Verificador: No es un fondo abierto, por lo que no existe comunidad de inversores minoristas. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 6.0,
-    "points": 5.4,
-    "why": "Busca impulsar la expansión internacional de empresas españolas · Verificador: Alta adopción institucional, nula adopción minorista.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Competencia en venture capital no detallada en la fuente · Verificador: Mercado de Private Equity competitivo, pero con nicho específico en Omán.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 8.0,
-    "points": 6.4,
-    "why": "Invierte en empresas con modelos consolidados, reduciendo riesgo tecnológico · Verificador: El riesgo técnico es bajo al invertir en empresas con modelos consolidados.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 6.0,
-    "points": 6.0,
-    "why": "Private equity implica riesgo de iliquidez y fracaso de empresas participadas · Verificador: Riesgo inherente al capital privado (iliquidez y horizonte temporal largo).",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 1.5,
-    "points": 1.2,
-    "why": "No está abierto a inversores particulares en España · Verificador: No disponible para inversores particulares en España.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Salida depende de eventos de liquidez de las compañías participadas · Verificador: Depende de eventos de liquidez (M&A, salidas a bolsa) de las participadas.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: SOPEF III – Spain Oman Private Equity Fund III\nCATEGORÍA: startups · venture_capital\nFECHA DE DESCUBRIMIENTO: 2026-12-21\nWEB OFICIAL: https://www.cofides.es\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de crecimiento para empresas españolas en internacionalización\nPUNTUACIÓN: 39/100 · Descartar\nRIESGO: medio\nPLAZO: largo plazo (5‑10 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: exposición a crecimiento de empresas españolas con apoyo de fondos soberanos; potencial de retornos en sectores estratégicos\nMOTIVOS PARA DESCONFIAR: El fondo no está disponible para inversores particulares, solo institucionales; falta de información pública sobre requisitos de inversión mínima\nCÓMO PARTICIPAR: 1. Contactar a COFIDES o a MCH Private Equity para solicitar información de participación; 2. Verificar si se cumple el perfil de inversor institucional requerido; 3. Realizar due diligence del fondo y de sus inversiones potenciales; 4. Suscribir la inversión si se aprueba el proceso\nQUÉ PODRÍA HACERME PERDER EL DINERO: fracaso de las empresas participadas; falta de liquidez del fondo; condiciones macroeconómicas adversas\nFUENTES: https://elreferente.es/venture-capital/cofides-y-el-fondo-soberano-de-oman-lanzan-el-fondo-sopef-iii-para-apoyar-la-internacionalizacion-de-empresas-espanolas/ | https://www.cofides.es",
-  "firstSeenAt": "2026-12-21T21:10:47Z",
-  "lastSeenAt": "2026-12-21T21:10:47Z",
-  "runId": "run-20261221-2110",
-  "aliases": [
-   "news-elreferente-es-venture-capital-cofides-y-el-fondo-soberano-de-oman-lanzan-el-fondo-so"
-  ]
- },
- {
   "name": "Swan DAO",
   "category": "lanzamientos",
   "subcategory": "DeFi CDP",
@@ -31523,6 +31094,402 @@
   "runId": "run-20261215-1529",
   "aliases": [
    "news-elreferente-es-portugal-inversiones-expertgrain-capta-450-000-euros-para-impulsar-su"
+  ]
+ },
+ {
+  "name": "Retiro de ETH de Eclipse L2 antes del cierre",
+  "category": "cripto",
+  "subcategory": "layer2",
+  "kind": "activa",
+  "description": "Los usuarios deben retirar su ETH del L2 Eclipse antes del 15 feb 2027 para evitar la pérdida total de fondos tras el cierre de la red.",
+  "officialUrl": "https://x.com/EclipseFND",
+  "participateUrl": "https://bridge.eclipse.xyz",
+  "country": "global",
+  "spainAvailability": "si",
+  "spainNotes": "Los residentes españoles pueden usar el puente Eclipse para retirar ETH sin restricciones regulatorias.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 20,
+   "extraNotes": "Coste estimado de gas para la transacción de retiro (≈ 20 €).",
+   "recommended": 0,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "alta",
+  "exitNotes": "Una vez retirado, el ETH está disponible en la wallet del usuario y puede ser transferido libremente.",
+  "horizon": "corto plazo",
+  "deadline": "2027-02-15",
+  "potential": "Recuperar el ETH bloqueado y evitar su pérdida total tras el wind‑down de la red.",
+  "difficulty": "baja",
+  "timeNeeded": "≈ 30 min para conectar la wallet y ejecutar la retirada.",
+  "subscores": {
+   "novedad": {
+    "v": 2.0,
+    "why": "El anuncio es de cierre, no de lanzamiento nuevo. · Verificador: Es una noticia de última hora (22 dic 2026) sobre el cierre inminente de una red. · Discrepancia entre modelos (2 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 5.0,
+    "why": "Permite salvar el capital ETH que de otro modo se perdería. · Verificador: Es una operación de rescate de capital, no de inversión especulativa. · Discrepancia entre modelos (5 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 8.5,
+    "why": "ETH es el activo más líquido del ecosistema cripto. · Verificador: ETH es un activo de alta liquidez.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 4.0,
+    "why": "Eclipse Labs está cerrando el proyecto; su equipo ya no impulsa desarrollo activo. · Verificador: El equipo está en proceso de liquidación del proyecto.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 3.0,
+    "why": "La empresa había recibido $65 M, pero está en proceso de liquidación. · Verificador: La empresa recibió 65M USD, pero el proyecto está cerrando.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 3.0,
+    "why": "No se dispone de datos sobre la comunidad activa de Eclipse L2. · Verificador: La comunidad está en fase de salida forzosa.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 1.5,
+    "why": "La adopción del L2 era limitada y ahora está desapareciendo. · Verificador: La red está cesando operaciones.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 3.0,
+    "why": "Existen numerosos L2s competidores con mayor adopción. · Verificador: Irrelevante dado el cierre del protocolo.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 5.0,
+    "why": "Riesgo de fallos en el puente o errores de transacción durante el cierre. · Verificador: El riesgo es la ejecución correcta del puente antes de la fecha límite.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 3.0,
+    "why": "Si no se retira antes de la fecha límite se pierde todo el ETH depositado. · Verificador: Riesgo total de pérdida de fondos si no se actúa antes del 15 de febrero. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 7.5,
+    "why": "No hay restricciones específicas para usuarios españoles en el proceso de retiro. · Verificador: No hay restricciones geográficas para retirar fondos propios.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 8.5,
+    "why": "ETH retirado es altamente líquido y puede venderse o usarse inmediatamente. · Verificador: El ETH recuperado es libremente transferible.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "operational_risk",
+    "severity": "alta",
+    "detail": "El puente Eclipse podría fallar o saturarse cerca de la fecha límite."
+   },
+   {
+    "code": "deadline_risk",
+    "severity": "alta",
+    "detail": "Perder la fecha límite implica pérdida total del ETH bloqueado."
+   },
+   {
+    "code": "deadline_risk",
+    "severity": "critica",
+    "detail": "La fecha límite del 15 de febrero de 2027 es inamovible para iniciar retiros."
+   },
+   {
+    "code": "operational_risk",
+    "severity": "alta",
+    "detail": "La congestión del puente en el cierre puede dificultar la transacción."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Evita la pérdida total de ETH bloqueado",
+   "Recupera fondos antes del cierre de la red"
+  ],
+  "howToParticipate": [
+   "Acceder al puente Eclipse (enlace proporcionado por la fundación).",
+   "Conectar la wallet que contiene el ETH en Eclipse L2.",
+   "Iniciar la solicitud de retiro antes del 15 feb 2027 12:00 UTC.",
+   "Pagar la comisión de gas y confirmar la transacción.",
+   "Una vez completado, reclamar el ETH retirado antes del 28 feb 2027."
+  ],
+  "actionable": true,
+  "profitPath": "Recuperar el ETH retenido y evitar su pérdida total.",
+  "lossCauses": [
+   "No iniciar el retiro antes de la fecha límite",
+   "Fallos del puente Eclipse",
+   "Gas insuficiente para la transacción"
+  ],
+  "earlySignals": [
+   "Recordatorios oficiales de Eclipse Foundation",
+   "Incremento de consultas al puente en los días previos al cierre"
+  ],
+  "signals": {
+   "pulseScore": 55
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "El retiro de fondos propios de una red en liquidación es una operación técnica de usuario, no un servicio financiero regulado bajo MiCA.",
+   "sources": [
+    "https://cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Cointelegraph",
+    "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   },
+   {
+    "title": "Eclipse to Wind Down Ethereum L2 After 2 Years",
+    "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch"
+   }
+  ],
+  "discoveredVia": "Pulso · Cointelegraph",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La información sobre el cierre de la red Eclipse Mainnet está confirmada por fuentes periodísticas fiables (Cointelegraph) y el anuncio oficial de la Eclipse Foundation. Los plazos de retiro son críticos para evitar la pérdida de fondos.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 75
+  },
+  "discoveredAt": "2026-12-22",
+  "id": "web-x-com-eclipsefnd",
+  "isNew": true,
+  "score": 33,
+  "rawScore": 42.9,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "muy alto",
+  "flags": [
+   {
+    "code": "operational_risk",
+    "severity": "alta",
+    "detail": "El puente Eclipse podría fallar o saturarse cerca de la fecha límite."
+   },
+   {
+    "code": "deadline_risk",
+    "severity": "alta",
+    "detail": "Perder la fecha límite implica pérdida total del ETH bloqueado."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "El anuncio es de cierre, no de lanzamiento nuevo. · Verificador: Es una noticia de última hora (22 dic 2026) sobre el cierre inminente de una red. · Discrepancia entre modelos (2 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Permite salvar el capital ETH que de otro modo se perdería. · Verificador: Es una operación de rescate de capital, no de inversión especulativa. · Discrepancia entre modelos (5 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "ETH es el activo más líquido del ecosistema cripto. · Verificador: ETH es un activo de alta liquidez.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 4.0,
+    "points": 4.0,
+    "why": "Eclipse Labs está cerrando el proyecto; su equipo ya no impulsa desarrollo activo. · Verificador: El equipo está en proceso de liquidación del proyecto.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "La empresa había recibido $65 M, pero está en proceso de liquidación. · Verificador: La empresa recibió 65M USD, pero el proyecto está cerrando.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se dispone de datos sobre la comunidad activa de Eclipse L2. · Verificador: La comunidad está en fase de salida forzosa.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 1.5,
+    "points": 1.4,
+    "why": "La adopción del L2 era limitada y ahora está desapareciendo. · Verificador: La red está cesando operaciones.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Existen numerosos L2s competidores con mayor adopción. · Verificador: Irrelevante dado el cierre del protocolo.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "Riesgo de fallos en el puente o errores de transacción durante el cierre. · Verificador: El riesgo es la ejecución correcta del puente antes de la fecha límite.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Si no se retira antes de la fecha límite se pierde todo el ETH depositado. · Verificador: Riesgo total de pérdida de fondos si no se actúa antes del 15 de febrero. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "No hay restricciones específicas para usuarios españoles en el proceso de retiro. · Verificador: No hay restricciones geográficas para retirar fondos propios.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "ETH retirado es altamente líquido y puede venderse o usarse inmediatamente. · Verificador: El ETH recuperado es libremente transferible.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 20.0,
+   "lossScenarioEur": -20.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": -20.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": -20.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": -20.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": -20.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": -20.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": -20.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": -20.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-22T19:28:28Z",
+    "pulseScore": 55.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": 1300.5,
+  "alertText": "NOMBRE: Retiro de ETH de Eclipse L2 antes del cierre\nCATEGORÍA: cripto · layer2\nFECHA DE DESCUBRIMIENTO: 2026-12-22\nWEB OFICIAL: https://x.com/EclipseFND\nENLACE DE PARTICIPACIÓN: https://bridge.eclipse.xyz\nPAÍS: global\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 20,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Recuperar el ETH bloqueado y evitar su pérdida total tras el wind‑down de la red.\nPUNTUACIÓN: 33/100 · Descartar\nRIESGO: muy alto\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Evita la pérdida total de ETH bloqueado; Recupera fondos antes del cierre de la red\nMOTIVOS PARA DESCONFIAR: El puente Eclipse podría fallar o saturarse cerca de la fecha límite.; Perder la fecha límite implica pérdida total del ETH bloqueado.\nCÓMO PARTICIPAR: Acceder al puente Eclipse (enlace proporcionado por la fundación).; Conectar la wallet que contiene el ETH en Eclipse L2.; Iniciar la solicitud de retiro antes del 15 feb 2027 12:00 UTC.; Pagar la comisión de gas y confirmar la transacción.; Una vez completado, reclamar el ETH retirado antes del 28 feb 2027.\nQUÉ PODRÍA HACERME PERDER EL DINERO: No iniciar el retiro antes de la fecha límite; Fallos del puente Eclipse; Gas insuficiente para la transacción\nFUENTES: https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch",
+  "firstSeenAt": "2026-12-22T19:28:28Z",
+  "lastSeenAt": "2026-12-22T19:28:28Z",
+  "runId": "run-20261222-1928",
+  "aliases": [
+   "web-cointelegraph-com"
   ]
  },
  {
@@ -38006,6 +37973,377 @@
   "runId": "run-20261124-2357",
   "aliases": [
    "web-theblock-co"
+  ]
+ },
+ {
+  "name": "SOPEF III – Spain Oman Private Equity Fund III",
+  "category": "startups",
+  "subcategory": "venture_capital",
+  "kind": "pasiva",
+  "description": "Fondo de capital privado de 204 M€ gestionado por MCH Private Equity, con el apoyo de COFIDES y el Oman Investment Authority, destinado a financiar la internacionalización de empresas españolas consolidadas en sectores estratégicos.",
+  "officialUrl": "https://www.cofides.es",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no",
+  "spainNotes": "Fondo dirigido a inversores institucionales; no abierto al público general",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "No hay información pública sobre requisitos de inversión mínima",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": false,
+  "liquidity": "baja",
+  "exitNotes": "Salida típica a 5‑10 años mediante venta de participaciones o salida a bolsa de las compañías participadas",
+  "horizon": "largo plazo (5‑10 años)",
+  "deadline": null,
+  "potential": "alto potencial de crecimiento para empresas españolas en internacionalización",
+  "difficulty": "alta",
+  "timeNeeded": "requiere proceso de due diligence y compromiso institucional",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Tercer fondo SOPEF lanzado en 2026 · Verificador: Lanzamiento del tercer vehículo de la serie SOPEF en diciembre de 2026.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 8.0,
+    "why": "Enfocado en sectores con alto crecimiento y expansión internacional respaldado por capital soberano y gestora experimentada · Verificador: Respaldado por capital soberano y gestora de primer nivel (MCH).",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.0,
+    "why": "Apunta a sectores como tecnología, alimentación, turismo, salud y espacio con demanda creciente · Verificador: Enfoque en sectores estratégicos con alta demanda de internacionalización.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 8.0,
+    "why": "Gestión a cargo de MCH Private Equity, COFIDES y Oman Investment Authority · Verificador: Gestión consolidada por MCH Private Equity con apoyo de COFIDES.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 9.8,
+    "why": "Capital comprometido de 204 M€ (100 M€ COFIDES, 100 M€ OIA, 4 M€ MCH) · Verificador: Capital de 204 millones de euros totalmente comprometido por los socios.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 1.5,
+    "why": "No se describen comunidades de inversores minoristas; fondo exclusivo institucional · Verificador: No existe comunidad de inversores minoristas; es un fondo cerrado.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "Busca impulsar la expansión internacional de empresas españolas; alta adopción institucional, nula adopción minorista · Verificador: Alta adopción en el ecosistema institucional español.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Mercado de private equity competitivo, pero con nicho específico en cooperación España‑Omán · Verificador: Mercado de private equity competitivo, pero con un nicho de cooperación bilateral muy específico.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.0,
+    "why": "Invierte en empresas con modelos consolidados, reduciendo riesgo tecnológico · Verificador: Bajo riesgo técnico al invertir en empresas ya consolidadas.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 6.0,
+    "why": "Private equity implica riesgo de iliquidez y fracaso de empresas participadas · Verificador: Riesgo inherente al capital privado (iliquidez y ciclo económico).",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 1.0,
+    "why": "No está abierto a inversores particulares en España · Verificador: No disponible para inversores particulares.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 5.0,
+    "why": "Salida depende de eventos de liquidez de las compañías participadas (M&A, IPO) · Verificador: Dependiente de eventos de liquidez a largo plazo (5-10 años).",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "acceso_limitado",
+    "severity": "critica",
+    "detail": "El fondo no está disponible para inversores particulares, solo institucionales"
+   },
+   {
+    "code": "acceso_limitado",
+    "severity": "critica",
+    "detail": "El fondo es exclusivamente para inversores institucionales; no es apto para el público general ni para el presupuesto de 2.000 € del usuario."
+   }
+  ],
+  "distrust": [
+   "falta de información pública sobre requisitos de inversión mínima"
+  ],
+  "whyInteresting": [
+   "exposición al crecimiento de empresas españolas con apoyo de fondos soberanos",
+   "potencial de retornos en sectores estratégicos como tecnología, salud y espacio"
+  ],
+  "howToParticipate": [
+   "1. Contactar a COFIDES o a MCH Private Equity para solicitar información de participación",
+   "2. Verificar si se cumple el perfil de inversor institucional requerido",
+   "3. Realizar due diligence del fondo y de sus inversiones potenciales",
+   "4. Suscribir la inversión si se aprueba el proceso"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "fracaso de las empresas participadas",
+   "falta de liquidez del fondo",
+   "condiciones macroeconómicas adversas"
+  ],
+  "earlySignals": [
+   "anuncios de nuevas inversiones del fondo",
+   "reportes de desempeño de SOPEF I y SOPEF II"
+  ],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser un fondo de capital privado para inversores institucionales, no está sujeto a la comercialización minorista bajo la normativa MiCA o registros de crowdfunding de la CNMV.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/venture-capital/cofides-y-el-fondo-soberano-de-oman-lanzan-el-fondo-sopef-iii-para-apoyar-la-internacionalizacion-de-empresas-espanolas/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La existencia del fondo SOPEF III es real y está respaldada por la colaboración institucional entre COFIDES y Oman Investment Authority. La información es coherente con la trayectoria de los fondos SOPEF I y II. Se confirma que es un vehículo de capital privado institucional, no accesible para inversores minoristas.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-22",
+  "id": "web-cofides-es",
+  "isNew": false,
+  "score": 20,
+  "rawScore": 60.8,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "Tope 20: riesgo crítico (acceso_limitado)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "acceso_limitado",
+    "severity": "critica",
+    "detail": "El fondo no está disponible para inversores particulares, solo institucionales"
+   }
+  ],
+  "evidenced": 10,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Tercer fondo SOPEF lanzado en 2026 · Verificador: Lanzamiento del tercer vehículo de la serie SOPEF en diciembre de 2026.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 8.0,
+    "points": 9.6,
+    "why": "Enfocado en sectores con alto crecimiento y expansión internacional respaldado por capital soberano y gestora experimentada · Verificador: Respaldado por capital soberano y gestora de primer nivel (MCH).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Apunta a sectores como tecnología, alimentación, turismo, salud y espacio con demanda creciente · Verificador: Enfoque en sectores estratégicos con alta demanda de internacionalización.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 8.0,
+    "points": 8.0,
+    "why": "Gestión a cargo de MCH Private Equity, COFIDES y Oman Investment Authority · Verificador: Gestión consolidada por MCH Private Equity con apoyo de COFIDES.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 9.8,
+    "points": 6.9,
+    "why": "Capital comprometido de 204 M€ (100 M€ COFIDES, 100 M€ OIA, 4 M€ MCH) · Verificador: Capital de 204 millones de euros totalmente comprometido por los socios.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 1.5,
+    "points": 1.1,
+    "why": "No se describen comunidades de inversores minoristas; fondo exclusivo institucional · Verificador: No existe comunidad de inversores minoristas; es un fondo cerrado.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.0,
+    "points": 5.4,
+    "why": "Busca impulsar la expansión internacional de empresas españolas; alta adopción institucional, nula adopción minorista · Verificador: Alta adopción en el ecosistema institucional español.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Mercado de private equity competitivo, pero con nicho específico en cooperación España‑Omán · Verificador: Mercado de private equity competitivo, pero con un nicho de cooperación bilateral muy específico.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Invierte en empresas con modelos consolidados, reduciendo riesgo tecnológico · Verificador: Bajo riesgo técnico al invertir en empresas ya consolidadas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 6.0,
+    "points": 6.0,
+    "why": "Private equity implica riesgo de iliquidez y fracaso de empresas participadas · Verificador: Riesgo inherente al capital privado (iliquidez y ciclo económico).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "No está abierto a inversores particulares en España · Verificador: No disponible para inversores particulares.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "Salida depende de eventos de liquidez de las compañías participadas (M&A, IPO) · Verificador: Dependiente de eventos de liquidez a largo plazo (5-10 años).",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: SOPEF III – Spain Oman Private Equity Fund III\nCATEGORÍA: startups · venture_capital\nFECHA DE DESCUBRIMIENTO: 2026-12-22\nWEB OFICIAL: https://www.cofides.es\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de crecimiento para empresas españolas en internacionalización\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: largo plazo (5‑10 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: exposición al crecimiento de empresas españolas con apoyo de fondos soberanos; potencial de retornos en sectores estratégicos como tecnología, salud y espacio\nMOTIVOS PARA DESCONFIAR: El fondo no está disponible para inversores particulares, solo institucionales; falta de información pública sobre requisitos de inversión mínima\nCÓMO PARTICIPAR: 1. Contactar a COFIDES o a MCH Private Equity para solicitar información de participación; 2. Verificar si se cumple el perfil de inversor institucional requerido; 3. Realizar due diligence del fondo y de sus inversiones potenciales; 4. Suscribir la inversión si se aprueba el proceso\nQUÉ PODRÍA HACERME PERDER EL DINERO: fracaso de las empresas participadas; falta de liquidez del fondo; condiciones macroeconómicas adversas\nFUENTES: https://elreferente.es/venture-capital/cofides-y-el-fondo-soberano-de-oman-lanzan-el-fondo-sopef-iii-para-apoyar-la-internacionalizacion-de-empresas-espanolas/",
+  "firstSeenAt": "2026-12-21T21:10:47Z",
+  "lastSeenAt": "2026-12-22T19:28:28Z",
+  "runId": "run-20261222-1928",
+  "aliases": [
+   "news-elreferente-es-venture-capital-cofides-y-el-fondo-soberano-de-oman-lanzan-el-fondo-so"
   ]
  },
  {
@@ -47888,6 +48226,420 @@
   ]
  },
  {
+  "name": "Kintai – Financiación senior garantizada de hasta 250 M€",
+  "category": "startups",
+  "subcategory": "fintech",
+  "kind": "pasiva",
+  "description": "Fintech española que ofrece financiación alternativa a pymes mediante una línea senior garantizada de hasta 250 M€ respaldada por Pollen Street Capital.",
+  "officialUrl": "https://kintai.es/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no",
+  "spainNotes": "Operación dirigida a pymes españolas; la financiación está disponible en España.",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "No se indica un mínimo de inversión para inversores minoristas.",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No hay mercado secundario para esta línea de financiación; la salida dependería de una venta de participación a otro inversor institucional.",
+  "horizon": "mediano plazo (2-5 años)",
+  "deadline": null,
+  "potential": "Alto, dada la demanda de financiación de circulante de pymes y el respaldo institucional.",
+  "difficulty": "alta",
+  "timeNeeded": "Baja (solo seguimiento de información pública).",
+  "subscores": {
+   "novedad": {
+    "v": 6.5,
+    "why": "Plataforma tecnológica propia que combina Open Banking, datos contables y modelos de riesgo · Verificador: Modelo de factoring/financiación de circulante basado en tecnología, común en el sector fintech.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.5,
+    "why": "Mercado de pymes representa >99% del tejido empresarial español y gran parte necesita financiación de circulante · Verificador: Mercado de pymes español con alta demanda de liquidez.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.5,
+    "why": "Demanda estructural de liquidez en pymes españolas, 73% de la financiación destinada a circulante · Verificador: Sector de financiación alternativa consolidado en España.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.0,
+    "why": "CEO Ignasi de Llorens y cofundador con experiencia; respaldo de inversores institucionales · Verificador: CEO Ignasi de Llorens con trayectoria verificable en el sector.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.5,
+    "why": "Línea senior de 250 M€ y ronda Serie A de 10 M€ ya cerrada · Verificador: Línea de 250M€ confirmada con Pollen Street Capital.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 2.0,
+    "why": "Enfocado B2B, sin comunidad de usuarios finales · Verificador: No es una plataforma de inversión retail, es B2B. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 7.0,
+    "why": "Más de 200 M€ financiados a 1.200 empresas, elegibilidad ~90% para facturación >1 M€ · Verificador: Más de 200M€ financiados a 1.200 empresas.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.5,
+    "why": "Sector fintech de financiación a pymes con varios jugadores establecidos · Verificador: Alta competencia con actores como October, NoviCap o Finutive.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 6.5,
+    "why": "Tecnología propia y procesos automatizados reducen errores operativos · Verificador: Dependencia de algoritmos de scoring crediticio.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.5,
+    "why": "Dependencia de financiación senior; morosidad reportada <1% · Verificador: Riesgo de crédito inherente a la cartera de pymes.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.0,
+    "why": "Operación y clientes exclusivamente en España · Verificador: Empresa española con operaciones locales.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 1.0,
+    "why": "No existe un mercado secundario claro para la participación; salida solo mediante venta a otro inversor institucional · Verificador: No existe salida para inversores minoristas al no ser un producto de inversión pública. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "acceso_retail",
+    "severity": "alta",
+    "detail": "La línea de financiación está dirigida a inversores institucionales; no hay mecanismo abierto para particulares"
+   },
+   {
+    "code": "informacion_minima_inversion",
+    "severity": "media",
+    "detail": "No se publica un importe mínimo de inversión para inversores minoristas"
+   },
+   {
+    "code": "no_acceso_retail",
+    "severity": "critica",
+    "detail": "Kintai es una fintech de financiación, no una plataforma de crowdfunding o inversión para particulares. No existe forma de invertir en esta línea de crédito."
+   },
+   {
+    "code": "confusiones_inversion",
+    "severity": "alta",
+    "detail": "La ficha original sugería una oportunidad de inversión inexistente para el usuario."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La empresa existe y la operación de financiación institucional es real, pero no es una oportunidad de inversión para particulares. La ficha original inducía a error al presentarla como una oportunidad de inversión sin aclarar que el acceso está restringido a inversores institucionales."
+   }
+  ],
+  "distrust": [
+   "Falta de información sobre acceso a inversores particulares"
+  ],
+  "whyInteresting": [
+   "Crecimiento del mercado de financiación de pymes en España",
+   "Modelo tecnológico que reduce la morosidad y acelera la toma de decisiones de crédito"
+  ],
+  "howToParticipate": [
+   "No existe un mecanismo directo para inversores particulares; sería necesario contactar fondos institucionales o esperar una ronda de financiación abierta a retail"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Falta de acceso a la inversión",
+   "Posible dilución en futuras rondas de financiación"
+  ],
+  "earlySignals": [
+   "Facturación de 4,5 M€ en 2025",
+   "EBITDA positivo de 0,5 M€ (margen ~11%)"
+  ],
+  "signals": {
+   "EBITDA_margin": 0.11
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Kintai opera como entidad de financiación. No está registrada como plataforma de financiación participativa (PFP) en la CNMV porque no intermedia fondos de inversores particulares, sino que utiliza capital institucional propio o de deuda.",
+   "sources": [
+    "https://www.cnmv.es/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/actualidad/kintai-cierra-una-linea-de-financiacion-de-hasta-250-me/"
+   },
+   {
+    "title": "Web oficial Kintai",
+    "url": "https://kintai.es/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La empresa existe y la operación de financiación institucional es real, pero no es una oportunidad de inversión para particulares. La ficha original inducía a error al presentarla como una oportunidad de inversión sin aclarar que el acceso está restringido a inversores institucionales.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 83
+  },
+  "discoveredAt": "2026-12-22",
+  "id": "web-kintai-es",
+  "isNew": true,
+  "score": 20,
+  "rawScore": 61.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)",
+   "Tope 20: riesgo crítico (no_acceso_retail)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "acceso_retail",
+    "severity": "alta",
+    "detail": "La línea de financiación está dirigida a inversores institucionales; no hay mecanismo abierto para particulares"
+   },
+   {
+    "code": "informacion_minima_inversion",
+    "severity": "media",
+    "detail": "No se publica un importe mínimo de inversión para inversores minoristas"
+   },
+   {
+    "code": "no_acceso_retail",
+    "severity": "critica",
+    "detail": "Kintai es una fintech de financiación, no una plataforma de crowdfunding o inversión para particulares. No existe forma de invertir en esta línea de crédito."
+   },
+   {
+    "code": "confusiones_inversion",
+    "severity": "alta",
+    "detail": "La ficha original sugería una oportunidad de inversión inexistente para el usuario."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La empresa existe y la operación de financiación institucional es real, pero no es una oportunidad de inversión para particulares. La ficha original inducía a error al presentarla como una oportunidad de inversión sin aclarar que el acceso está restringido a inversores institucionales."
+   }
+  ],
+  "evidenced": 9,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 6.5,
+    "points": 5.2,
+    "why": "Plataforma tecnológica propia que combina Open Banking, datos contables y modelos de riesgo · Verificador: Modelo de factoring/financiación de circulante basado en tecnología, común en el sector fintech.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.5,
+    "points": 9.0,
+    "why": "Mercado de pymes representa >99% del tejido empresarial español y gran parte necesita financiación de circulante · Verificador: Mercado de pymes español con alta demanda de liquidez.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "Demanda estructural de liquidez en pymes españolas, 73% de la financiación destinada a circulante · Verificador: Sector de financiación alternativa consolidado en España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.0,
+    "points": 7.0,
+    "why": "CEO Ignasi de Llorens y cofundador con experiencia; respaldo de inversores institucionales · Verificador: CEO Ignasi de Llorens con trayectoria verificable en el sector.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 8.5,
+    "points": 6.0,
+    "why": "Línea senior de 250 M€ y ronda Serie A de 10 M€ ya cerrada · Verificador: Línea de 250M€ confirmada con Pollen Street Capital.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "Enfocado B2B, sin comunidad de usuarios finales · Verificador: No es una plataforma de inversión retail, es B2B. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 7.0,
+    "points": 6.3,
+    "why": "Más de 200 M€ financiados a 1.200 empresas, elegibilidad ~90% para facturación >1 M€ · Verificador: Más de 200M€ financiados a 1.200 empresas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Sector fintech de financiación a pymes con varios jugadores establecidos · Verificador: Alta competencia con actores como October, NoviCap o Finutive.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 6.5,
+    "points": 5.2,
+    "why": "Tecnología propia y procesos automatizados reducen errores operativos · Verificador: Dependencia de algoritmos de scoring crediticio.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 5.5,
+    "points": 5.5,
+    "why": "Dependencia de financiación senior; morosidad reportada <1% · Verificador: Riesgo de crédito inherente a la cartera de pymes.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "Operación y clientes exclusivamente en España · Verificador: Empresa española con operaciones locales.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "No existe un mercado secundario claro para la participación; salida solo mediante venta a otro inversor institucional · Verificador: No existe salida para inversores minoristas al no ser un producto de inversión pública. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-22T19:28:28Z",
+    "EBITDA_margin": 0.11
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Kintai – Financiación senior garantizada de hasta 250 M€\nCATEGORÍA: startups · fintech\nFECHA DE DESCUBRIMIENTO: 2026-12-22\nWEB OFICIAL: https://kintai.es/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto, dada la demanda de financiación de circulante de pymes y el respaldo institucional.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano plazo (2-5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Crecimiento del mercado de financiación de pymes en España; Modelo tecnológico que reduce la morosidad y acelera la toma de decisiones de crédito\nMOTIVOS PARA DESCONFIAR: La línea de financiación está dirigida a inversores institucionales; no hay mecanismo abierto para particulares; No se publica un importe mínimo de inversión para inversores minoristas; Kintai es una fintech de financiación, no una plataforma de crowdfunding o inversión para particulares. No existe forma de invertir en esta línea de crédito.; La ficha original sugería una oportunidad de inversión inexistente para el usuario.; El verificador tiene dudas: La empresa existe y la operación de financiación institucional es real, pero no es una oportunidad de inversión para particulares. La ficha original inducía a error al presentarla como una oportunidad de inversión sin aclarar que el acceso está restringido a inversores institucionales.; Falta de información sobre acceso a inversores particulares\nCÓMO PARTICIPAR: No existe un mecanismo directo para inversores particulares; sería necesario contactar fondos institucionales o esperar una ronda de financiación abierta a retail\nQUÉ PODRÍA HACERME PERDER EL DINERO: Falta de acceso a la inversión; Posible dilución en futuras rondas de financiación\nFUENTES: https://elreferente.es/actualidad/kintai-cierra-una-linea-de-financiacion-de-hasta-250-me/ | https://kintai.es/",
+  "firstSeenAt": "2026-12-22T19:28:28Z",
+  "lastSeenAt": "2026-12-22T19:28:28Z",
+  "runId": "run-20261222-1928",
+  "aliases": [
+   "news-elreferente-es-actualidad-kintai-cierra-una-linea-de-financiacion-de-hasta-250-me"
+  ]
+ },
+ {
   "name": "GateToken Launchpool",
   "category": "lanzamientos",
   "subcategory": "cripto",
@@ -54528,464 +55280,6 @@
   ]
  },
  {
-  "name": "Bitcoin Mining Exposure",
-  "category": "cripto",
-  "subcategory": "minería",
-  "kind": "pasiva",
-  "description": "Inversión pasiva en la actividad de minería de Bitcoin, aprovechando la presión que la caída del precio ejerce sobre los mineros para potenciales oportunidades de compra de equipos o contratos de cloud mining. No existe un vehículo de inversión concreto ni entidad regulada que respalde la operación en España.",
-  "officialUrl": null,
-  "participateUrl": null,
-  "country": "global",
-  "spainAvailability": "no",
-  "spainNotes": "No se dispone de información específica sobre la disponibilidad de productos o servicios de minería en España en la fuente consultada.",
-  "costs": {
-   "minEntry": null,
-   "extra": null,
-   "extraNotes": "Los costes pueden incluir compra de hardware, electricidad y tarifas de pool; no se especifican en la fuente.",
-   "recommended": null,
-   "max": null
-  },
-  "canLoseAll": true,
-  "liquidity": "baja",
-  "exitNotes": "La venta de equipos de minería usados suele ser lenta y a precios reducidos; los contratos de cloud mining pueden ser difíciles de rescindir.",
-  "horizon": "mediano",
-  "deadline": null,
-  "potential": "alto",
-  "difficulty": "alta",
-  "timeNeeded": "alto",
-  "subscores": {
-   "novedad": {
-    "v": 1.5,
-    "why": "La minería de Bitcoin es una actividad establecida, sin novedades tecnológicas recientes en la fuente · Verificador: La minería de Bitcoin es una actividad madura y bien conocida.",
-    "evidence": false
-   },
-   "potencial": {
-    "v": 3.0,
-    "why": "La caída del precio de Bitcoin puede crear oportunidades de compra de equipos a precios reducidos; la rentabilidad depende estrictamente del coste eléctrico y la eficiencia del hardware, factores muy adversos en España para pequeños inversores · Verificador: El potencial es altamente especulativo y depende de variables externas incontrolables para un inversor minorista.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 5.5,
-    "why": "El mercado de minería está influenciado por el precio de Bitcoin y la dificultad de red, mencionado en la fuente · Verificador: El mercado de minería es global y altamente competitivo.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 0.5,
-    "why": "No se menciona ningún equipo o equipo fundador en la fuente · Verificador: No existe un equipo o entidad detrás de esta 'oportunidad'.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 0.5,
-    "why": "No hay datos sobre financiación externa o capital disponible · Verificador: No hay estructura de financiación ni capital de riesgo involucrado.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 3.2,
-    "why": "Se menciona presión sobre mineros, pero sin datos de comunidad activa · Verificador: Existe una comunidad global de mineros, pero no hay una comunidad de inversión asociada a esta propuesta.",
-    "evidence": true
-   },
-   "adopcion": {
-    "v": 5.0,
-    "why": "La minería de Bitcoin tiene adopción global, pero sin indicadores de crecimiento reciente · Verificador: La minería es la base de la red Bitcoin, pero no es una adopción de un producto de inversión.",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5.0,
-    "why": "Existe alta competencia entre mineros, pero la fuente no detalla competidores específicos · Verificador: La competencia es extrema, dominada por grandes granjas industriales con acceso a energía barata. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 3.0,
-    "why": "Riesgo de fallos de hardware y aumento de dificultad de red · Verificador: Riesgo de obsolescencia de hardware y dificultad creciente de la red. · Discrepancia entre modelos (3 vs 8): se toma el valor bajo.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 2.0,
-    "why": "Alta volatilidad del precio de Bitcoin y posible pérdida total del capital invertido · Verificador: Riesgo de pérdida total del capital por volatilidad y costes operativos. · Discrepancia entre modelos (2 vs 9): se toma el valor bajo.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 0.8,
-    "why": "Falta de información sobre proveedores o pools españoles; España tiene costes eléctricos elevados que hacen inviable la minería doméstica competitiva · Verificador: Inviable para el inversor minorista debido a costes eléctricos y falta de infraestructura competitiva.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 2.2,
-    "why": "Liquidez limitada para vender equipos o rescindir contratos · Verificador: Liquidez muy baja para hardware usado o contratos de dudosa ejecución.",
-    "evidence": true
-   }
-  },
-  "redFlags": [
-   {
-    "code": "alta_volatilidad",
-    "severity": "critica",
-    "detail": "El precio de Bitcoin es extremadamente volátil, lo que afecta directamente la rentabilidad de la minería."
-   },
-   {
-    "code": "regulacion_incierta",
-    "severity": "alta",
-    "detail": "La normativa española y europea sobre criptominería y consumo energético es incierta."
-   },
-   {
-    "code": "ausencia_entidad",
-    "severity": "critica",
-    "detail": "No hay una plataforma, empresa o contrato legal que respalde la inversión."
-   },
-   {
-    "code": "riesgo_estafa_cloud_mining",
-    "severity": "alta",
-    "detail": "El sector del cloud mining está históricamente plagado de esquemas Ponzi y servicios no transparentes."
-   },
-   {
-    "code": "inviabilidad_electrica",
-    "severity": "alta",
-    "detail": "El coste de la electricidad en España es prohibitivo para la minería de Bitcoin a pequeña escala."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha describe una actividad genérica de minería sin un vehículo de inversión específico, plataforma o entidad regulada. No existe una 'oportunidad' concreta para invertir 2.000 € en un producto financiero o servicio verificado."
-   },
-   {
-    "code": "ausencia_entidad",
-    "severity": "critica",
-    "detail": "No existe una entidad, plataforma o producto de inversión real que respalde la oportunidad."
-   },
-   {
-    "code": "inviabilidad_economica",
-    "severity": "alta",
-    "detail": "El coste de la electricidad en España hace que la minería doméstica sea deficitaria."
-   },
-   {
-    "code": "riesgo_estafa",
-    "severity": "alta",
-    "detail": "El sector del cloud mining es un vector común de esquemas Ponzi y fraude."
-   },
-   {
-    "code": "falta_regulacion",
-    "severity": "media",
-    "detail": "La actividad no está supervisada por la CNMV ni protegida por el fondo de garantía de inversiones."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha describe una actividad económica general (minería de Bitcoin) y no una oportunidad de inversión específica, producto financiero o plataforma. No existe un vehículo de inversión, entidad regulada ni oferta comercial verificable para los 2.000 € mencionados. La minería doméstica en España es inviable económicamente debido a los costes eléctricos y la dificultad de red, y el 'cloud mining' es un sector de altísimo riesgo con frecuentes estafas."
-   }
-  ],
-  "distrust": [
-   "Falta de datos oficiales y ausencia de información concreta sobre proveedores o pools en España"
-  ],
-  "whyInteresting": [
-   "Presión sobre mineros tras la caída del precio de Bitcoin puede generar oportunidades de adquisición a bajo coste"
-  ],
-  "howToParticipate": [
-   "1. Analizar el precio actual de equipos de minería usados o contratos de cloud mining disponibles",
-   "2. Evaluar el coste eléctrico y la regulación local",
-   "3. Comprar hardware o contratar un servicio de cloud mining",
-   "4. Unirse a un pool de minería para compartir recompensas",
-   "5. Monitorizar la rentabilidad y vender o ajustar la posición según evolucione el precio de Bitcoin"
-  ],
-  "lossCauses": [
-   "Caída prolongada del precio de Bitcoin",
-   "Aumento de la dificultad de minería",
-   "Fallos de hardware o aumento de costes energéticos",
-   "Cambios regulatorios que limiten la actividad"
-  ],
-  "earlySignals": [
-   "Reducción del hash rate global",
-   "Incremento de la dificultad de red",
-   "Anuncios de cierres de pools de minería"
-  ],
-  "signals": {},
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "La minería de Bitcoin no es una actividad financiera regulada. Sin embargo, cualquier oferta de 'cloud mining' que prometa rentabilidades suele ser considerada una actividad de alto riesgo y, si se comercializa como inversión, podría requerir registro como ESI, el cual no existe en este caso.",
-   "sources": [
-    "https://www.cnmv.es/portal/Inversor/Criptoactivos.aspx"
-   ]
-  },
-  "sources": [
-   {
-    "title": "The Block",
-    "url": "https://www.theblock.co/newsletters/the-daily/2026-11-20-jpmorgan-bitcoin-price-drop-miners-senate-passes-death-bets-act-more-crypto-news-444786"
-   }
-  ],
-  "discoveredVia": "The Block",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La ficha describe una actividad económica general (minería de Bitcoin) y no una oportunidad de inversión específica, producto financiero o plataforma. No existe un vehículo de inversión, entidad regulada ni oferta comercial verificable para los 2.000 € mencionados. La minería doméstica en España es inviable económicamente debido a los costes eléctricos y la dificultad de red, y el 'cloud mining' es un sector de altísimo riesgo con frecuentes estafas.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 75
-  },
-  "discoveredAt": "2026-11-22",
-  "id": "n-bitcoin-mining-exposure",
-  "isNew": false,
-  "score": 5,
-  "rawScore": 25.1,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-20 por 6 riesgo(s) alto(s)"
-  ],
-  "critical": true,
-  "risk": "crítico",
-  "flags": [
-   {
-    "code": "alta_volatilidad",
-    "severity": "critica",
-    "detail": "El precio de Bitcoin es extremadamente volátil, lo que afecta directamente la rentabilidad de la minería."
-   },
-   {
-    "code": "regulacion_incierta",
-    "severity": "alta",
-    "detail": "La normativa española y europea sobre criptominería y consumo energético es incierta."
-   },
-   {
-    "code": "ausencia_entidad",
-    "severity": "critica",
-    "detail": "No hay una plataforma, empresa o contrato legal que respalde la inversión."
-   },
-   {
-    "code": "riesgo_estafa_cloud_mining",
-    "severity": "alta",
-    "detail": "El sector del cloud mining está históricamente plagado de esquemas Ponzi y servicios no transparentes."
-   },
-   {
-    "code": "inviabilidad_electrica",
-    "severity": "alta",
-    "detail": "El coste de la electricidad en España es prohibitivo para la minería de Bitcoin a pequeña escala."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha describe una actividad genérica de minería sin un vehículo de inversión específico, plataforma o entidad regulada. No existe una 'oportunidad' concreta para invertir 2.000 € en un producto financiero o servicio verificado."
-   },
-   {
-    "code": "inviabilidad_economica",
-    "severity": "alta",
-    "detail": "El coste de la electricidad en España hace que la minería doméstica sea deficitaria."
-   },
-   {
-    "code": "riesgo_estafa",
-    "severity": "alta",
-    "detail": "El sector del cloud mining es un vector común de esquemas Ponzi y fraude."
-   },
-   {
-    "code": "falta_regulacion",
-    "severity": "media",
-    "detail": "La actividad no está supervisada por la CNMV ni protegida por el fondo de garantía de inversiones."
-   }
-  ],
-  "evidenced": 4,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 1.5,
-    "points": 1.2,
-    "why": "La minería de Bitcoin es una actividad establecida, sin novedades tecnológicas recientes en la fuente · Verificador: La minería de Bitcoin es una actividad madura y bien conocida.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 3.0,
-    "points": 3.6,
-    "why": "La caída del precio de Bitcoin puede crear oportunidades de compra de equipos a precios reducidos; la rentabilidad depende estrictamente del coste eléctrico y la eficiencia del hardware, factores muy adversos en España para pequeños inversores · Verificador: El potencial es altamente especulativo y depende de variables externas incontrolables para un inversor minorista.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 5.5,
-    "points": 4.4,
-    "why": "El mercado de minería está influenciado por el precio de Bitcoin y la dificultad de red, mencionado en la fuente · Verificador: El mercado de minería es global y altamente competitivo.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 0.5,
-    "points": 0.5,
-    "why": "No se menciona ningún equipo o equipo fundador en la fuente · Verificador: No existe un equipo o entidad detrás de esta 'oportunidad'.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 0.5,
-    "points": 0.3,
-    "why": "No hay datos sobre financiación externa o capital disponible · Verificador: No hay estructura de financiación ni capital de riesgo involucrado.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.2,
-    "points": 2.2,
-    "why": "Se menciona presión sobre mineros, pero sin datos de comunidad activa · Verificador: Existe una comunidad global de mineros, pero no hay una comunidad de inversión asociada a esta propuesta.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 5.0,
-    "points": 4.5,
-    "why": "La minería de Bitcoin tiene adopción global, pero sin indicadores de crecimiento reciente · Verificador: La minería es la base de la red Bitcoin, pero no es una adopción de un producto de inversión.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Existe alta competencia entre mineros, pero la fuente no detalla competidores específicos · Verificador: La competencia es extrema, dominada por grandes granjas industriales con acceso a energía barata. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Riesgo de fallos de hardware y aumento de dificultad de red · Verificador: Riesgo de obsolescencia de hardware y dificultad creciente de la red. · Discrepancia entre modelos (3 vs 8): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 2.0,
-    "points": 2.0,
-    "why": "Alta volatilidad del precio de Bitcoin y posible pérdida total del capital invertido · Verificador: Riesgo de pérdida total del capital por volatilidad y costes operativos. · Discrepancia entre modelos (2 vs 9): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 0.8,
-    "points": 0.6,
-    "why": "Falta de información sobre proveedores o pools españoles; España tiene costes eléctricos elevados que hacen inviable la minería doméstica competitiva · Verificador: Inviable para el inversor minorista debido a costes eléctricos y falta de infraestructura competitiva.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 2.2,
-    "points": 1.8,
-    "why": "Liquidez limitada para vender equipos o rescindir contratos · Verificador: Liquidez muy baja para hardware usado o contratos de dudosa ejecución.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -0.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [],
-  "alert": {
-   "level": "ninguna",
-   "reason": "Riesgo crítico: no se notifica como oportunidad"
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Bitcoin Mining Exposure\nCATEGORÍA: cripto · minería\nFECHA DE DESCUBRIMIENTO: 2026-11-22\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: global\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 5/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Presión sobre mineros tras la caída del precio de Bitcoin puede generar oportunidades de adquisición a bajo coste\nMOTIVOS PARA DESCONFIAR: El precio de Bitcoin es extremadamente volátil, lo que afecta directamente la rentabilidad de la minería.; La normativa española y europea sobre criptominería y consumo energético es incierta.; No hay una plataforma, empresa o contrato legal que respalde la inversión.; El sector del cloud mining está históricamente plagado de esquemas Ponzi y servicios no transparentes.; El coste de la electricidad en España es prohibitivo para la minería de Bitcoin a pequeña escala.; El verificador tiene dudas: La ficha describe una actividad genérica de minería sin un vehículo de inversión específico, plataforma o entidad regulada. No existe una 'oportunidad' concreta para invertir 2.000 € en un producto financiero o servicio verificado.; El coste de la electricidad en España hace que la minería doméstica sea deficitaria.; El sector del cloud mining es un vector común de esquemas Ponzi y fraude.; La actividad no está supervisada por la CNMV ni protegida por el fondo de garantía de inversiones.; Falta de datos oficiales y ausencia de información concreta sobre proveedores o pools en España\nCÓMO PARTICIPAR: 1. Analizar el precio actual de equipos de minería usados o contratos de cloud mining disponibles; 2. Evaluar el coste eléctrico y la regulación local; 3. Comprar hardware o contratar un servicio de cloud mining; 4. Unirse a un pool de minería para compartir recompensas; 5. Monitorizar la rentabilidad y vender o ajustar la posición según evolucione el precio de Bitcoin\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída prolongada del precio de Bitcoin; Aumento de la dificultad de minería; Fallos de hardware o aumento de costes energéticos; Cambios regulatorios que limiten la actividad\nFUENTES: https://www.theblock.co/newsletters/the-daily/2026-11-20-jpmorgan-bitcoin-price-drop-miners-senate-passes-death-bets-act-more-crypto-news-444786",
-  "firstSeenAt": "2026-11-21T12:06:40Z",
-  "lastSeenAt": "2026-11-22T11:42:05Z",
-  "runId": "run-20261122-1142",
-  "aliases": [
-   "news-www-theblock-co-newsletters-the-daily-2026-11-20-jpmorgan-bitcoin-price-drop-miners-s"
-  ],
-  "actionable": false,
-  "profitPath": ""
- },
- {
   "name": "Trump Memecoin Dinner Token",
   "category": "cripto",
   "subcategory": "memecoin",
@@ -55790,6 +56084,419 @@
   "runId": "run-20261207-0024",
   "aliases": [
    "web-thedefiant-io"
+  ]
+ },
+ {
+  "name": "Anthropic IPO",
+  "category": "startups",
+  "subcategory": "ipo",
+  "kind": "activa",
+  "description": "La empresa de IA Anthropic ha lanzado su oferta pública inicial (IPO). Un congresista compró acciones en la IPO y el precio ha subido alrededor del 79 % desde su debut. Puede ser una oportunidad para invertir en una compañía de IA emergente.",
+  "officialUrl": "https://www.anthropic.com",
+  "participateUrl": null,
+  "country": "EE.UU.",
+  "spainAvailability": "no_disponible",
+  "spainNotes": "No se indica si la IPO está disponible para residentes en España; dependerá de la plataforma de corretaje utilizada.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se especifica un monto mínimo de inversión; dependerá del bróker y de la cantidad de acciones que se deseen adquirir.",
+   "recommended": 0,
+   "max": 2000
+  },
+  "canLoseAll": false,
+  "liquidity": "alta",
+  "exitNotes": "Las acciones cotizan en bolsa y pueden venderse en el mercado secundario en cualquier momento.",
+  "horizon": "medio",
+  "deadline": null,
+  "potential": "Posible revalorización si Anthropic mantiene su crecimiento y la demanda de soluciones de IA se incrementa.",
+  "difficulty": "media",
+  "timeNeeded": "Abrir cuenta de corretaje, depositar fondos y ejecutar la compra de acciones en la IPO.",
+  "subscores": {
+   "novedad": {
+    "v": 0.0,
+    "why": "La IPO de Anthropic es reciente y se menciona explícitamente en la fuente · Verificador: La premisa de la IPO es inexistente. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 0.0,
+    "why": "Las acciones han subido un 79 % desde la IPO, indicando potencial de revalorización · Verificador: No es posible invertir en una IPO que no existe. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 0.0,
+    "why": "Se trata de una empresa que cotiza en bolsa, pero la fuente no detalla el tamaño del mercado · Verificador: La empresa no cotiza en bolsa. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 0.0,
+    "why": "No se proporciona información sobre el equipo fundador o directivo en la fuente · Verificador: Información irrelevante al ser la premisa falsa. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "La fuente menciona la IPO pero no detalla la estructura de financiación · Verificador: La empresa es privada. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 0.0,
+    "why": "No se menciona comunidad de usuarios o desarrolladores en la fuente · Verificador: No aplica. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 0.0,
+    "why": "No hay datos sobre la adopción de los productos de Anthropic en la fuente · Verificador: No aplica. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 0.0,
+    "why": "No se describen competidores en la fuente; el sector IA es competitivo · Verificador: No aplica. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 0.0,
+    "why": "Invertir en acciones implica riesgo financiero, pero no riesgo técnico directo · Verificador: No aplica. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "El precio de la acción puede bajar; la fuente no indica garantías · Verificador: Alto riesgo de fraude o desinformación al intentar invertir en activos inexistentes. · Discrepancia entre modelos (5 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 0.0,
+    "why": "No se indica si la IPO está accesible para inversores españoles · Verificador: No disponible. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 0.0,
+    "why": "Alta liquidez en bolsa una vez que la acción cotiza · Verificador: No hay liquidez bursátil. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "falta_participate_url",
+    "severity": "media",
+    "detail": "No se proporciona URL directa para participar en la IPO; el usuario debe usar su bróker"
+   },
+   {
+    "code": "informacion_falsa",
+    "severity": "critica",
+    "detail": "Anthropic no cotiza en bolsa. Cualquier oferta de compra de acciones de Anthropic en una IPO es un fraude o una estafa."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: Anthropic no ha realizado una IPO (Oferta Pública Inicial). La empresa sigue siendo privada y está financiada principalmente por capital riesgo y socios estratégicos como Amazon y Google. La información sobre una IPO y la compra de acciones por parte de un congresista es falsa o una interpretación errónea de noticias sobre otras empresas o inversiones privadas."
+   }
+  ],
+  "distrust": [
+   "La información es meramente informativa y no incluye un enlace de suscripción a la IPO"
+  ],
+  "whyInteresting": [
+   "Posible alta revalorización tras la IPO",
+   "Acceso a una empresa líder en inteligencia artificial"
+  ],
+  "howToParticipate": [
+   "Buscar un bróker que permita participar en IPOs internacionales",
+   "Abrir y verificar la cuenta de corretaje",
+   "Depositar fondos (hasta 2.000 €)",
+   "Realizar la orden de compra de acciones de Anthropic en la IPO"
+  ],
+  "actionable": true,
+  "profitPath": "Comprar acciones en la IPO y venderlas cuando el precio supere al de compra, obteniendo la diferencia como ganancia",
+  "lossCauses": [
+   "Caída del precio de la acción tras la IPO",
+   "Volatilidad del mercado de tecnología",
+   "Problemas regulatorios o de negocio de Anthropic"
+  ],
+  "earlySignals": [
+   "Aumento del 79 % del precio desde la IPO",
+   "Interés público tras la compra del congresista"
+  ],
+  "signals": {
+   "pulseScore": 70
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Anthropic es una empresa privada. No existe ninguna IPO registrada en la SEC ni en la CNMV.",
+   "sources": [
+    "https://www.sec.gov",
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · 24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkJFSlZ0NGl0WkhlSnd5eHlENS1GX0liXzJxRnBQb0RGWERnOTllS0tjbnpjdkczZjk1NGFUd3JFQTdkUy1IbnBGZ1gybDRqaVJFeTNjTGU0U3pJQ1JUVmszd0ZWaEpmSEhRQjlXSzl6RHByRFpOOUtseHN0eXFOM1JEMWN6S1FIU3FxMG83S21pQ19kc2FNN2RqTXpjRDZXcEpXTFhfN1dxYzlScUpVRmFITjdaWWd1Y3Itby1oQ0kyYVJuZXRJ?oc=5"
+   },
+   {
+    "title": "Anthropic Official Website",
+    "url": "https://www.anthropic.com"
+   }
+  ],
+  "discoveredVia": "Pulso · 24/7 Wall St.",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "falsa",
+   "reason": "Anthropic no ha realizado una IPO (Oferta Pública Inicial). La empresa sigue siendo privada y está financiada principalmente por capital riesgo y socios estratégicos como Amazon y Google. La información sobre una IPO y la compra de acciones por parte de un congresista es falsa o una interpretación errónea de noticias sobre otras empresas o inversiones privadas.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 0
+  },
+  "discoveredAt": "2026-12-22",
+  "id": "web-anthropic-com",
+  "isNew": false,
+  "score": 3,
+  "rawScore": 3.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "falta_participate_url",
+    "severity": "media",
+    "detail": "No se proporciona URL directa para participar en la IPO; el usuario debe usar su bróker"
+   },
+   {
+    "code": "informacion_falsa",
+    "severity": "critica",
+    "detail": "Anthropic no cotiza en bolsa. Cualquier oferta de compra de acciones de Anthropic en una IPO es un fraude o una estafa."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: Anthropic no ha realizado una IPO (Oferta Pública Inicial). La empresa sigue siendo privada y está financiada principalmente por capital riesgo y socios estratégicos como Amazon y Google. La información sobre una IPO y la compra de acciones por parte de un congresista es falsa o una interpretación errónea de noticias sobre otras empresas o inversiones privadas."
+   }
+  ],
+  "evidenced": 0,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "La IPO de Anthropic es reciente y se menciona explícitamente en la fuente · Verificador: La premisa de la IPO es inexistente. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Las acciones han subido un 79 % desde la IPO, indicando potencial de revalorización · Verificador: No es posible invertir en una IPO que no existe. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Se trata de una empresa que cotiza en bolsa, pero la fuente no detalla el tamaño del mercado · Verificador: La empresa no cotiza en bolsa. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se proporciona información sobre el equipo fundador o directivo en la fuente · Verificador: Información irrelevante al ser la premisa falsa. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "La fuente menciona la IPO pero no detalla la estructura de financiación · Verificador: La empresa es privada. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se menciona comunidad de usuarios o desarrolladores en la fuente · Verificador: No aplica. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay datos sobre la adopción de los productos de Anthropic en la fuente · Verificador: No aplica. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se describen competidores en la fuente; el sector IA es competitivo · Verificador: No aplica. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Invertir en acciones implica riesgo financiero, pero no riesgo técnico directo · Verificador: No aplica. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "El precio de la acción puede bajar; la fuente no indica garantías · Verificador: Alto riesgo de fraude o desinformación al intentar invertir en activos inexistentes. · Discrepancia entre modelos (5 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se indica si la IPO está accesible para inversores españoles · Verificador: No disponible. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Alta liquidez en bolsa una vez que la acción cotiza · Verificador: No hay liquidez bursátil. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "pulseScore": -10.3
+   },
+   "label": "Estable",
+   "since": "2026-12-19T00:42:52Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-11-24T23:57:31Z",
+    "pulseScore": 64.0
+   },
+   {
+    "t": "2026-11-25T08:51:35Z",
+    "pulseScore": 55.0
+   },
+   {
+    "t": "2026-12-19T00:42:52Z",
+    "pulseScore": 78.0
+   },
+   {
+    "t": "2026-12-22T19:28:28Z",
+    "pulseScore": 70.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Anthropic IPO\nCATEGORÍA: startups · ipo\nFECHA DE DESCUBRIMIENTO: 2026-12-22\nWEB OFICIAL: https://www.anthropic.com\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EE.UU.\nDISPONIBILIDAD EN ESPAÑA: no_disponible\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Posible revalorización si Anthropic mantiene su crecimiento y la demanda de soluciones de IA se incrementa.\nPUNTUACIÓN: 3/100 · Descartar\nRIESGO: crítico\nPLAZO: medio\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posible alta revalorización tras la IPO; Acceso a una empresa líder en inteligencia artificial\nMOTIVOS PARA DESCONFIAR: No se proporciona URL directa para participar en la IPO; el usuario debe usar su bróker; Anthropic no cotiza en bolsa. Cualquier oferta de compra de acciones de Anthropic en una IPO es un fraude o una estafa.; El verificador no pudo confirmar que sea real: Anthropic no ha realizado una IPO (Oferta Pública Inicial). La empresa sigue siendo privada y está financiada principalmente por capital riesgo y socios estratégicos como Amazon y Google. La información sobre una IPO y la compra de acciones por parte de un congresista es falsa o una interpretación errónea de noticias sobre otras empresas o inversiones privadas.; La información es meramente informativa y no incluye un enlace de suscripción a la IPO\nCÓMO PARTICIPAR: Buscar un bróker que permita participar en IPOs internacionales; Abrir y verificar la cuenta de corretaje; Depositar fondos (hasta 2.000 €); Realizar la orden de compra de acciones de Anthropic en la IPO\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio de la acción tras la IPO; Volatilidad del mercado de tecnología; Problemas regulatorios o de negocio de Anthropic\nFUENTES: https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkJFSlZ0NGl0WkhlSnd5eHlENS1GX0liXzJxRnBQb0RGWERnOTllS0tjbnpjdkczZjk1NGFUd3JFQTdkUy1IbnBGZ1gybDRqaVJFeTNjTGU0U3pJQ1JUVmszd0ZWaEpmSEhRQjlXSzl6RHByRFpOOUtseHN0eXFOM1JEMWN6S1FIU3FxMG83S21pQ19kc2FNN2RqTXpjRDZXcEpXTFhfN1dxYzlScUpVRmFITjdaWWd1Y3Itby1oQ0kyYVJuZXRJ?oc=5 | https://www.anthropic.com",
+  "firstSeenAt": "2026-11-24T23:57:31Z",
+  "lastSeenAt": "2026-12-22T19:28:28Z",
+  "runId": "run-20261222-1928",
+  "aliases": [
+   "web-cnbc-com",
+   "web-es-investing-com",
+   "web-news-google-com"
   ]
  },
  {
