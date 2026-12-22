@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-21T23:50:50Z",
- "checkedAt": "2026-12-21T23:50:50Z",
- "attemptedAt": "2026-12-21T23:50:50Z",
+ "checkedAt": "2026-12-22T02:47:34Z",
+ "attemptedAt": "2026-12-22T02:47:34Z",
  "spend": {
   "date": "2026-12-22",
   "usd": 0.0
@@ -285,22 +285,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-21T23:50:50Z",
-    "checkedAt": "2026-12-21T23:50:50Z",
+    "checkedAt": "2026-12-22T02:47:34Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado modelos de bajo coste validados en repostería artesanal, joyería personalizada infantil y comercio eco-decorativo descartando servicios masificados de home staging e intermediación.",
+    "nota": "He descartado ideas de productos físicos con stock pesado para priorizar servicios de alto valor basados en tu experiencia inmobiliaria y creativa.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos Comercio Riba-roja de Túria",
@@ -323,7 +323,7 @@
      {
       "id": "c9def4543",
       "fecha": "2026-12-21T23:50:50Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Curaduría y Venta Online de Artículos de Decoración Eco-Sostenible para el Hogar",
       "gancho": "Ofrece piezas de diseño mediterráneo y accesorios eco-amigables seleccionados para hogares que buscan estilo y sostenibilidad.",
       "que_es": "Creación de una tienda online de curaduría de objetos de decoración ecológica (textiles de lino orgánico, menaje de madera local, iluminación de fibras naturales). Trabajas bajo reserva o bajo demanda sin necesidad de acumular grandes volúmenes de stock.",
@@ -2630,7 +2630,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 21,
+   "n": 20,
    "err": null
   }
  },
