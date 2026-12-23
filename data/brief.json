@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-23T05:48:40Z",
- "checkedAt": "2026-12-23T05:55:57Z",
- "attemptedAt": "2026-12-23T05:55:57Z",
+ "generatedAt": "2026-12-23T10:31:50Z",
+ "checkedAt": "2026-12-23T10:31:50Z",
+ "attemptedAt": "2026-12-23T10:31:50Z",
  "spend": {
   "date": "2026-12-23",
   "usd": 0.0
@@ -33,13 +33,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-22T06:40:29Z",
-   "checkedAt": "2026-12-22T06:40:29Z",
+   "generatedAt": "2026-12-23T10:31:50Z",
+   "checkedAt": "2026-12-23T10:31:50Z",
    "ok": true,
    "error": null,
-   "fingerprint": "9295b94a967c33bb",
+   "fingerprint": "b5ce58376461fc72",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -52,95 +52,95 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 12
+    "extra": 15
    },
-   "resumen": "Hoy para ti: ninguna ronda que encaje, 2 ideas para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
-   "descartado": "Descartadas todas las acciones del radar por ser trampas de valor en cíclicas navieras con el mercado en corrección, y las startups por exigir un ticket mínimo del 50 % de tu patrimonio.",
+   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 1 idea para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
+   "descartado": "He descartado todas las propuestas de cripto y las ayudas inexistentes para evitar ruido y riesgos innecesarios.",
    "secciones": {
     "startups": {
-     "picks": [],
-     "nota": "Descartadas todas. Las rondas abiertas reguladas (Capital Cell y Startupxplore) exigen un ticket mínimo de 1.000 €, lo que supondría comprometer el 50 % de tu capital total (2.000 €) en un único activo ilíquido y de alto riesgo, incompatible con un perfil de riesgo medio."
+     "picks": [
+      {
+       "ref": "st6",
+       "titulo": "Myogene Therapeutics",
+       "resumen": "Terapia génica para regenerar músculo cardíaco tras infartos.",
+       "por_que": "Sector biotecnológico con alto impacto social y potencial de salida a largo plazo. Ticket mínimo de 1.000 € dentro de tu rango.",
+       "pasos": [
+        "Registrarse en Capital Cell",
+        "Verificar perfil de inversor",
+        "Realizar la inversión de 1.000 €"
+       ],
+       "coste": "1.000 EUR",
+       "plazo": "52 días",
+       "potencial": "Alto (salida estimada 2032)",
+       "riesgos": [
+        "Pérdida total del capital",
+        "Falta de liquidez hasta la salida",
+        "Riesgo clínico"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Plataforma": "Capital Cell",
+        "Ticket mínimo": "1.000 €",
+        "Tipo": "acciones",
+        "Cierre": "quedan 52 días",
+        "Completado": "71.8 %"
+       },
+       "fuentes": [
+        "https://capitalcell.com/campaign/myogene-therapeutics/"
+       ],
+       "enlace": "https://capitalcell.com/campaign/myogene-therapeutics/"
+      }
+     ],
+     "nota": "He descartado el resto por superar tu ticket máximo o por ser bonos con menor potencial de crecimiento que una startup biotecnológica."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl18",
-       "titulo": "Agencia de AEO (Optimización para respuestas en Inteligencia Artificial)",
-       "resumen": "Servicio que audita y posiciona a marcas y negocios locales para que aparezcan recomendados cuando los usuarios consultan en ChatGPT, Perplexity o Google AI.",
-       "por_que": "AEO Engine factura más de 220.000 $/mes en EE. UU. En España casi ninguna pyme sabe cómo auditar su presencia en IA y puedes gestionarlo íntegramente desde el móvil testeando prompts.",
+       "ref": "cl16",
+       "titulo": "InstaDM (Automatización de ventas)",
+       "resumen": "Plataforma de prospección en Instagram que sustituye el trabajo manual de agencias y equipos de ventas.",
+       "por_que": "Es un SaaS sencillo que puedes clonar usando herramientas 'no-code' (como Bubble o Make) para conectar con la API de Instagram, sin necesidad de programar.",
        "pasos": [
-        "Prueba consultas de servicios en ChatGPT y Perplexity sobre negocios de Valencia para detectar ausencias.",
-        "Prepara informes sencillos en PDF desde el móvil mostrando a los dueños qué dice la IA de ellos.",
-        "Ofrece optimizar sus menciones en directorios y notas de prensa para que la IA los cite.",
-        "Cobra una cuota mensual o por auditoría de presencia."
+        "Validar demanda en agencias de marketing locales",
+        "Usar herramientas no-code para crear el MVP",
+        "Lanzar campaña de captación en LinkedIn"
        ],
-       "coste": "0 € - 50 € (suscripción a herramientas de IA en el móvil)",
+       "coste": "500 - 2.000 EUR",
        "plazo": "sin plazo",
-       "potencial": "Ingresos recurrentes cobrando entre 150 € y 300 € al mes por cliente pyme",
+       "potencial": "Ingresos recurrentes mensuales (MRR)",
        "riesgos": [
-        "Los algoritmos de recomendación de los LLM cambian constantemente.",
-        "Dificultad inicial para que las pymes tradicionales entiendan el valor del AEO frente al SEO clásico."
+        "Dependencia de cambios en la API de Instagram",
+        "Alta competencia en herramientas de automatización"
        ],
-       "confianza": "media",
+       "confianza": "alta",
        "datos": {
         "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "224.055 $",
-        "Tracción del modelo original": "224.055 $ facturados en 30 días",
-        "Dificultad técnica": "Baja (sin código, solo móvil)"
+        "Ingresos 30 días": "2.589 $",
+        "Ingresos 30d": "2.589 USD",
+        "Crecimiento": "449%"
        },
        "fuentes": [
-        "https://trustmrr.com/startup/aeo-engine",
-        "https://www.ycombinator.com/companies/mogura"
+        "https://trustmrr.com/startup/instadm"
        ],
-       "enlace": "https://trustmrr.com/startup/aeo-engine"
-      },
-      {
-       "ref": "cl4",
-       "titulo": "Canales temáticos automatizados con personajes IA (Modelo Fly Media)",
-       "resumen": "Creación de canales en TikTok, Reels y YouTube Shorts protagonizados por avatares generados por IA que cuentan historias o divulgan curiosidades.",
-       "por_que": "Fly Media levantó 10 M$ con casi 2.000 millones de visitas. No necesitas ordenador ni cámara: se gestiona con apps móviles de generación de vídeo, voz y edición rápida.",
-       "pasos": [
-        "Elige un nicho con alta retención (historias virales, curiosidades históricas o finanzas básicas).",
-        "Genera guiones y avatares con apps móviles de IA (ChatGPT, ElevenLabs y CapCut).",
-        "Publica 1-2 vídeos verticales al día para medir tracción de audiencia.",
-        "Monetiza con fondos de creadores, colaboraciones con marcas locales o afiliación."
-       ],
-       "coste": "0 € - 40 € al mes en suscripciones de apps móviles",
-       "plazo": "sin plazo",
-       "potencial": "Monetización orgánica a partir de los 10.000 seguidores en redes sociales",
-       "riesgos": [
-        "Dependencia de los cambios de algoritmo y políticas de contenido IA en TikTok y Meta.",
-        "Saturación de contenido de baja calidad si los guiones no son originales."
-       ],
-       "confianza": "media",
-       "datos": {
-        "Fuente": "Ideas del radar",
-        "País de origen": "Brasil",
-        "Tracción del modelo original": "10 M$ de financiación y >5,8 M de seguidores",
-        "Dificultad técnica": "Nula (solo apps móviles)"
-       },
-       "fuentes": [
-        "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
-       ],
-       "enlace": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
+       "enlace": "https://trustmrr.com/startup/instadm"
       }
      ],
-     "nota": "Ideas filtradas para ejecutar sin programar y sin ordenador, aprovechando herramientas móviles gratuitas o de bajo coste."
+     "nota": "He seleccionado InstaDM por su simplicidad técnica y alta demanda en el mercado español de agencias de marketing."
     },
     "accion": {
      "picks": [],
-     "nota": "Descartadas todas. El S&P 500 cotiza por debajo de su media de 200 sesiones (modo sin riesgo). Además, las acciones filtradas (STNG, LPG, TNK, TRMD) pertenecen al sector naviero/petrolero cíclico: sus PER bajos (3-4x) coinciden con picos de ciclo y presentan alto riesgo de trampa de valor."
+     "nota": "He descartado las navieras con PER muy bajo que podrían estar en máximos de beneficio (trampa de valor)."
     },
     "ayudas": {
      "picks": [],
-     "nota": "La Base de Datos Nacional de Subvenciones no registra hoy convocatorias competitivas activas para emprendedores o personas físicas en la Comunitat Valenciana que encajen con tu perfil."
+     "nota": "No hay convocatorias estatales o autonómicas (Comunitat Valenciana) abiertas que encajen con tu perfil de persona física sin proyecto empresarial ya constituido."
     },
     "extra": {
      "picks": [],
-     "nota": "Las alertas del pulso corresponden a caídas bruscas de criptomonedas (ONDO, Bitway) o movimientos intradía volátiles, excluidos expresamente por tu tolerancia al riesgo."
+     "nota": "He descartado las oportunidades de cripto del pulso por tu aversión a la volatilidad extrema y al trading diario."
     }
    },
-   "descartados_por_validacion": 0
+   "descartados_por_validacion": 1
   },
   "ella": {
    "profile": {
@@ -164,8 +164,8 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-22T06:40:29Z",
-   "checkedAt": "2026-12-22T06:40:29Z",
+   "generatedAt": "2026-12-23T10:31:50Z",
+   "checkedAt": "2026-12-23T10:31:50Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -183,26 +183,26 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 12
+    "extra": 15
    },
    "casa": {
     "generatedAt": "2026-12-23T05:48:40Z",
-    "checkedAt": "2026-12-23T05:48:40Z",
+    "checkedAt": "2026-12-23T10:31:50Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado modelos de bajo riesgo basados en papelería infantil ilustrada, repostería seca gourmet envasada y diseño digital para agencias inmobiliarias, descartando negocios con alta inversión en stock o normativas sanitarias complejas de productos frescos.",
+    "nota": "He descartado ideas de productos alimenticios complejos que requieren registro sanitario estricto, enfocándome en servicios de diseño y kits creativos que son más fáciles de validar desde casa.",
     "oportunidades_locales": [
      {
       "titulo": "Summit Emprende CV",
@@ -215,7 +215,7 @@
      {
       "id": "c2812a53b",
       "fecha": "2026-12-23T05:48:40Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Maquetación Digital de Dossieres de Captación y Fichas Inmobiliarias de Alto Impacto",
       "gancho": "Ofrece a agencias y agentes autónomos dossieres visuales y presentaciones de propiedades que aumenten sus captaciones.",
       "que_es": "Es un servicio B2B 100% online en el que diseñas y maquetas dossieres de valoración, manuales de presentación de agentes e informes de venta en PDF interactivo para profesionales del sector inmobiliario que carecen de departamento de diseño gráfico propio.",
@@ -2322,11 +2322,11 @@
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "He descartado todas las secciones excepto ayudas por tu petición expresa y no he incluido ninguna ayuda al no haber convocatorias vigentes que cumplan los requisitos.",
+   "descartado": "He descartado todas las opciones de inversión y negocio por no cumplir con tu perfil de riesgo bajo y por la ausencia de ayudas activas en este momento.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "Actualmente no hay convocatorias abiertas en la BDNS para autónomos o emprendedores en la Comunitat Valenciana que encajen con tu perfil. Te recomiendo revisar el portal 'GVA Emprende' a partir de enero de 2027 para las nuevas líneas del IVACE."
+     "nota": "He revisado la Base de Datos Nacional de Subvenciones (BDNS) para la Comunitat Valenciana y el ámbito estatal. No hay convocatorias vigentes de concurrencia competitiva para emprendimiento general o digital que acepten solicitudes hoy. Te recomiendo preparar tu plan de negocio para las próximas con…"
     }
    },
    "descartados_por_validacion": 0
@@ -2354,11 +2354,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-22T06:40:29Z",
-   "checkedAt": "2026-12-22T06:40:29Z",
+   "generatedAt": "2026-12-23T10:31:50Z",
+   "checkedAt": "2026-12-23T10:31:50Z",
    "ok": true,
    "error": null,
-   "fingerprint": "d1177f447e1369c8",
+   "fingerprint": "6ee8ef30c38c437e",
    "provider": "gemini",
    "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
@@ -2373,42 +2373,75 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 12
+    "extra": 15
    },
-   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
-   "descartado": "Discarded all crypto trading opportunities (ONDO, Bitway) due to high volatility and your 'avoid' list regarding day trading.",
+   "resumen": "Today for you: 1 open round that fits you, 2 ideas to clone, no undervalued stock breaking out.",
+   "descartado": "Discarded all crypto-related 'Pulse' signals as they involve high volatility and speculative day trading, which contradicts your risk profile.",
    "secciones": {
     "startups": {
-     "picks": [],
-     "nota": "No startups found in regulated platforms that meet your criteria. Most listed platforms are EU-based and lack specific regulatory alignment for Egyptian retail investors."
+     "picks": [
+      {
+       "ref": "st6",
+       "titulo": "Myogene Therapeutics",
+       "resumen": "Gene therapy for heart muscle regeneration post-infarction.",
+       "por_que": "High-impact biotech with a clear 1000 USD ticket, fitting your risk profile for long-term venture exposure.",
+       "pasos": [
+        "Review the investment memorandum on Capital Cell",
+        "Verify the regulatory compliance for your jurisdiction",
+        "Execute the 1000 USD investment via the platform"
+       ],
+       "coste": "1000 USD",
+       "plazo": "52 days",
+       "potencial": "High long-term exit potential by 2032",
+       "riesgos": [
+        "Total loss of capital",
+        "Long illiquidity period",
+        "Clinical trial failure"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Platform": "Capital Cell",
+        "Minimum ticket": "1.000 €",
+        "Type": "acciones",
+        "Closes": "quedan 52 días",
+        "Funded": "71.8 %",
+        "Ticket": "1000 USD",
+        "Sector": "Biotech"
+       },
+       "fuentes": [
+        "https://capitalcell.com/campaign/myogene-therapeutics/"
+       ],
+       "enlace": "https://capitalcell.com/campaign/myogene-therapeutics/"
+      }
+     ],
+     "nota": "Only platforms with clear regulatory oversight were considered. Many startups in the list are high-risk; prioritize those with clear milestones."
     },
     "clonar": {
      "picks": [
       {
        "ref": "cl12",
-       "titulo": "HeyBreez (Voice AI for Customer Service)",
-       "resumen": "Bilingual (Arabic-English) voice AI platform automating customer service calls.",
-       "por_que": "High relevance for the Egyptian market where Arabic-English bilingual support is critical for enterprise efficiency.",
+       "titulo": "HeyBreez (Arabic-English Voice AI)",
+       "resumen": "Bilingual AI voice stack for customer service automation.",
+       "por_que": "Directly addresses the Egyptian market's need for bilingual customer support automation, with proven traction in the UAE.",
        "pasos": [
-        "Validate demand with local SMEs or call centers.",
-        "Build a prototype using existing Voice AI APIs (e.g., OpenAI, ElevenLabs).",
-        "Focus on a specific niche like e-commerce or logistics support.",
-        "Market as a cost-saving tool for high-volume call centers."
+        "Analyze the technical stack requirements for Arabic-English voice processing",
+        "Identify local SMEs in Egypt needing automated call handling",
+        "Develop a prototype using existing voice-to-text APIs",
+        "Partner with a local sales lead to pilot the solution"
        ],
-       "coste": "1000 - 5000 USD",
+       "coste": "10000 - 60000 USD",
        "plazo": "sin plazo",
-       "potencial": "High; solves a major operational pain point in Egypt.",
+       "potencial": "High scalability in the MENA region",
        "riesgos": [
-        "High competition from global players.",
-        "Technical complexity of Arabic dialect processing.",
-        "Customer acquisition costs."
+        "High competition from global players",
+        "Technical complexity of Arabic dialects",
+        "Execution risk"
        ],
        "confianza": "alta",
        "datos": {
         "Source": "Ideas del radar",
         "Origin": "UAE",
-        "Sector": "SaaS / AI",
-        "MVP Cost": "1000-5000 USD"
+        "Traction": "3M+ calls managed"
        },
        "fuentes": [
         "https://www.wamda.com/2026/12/inside-heybreez-proprietary-voice-ai-stack-built-arabic-speaking-markets"
@@ -2417,28 +2450,27 @@
       },
       {
        "ref": "cl9",
-       "titulo": "Idea to Market (Vibe Coding Platform)",
-       "resumen": "Platform that generates MVPs from natural language prompts (Arabic/English).",
-       "por_que": "Empowers local non-technical entrepreneurs in Egypt to build software, lowering the barrier to entry.",
+       "titulo": "Idea to Market (Vibe Coding)",
+       "resumen": "Natural language to MVP generator for Arabic/English speakers.",
+       "por_que": "Lowers the barrier for non-technical founders in Egypt to build software, leveraging the Resquad AI marketplace.",
        "pasos": [
-        "Partner with local developers to build a wrapper around existing LLMs.",
-        "Create a simple UI for prompt-to-code generation.",
-        "Market to local university students and early-stage founders.",
-        "Monetize via subscription or per-project fee."
+        "Test the platform's capability with local business use cases",
+        "Build a small portfolio of MVPs to validate market demand",
+        "Offer 'MVP-as-a-service' to local entrepreneurs"
        ],
        "coste": "10000 - 60000 USD",
        "plazo": "sin plazo",
-       "potencial": "High; taps into the growing digital entrepreneurship ecosystem.",
+       "potencial": "High demand for rapid software development",
        "riesgos": [
-        "High development costs.",
-        "Dependency on underlying AI model performance.",
-        "Market saturation."
+        "Dependence on third-party AI models",
+        "Market saturation",
+        "Quality control of generated code"
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
-        "Sector": "SaaS / DevTools",
-        "MVP Cost": "10000-60000 USD"
+        "Network": "150,000+ engineers",
+        "Language": "Arabic/English"
        },
        "fuentes": [
         "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
@@ -2446,47 +2478,103 @@
        "enlace": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
       }
      ],
-     "nota": "Cloning these models requires a focus on localizing the language and payment infrastructure."
+     "nota": "Cloning requires technical execution. If you lack a technical co-founder, use the 'vibe coding' platforms to build your own MVP."
     },
     "accion": {
      "picks": [],
-     "nota": "Energy shipping stocks are cyclical; do not over-allocate."
+     "nota": "Energy stocks are cyclical. Ensure you do not over-allocate to this sector."
     },
     "extra": {
-     "picks": [
-      {
-       "ref": "n:b3d4c26ccc21",
-       "titulo": "Gate.io Security Reimbursement",
-       "resumen": "Reimbursement program for losses in old wallet approvals.",
-       "por_que": "If you have historical crypto losses, this is a direct way to recover capital without new investment.",
-       "pasos": [
-        "Check if your past wallet activity qualifies.",
-        "Follow official instructions on Gate.io.",
-        "Do not share private keys with anyone."
-       ],
-       "coste": "0 USD",
-       "plazo": "sin plazo",
-       "potencial": "Recovery of lost funds.",
-       "riesgos": [
-        "Phishing scams mimicking official programs.",
-        "Eligibility criteria."
-       ],
-       "confianza": "media",
-       "datos": {
-        "Type": "Recovery"
-       },
-       "fuentes": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUllwZGo5ekdyYTNYR1FaWWlRU25qTlFnMGlGanE0ckI3MUpkZGpMNmtUak9ma0lYdm9Bd3FBNGJIR3FlaGpqMjVMTWdiWXhDaHc0WEF4TVhsbmVwNnFENkZoR1lPQkpFTnIxSlJmVGJzTTdJZUlrVG1BN2dzYndPTkItZkU4bnRiR2QwcFE2RVd5RjI0RTA0?oc=5"
-       ],
-       "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUllwZGo5ekdyYTNYR1FaWWlRU25qTlFnMGlGanE0ckI3MUpkZGpMNmtUak9ma0lYdm9Bd3FBNGJIR3FlaGpqMjVMTWdiWXhDaHc0WEF4TVhsbmVwNnFENkZoR1lPQkpFTnIxSlJmVGJzTTdJZUlrVG1BN2dzYndPTkItZkU4bnRiR2QwcFE2RVd5RjI0RTA0?oc=5"
-      }
-     ],
-     "nota": "Ignore the ONDO/crypto volatility; it is too speculative for your risk profile."
+     "picks": [],
+     "nota": "The current 'Pulse' opportunities are primarily speculative crypto movements (Zcash, SkyAI). These violate your 'avoid memecoins' and 'day trading' rules. No extra opportunities recommended."
     }
    },
    "descartados_por_validacion": 1
   }
  },
- "sources": {},
+ "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 5,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 0,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 15,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 63,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 10,
+    "cerradas": 8,
+    "abiertas": 0
+   }
+  },
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 63,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 10,
+    "cerradas": 8,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 19,
+   "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
