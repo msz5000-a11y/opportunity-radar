@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-23T10:31:50Z",
- "checkedAt": "2026-12-23T15:07:36Z",
- "attemptedAt": "2026-12-23T15:07:36Z",
+ "generatedAt": "2026-12-23T19:23:12Z",
+ "checkedAt": "2026-12-23T19:23:12Z",
+ "attemptedAt": "2026-12-23T19:23:12Z",
  "spend": {
   "date": "2026-12-23",
   "usd": 0.0
@@ -186,32 +186,87 @@
     "extra": 15
    },
    "casa": {
-    "generatedAt": "2026-12-23T05:48:40Z",
-    "checkedAt": "2026-12-23T15:07:36Z",
+    "generatedAt": "2026-12-23T19:23:12Z",
+    "checkedAt": "2026-12-23T19:23:12Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3.6-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 0,
-    "descartadas": 3,
+    "nuevas": 1,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 3,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He descartado ideas de trading y multinivel por tu perfil de riesgo bajo y he priorizado servicios que aprovechan tu experiencia inmobiliaria y creativa.",
+    "nota": "He buscado ideas que aprovechen tus áreas de cocina, niños y combinación inmobiliaria/diseño, descartando opciones de inversión en stock o que requieran local propio.",
     "oportunidades_locales": [
      {
-      "titulo": "Summit Emprende CV",
-      "que_es": "Encuentro del ecosistema emprendedor valenciano para conectar con mentores, proveedores locales y descubrir recursos de apoyo del IVACE y la Generalitat Valenciana.",
+      "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
+      "que_es": "Iniciativa del Ayuntamiento de Riba-roja para activar las compras en el municipio, permitiendo a los emprendedores dinamizar ventas o adquirir suministros de proximidad con descuento.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
+     },
+     {
+      "titulo": "Summit Emprende CV y Red CEEI Valencia",
+      "que_es": "Punto de encuentro del ecosistema emprendedor valenciano para acceder a tutorías gratuitas, red de contactos y eventos de validación de proyectos.",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
+     {
+      "id": "c62e28738",
+      "fecha": "2026-12-23T19:23:12Z",
+      "nueva": true,
+      "titulo": "Servicio de Diseño y Programación de Contenidos Visuales con IA para Inmobiliarias y Comercios Locales",
+      "gancho": "Diseña carruseles visuales de alto impacto, fichas de inmuebles y gráficos para redes sociales entregados en 72 horas.",
+      "que_es": "Ofreces un servicio mensual recurrente para agencias inmobiliarias y negocios locales. Creas sus plantillas de marca, dossieres visuales y carruseles informativos con la ayuda de herramientas de diseño e IA, dejándolo todo listo y programado.",
+      "casos": [
+       {
+        "quien": "Redak",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 35.586 $ en 30 días",
+        "url": "https://trustmrr.com/startup/redak"
+       }
+      ],
+      "por_que_tu": "Combinas tus dos grandes conocimientos del perfil: tu trasfondo en el sector inmobiliario y tus conocimientos de diseño gráfico.",
+      "como_empezar": [
+       "Semana 1: Crea 3 paquetes de diseño (ej. 'Pack 8 carruseles para inmobiliarias', 'Dossier visual de propiedades premium'). Prepáralos como ejemplos en Canva.",
+       "Semana 2: Configura tu portfolio digital simple con 4 casos de muestra de fichas inmobiliarias atractivas.",
+       "Semana 3: Haz prospección directa por teléfono o mensaje privado en LinkedIn / Instagram contactando con pequeñas agencias inmobiliarias de la provincia de Valencia.",
+       "Semana 4: Cierra tus primeras 2 agencias ofreciendo un primer mes de prueba a precio especial."
+      ],
+      "coste_inicial": "30 € (Subscripción mensual a ChatGPT Plus y Canva Pro).",
+      "herramientas": [
+       "Canva Pro",
+       "ChatGPT / Midjourney (generación de copys e imágenes auxiliares)",
+       "Buffer o Metricool (para programar publicaciones)"
+      ],
+      "precio": "250 € - 450 €/mes por cliente (incluye 8 a 12 piezas visuales prediseñadas al mes).",
+      "primeras_clientas": [
+       "Agencias inmobiliarias independientes de Valencia capital y la comarca de Camp de Túria.",
+       "Asesores inmobiliarios autónomos que no tienen tiempo para llevar sus redes sociales."
+      ],
+      "ingresos_posibles": "Estimación prudente: 750 € - 1.350 €/mes gestionando de 3 a 4 clientes recurrentes desde casa.",
+      "horas_semana": "10 a 15 horas a la semana.",
+      "tramites": [
+       "Alta en Autónomos (epígrafe de servicios de diseño y marketing).",
+       "Cumplimiento de la LOPD si manejas datos de clientes de las inmobiliarias.",
+       "Emisión de facturas con IVA (21%) y retención de IRPF."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Tiempo de revisión largo con los clientes (se acorta usando plantillas fijas de marca aprobadas desde el inicio)."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "inmobiliaria",
+       "diseño"
+      ]
+     },
      {
       "id": "c2812a53b",
       "fecha": "2026-12-23T05:48:40Z",
@@ -2268,56 +2323,6 @@
        "diseño",
        "niños"
       ]
-     },
-     {
-      "id": "c67d0ceeb",
-      "fecha": "2026-12-17T02:16:31Z",
-      "nueva": false,
-      "titulo": "Elaboración y Venta de Concentrados de Cold Brew Artesanal para Oficinas y Particulares",
-      "gancho": "Crea botellas de café de especialidad infusionado en frío para llevar a domicilio y coworkings.",
-      "que_es": "Consiste en infusionar café de especialidad local en frío durante 18-24 horas, embotellarlo en frascos de cristal con etiquetado cuidado y vender concentrado listo para tomar o mezclar. Lo entregas por suscripción semanal o pedidos bajo demanda a particulares, cafeterías locales y oficinas del Camp de Túria.",
-      "casos": [
-       {
-        "quien": "Diario Tiempo de Honduras",
-        "pais": "",
-        "resultado": "Pour Coffee, el sueño que Paola Orellana comenzó en casa y convirtió en un negocio en SPS",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUNqYW1KTC1VSkxLd2ZjTW9sdXNWSC1qTDZrZndKbjE3RHVMV0NTR1FVWDdsdGhTVjNWMUhvWm5YWWw1RW4xeHl3OUVHamp1a0YwZE1WU0I3aG1KWE9vLXA5N252OVdIMG5ScWIwM2w0QW5pLS1idHVDOHNSbEFub2tZWGJQS3c?oc=5"
-       }
-      ],
-      "por_que_tu": "Encaja perfectamente con tu interés por la cocina y el diseño visual de producto, permitiéndote empezar en casa con muy poco capital.",
-      "como_empezar": [
-       "Semana 1: Diseña la receta con granos locales, compra recipientes de infusión y botellas de vidrio de 500 ml.",
-       "Semana 2: Prepara el diseño de la etiqueta con tu marca y calcula costes exactos por botella.",
-       "Semana 3: Regala muestras a 5 oficinas locales y pequeños comercios de Riba-roja para validar sabores.",
-       "Semana 4: Lanza la cuenta de Instagram y abre reservas de packs semanales con entrega a domicilio."
-      ],
-      "coste_inicial": "120 € (café en grano de especialidad, botellas de vidrio, filtros de tela, etiquetas de diseño).",
-      "herramientas": [
-       "Recipientes de cristal de infusión en frío",
-       "Canva para diseño de etiquetas",
-       "Instagram y WhatsApp Business"
-      ],
-      "precio": "12 € a 15 € por botella de 500ml de concentrado (rinde 6-8 tazas). Packs semanales de 2 botellas a 22 €.",
-      "primeras_clientas": [
-       "Contacta con gestorías y oficinas de Riba-roja ofreciendo catas gratuitas del concentrado.",
-       "Publica vídeos del proceso de infusión y servido en Instagram Reels para captar clientes locales."
-      ],
-      "ingresos_posibles": "Estimación prudente: 300 € a 600 €/mes el primer trimestre vendiendo 25-40 botellas a la semana.",
-      "horas_semana": "10 - 15 horas a la semana",
-      "tramites": [
-       "Registro Sanitario Autonómico / declaración responsable para elaboración de bebidas/alimentos.",
-       "Alta en Autónomos (RETA) aprovechando la Tarifa Plana / Cuota Cero en la Comunitat Valenciana.",
-       "Etiquetado legal alimentario con información de ingredientes, lote y conservación."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Control estricto de la cadena de frío y fechas de caducidad.",
-       "Baja demanda inicial si no se educa al cliente sobre el producto."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "cocina"
-      ]
      }
     ]
    },
@@ -2501,14 +2506,14 @@
     "encontradas": 63,
     "sin_relacion": 37,
     "directa": 8,
-    "no_para_ti": 10,
-    "cerradas": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
     "abiertas": 0
    }
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 19,
+   "n": 21,
    "err": null
   }
  },
