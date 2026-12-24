@@ -51532,6 +51532,456 @@
   ]
  },
  {
+  "name": "Figure Markets Exchange",
+  "category": "cripto",
+  "subcategory": "otc_marketplace",
+  "kind": "pasiva",
+  "description": "Plataforma OTC descentralizada sin token propio que opera en la cadena Provenance, con TVL de $199,3 M y volumen de $465,5 M en 30 días.",
+  "officialUrl": "https://figure.markets/",
+  "participateUrl": "https://figure.markets/",
+  "country": "desconocido",
+  "spainAvailability": "no",
+  "spainNotes": "No está autorizado por la CNMV ni registrado bajo el reglamento MiCA.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Posibles comisiones de gas y tarifas de depósito",
+   "recommended": 2000,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "media",
+  "exitNotes": "Los fondos pueden retirarse, pero dependen de la disponibilidad de liquidez en la plataforma y de posibles restricciones del contrato.",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Crecimiento rápido del TVL (+45 % en 24 h) y alto volumen OTC indican potencial de adopción institucional.",
+  "difficulty": "media",
+  "timeNeeded": "media",
+  "subscores": {
+   "novedad": {
+    "v": 5.0,
+    "why": "TVL histórico desde julio 2025 muestra actividad continua · Verificador: Protocolo activo desde julio 2025, con métricas de TVL consistentes.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 5.5,
+    "why": "TVL +45 % en 24 h, pulseScore 78, volumen OTC $465,5 M en 30 d · Verificador: Volumen OTC alto, pero la volatilidad del TVL sugiere dependencia de pocos actores institucionales.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 5.0,
+    "why": "TVL $199,3 M, rank #770 entre protocolos · Verificador: TVL de ~$200M lo sitúa en un rango medio-alto para protocolos OTC.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 1.0,
+    "why": "No se dispone de información pública sobre el equipo fundador o desarrolladores · Verificador: No existe información pública verificable sobre los fundadores o desarrolladores.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 2.0,
+    "why": "No hay datos de financiación externa ni token propio · Verificador: No hay datos públicos de rondas de inversión o respaldo institucional claro.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 1.0,
+    "why": "Ausencia de métricas de holders o actividad en redes sociales · Verificador: Ausencia de métricas de comunidad activa o gobernanza descentralizada.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "TVL $199,3 M y volumen OTC $465,5 M en 30 d indican adopción significativa · Verificador: Volumen acumulado de $4.13B indica uso real, probablemente institucional.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 4.0,
+    "why": "Compite con varios OTC como Whales Market, AiLGNS OTC, Vailox, etc. · Verificador: Mercado OTC fragmentado; compite con plataformas más establecidas.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 2.0,
+    "why": "No se han publicado auditorías externas y la lógica del marketplace es compleja · Verificador: Ausencia de auditorías públicas de contratos inteligentes.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 2.0,
+    "why": "Posible pérdida total si el contrato o la infraestructura falla · Verificador: Riesgo de liquidez y falta de salvaguardas ante fallos del protocolo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 1.0,
+    "why": "No está registrado ni autorizado en España · Verificador: No registrado en CNMV ni bajo MiCA.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 4.0,
+    "why": "Liquidez media; la retirada depende de la disponibilidad de fondos en la plataforma · Verificador: Depende de la liquidez del mercado OTC en el momento de la retirada.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "ausencia_auditoria",
+    "severity": "alta",
+    "detail": "No se han publicado auditorías externas del contrato inteligente."
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "No está autorizado por la CNMV ni registrado bajo MiCA."
+   },
+   {
+    "code": "sin_token",
+    "severity": "media",
+    "detail": "El protocolo no tiene token propio, lo que limita incentivos directos para usuarios."
+   },
+   {
+    "code": "riesgo_tecnico",
+    "severity": "media",
+    "detail": "Operativa depende de la infraestructura de la cadena Provenance y de contratos internos sin auditoría pública."
+   },
+   {
+    "code": "ausencia_auditoria",
+    "severity": "alta",
+    "detail": "No se han publicado auditorías externas de seguridad para los contratos inteligentes."
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "No está autorizado por la CNMV ni registrado bajo el reglamento MiCA."
+   },
+   {
+    "code": "equipo_anonimo",
+    "severity": "alta",
+    "detail": "Falta total de transparencia sobre los responsables del proyecto."
+   },
+   {
+    "code": "riesgo_tecnico",
+    "severity": "media",
+    "detail": "Dependencia exclusiva de la cadena Provenance sin respaldo de auditorías."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: Aunque los datos de TVL y volumen en DeFiLlama son consistentes con la fuente, la plataforma carece de transparencia sobre su equipo, auditorías y marco legal. El riesgo de contraparte y técnico es elevado al operar en una infraestructura (Provenance) con escasa supervisión regulatoria en España."
+   }
+  ],
+  "distrust": [
+   "ausencia de auditorías",
+   "no regulación en España",
+   "sin token propio",
+   "equipo anónimo"
+  ],
+  "whyInteresting": [
+   "Crecimiento del TVL del 45 % en 24 h",
+   "Alto volumen OTC ($465,5 M en 30 d)"
+  ],
+  "howToParticipate": [
+   "Acceder a la página oficial de Figure Markets Exchange",
+   "Conectar una wallet compatible con la cadena Provenance",
+   "Depositar stablecoins o activos admitidos en la plataforma OTC",
+   "Operar en el mercado o proporcionar liquidez según las condiciones del protocolo"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Pérdida total del capital por fallo del contrato inteligente",
+   "Riesgo de falta de liquidez para retirar fondos",
+   "Ausencia de protección regulatoria en España"
+  ],
+  "earlySignals": [
+   "Incremento sostenido del TVL en las últimas semanas",
+   "Aumento del volumen OTC mensual"
+  ],
+  "signals": {
+   "pulseScore": 78
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_autorizada",
+   "notes": "No consta en los registros de la CNMV ni en el registro de proveedores de servicios de activos virtuales (PSAV) de España.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · DefiLlama",
+    "url": "https://defillama.com/protocol/figure-markets-exchange"
+   },
+   {
+    "title": "Figure Markets Official Website",
+    "url": "https://figure.markets/"
+   }
+  ],
+  "discoveredVia": "Pulso · DefiLlama",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "Aunque los datos de TVL y volumen en DeFiLlama son consistentes con la fuente, la plataforma carece de transparencia sobre su equipo, auditorías y marco legal. El riesgo de contraparte y técnico es elevado al operar en una infraestructura (Provenance) con escasa supervisión regulatoria en España.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-24",
+  "id": "web-figure-markets",
+  "isNew": true,
+  "score": 13,
+  "rawScore": 32.7,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-20 por 4 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "ausencia_auditoria",
+    "severity": "alta",
+    "detail": "No se han publicado auditorías externas del contrato inteligente."
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "No está autorizado por la CNMV ni registrado bajo MiCA."
+   },
+   {
+    "code": "sin_token",
+    "severity": "media",
+    "detail": "El protocolo no tiene token propio, lo que limita incentivos directos para usuarios."
+   },
+   {
+    "code": "riesgo_tecnico",
+    "severity": "media",
+    "detail": "Operativa depende de la infraestructura de la cadena Provenance y de contratos internos sin auditoría pública."
+   },
+   {
+    "code": "equipo_anonimo",
+    "severity": "alta",
+    "detail": "Falta total de transparencia sobre los responsables del proyecto."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: Aunque los datos de TVL y volumen en DeFiLlama son consistentes con la fuente, la plataforma carece de transparencia sobre su equipo, auditorías y marco legal. El riesgo de contraparte y técnico es elevado al operar en una infraestructura (Provenance) con escasa supervisión regulatoria en España."
+   },
+   {
+    "code": "regulatorio",
+    "severity": "critica",
+    "detail": "No consta en los registros de la CNMV ni en el registro de proveedores de servicios de activos virtuales (PSAV) de España."
+   }
+  ],
+  "evidenced": 7,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "TVL histórico desde julio 2025 muestra actividad continua · Verificador: Protocolo activo desde julio 2025, con métricas de TVL consistentes.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 5.5,
+    "points": 6.6,
+    "why": "TVL +45 % en 24 h, pulseScore 78, volumen OTC $465,5 M en 30 d · Verificador: Volumen OTC alto, pero la volatilidad del TVL sugiere dependencia de pocos actores institucionales.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "TVL $199,3 M, rank #770 entre protocolos · Verificador: TVL de ~$200M lo sitúa en un rango medio-alto para protocolos OTC.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 1.0,
+    "points": 1.0,
+    "why": "No se dispone de información pública sobre el equipo fundador o desarrolladores · Verificador: No existe información pública verificable sobre los fundadores o desarrolladores.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "No hay datos de financiación externa ni token propio · Verificador: No hay datos públicos de rondas de inversión o respaldo institucional claro.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 1.0,
+    "points": 0.7,
+    "why": "Ausencia de métricas de holders o actividad en redes sociales · Verificador: Ausencia de métricas de comunidad activa o gobernanza descentralizada.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.0,
+    "points": 5.4,
+    "why": "TVL $199,3 M y volumen OTC $465,5 M en 30 d indican adopción significativa · Verificador: Volumen acumulado de $4.13B indica uso real, probablemente institucional.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 4.0,
+    "points": 2.0,
+    "why": "Compite con varios OTC como Whales Market, AiLGNS OTC, Vailox, etc. · Verificador: Mercado OTC fragmentado; compite con plataformas más establecidas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "No se han publicado auditorías externas y la lógica del marketplace es compleja · Verificador: Ausencia de auditorías públicas de contratos inteligentes.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 2.0,
+    "points": 2.0,
+    "why": "Posible pérdida total si el contrato o la infraestructura falla · Verificador: Riesgo de liquidez y falta de salvaguardas ante fallos del protocolo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "No está registrado ni autorizado en España · Verificador: No registrado en CNMV ni bajo MiCA.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 4.0,
+    "points": 3.2,
+    "why": "Liquidez media; la retirada depende de la disponibilidad de fondos en la plataforma · Verificador: Depende de la liquidez del mercado OTC en el momento de la retirada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -2000.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 3960.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 9900.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 19800.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 39600.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 99000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 198000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 594000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-24T01:35:16Z",
+    "pulseScore": 78.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Figure Markets Exchange\nCATEGORÍA: cripto · otc_marketplace\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: https://figure.markets/\nENLACE DE PARTICIPACIÓN: https://figure.markets/\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Crecimiento rápido del TVL (+45 % en 24 h) y alto volumen OTC indican potencial de adopción institucional.\nPUNTUACIÓN: 13/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Crecimiento del TVL del 45 % en 24 h; Alto volumen OTC ($465,5 M en 30 d)\nMOTIVOS PARA DESCONFIAR: No se han publicado auditorías externas del contrato inteligente.; No está autorizado por la CNMV ni registrado bajo MiCA.; El protocolo no tiene token propio, lo que limita incentivos directos para usuarios.; Operativa depende de la infraestructura de la cadena Provenance y de contratos internos sin auditoría pública.; Falta total de transparencia sobre los responsables del proyecto.; El verificador tiene dudas: Aunque los datos de TVL y volumen en DeFiLlama son consistentes con la fuente, la plataforma carece de transparencia sobre su equipo, auditorías y marco legal. El riesgo de contraparte y técnico es elevado al operar en una infraestructura (Provenance) con escasa supervisión regulatoria en España.; No consta en los registros de la CNMV ni en el registro de proveedores de servicios de activos virtuales (PSAV) de España.; ausencia de auditorías; no regulación en España; sin token propio; equipo anónimo\nCÓMO PARTICIPAR: Acceder a la página oficial de Figure Markets Exchange; Conectar una wallet compatible con la cadena Provenance; Depositar stablecoins o activos admitidos en la plataforma OTC; Operar en el mercado o proporcionar liquidez según las condiciones del protocolo\nQUÉ PODRÍA HACERME PERDER EL DINERO: Pérdida total del capital por fallo del contrato inteligente; Riesgo de falta de liquidez para retirar fondos; Ausencia de protección regulatoria en España\nFUENTES: https://defillama.com/protocol/figure-markets-exchange | https://figure.markets/",
+  "firstSeenAt": "2026-12-24T01:35:16Z",
+  "lastSeenAt": "2026-12-24T01:35:16Z",
+  "runId": "run-20261224-0135",
+  "aliases": [
+   "web-defillama-com"
+  ]
+ },
+ {
   "name": "Sky (token)",
   "category": "cripto",
   "subcategory": "staking",
@@ -54841,6 +55291,431 @@
   "runId": "run-20261130-1400",
   "aliases": [
    "web-news-google-com"
+  ]
+ },
+ {
+  "name": "USDT en la red Bitcoin (Tether)",
+  "category": "cripto",
+  "subcategory": "stablecoin / infraestructura",
+  "kind": "pasiva",
+  "description": "Tether lanza su stablecoin USDT en la red Bitcoin, permitiendo depósitos y retiros en exchanges en unas semanas y apuntando a la adopción institucional y empresarial antes del soporte Lightning.",
+  "officialUrl": null,
+  "participateUrl": null,
+  "country": "global",
+  "spainAvailability": "no",
+  "spainNotes": "Disponible a través de exchanges españoles (p.ej. Gate.io) aproximadamente en dos semanas tras el lanzamiento.",
+  "costs": {
+   "minEntry": 0.0,
+   "extra": 0.0,
+   "extraNotes": "Comisiones de red Bitcoin y posibles tarifas de exchange",
+   "recommended": 0.0,
+   "max": 2000.0
+  },
+  "canLoseAll": true,
+  "liquidity": "media",
+  "exitNotes": "USDT puede transferirse a cualquier wallet o exchange compatible con la red Bitcoin.",
+  "horizon": "medio plazo",
+  "deadline": null,
+  "potential": "Posible aumento de uso de stablecoins en Bitcoin, facilitando a instituciones y negocios operar con una moneda estable en la cadena más segura.",
+  "difficulty": "media",
+  "timeNeeded": "Minutos para crear una wallet compatible y recibir USDT",
+  "subscores": {
+   "novedad": {
+    "v": 4.0,
+    "why": "Primera emisión de USDT en la mainnet de Bitcoin · Verificador: Se presenta como emisión en Bitcoin, pero es una implementación de terceros (UTEXO) usando colateral en Arbitrum. · Discrepancia entre modelos (8 vs 4): se toma el valor bajo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 3.0,
+    "why": "Puede impulsar la adopción institucional de stablecoins en Bitcoin · Verificador: Depende de la adopción de una solución de terceros, no de la infraestructura oficial de Tether. · Discrepancia entre modelos (6 vs 3): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 2.0,
+    "why": "Mercado de stablecoins amplio, pero participación de Bitcoin aún limitada · Verificador: La fragmentación de activos 'USDT' en distintas redes sin respaldo directo de Tether genera confusión. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 5.0,
+    "why": "Viktor Ihnatiuk, cofundador de UTEXO, lidera el lanzamiento · Verificador: UTEXO es el emisor, no Tether Limited.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No se dispone de información sobre financiación del proyecto · Verificador: No hay información pública sobre la solvencia o auditoría de UTEXO.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 3.0,
+    "why": "Información limitada sobre la comunidad de usuarios de USDT en Bitcoin · Verificador: Información muy limitada y centrada en un anuncio promocional.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 2.0,
+    "why": "Instituciones y negocios muestran interés inicial · Verificador: Depende de la integración en exchanges, lo cual no está confirmado por las plataformas mencionadas. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Otros ecosistemas (Ethereum, Tron) ya ofrecen USDT; competencia alta · Verificador: Alta competencia con stablecoins nativas en otras redes.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 4.0,
+    "why": "Nueva emisión en Bitcoin con colateral en Arbitrum, riesgos de implementación · Verificador: Riesgo alto al utilizar puentes (bridges) de colateral en Arbitrum para activos en Bitcoin. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 3.0,
+    "why": "Riesgo de de‑peg de la stablecoin y volatilidad del ecosistema cripto · Verificador: Riesgo de contraparte con UTEXO y riesgo de desvinculación del colateral. · Discrepancia entre modelos (3 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 2.0,
+    "why": "Accesible vía exchanges locales en breve · Verificador: No hay garantía de que exchanges regulados en España soporten este activo específico. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 3.0,
+    "why": "Liquidez moderada a través de exchanges y transferencias on‑chain · Verificador: La liquidez depende exclusivamente de la plataforma emisora. · Discrepancia entre modelos (6 vs 3): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "stablecoin_depeg",
+    "severity": "alta",
+    "detail": "Posible pérdida de valor si USDT pierde su paridad con el dólar"
+   },
+   {
+    "code": "technical_new_issuance",
+    "severity": "media",
+    "detail": "Riesgo asociado a la primera emisión de USDT en la cadena de Bitcoin"
+   },
+   {
+    "code": "misleading_issuer",
+    "severity": "critica",
+    "detail": "El activo no es emitido directamente por Tether Limited, sino por UTEXO mediante colateral en Arbitrum."
+   },
+   {
+    "code": "bridge_risk",
+    "severity": "alta",
+    "detail": "El uso de colateral en otra red (Arbitrum) para respaldar tokens en Bitcoin introduce riesgos de seguridad en el puente."
+   },
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "alta",
+    "detail": "No hay claridad sobre el cumplimiento de la normativa MiCA para este tipo de activos sintéticos en España."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información presentada es confusa y potencialmente engañosa. El contenido original de Bitcoin Magazine describe una emisión de USDT en Bitcoin realizada por UTEXO utilizando colateral en Arbitrum, lo cual no es una emisión oficial de Tether (Tether Limited). La ficha original sugiere erróneamente que es un lanzamiento de Tether, cuando parece ser una implementación de terceros o un 'wrapped asset' que utiliza la red Bitcoin. No hay confirmación oficial de Tether sobre este lanzamiento."
+   }
+  ],
+  "distrust": [
+   "Riesgo de de‑peg de la stablecoin",
+   "Falta de historial de USDT en Bitcoin"
+  ],
+  "whyInteresting": [
+   "Primer USDT nativo en Bitcoin",
+   "Apunta a usuarios institucionales que prefieren la seguridad de la cadena de Bitcoin",
+   "Podría abrir camino a más activos estables en Bitcoin"
+  ],
+  "howToParticipate": [
+   "Crear o usar una wallet compatible con la red Bitcoin (p.ej. Electrum, Sparrow)",
+   "Obtener la dirección de depósito de USDT en Bitcoin proporcionada por el exchange",
+   "Depositar USDT desde un exchange que ya lo soporte (p.ej. Gate.io)"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "De‑peg de USDT",
+   "Fallos técnicos en la emisión o en los puentes de colateral",
+   "Restricciones regulatorias en España o UE"
+  ],
+  "earlySignals": [
+   "Lanzamiento de la primera emisión mainnet de USDT en Bitcoin",
+   "Interés declarado de instituciones y negocios"
+  ],
+  "signals": {
+   "pulseScore": 57
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "No existe registro en la CNMV ni en ESMA sobre este activo. Al ser una emisión de terceros, no cuenta con las garantías de los emisores de stablecoins regulados bajo MiCA.",
+   "sources": [
+    "https://www.cnmv.es",
+    "https://www.esma.europa.eu"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Bitcoin Magazine",
+    "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo"
+   }
+  ],
+  "discoveredVia": "Pulso · Bitcoin Magazine",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La información presentada es confusa y potencialmente engañosa. El contenido original de Bitcoin Magazine describe una emisión de USDT en Bitcoin realizada por UTEXO utilizando colateral en Arbitrum, lo cual no es una emisión oficial de Tether (Tether Limited). La ficha original sugiere erróneamente que es un lanzamiento de Tether, cuando parece ser una implementación de terceros o un 'wrapped asset' que utiliza la red Bitcoin. No hay confirmación oficial de Tether sobre este lanzamiento.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 33
+  },
+  "discoveredAt": "2026-12-24",
+  "id": "n-usdt-en-la-red-bitcoin-tether",
+  "isNew": true,
+  "score": 8,
+  "rawScore": 28.4,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-20 por 4 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "stablecoin_depeg",
+    "severity": "alta",
+    "detail": "Posible pérdida de valor si USDT pierde su paridad con el dólar"
+   },
+   {
+    "code": "technical_new_issuance",
+    "severity": "media",
+    "detail": "Riesgo asociado a la primera emisión de USDT en la cadena de Bitcoin"
+   },
+   {
+    "code": "misleading_issuer",
+    "severity": "critica",
+    "detail": "El activo no es emitido directamente por Tether Limited, sino por UTEXO mediante colateral en Arbitrum."
+   },
+   {
+    "code": "bridge_risk",
+    "severity": "alta",
+    "detail": "El uso de colateral en otra red (Arbitrum) para respaldar tokens en Bitcoin introduce riesgos de seguridad en el puente."
+   },
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "alta",
+    "detail": "No hay claridad sobre el cumplimiento de la normativa MiCA para este tipo de activos sintéticos en España."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información presentada es confusa y potencialmente engañosa. El contenido original de Bitcoin Magazine describe una emisión de USDT en Bitcoin realizada por UTEXO utilizando colateral en Arbitrum, lo cual no es una emisión oficial de Tether (Tether Limited). La ficha original sugiere erróneamente que es un lanzamiento de Tether, cuando parece ser una implementación de terceros o un 'wrapped asset' que utiliza la red Bitcoin. No hay confirmación oficial de Tether sobre este lanzamiento."
+   }
+  ],
+  "evidenced": 2,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Primera emisión de USDT en la mainnet de Bitcoin · Verificador: Se presenta como emisión en Bitcoin, pero es una implementación de terceros (UTEXO) usando colateral en Arbitrum. · Discrepancia entre modelos (8 vs 4): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Puede impulsar la adopción institucional de stablecoins en Bitcoin · Verificador: Depende de la adopción de una solución de terceros, no de la infraestructura oficial de Tether. · Discrepancia entre modelos (6 vs 3): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Mercado de stablecoins amplio, pero participación de Bitcoin aún limitada · Verificador: La fragmentación de activos 'USDT' en distintas redes sin respaldo directo de Tether genera confusión. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 5.0,
+    "points": 5.0,
+    "why": "Viktor Ihnatiuk, cofundador de UTEXO, lidera el lanzamiento · Verificador: UTEXO es el emisor, no Tether Limited.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se dispone de información sobre financiación del proyecto · Verificador: No hay información pública sobre la solvencia o auditoría de UTEXO.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Información limitada sobre la comunidad de usuarios de USDT en Bitcoin · Verificador: Información muy limitada y centrada en un anuncio promocional.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 2.0,
+    "points": 1.8,
+    "why": "Instituciones y negocios muestran interés inicial · Verificador: Depende de la integración en exchanges, lo cual no está confirmado por las plataformas mencionadas. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.0,
+    "points": 2.5,
+    "why": "Otros ecosistemas (Ethereum, Tron) ya ofrecen USDT; competencia alta · Verificador: Alta competencia con stablecoins nativas en otras redes.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Nueva emisión en Bitcoin con colateral en Arbitrum, riesgos de implementación · Verificador: Riesgo alto al utilizar puentes (bridges) de colateral en Arbitrum para activos en Bitcoin. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Riesgo de de‑peg de la stablecoin y volatilidad del ecosistema cripto · Verificador: Riesgo de contraparte con UTEXO y riesgo de desvinculación del colateral. · Discrepancia entre modelos (3 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Accesible vía exchanges locales en breve · Verificador: No hay garantía de que exchanges regulados en España soporten este activo específico. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Liquidez moderada a través de exchanges y transferencias on‑chain · Verificador: La liquidez depende exclusivamente de la plataforma emisora. · Discrepancia entre modelos (6 vs 3): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -0.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-24T01:35:16Z",
+    "pulseScore": 57.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: USDT en la red Bitcoin (Tether)\nCATEGORÍA: cripto · stablecoin / infraestructura\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: global\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Posible aumento de uso de stablecoins en Bitcoin, facilitando a instituciones y negocios operar con una moneda estable en la cadena más segura.\nPUNTUACIÓN: 8/100 · Descartar\nRIESGO: crítico\nPLAZO: medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Primer USDT nativo en Bitcoin; Apunta a usuarios institucionales que prefieren la seguridad de la cadena de Bitcoin; Podría abrir camino a más activos estables en Bitcoin\nMOTIVOS PARA DESCONFIAR: Posible pérdida de valor si USDT pierde su paridad con el dólar; Riesgo asociado a la primera emisión de USDT en la cadena de Bitcoin; El activo no es emitido directamente por Tether Limited, sino por UTEXO mediante colateral en Arbitrum.; El uso de colateral en otra red (Arbitrum) para respaldar tokens en Bitcoin introduce riesgos de seguridad en el puente.; No hay claridad sobre el cumplimiento de la normativa MiCA para este tipo de activos sintéticos en España.; El verificador tiene dudas: La información presentada es confusa y potencialmente engañosa. El contenido original de Bitcoin Magazine describe una emisión de USDT en Bitcoin realizada por UTEXO utilizando colateral en Arbitrum, lo cual no es una emisión oficial de Tether (Tether Limited). La ficha original sugiere erróneamente que es un lanzamiento de Tether, cuando parece ser una implementación de terceros o un 'wrapped asset' que utiliza la red Bitcoin. No hay confirmación oficial de Tether sobre este lanzamiento.; Riesgo de de‑peg de la stablecoin; Falta de historial de USDT en Bitcoin\nCÓMO PARTICIPAR: Crear o usar una wallet compatible con la red Bitcoin (p.ej. Electrum, Sparrow); Obtener la dirección de depósito de USDT en Bitcoin proporcionada por el exchange; Depositar USDT desde un exchange que ya lo soporte (p.ej. Gate.io)\nQUÉ PODRÍA HACERME PERDER EL DINERO: De‑peg de USDT; Fallos técnicos en la emisión o en los puentes de colateral; Restricciones regulatorias en España o UE\nFUENTES: https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+  "firstSeenAt": "2026-12-24T01:35:16Z",
+  "lastSeenAt": "2026-12-24T01:35:16Z",
+  "runId": "run-20261224-0135",
+  "aliases": [
+   "web-bitcoinmagazine-com"
   ]
  },
  {

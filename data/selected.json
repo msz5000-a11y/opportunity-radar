@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:12:46Z",
+ "generatedAt": "2026-12-24T01:36:15Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 160,
+ "studied": 162,
  "selected": [],
  "nearMisses": [
   {
@@ -432,53 +432,57 @@
   "web-biomixing-es": {
    "segundaOpinion": {
     "veredicto": "dudosa",
-    "motivo": "No existe mecanismo de inversión directa para particulares y el éxito depende de una validación industrial aún pendiente.",
+    "motivo": "No hay mecanismo de inversión directa y el éxito depende de validación industrial no completada",
     "contradicciones": [
-     "redFlags contiene duplicado 'dependencia_validacion_industrial'"
+     "ronda de 2 M € pero no hay inversión directa para pequeños inversores"
     ]
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "No hay forma de obtener beneficio económico directo, ya que la startup no ofrece participación accionarial ni recompensas a inversores minoristas."
+    "explicacion": "No existe forma directa de obtener beneficio económico con la información disponible"
    },
-   "resumen": "Biomixing es un spin‑off sevillano que ha patentado una tecnología de agitación para biorreactores. Su objetivo es validar industrialmente la solución y expandirse a sectores biotecnológicos.",
+   "resumen": "Biomixing es un spin‑off de la Universidad de Sevilla que ha patentado una tecnología para mejorar la agitación y transferencia de oxígeno en biorreactores. La startup busca validar industrialmente su solución y expandirse a sectores biotecnológicos.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Verificar si la empresa publica nuevas rondas de financiación o programas de aceleración.",
-    "Confirmar que no existe ninguna oferta pública de participaciones para inversores minoristas."
+    "Verificar en la web oficial que no existe mecanismo de inversión directa",
+    "Consultar fuentes de prensa para próximas rondas de financiación",
+    "Contactar a los actuales inversores o fundadores para preguntar sobre oportunidades de co‑inversión",
+    "Monitorizar programas de aceleración o alianzas estratégicas"
    ],
    "pasos": [
     {
-     "titulo": "Seguir noticias",
-     "detalle": "Suscribirse a boletines y redes sociales de la empresa y de fuentes de noticias de biotecnología para detectar nuevas rondas.",
+     "titulo": "Monitorizar la web oficial",
+     "detalle": "Revisar la sección de noticias y comunicados de prensa para detectar nuevas rondas de financiación",
      "tiempo": "5 min/semana"
     },
     {
-     "titulo": "Contactar a inversores actuales",
-     "detalle": "Enviar un correo a los contactos de AXON Partners, Fundalogy Unicaja, Clave Capital y Jaime Ventura solicitando información sobre posibles oportunidades de co‑inversión.",
+     "titulo": "Contactar a los fundadores",
+     "detalle": "Enviar un correo electrónico a la dirección de contacto de la empresa solicitando información sobre oportunidades de inversión",
      "tiempo": "15 min"
     },
     {
-     "titulo": "Monitorizar aceleradoras",
-     "detalle": "Revisar las convocatorias de aceleradoras y programas de colaboración que incluyan a Biomixing.",
-     "tiempo": "10 min/mes"
+     "titulo": "Seguir eventos de la industria",
+     "detalle": "Inscribirse a eventos y ferias donde Biomixing pueda participar para conocer avances",
+     "tiempo": "30 min/año"
     }
    ],
-   "planDeSalida": "No existe salida directa para inversores minoristas; la única vía sería esperar una adquisición o venta de la compañía, lo cual no está previsto en la ficha.",
+   "planDeSalida": "No aplica, ya que no existe mecanismo de inversión directa; si se invierte en el futuro, la salida sería mediante venta de la compañía o adquisición, con un horizonte de 3‑5 años.",
    "senalesDeAlarma": [
-    "Falta de validación industrial de la tecnología.",
-    "No se anuncian rondas de financiación abiertas a particulares."
+    "No se anuncia nueva ronda de financiación tras 3‑5 años",
+    "No hay avances en la validación industrial",
+    "Falta de comunicación por parte de la empresa"
    ],
    "erroresTipicos": [
-    "Invertir dinero cuando no hay mecanismo de participación.",
-    "Esperar retornos sin un plan de salida claro."
+    "Invertir sin mecanismo de inversión directa",
+    "Esperar retornos sin capital invertido",
+    "No seguir las noticias y eventos de la empresa"
    ],
-   "fiscalidad": "Como no se recibe ingreso, no hay obligación fiscal. Si en el futuro se obtuviera una ganancia, se gravaría como ganancia patrimonial en el IRPF. Consulte con un asesor fiscal.",
-   "tiempoNecesario": "Baja, solo seguimiento de noticias y eventos de la empresa",
+   "fiscalidad": "Como no se invierte, no hay implicaciones fiscales. Si en el futuro se invierte, las ganancias se gravarían como plusvalías en el IRPF (19‑23 %) y los dividendos como rendimientos del capital mobiliario (19‑23 %). Consulte con un asesor fiscal.",
+   "tiempoNecesario": "Baja, aproximadamente 1‑2 h/mes",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-12-16T19:35:18Z",
+   "generadoEn": "2026-12-24T01:36:22Z",
    "fichaScore": 62
   },
   "web-blablacar-es": {
@@ -664,12 +668,14 @@
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-23T19:12:46Z",
+  "at": "2026-12-24T01:36:22Z",
   "status": 200
  }
 }
