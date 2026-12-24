@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-24T14:19:34Z",
- "checkedAt": "2026-12-24T14:19:34Z",
- "attemptedAt": "2026-12-24T14:19:34Z",
+ "generatedAt": "2026-12-24T17:40:24Z",
+ "checkedAt": "2026-12-24T17:40:24Z",
+ "attemptedAt": "2026-12-24T17:40:24Z",
  "spend": {
   "date": "2026-12-24",
   "usd": 0.0
@@ -221,41 +221,97 @@
     "extra": 15
    },
    "casa": {
-    "generatedAt": "2026-12-24T14:19:34Z",
-    "checkedAt": "2026-12-24T14:19:34Z",
+    "generatedAt": "2026-12-24T17:40:24Z",
+    "checkedAt": "2026-12-24T17:40:24Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.8-flash",
+    "model": "gemini-3.6-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 3,
-    "descartadas": 0,
+    "nuevas": 1,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 0,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He descartado la elaboración de alimentos caseros perecederos para evitarte las elevadas exigencias del registro sanitario de la Generalitat, optando por una propuesta culinaria editorial que capitaliza tu arte y amor por la cocina con riesgo cero.",
+    "nota": "He descartado negocios que exigieran inversión en stock elevado o locales (como tiendas físicas o catering complejo en caliente) para centrarme en modelos digitales o de producción seca altamente rentables desde casa.",
     "oportunidades_locales": [
      {
-      "titulo": "Plataforma Relevo de la Generalitat Valenciana y CEEI Valencia",
-      "que_es": "Iniciativa autonómica que apoya a emprendedores conectándolos con asesoramiento técnico para consolidar modelos de negocio locales con acompañamiento público gratuito.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
+      "titulo": "Bonos Comercio Local Riba-roja",
+      "que_es": "Iniciativa municipal que duplica el saldo de compra para incentivar las ventas en comercios de Riba-roja de Túria.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      },
      {
-      "titulo": "Campaña de Dinamización del Comercio en Riba-roja de Túria",
-      "que_es": "Iniciativas del Ayuntamiento de Riba-roja orientadas a dinamizar el tejido comercial y familiar del municipio, ideales para establecer contacto directo con tiendas y colegios de la zona.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
+      "titulo": "Summit Emprende CV",
+      "que_es": "Encuentro del ecosistema emprendedor valenciano para conectar con proyectos, mentores y redes de apoyo locales.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
+     },
+     {
+      "titulo": "Mercados de Navidad y Artesanía en Valencia",
+      "que_es": "Espacios temporales y ferias artesanales en la provincia para testar productos gourmet y de autor con público real.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREVUeXpTSXNPOFNjZ3JaT1ZLZHR4N2FDUEhzQnU1aHZFc3JVUElncGs0TXFMLVpMU2p2anJPc1JvQ3ZHSFJobXU2bG9sVFRnSjRpNmZJV0x5VXZzMHNvRExseVZSX3RreTRkX1hqTDNiTUFONzZrRmphNEswcHFoRFFpWklNYlZ2?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
      {
+      "id": "c504b2576",
+      "fecha": "2026-12-24T17:40:24Z",
+      "nueva": true,
+      "titulo": "Servicio de Diseño de Códigos QR Artísticos e Interactivos con IA para Inmobiliarias y Marcas Locales",
+      "gancho": "Transforma los códigos QR aburridos de carteles y escaparates en piezas visuales que aumentan los escaneos.",
+      "que_es": "Diseño de códigos QR integrados con arte generativo por IA. Los códigos incorporan el logo de la empresa, ilustraciones de casas o el estilo visual de la marca, siendo 100 % escaneables pero visualmente llamativos para carteles de inmuebles o folletos.",
+      "casos": [
+       {
+        "quien": "QR Code AI",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 14.187 $ en 30 días",
+        "url": "https://trustmrr.com/startup/qr-code-ai"
+       }
+      ],
+      "por_que_tu": "Combina tu experiencia en el sector inmobiliario con tu ojo para el diseño visual, ofreciendo una solución de marketing innovadora y de bajo coste.",
+      "como_empezar": [
+       "Semana 1: Experimenta con herramientas de IA para generación de QR artísticos (QR Code AI, Stable Diffusion) hasta dominar la escaneabilidad.",
+       "Semana 2: Prepara un portfolio interactivo con 5 ejemplos aplicados a inmuebles (p. ej. un QR con forma de chalet de lujo).",
+       "Semana 3: Crea una propuesta comercial enfocada a agencias inmobiliarias locales explicando cómo aumentar captaciones y escaneos.",
+       "Semana 4: Haz visitas y envíos directos a agentes de Riba-roja, Manises y Valencia ofreciendo un primer QR promocional."
+      ],
+      "coste_inicial": "40 € - 70 € (suscripción a herramientas de IA y dominio/web portfolio básica)",
+      "herramientas": [
+       "QR Code AI / Midjourney",
+       "Canva / Figma",
+       "WhatsApp Business"
+      ],
+      "precio": "Pack de 3 QRs artísticos vectoriales para promociones por 90 €; Diseño individual por 35 €.",
+      "primeras_clientas": [
+       "Contactar con agencias inmobiliarias independientes en Camp de Túria para renovar sus carteles de escaparate.",
+       "Ofrecer el servicio a pequeñas marcas locales de gastronomía o artesanía para sus eventos y tarjetas."
+      ],
+      "ingresos_posibles": "Estimación prudente: 350 € - 700 €/mes vendiendo de 4 a 8 packs al mes a pequeñas empresas e inmobiliarias.",
+      "horas_semana": "8-12 horas",
+      "tramites": [
+       "Alta en autonomos/IAE (servicios de diseño gráfico/marketing) al consolidar clientes.",
+       "Facturación con IVA (21 %) y retención de IRPF.",
+       "Garantía de comprobación de escaneabilidad en diversos dispositivos antes de entrega."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Garantizar que la complejidad visual del arte no impida la lectura del QR en móviles antiguos.",
+       "Explicar claramente el valor añadido frente a un QR negro gratuito."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "diseño",
+       "inmobiliaria"
+      ]
+     },
+     {
       "id": "c2dc045c4",
       "fecha": "2026-12-24T14:19:34Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Creación y Venta Digital de Rutinas Visuales y Cuadernos de Aprendizaje Imprimibles para Familias",
       "gancho": "Diseña material lúdico y organizador descargable para ayudar a padres y educadores a estructurar el día a día infantil.",
       "que_es": "Consiste en diseñar kits digitales descargables en PDF con tablas de rutinas diarias (mañana/noche), pictogramas de tareas, tableros de calma y cuadernos de actividades temáticas (tipo 'quiet books' o fichas Montessori). Las familias los compran por internet, los imprimen en casa o los plastifican, lo que elimina costes de imprenta, envíos y almacenamiento físico.",
@@ -311,7 +367,7 @@
      {
       "id": "c367f4eed",
       "fecha": "2026-12-24T14:19:34Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Diseño y Edición de Recetarios Familiares Ilustrados a Medida",
       "gancho": "Convierte las recetas manuscritas de madres y abuelas en libros de cocina ilustrados y encuadernados de recuerdo familiar.",
       "que_es": "Ofreces un servicio creativo donde las familias te entregan fotos de libretas antiguas, notas sueltas o audios con sus platos tradicionales favoritos. Tú corriges las cantidades, maquetas el texto con estilo editorial profesional, añades acuarelas digitales de los ingredientes y preparas un recetario maquetado listo para imprimir bajo demanda en tapa dura para regalar en cumpleaños, bodas o fiestas.",
@@ -367,7 +423,7 @@
      {
       "id": "c6ac0943f",
       "fecha": "2026-12-24T14:19:34Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Agencia de Visibilidad y Recomendación en IA (GEO) para Inmobiliarias y Arquitectos Locales",
       "gancho": "Ayuda a inmobiliarias independientes a ser la primera respuesta sugerida cuando los clientes buscan vivienda con ChatGPT o Perplexity.",
       "que_es": "Ofreces un servicio de optimización de motores generativos (GEO - Generative Engine Optimization). Ayudas a agencias inmobiliarias y estudios de arquitectura de Valencia y Camp de Túria a estructurar sus fichas web, reseñas locales, notas de prensa y datos abiertos para que las inteligencias artificiales (ChatGPT, Gemini, Perplexity) los citen como la mejor opción de su municipio.",
@@ -2316,58 +2372,6 @@
        "diseño",
        "cocina"
       ]
-     },
-     {
-      "id": "cd490222f",
-      "fecha": "2026-12-17T22:19:49Z",
-      "nueva": false,
-      "titulo": "Elaboración y Venta de Mermeladas y Jaleas Gourmet de Autor para Maridajes y Cestas de Regalo",
-      "gancho": "Crea mermeladas artesanas de sabores sofisticados para maridar quesos y eventos sin necesidad de local comercial.",
-      "que_es": "Consiste en elaborar en pequeñas tandas mermeladas y jaleas gourmet con maridajes especiales (como pimiento asado, vino bobal valenciano, higos con especias o naranja con azahar). Se venden en frascos de diseño por internet, en ferias locales y a tiendas gourmet o cáterings para eventos.",
-      "casos": [
-       {
-        "quien": "Austin American-Statesman",
-        "pais": "",
-        "resultado": "She started a food business from home. Now her kitchen can't keep up.",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2RiX1RUdUVqSWU1bndnMjdZc2JfVmh2TzFaR0lpaHBiZ3dQQVI3empqdVhka0tMWkFXMTA0N0VCMW5JZUZBVmFZd2d3Yk5XaENMNm5kT3ZmbmtTZW5sbTVyX21SdzVIV2w0WmEtWC11cHNPSlZRYXJlMlY2QUNGcEgtUUloeWoyQ2FmUW9BeU5wR1ZsNGUzb0pINnhsNVMzaHUzRw?oc=5"
-       }
-      ],
-      "por_que_tu": "Combina tu pasión por la cocina y el diseño visual creando etiquetas atractivas y recetas únicas con ingredientes de la huerta valenciana.",
-      "como_empezar": [
-       "Semana 1: Diseña 3 recetas de maridaje exclusivas y prueba el etiquetado en frascos de vidrio de 150g.",
-       "Semana 2: Tramita los permisos sanitarios locales y crea fotos del producto listo para regalar.",
-       "Semana 3: Presenta muestras a 10 tiendas gourmet y charcuterías de Riba-roja y Valencia.",
-       "Semana 4: Lanza la tienda online en Shopify/Instagram y vende lotes para regalos corporativos o de eventos."
-      ],
-      "coste_inicial": "180 € (frascos, materia prima local, etiquetas impresas y pruebas sanitarias iniciales)",
-      "herramientas": [
-       "Canva para el diseño de etiquetas",
-       "Instagram / Shopify",
-       "Bascula de precisión y envasadora al vacío sencilla"
-      ],
-      "precio": "4.50 € a 6.50 € por frasco individual; 18 € a 25 € por kit de regalo de 3 maridajes.",
-      "primeras_clientas": [
-       "Lleva muestras a queserías y charcuterías del mercado de Riba-roja o Valencia.",
-       "Publica reels de maridajes en Instagram etiquetando a tiendas locales.",
-       "Ofrece lotes para bodas y eventos a través de redes sociales."
-      ],
-      "ingresos_posibles": "Estimación prudente de 400 € a 900 €/mes vendiendo entre 80 y 150 frascos o kits en tiendas y encargos privados.",
-      "horas_semana": "10 - 14 horas a la semana",
-      "tramites": [
-       "Alta en Registro de Comerciantes / Registro Sanitario de Comercio Minorista de la Comunitat Valenciana.",
-       "Curso de manipulador de alimentos de mayor riesgo.",
-       "Alta en RETA (con opción a Tarifa Plana o Cuota Cero en la CV) e IVA superreducido/reducido (10%)."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Control riguroso del esterilizado de frascos para evitar contaminación.",
-       "Caducidad corta si no se usan conservantes adecuados (usar azúcar/pectina natural)."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "cocina",
-       "diseño"
-      ]
      }
     ]
    },
@@ -2525,7 +2529,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 20,
+   "n": 21,
    "err": null
   }
  },
