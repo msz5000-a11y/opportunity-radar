@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-23T23:49:57Z",
- "checkedAt": "2026-12-24T01:24:55Z",
- "attemptedAt": "2026-12-24T01:24:55Z",
+ "checkedAt": "2026-12-24T02:12:56Z",
+ "attemptedAt": "2026-12-24T02:12:56Z",
  "spend": {
   "date": "2026-12-24",
   "usd": 0.0
@@ -187,22 +187,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-23T23:49:57Z",
-    "checkedAt": "2026-12-23T23:49:57Z",
+    "checkedAt": "2026-12-24T02:12:56Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
-     "repetida": 0,
-     "sin_caso": 1,
+     "repetida": 3,
+     "sin_caso": 0,
      "vacia": 0
     },
-    "nota": "He descartado negocios que exigían locales o grandes inventarios iniciales para centrarme en ideas de cocina, infancia y arte/diseño de muy baja inversión y validadas internacionalmente.",
+    "nota": "He buscado ideas que aprovechen tus habilidades específicas (inmobiliaria, diseño, niños, cocina) y las he adaptado a un modelo de negocio digital o de servicios de bajo coste, descartando ideas de productos físicos con stock complejo.",
     "oportunidades_locales": [
      {
       "titulo": "Relevo Empresarial Generalitat Valenciana / CEEI Valencia",
@@ -220,7 +220,7 @@
      {
       "id": "c35684fa6",
       "fecha": "2026-12-23T23:49:57Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Elaboración y Venta de Concentrado de Cold Brew y Jarabes Artesanales de Autor",
       "gancho": "Ofrece café de especialidad listo para tomar en casa con jarabes naturales hechos a mano.",
       "que_es": "Negocio artesanal desde casa enfocado en elaborar concentrado de café de extracción en frío (Cold Brew) y jarabes infusionados (vainilla pura, avellana, especias mediterráneas) en botellas de cristal. Se vende a particulares por suscripción u orden puntual y a pequeños comercios o eventos de la zona.",
@@ -273,7 +273,7 @@
      {
       "id": "cff483eb6",
       "fecha": "2026-12-23T23:49:57Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Confección y Personalización de Bisutería y Complementos de Autor Escultóricos ('Upcycled')",
       "gancho": "Transforma materiales y textiles recuperados en piezas artesanales únicas de bisutería y moda.",
       "que_es": "Diseño y elaboración artesanal desde casa de pendientes, broches y complementos de vestuario combinando textiles, arcilla polimérica y resina. Las piezas se venden por internet (Etsy, Instagram) y en ferias artesanales de la zona de Valencia.",
@@ -2496,6 +2496,25 @@
    "descartados_por_validacion": 1
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 63,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 21,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
