@@ -1,13 +1,13 @@
 {
- "lastRunAt": "2026-12-24T10:44:12Z",
+ "lastRunAt": "2026-12-24T19:02:23Z",
  "lastRunOk": false,
- "lastRunId": "run-20261224-1042",
+ "lastRunId": "run-20261224-1858",
  "sources": {
   "tipo_cambio_BCE": {
    "ok": true,
    "items": 1,
    "error": null,
-   "at": "2026-12-24T10:42:17+00:00"
+   "at": "2026-12-24T18:58:14+00:00"
   },
   "dexscreener_tokens": {
    "ok": true,
@@ -49,7 +49,7 @@
    "ok": true,
    "items": 4,
    "error": null,
-   "at": "2026-12-24T10:42:18+00:00"
+   "at": "2026-12-24T18:58:15+00:00"
   },
   "TechCrunch Startups": {
    "ok": true,
@@ -67,19 +67,19 @@
    "ok": false,
    "items": 0,
    "error": "sin resultados: searcher/gemini: HTTP 429; searcher/gemini: búsqueda de Google sin cupo en Gemini",
-   "at": "2026-12-24T10:42:36+00:00"
+   "at": "2026-12-24T18:58:32+00:00"
   },
   "pulso": {
    "ok": true,
-   "items": 3,
+   "items": 6,
    "error": null,
-   "at": "2026-12-24T10:42:17+00:00"
+   "at": "2026-12-24T18:58:14+00:00"
   }
  },
  "ai": {
   "calls": {
-   "gemini": 4,
-   "groq": 4
+   "gemini": 8,
+   "groq": 8
   },
   "models": {
    "gemini": "gemini-3.1-flash-lite",

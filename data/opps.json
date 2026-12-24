@@ -9775,6 +9775,760 @@
   ]
  },
  {
+  "name": "Things – integración con ChatGPT y Claude",
+  "category": "ia_tecnologia",
+  "subcategory": "productividad",
+  "kind": "pasiva",
+  "description": "Things, la popular app de gestión de tareas, ha añadido soporte para asistentes IA como ChatGPT y Claude mediante el Model Context Protocol. Los usuarios pueden crear y organizar tareas mediante comandos de IA tanto en Mac como en dispositivos móviles. La funcionalidad está disponible tras actualizar a la versión 3.26.",
+  "officialUrl": "https://culturedcode.com/things/",
+  "participateUrl": null,
+  "country": "Alemania",
+  "spainAvailability": "si",
+  "spainNotes": "Disponible en el App Store español; la integración con IA funciona en cualquier región.",
+  "costs": {
+   "minEntry": 9.99,
+   "extra": 0,
+   "extraNotes": "Precio de la app en iOS; versión Mac cuesta ~39.99 €",
+   "recommended": 9.99,
+   "max": 39.99
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No aplica, no hay inversión que liquidar",
+  "horizon": "corto plazo (uso inmediato)",
+  "deadline": null,
+  "potential": "bajo",
+  "difficulty": "baja",
+  "timeNeeded": "5 minutos",
+  "subscores": {
+   "novedad": {
+    "v": 7.5,
+    "why": "Primera integración oficial de ChatGPT y Claude en Things mediante MCP · Verificador: Implementación reciente de MCP para interoperabilidad con IA.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 2.0,
+    "why": "No genera ingresos directos para el usuario · Verificador: Es una herramienta de productividad, no una inversión con retorno económico.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 5.5,
+    "why": "El mercado de apps de productividad es amplio y en crecimiento · Verificador: Mercado consolidado de gestión de tareas con alta competencia.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 7.0,
+    "why": "Cultured Code es una empresa establecida con historial de apps exitosas · Verificador: Cultured Code es un desarrollador de software reconocido en el ecosistema Apple.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 3.0,
+    "why": "Datos de financiación no públicos · Verificador: Empresa privada sin datos públicos de financiación externa.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 6.5,
+    "why": "Things cuenta con una base de usuarios leales y reseñas positivas · Verificador: Base de usuarios leal y premiada por Apple.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "Otros apps como Todoist ya usan MCP; adopción incipiente · Verificador: Adopción creciente de MCP en el sector productividad.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Muchos competidores en productividad con IA (Todoist, Notion, Asana) · Verificador: Alta competencia (Todoist, Notion, Asana) que también integran IA.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 5.5,
+    "why": "Posibles bugs al conectar IA, pero soporte activo · Verificador: La integración con servidores MCP locales/nube añade complejidad técnica.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 8.5,
+    "why": "Riesgo limitado al coste de la app, sin exposición financiera · Verificador: Riesgo nulo de pérdida de capital; solo coste de licencia de software.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.5,
+    "why": "App disponible en España a través del App Store · Verificador: Disponible en el App Store español sin restricciones.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 0.0,
+    "why": "No hay mecanismo de salida financiero · Verificador: No aplica, es un producto de consumo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "no_inversion_directa",
+    "severity": "baja",
+    "detail": "No hay mecanismo de ganancia económica para el usuario"
+   },
+   {
+    "code": "no_inversion_directa",
+    "severity": "baja",
+    "detail": "No es una oportunidad de inversión, sino una compra de software."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Muestra la integración de IA generativa en herramientas de productividad, tendencia creciente en el sector."
+  ],
+  "howToParticipate": [
+   "Comprar la app Things en el App Store (≈ 9.99 € para iOS o 39.99 € para macOS)",
+   "Actualizar a la versión 3.26 o superior",
+   "Seguir las instrucciones para habilitar el servidor MCP local o en la nube",
+   "Conectar el asistente IA (ChatGPT o Claude) y comenzar a crear tareas mediante comandos de voz o texto"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Pago de la app sin retorno financiero directo"
+  ],
+  "earlySignals": [
+   "Creciente adopción del Model Context Protocol (MCP) en apps de productividad"
+  ],
+  "signals": {
+   "pulseScore": 57
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Software de productividad. No es un instrumento financiero ni servicio de inversión bajo supervisión de la CNMV o MiCA.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+   }
+  ],
+  "discoveredVia": "Pulso · TechCrunch AI",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La integración de Things con el Model Context Protocol (MCP) está documentada y confirmada por fuentes fiables (TechCrunch). Es una herramienta de software de productividad, no un producto financiero, por lo que no requiere supervisión de la CNMV.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-24",
+  "id": "web-culturedcode-com",
+  "isNew": true,
+  "score": 54,
+  "rawScore": 54.0,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "no_inversion_directa",
+    "severity": "baja",
+    "detail": "No hay mecanismo de ganancia económica para el usuario"
+   }
+  ],
+  "evidenced": 9,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "Primera integración oficial de ChatGPT y Claude en Things mediante MCP · Verificador: Implementación reciente de MCP para interoperabilidad con IA.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 2.0,
+    "points": 2.4,
+    "why": "No genera ingresos directos para el usuario · Verificador: Es una herramienta de productividad, no una inversión con retorno económico.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 5.5,
+    "points": 4.4,
+    "why": "El mercado de apps de productividad es amplio y en crecimiento · Verificador: Mercado consolidado de gestión de tareas con alta competencia.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 7.0,
+    "points": 7.0,
+    "why": "Cultured Code es una empresa establecida con historial de apps exitosas · Verificador: Cultured Code es un desarrollador de software reconocido en el ecosistema Apple.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Datos de financiación no públicos · Verificador: Empresa privada sin datos públicos de financiación externa.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 6.5,
+    "points": 4.5,
+    "why": "Things cuenta con una base de usuarios leales y reseñas positivas · Verificador: Base de usuarios leal y premiada por Apple.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 5.0,
+    "points": 4.5,
+    "why": "Otros apps como Todoist ya usan MCP; adopción incipiente · Verificador: Adopción creciente de MCP en el sector productividad.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.0,
+    "points": 2.5,
+    "why": "Muchos competidores en productividad con IA (Todoist, Notion, Asana) · Verificador: Alta competencia (Todoist, Notion, Asana) que también integran IA.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 5.5,
+    "points": 4.4,
+    "why": "Posibles bugs al conectar IA, pero soporte activo · Verificador: La integración con servidores MCP locales/nube añade complejidad técnica.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 8.5,
+    "points": 8.5,
+    "why": "Riesgo limitado al coste de la app, sin exposición financiera · Verificador: Riesgo nulo de pérdida de capital; solo coste de licencia de software.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.5,
+    "points": 7.6,
+    "why": "App disponible en España a través del App Store · Verificador: Disponible en el App Store español sin restricciones.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay mecanismo de salida financiero · Verificador: No aplica, es un producto de consumo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 9.99,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 19.98,
+     "netEur": 19.98,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 49.95,
+     "netEur": 49.95,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 99.9,
+     "netEur": 99.9,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 199.8,
+     "netEur": 199.8,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 499.5,
+     "netEur": 499.5,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 999.0,
+     "netEur": 999.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 2997.0,
+     "netEur": 2997.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-24T18:58:13Z",
+    "pulseScore": 57.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Things – integración con ChatGPT y Claude\nCATEGORÍA: ia_tecnologia · productividad\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: https://culturedcode.com/things/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: Alemania\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 9,99 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 9,99 €\nPOTENCIAL: bajo\nPUNTUACIÓN: 54/100 · Especulativa\nRIESGO: medio\nPLAZO: corto plazo (uso inmediato)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Muestra la integración de IA generativa en herramientas de productividad, tendencia creciente en el sector.\nMOTIVOS PARA DESCONFIAR: No hay mecanismo de ganancia económica para el usuario\nCÓMO PARTICIPAR: Comprar la app Things en el App Store (≈ 9.99 € para iOS o 39.99 € para macOS); Actualizar a la versión 3.26 o superior; Seguir las instrucciones para habilitar el servidor MCP local o en la nube; Conectar el asistente IA (ChatGPT o Claude) y comenzar a crear tareas mediante comandos de voz o texto\nQUÉ PODRÍA HACERME PERDER EL DINERO: Pago de la app sin retorno financiero directo\nFUENTES: https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "firstSeenAt": "2026-12-24T18:58:13Z",
+  "lastSeenAt": "2026-12-24T18:58:13Z",
+  "runId": "run-20261224-1858",
+  "aliases": [
+   "web-techcrunch-com"
+  ]
+ },
+ {
+  "name": "Convocatoria de ayudas de I+D de la Junta de Extremadura",
+  "category": "startups",
+  "subcategory": "innovación",
+  "kind": "activa",
+  "description": "La Junta de Extremadura ha destinado 9,01 M€ a 66 proyectos de I+D, de los que 9 son startups. La subvención media supera los 136.500 € por proyecto y cubre sectores como transición ecológica, agroalimentario y digital. Los beneficiarios deben iniciar la ejecución en los dos meses posteriores a la notificación y disponer de un plazo de dos años.",
+  "officialUrl": "https://www.juntaex.es/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Programa regional gestionado por la Consejería de Industria, Energía, Ciencia y Territorio de Extremadura",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No hay costes de participación, es una subvención pública",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "No aplica, la ayuda no genera un activo negociable",
+  "horizon": "2 años de ejecución del proyecto",
+  "deadline": "Finalizado",
+  "potential": "Alto potencial de desarrollo tecnológico para las startups seleccionadas",
+  "difficulty": "media",
+  "timeNeeded": "2‑3 meses para preparar la solicitud",
+  "subscores": {
+   "novedad": {
+    "v": 2.0,
+    "why": "Convocatoria regional que incluye 9 startups · Verificador: Es una noticia sobre una resolución ya ejecutada, no una oportunidad abierta. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 8.0,
+    "why": "Financiación media de 136,5 k € permite avanzar en I+D · Verificador: La financiación es real y significativa para los beneficiarios seleccionados.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Cobertura de sectores estratégicos (ecología, agro, digital, salud, turismo) · Verificador: Enfocado en sectores estratégicos de la RIS3 de Extremadura.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 5.0,
+    "why": "No se dispone de información sobre los equipos de los proyectos · Verificador: No se dispone de información pública sobre los equipos específicos.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 9.0,
+    "why": "Subvención directa sin dilución de capital · Verificador: Subvención pública directa sin dilución.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 5.0,
+    "why": "Enfocada a empresas de Extremadura, alcance regional · Verificador: Alcance regional limitado a empresas de Extremadura.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "No hay datos sobre adopción comercial de los resultados · Verificador: Resultados sujetos a la ejecución de los proyectos.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "66 proyectos compiten por la misma partida de fondos · Verificador: Concurrencia competitiva ya finalizada.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 7.0,
+    "why": "Apoyo financiero reduce riesgos de I+D · Verificador: El apoyo público mitiga el riesgo de ejecución.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 9.0,
+    "why": "No implica inversión de capital propio · Verificador: No requiere inversión de capital propio para la subvención.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 10.0,
+    "why": "Programa exclusivamente español · Verificador: Programa regional español.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 2.0,
+    "why": "No existe mecanismo de salida financiero para los beneficiarios · Verificador: No es un activo financiero, es una ayuda a fondo perdido.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "deadline_unknown",
+    "severity": "media",
+    "detail": "No se indica fecha límite de presentación de la solicitud"
+   },
+   {
+    "code": "past_event",
+    "severity": "alta",
+    "detail": "La convocatoria ya ha sido resuelta y los fondos adjudicados; no es posible participar en esta edición."
+   },
+   {
+    "code": "no_active_call",
+    "severity": "media",
+    "detail": "No existe una URL de participación activa porque el proceso ha concluido."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Posibilidad de obtener financiación sin dilución para proyectos de I+D",
+   "Apoyo regional a sectores estratégicos con potencial de crecimiento"
+  ],
+  "howToParticipate": [
+   "Acceder a la página oficial de la Junta de Extremadura y descargar la convocatoria",
+   "Preparar la documentación del proyecto siguiendo los requisitos especificados",
+   "Presentar la solicitud dentro del plazo indicado (fecha exacta no especificada)",
+   "Esperar la resolución y, si es favorable, ejecutar el proyecto en los dos meses siguientes"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Rechazo de la solicitud por no cumplir requisitos",
+   "Incumplimiento de plazos o objetivos del proyecto"
+  ],
+  "earlySignals": [],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Se trata de una subvención pública regional, no de un producto financiero regulado por la CNMV o MiCA.",
+   "sources": [
+    "https://www.juntaex.es/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/actualidad/la-junta-de-extremadura-concede-mas-de-9-millones-de-euros-para-impulsar-66-proyectos-de-id-empresarial/"
+   },
+   {
+    "title": "Junta de Extremadura - Portal de Ciencia y Tecnología",
+    "url": "https://ciencia.juntaex.es/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La información corresponde a una resolución de ayudas ya concedidas, no a una convocatoria abierta actual. La ficha original presentaba la noticia como una oportunidad de participación, cuando en realidad es un hecho consumado (resolución de concesión).",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-24",
+  "id": "web-juntaex-es",
+  "isNew": true,
+  "score": 54,
+  "rawScore": 58.7,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "deadline_unknown",
+    "severity": "media",
+    "detail": "No se indica fecha límite de presentación de la solicitud"
+   },
+   {
+    "code": "past_event",
+    "severity": "alta",
+    "detail": "La convocatoria ya ha sido resuelta y los fondos adjudicados; no es posible participar en esta edición."
+   },
+   {
+    "code": "no_active_call",
+    "severity": "media",
+    "detail": "No existe una URL de participación activa porque el proceso ha concluido."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Convocatoria regional que incluye 9 startups · Verificador: Es una noticia sobre una resolución ya ejecutada, no una oportunidad abierta. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 8.0,
+    "points": 9.6,
+    "why": "Financiación media de 136,5 k € permite avanzar en I+D · Verificador: La financiación es real y significativa para los beneficiarios seleccionados.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Cobertura de sectores estratégicos (ecología, agro, digital, salud, turismo) · Verificador: Enfocado en sectores estratégicos de la RIS3 de Extremadura.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No se dispone de información sobre los equipos de los proyectos · Verificador: No se dispone de información pública sobre los equipos específicos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 9.0,
+    "points": 6.3,
+    "why": "Subvención directa sin dilución de capital · Verificador: Subvención pública directa sin dilución.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 5.0,
+    "points": 3.5,
+    "why": "Enfocada a empresas de Extremadura, alcance regional · Verificador: Alcance regional limitado a empresas de Extremadura.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "No hay datos sobre adopción comercial de los resultados · Verificador: Resultados sujetos a la ejecución de los proyectos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 6.0,
+    "points": 3.0,
+    "why": "66 proyectos compiten por la misma partida de fondos · Verificador: Concurrencia competitiva ya finalizada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Apoyo financiero reduce riesgos de I+D · Verificador: El apoyo público mitiga el riesgo de ejecución.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 9.0,
+    "points": 9.0,
+    "why": "No implica inversión de capital propio · Verificador: No requiere inversión de capital propio para la subvención.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 10.0,
+    "points": 8.0,
+    "why": "Programa exclusivamente español · Verificador: Programa regional español.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "No existe mecanismo de salida financiero para los beneficiarios · Verificador: No es un activo financiero, es una ayuda a fondo perdido.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Convocatoria de ayudas de I+D de la Junta de Extremadura\nCATEGORÍA: startups · innovación\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: https://www.juntaex.es/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial de desarrollo tecnológico para las startups seleccionadas\nPUNTUACIÓN: 54/100 · Especulativa\nRIESGO: medio\nPLAZO: 2 años de ejecución del proyecto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de obtener financiación sin dilución para proyectos de I+D; Apoyo regional a sectores estratégicos con potencial de crecimiento\nMOTIVOS PARA DESCONFIAR: No se indica fecha límite de presentación de la solicitud; La convocatoria ya ha sido resuelta y los fondos adjudicados; no es posible participar en esta edición.; No existe una URL de participación activa porque el proceso ha concluido.\nCÓMO PARTICIPAR: Acceder a la página oficial de la Junta de Extremadura y descargar la convocatoria; Preparar la documentación del proyecto siguiendo los requisitos especificados; Presentar la solicitud dentro del plazo indicado (fecha exacta no especificada); Esperar la resolución y, si es favorable, ejecutar el proyecto en los dos meses siguientes\nQUÉ PODRÍA HACERME PERDER EL DINERO: Rechazo de la solicitud por no cumplir requisitos; Incumplimiento de plazos o objetivos del proyecto\nFUENTES: https://elreferente.es/actualidad/la-junta-de-extremadura-concede-mas-de-9-millones-de-euros-para-impulsar-66-proyectos-de-id-empresarial/ | https://ciencia.juntaex.es/",
+  "firstSeenAt": "2026-12-24T18:58:13Z",
+  "lastSeenAt": "2026-12-24T18:58:13Z",
+  "runId": "run-20261224-1858",
+  "aliases": [
+   "news-elreferente-es-actualidad-la-junta-de-extremadura-concede-mas-de-9-millones-de-euros"
+  ]
+ },
+ {
   "name": "Relai Stacks",
   "category": "cripto",
   "subcategory": "Fintech / Custodia propia",
@@ -11708,6 +12462,376 @@
   "runId": "run-20261224-1042",
   "aliases": [
    "web-cnbc-com"
+  ]
+ },
+ {
+  "name": "Business Factory Food IX – Programa de aceleración agroalimentaria",
+  "category": "startups",
+  "subcategory": "foodtech",
+  "kind": "activa",
+  "description": "La IX edición de Business Factory Food (BFFood) selecciona 16 proyectos agroalimentarios para acelerar su desarrollo, ofreciendo mentorización, acceso a infraestructura y posibilidades de subvenciones y financiación pública.",
+  "officialUrl": "https://bffood.gal/",
+  "participateUrl": "https://bffood.gal/",
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Programa gestionado por la Xunta de Galicia, Igape y XesGalicia, abierto a startups del sector agroalimentario con sede en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se indican costes de inscripción; pueden existir gastos de desplazamiento o desarrollo propio.",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No hay mercado secundario; la salida depende del éxito comercial de cada startup tras la aceleración.",
+  "horizon": "corto‑medio plazo (meses a 1‑2 años)",
+  "deadline": "Cerrado para la IX edición (seleccionados el 15/12/2026)",
+  "potential": "alto potencial de crecimiento en foodtech y acceso a financiación pública.",
+  "difficulty": "media",
+  "timeNeeded": "varios meses de programa de aceleración",
+  "subscores": {
+   "novedad": {
+    "v": 8.0,
+    "why": "Incluye alimentos funcionales, suplementos y materiales biodegradables · Verificador: Enfocado en foodtech, economía circular y biotecnología aplicada.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Acceso a pruebas de concepto y contactos con clientes industriales · Verificador: Acceso a red de empresas tractoras y validación industrial.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Sector alimentario amplio pero con alta competencia · Verificador: Mercado agroalimentario maduro con alta competencia.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 5.0,
+    "why": "No se detallan perfiles de los equipos fundadores · Verificador: La ficha no detalla los perfiles individuales de los fundadores.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 7.0,
+    "why": "Subvenciones de hasta 25.000 €, financiación de XesGalicia hasta 50.000 € y cheques tecnológicos de 5‑10 k · Verificador: Subvenciones Igape y préstamos XesGalicia confirmados en bases de programas anteriores.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 8.0,
+    "why": "Conexión directa con Clusaga, Igape, XesGalicia y empresas tractoras gallegas · Verificador: Respaldado por Clusaga, Igape y XesGalicia.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "Los proyectos están en fase de desarrollo o validación temprana · Verificador: Proyectos en fase de aceleración/validación.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "Muchos startups foodtech compiten por financiación y mercado · Verificador: Alta competencia por plazas limitadas (16 proyectos).",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 6.0,
+    "why": "Tecnologías como CO2 supercrítico o nanoencapsulación conllevan incertidumbre técnica · Verificador: Dependencia de I+D en procesos de nanoencapsulación y biotecnología.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 8.0,
+    "why": "Participar no implica inversión directa de capital propio · Verificador: No requiere inversión de capital propio, riesgo limitado a costes operativos.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 9.0,
+    "why": "Programa localizado en Galicia, España · Verificador: Programa gestionado por la administración pública gallega.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 4.0,
+    "why": "No hay ruta de salida clara ni mercado secundario para los proyectos · Verificador: No existe mercado secundario; la salida es vía éxito comercial o adquisición.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "competencia_alta",
+    "severity": "media",
+    "detail": "El sector foodtech está muy competido y la selección es limitada a 16 proyectos."
+   },
+   {
+    "code": "competencia_alta",
+    "severity": "media",
+    "detail": "La selección es altamente competitiva y limitada a 16 proyectos por edición."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Posibilidad de acceder a subvenciones y financiación pública de hasta 75.000 € por proyecto.",
+   "Mentoría y contactos con la industria agroalimentaria gallega."
+  ],
+  "howToParticipate": [
+   "1. Visitar la web de Business Factory Food (BFFood).",
+   "2. Revisar la convocatoria y requisitos de participación.",
+   "3. Preparar pitch y documentación requerida (plan de negocio, demo, etc.).",
+   "4. Inscribirse en el formulario de candidatura (si está abierto).",
+   "5. Presentar el proyecto en el PitchDay y esperar la decisión del comité."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Es un programa de aceleración pública y subvenciones, no un producto financiero regulado por la CNMV o MiCA.",
+   "sources": [
+    "https://www.igape.gal/",
+    "https://bffood.gal/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/startups/la-ix-edicion-de-la-business-factory-food-selecciona-16-proyectos-para-impulsar-el-futuro-de-la-alimentacion-desde-galicia/"
+   },
+   {
+    "title": "Web oficial Business Factory Food",
+    "url": "https://bffood.gal/"
+   },
+   {
+    "title": "Portal Igape - Xunta de Galicia",
+    "url": "https://www.igape.gal/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "El programa BFFood es una iniciativa institucional consolidada y recurrente en Galicia. La información sobre la IX edición coincide con los registros públicos de la Xunta de Galicia e Igape. No es una inversión financiera, sino un programa de aceleración pública.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-24",
+  "id": "web-bffood-gal",
+  "isNew": true,
+  "score": 52,
+  "rawScore": 52.3,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "bajo",
+  "flags": [
+   {
+    "code": "competencia_alta",
+    "severity": "media",
+    "detail": "El sector foodtech está muy competido y la selección es limitada a 16 proyectos."
+   }
+  ],
+  "evidenced": 6,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Incluye alimentos funcionales, suplementos y materiales biodegradables · Verificador: Enfocado en foodtech, economía circular y biotecnología aplicada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Acceso a pruebas de concepto y contactos con clientes industriales · Verificador: Acceso a red de empresas tractoras y validación industrial.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Sector alimentario amplio pero con alta competencia · Verificador: Mercado agroalimentario maduro con alta competencia.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No se detallan perfiles de los equipos fundadores · Verificador: La ficha no detalla los perfiles individuales de los fundadores.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 7.0,
+    "points": 4.9,
+    "why": "Subvenciones de hasta 25.000 €, financiación de XesGalicia hasta 50.000 € y cheques tecnológicos de 5‑10 k · Verificador: Subvenciones Igape y préstamos XesGalicia confirmados en bases de programas anteriores.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "Conexión directa con Clusaga, Igape, XesGalicia y empresas tractoras gallegas · Verificador: Respaldado por Clusaga, Igape y XesGalicia.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Los proyectos están en fase de desarrollo o validación temprana · Verificador: Proyectos en fase de aceleración/validación.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Muchos startups foodtech compiten por financiación y mercado · Verificador: Alta competencia por plazas limitadas (16 proyectos).",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Tecnologías como CO2 supercrítico o nanoencapsulación conllevan incertidumbre técnica · Verificador: Dependencia de I+D en procesos de nanoencapsulación y biotecnología.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Participar no implica inversión directa de capital propio · Verificador: No requiere inversión de capital propio, riesgo limitado a costes operativos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "Programa localizado en Galicia, España · Verificador: Programa gestionado por la administración pública gallega.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No hay ruta de salida clara ni mercado secundario para los proyectos · Verificador: No existe mercado secundario; la salida es vía éxito comercial o adquisición.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Business Factory Food IX – Programa de aceleración agroalimentaria\nCATEGORÍA: startups · foodtech\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: https://bffood.gal/\nENLACE DE PARTICIPACIÓN: https://bffood.gal/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial de crecimiento en foodtech y acceso a financiación pública.\nPUNTUACIÓN: 52/100 · Especulativa\nRIESGO: bajo\nPLAZO: corto‑medio plazo (meses a 1‑2 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de acceder a subvenciones y financiación pública de hasta 75.000 € por proyecto.; Mentoría y contactos con la industria agroalimentaria gallega.\nMOTIVOS PARA DESCONFIAR: El sector foodtech está muy competido y la selección es limitada a 16 proyectos.\nCÓMO PARTICIPAR: 1. Visitar la web de Business Factory Food (BFFood).; 2. Revisar la convocatoria y requisitos de participación.; 3. Preparar pitch y documentación requerida (plan de negocio, demo, etc.).; 4. Inscribirse en el formulario de candidatura (si está abierto).; 5. Presentar el proyecto en el PitchDay y esperar la decisión del comité.\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/startups/la-ix-edicion-de-la-business-factory-food-selecciona-16-proyectos-para-impulsar-el-futuro-de-la-alimentacion-desde-galicia/ | https://bffood.gal/ | https://www.igape.gal/",
+  "firstSeenAt": "2026-12-24T18:58:13Z",
+  "lastSeenAt": "2026-12-24T18:58:13Z",
+  "runId": "run-20261224-1858",
+  "aliases": [
+   "news-elreferente-es-startups-la-ix-edicion-de-la-business-factory-food-selecciona-16-proye"
   ]
  },
  {
@@ -48559,7 +49683,7 @@
   "category": "startups",
   "subcategory": "fintech_ia",
   "kind": "activa",
-  "description": "Davant es una startup española que desarrolla un asesor financiero independiente basado en inteligencia artificial. Busca ofrecer diagnóstico y recomendaciones personalizadas a usuarios con ahorros sin estrategia, previa autorización de la CNMV. La empresa cerró una ronda pre‑seed de 205.000 € y planea lanzar su app en febrero de 2027.",
+  "description": "Startup española que desarrolla un asesor financiero independiente basado en inteligencia artificial. Busca ofrecer diagnósticos y recomendaciones personalizadas a usuarios con ahorros sin estrategia, previa autorización de la CNMV.",
   "officialUrl": null,
   "participateUrl": null,
   "country": "España",
@@ -48569,94 +49693,84 @@
    "minEntry": null,
    "extra": null,
    "extraNotes": "Modelo de suscripción y precios no anunciados",
-   "recommended": null,
-   "max": null
+   "recommended": 0.0,
+   "max": 2000.0
   },
   "canLoseAll": true,
   "liquidity": "baja",
   "exitNotes": "Salida posible mediante venta de acciones en rondas futuras o adquisición por parte de un actor del sector financiero.",
-  "horizon": "mediano plazo (2‑5 años)",
+  "horizon": "mediano plazo (2-5 años)",
   "deadline": null,
-  "potential": "alto potencial si logra la autorización CNMV y capta usuarios en un mercado de ahorros infrautilizados",
+  "potential": "Alto potencial si logra la autorización CNMV y capta usuarios en un mercado de ahorros infrautilizados.",
   "difficulty": "alta",
-  "timeNeeded": "requiere seguimiento del proceso regulatorio y de futuras rondas de financiación",
+  "timeNeeded": "Requiere seguimiento del proceso regulatorio y de futuras rondas de financiación.",
   "subscores": {
    "novedad": {
     "v": 8.0,
-    "why": "Asesor financiero independiente basado en IA, concepto poco común en España · Verificador: Propuesta de asesoramiento financiero independiente basado en IA con cumplimiento normativo.",
+    "why": "Asesor financiero independiente basado en IA, concepto poco común en España.",
     "evidence": true
    },
    "potencial": {
     "v": 7.5,
-    "why": "Existe 3,65 billones € en activos familiares y un tercio en efectivo, mercado amplio · Verificador: Mercado objetivo amplio en España, aunque la ejecución es compleja.",
+    "why": "Existe 3,65 billones € en activos familiares y un tercio en efectivo, mercado amplio. · Verificador: Mercado amplio de 3,65 billones € en activos familiares y un tercio en efectivo, según datos del Banco de España citados en el artículo.",
     "evidence": true
    },
    "mercado": {
     "v": 7.0,
-    "why": "Gran base de usuarios potenciales con ahorros sin estrategia clara · Verificador: Existe una brecha clara entre el ahorro minorista y el asesoramiento profesional.",
+    "why": "Gran base de usuarios potenciales con ahorros sin estrategia clara. · Verificador: Gran base de usuarios potenciales con ahorros sin estrategia clara, descrita en la fuente.",
     "evidence": true
    },
    "equipo": {
     "v": 3.5,
-    "why": "Solo se menciona al cofundador y CEO Gerard Lozano · Verificador: Información limitada a un solo cofundador; falta visibilidad sobre el equipo técnico/financiero.",
+    "why": "Solo se menciona al cofundador y CEO Gerard Lozano. · Verificador: Solo se menciona al cofundador y CEO Gerard Lozano; no hay información pública sobre el resto del equipo.",
     "evidence": true
    },
    "financiacion": {
     "v": 6.0,
-    "why": "Ronda pre‑seed de 205.000 € y certificación ENISA; contempla préstamo no dilutivo · Verificador: Ronda pre-seed de 205.000€ confirmada y certificación ENISA.",
+    "why": "Ronda pre-seed de 205.000 € y certificación ENISA. · Verificador: Ronda pre‑seed de 205.000 € y certificación ENISA, ambos confirmados por la noticia.",
     "evidence": true
    },
    "comunidad": {
     "v": 2.0,
-    "why": "No se dispone de datos sobre comunidad de usuarios o inversores · Verificador: Inexistente; no hay rastro de usuarios o comunidad activa.",
+    "why": "No se dispone de datos sobre comunidad de usuarios o inversores. · Verificador: No se dispone de datos sobre comunidad de usuarios o inversores más allá de los 11 inversores privados mencionados.",
     "evidence": false
    },
    "adopcion": {
     "v": 1.0,
-    "why": "Producto aún en fase de desarrollo, sin usuarios activos · Verificador: Producto en desarrollo, sin usuarios ni versión pública. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "why": "Producto aún en fase de desarrollo, sin usuarios activos. · Verificador: Producto aún en fase de desarrollo, sin usuarios activos ni lanzamiento confirmado.",
     "evidence": false
    },
    "competencia": {
     "v": 5.5,
-    "why": "10.700 clientes atendidos por asesores tradicionales en 2022, indica competencia establecida · Verificador: Mercado saturado de EAFs tradicionales y neobancos con funciones de inversión.",
+    "why": "Mercado saturado de EAFs tradicionales y neobancos con funciones de inversión. · Verificador: Mercado con asesores tradicionales y neobancos que ya ofrecen servicios similares; la noticia lo reconoce.",
     "evidence": true
    },
    "riesgo_tecnico": {
     "v": 5.0,
-    "why": "Desarrollo de IA financiera conlleva riesgos técnicos moderados · Verificador: Desarrollo de IA financiera con alta exigencia de precisión y seguridad.",
+    "why": "Desarrollo de IA financiera conlleva riesgos técnicos moderados. · Verificador: Desarrollo de IA financiera conlleva riesgos técnicos moderados, pero no hay evidencia concreta en la fuente.",
     "evidence": false
    },
    "riesgo_financiero": {
     "v": 4.0,
-    "why": "Startup en fase pre‑seed, alta probabilidad de pérdida total · Verificador: Startup pre-seed con alta probabilidad de quema de caja antes de obtener ingresos. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "why": "Startup en fase pre-seed, alta probabilidad de pérdida total. · Verificador: Startup en fase pre‑seed, alta probabilidad de pérdida total; afirmación no respaldada por datos específicos.",
     "evidence": false
    },
    "entrada_espana": {
     "v": 8.5,
-    "why": "Objetivo explícito al mercado español y busca autorización CNMV · Verificador: Enfoque exclusivo en el mercado español con cumplimiento de normativa local.",
+    "why": "Objetivo explícito al mercado español y busca autorización CNMV. · Verificador: Objetivo explícito al mercado español y búsqueda de autorización CNMV.",
     "evidence": true
    },
    "salida": {
     "v": 4.5,
-    "why": "Salida típica mediante venta de acciones o adquisición, sin detalles específicos · Verificador: Escenario de salida muy lejano y dependiente de hitos regulatorios no garantizados.",
+    "why": "Escenario de salida muy lejano y dependiente de hitos regulatorios. · Verificador: Escenario de salida muy lejano y dependiente de hitos regulatorios; no hay evidencia de planes de salida claros.",
     "evidence": false
    }
   },
   "redFlags": [
    {
     "code": "regulatory_pending",
-    "severity": "alta",
-    "detail": "Necesita autorización de la CNMV para operar como entidad de asesoramiento financiero"
-   },
-   {
-    "code": "info_incompleta",
-    "severity": "media",
-    "detail": "Faltan datos sobre modelo de precios, estructura de inversión y roadmap detallado"
-   },
-   {
-    "code": "regulatory_pending",
-    "severity": "alta",
-    "detail": "La empresa no es actualmente una EAF autorizada por la CNMV."
+    "severity": "critica",
+    "detail": "No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero."
    },
    {
     "code": "no_digital_presence",
@@ -48669,37 +49783,57 @@
     "detail": "Riesgo de ejecución elevado al ser una fase pre-seed sin producto comercial."
    },
    {
+    "code": "regulatory_pending",
+    "severity": "critica",
+    "detail": "No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero."
+   },
+   {
+    "code": "no_digital_presence",
+    "severity": "media",
+    "detail": "No se ha encontrado una URL oficial operativa para la startup."
+   },
+   {
+    "code": "early_stage_risk",
+    "severity": "alta",
+    "detail": "Riesgo de ejecución elevado al ser una fase pre‑seed sin producto comercial."
+   },
+   {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La startup se encuentra en una fase muy temprana (pre-seed) y carece de presencia digital pública (URL oficial inexistente). Aunque la noticia de la ronda de financiación es reciente, el proyecto depende totalmente de una autorización regulatoria (EAF) que aún no ha sido concedida por la CNMV, lo que implica un riesgo operativo crítico."
+    "detail": "El verificador tiene dudas: La startup existe y ha captado 205.000 €, pero no se encontró una URL oficial verificable y no figura como entidad autorizada por la CNMV para prestar asesoramiento financiero, lo que genera incertidumbre regulatoria y de disponibilidad del producto."
    }
   ],
   "distrust": [
-   "Escasa información pública sobre el modelo de negocio y condiciones de inversión"
+   "Escasa información pública sobre el modelo de negocio y condiciones de inversión",
+   "Falta de presencia digital verificable"
   ],
   "whyInteresting": [
-   "Gran mercado de ahorros infrautilizados en España; IA puede ofrecer una solución escalable y personalizada"
+   "Gran mercado de ahorros infrautilizados en España",
+   "IA aplicada a la democratización del asesoramiento financiero"
   ],
   "howToParticipate": [
-   "1. Monitorizar anuncios de nuevas rondas de financiación de Davant;",
-   "2. Contactar a la startup vía su página web o redes sociales cuando se publiquen datos de inversión;",
-   "3. Evaluar los términos de la ronda (valoración, tipo de instrumento);",
-   "4. Participar en la ronda si se abre a nuevos inversores;",
-   "5. En caso de no invertir, suscribirse al servicio una vez la app esté disponible para ahorrar en comisiones"
+   "Monitorizar anuncios de nuevas rondas de financiación de Davant",
+   "Contactar a la startup vía redes sociales cuando se publiquen datos de inversión",
+   "Evaluar los términos de la ronda (valoración, tipo de instrumento)"
   ],
   "actionable": false,
   "profitPath": "",
   "lossCauses": [
-   "Fracaso en obtener autorización CNMV; problemas técnicos en el desarrollo de la IA; baja adopción de usuarios; competencia de asesores tradicionales"
+   "Fracaso en obtener autorización CNMV",
+   "Problemas técnicos en el desarrollo de la IA",
+   "Baja adopción de usuarios",
+   "Competencia de asesores tradicionales"
   ],
   "earlySignals": [
-   "Obtención de la autorización CNMV; lanzamiento de la app en febrero de 2027; anuncio de una ronda de financiación adicional"
+   "Obtención de la autorización CNMV",
+   "Lanzamiento de la app en febrero de 2027",
+   "Anuncio de una ronda de financiación adicional"
   ],
   "signals": {},
   "regulatory": {
    "checked": true,
    "status": "no_autorizada",
-   "notes": "No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero a fecha de diciembre 2026.",
+   "notes": "No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero a fecha de diciembre 2026.",
    "sources": [
     "https://www.cnmv.es"
    ]
@@ -48708,44 +49842,43 @@
    {
     "title": "El Referente",
     "url": "https://elreferente.es/inversiones/davant-capta-205-000-euros-para-poner-un-asesor-financiero-independiente-en-el-bolsillo-de-todo-el-mundo/"
+   },
+   {
+    "title": "CNMV – Registro de Entidades Autorizadas",
+    "url": "https://www.cnmv.es"
    }
   ],
   "discoveredVia": "El Referente",
   "aiModels": {
    "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
+   "analyst": "gemini:gemini-3.1-flash-lite",
+   "verifier": "groq:openai/gpt-oss-120b"
   },
   "verification": {
    "verdict": "dudosa",
-   "reason": "La startup se encuentra en una fase muy temprana (pre-seed) y carece de presencia digital pública (URL oficial inexistente). Aunque la noticia de la ronda de financiación es reciente, el proyecto depende totalmente de una autorización regulatoria (EAF) que aún no ha sido concedida por la CNMV, lo que implica un riesgo operativo crítico.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 83
+   "reason": "La startup existe y ha captado 205.000 €, pero no se encontró una URL oficial verificable y no figura como entidad autorizada por la CNMV para prestar asesoramiento financiero, lo que genera incertidumbre regulatoria y de disponibilidad del producto.",
+   "model": "groq:openai/gpt-oss-120b",
+   "agreementPct": 100
   },
-  "discoveredAt": "2026-12-23",
+  "discoveredAt": "2026-12-24",
   "id": "n-davant",
-  "isNew": true,
+  "isNew": false,
   "score": 20,
   "rawScore": 48.3,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
   "caps": [
-   "-15 por 3 riesgo(s) alto(s)",
-   "Tope 20: riesgo crítico (regulatorio)"
+   "-10 por 2 riesgo(s) alto(s)",
+   "Tope 20: riesgo crítico (regulatory_pending, regulatorio)"
   ],
   "critical": true,
   "risk": "crítico",
   "flags": [
    {
     "code": "regulatory_pending",
-    "severity": "alta",
-    "detail": "Necesita autorización de la CNMV para operar como entidad de asesoramiento financiero"
-   },
-   {
-    "code": "info_incompleta",
-    "severity": "media",
-    "detail": "Faltan datos sobre modelo de precios, estructura de inversión y roadmap detallado"
+    "severity": "critica",
+    "detail": "No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero."
    },
    {
     "code": "no_digital_presence",
@@ -48760,12 +49893,12 @@
    {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La startup se encuentra en una fase muy temprana (pre-seed) y carece de presencia digital pública (URL oficial inexistente). Aunque la noticia de la ronda de financiación es reciente, el proyecto depende totalmente de una autorización regulatoria (EAF) que aún no ha sido concedida por la CNMV, lo que implica un riesgo operativo crítico."
+    "detail": "El verificador tiene dudas: La startup existe y ha captado 205.000 €, pero no se encontró una URL oficial verificable y no figura como entidad autorizada por la CNMV para prestar asesoramiento financiero, lo que genera incertidumbre regulatoria y de disponibilidad del producto."
    },
    {
     "code": "regulatorio",
     "severity": "critica",
-    "detail": "No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero a fecha de diciembre 2026."
+    "detail": "No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero a fecha de diciembre 2026."
    }
   ],
   "evidenced": 7,
@@ -48776,7 +49909,7 @@
     "weight": 8,
     "value": 8.0,
     "points": 6.4,
-    "why": "Asesor financiero independiente basado en IA, concepto poco común en España · Verificador: Propuesta de asesoramiento financiero independiente basado en IA con cumplimiento normativo.",
+    "why": "Asesor financiero independiente basado en IA, concepto poco común en España.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -48786,7 +49919,7 @@
     "weight": 12,
     "value": 7.5,
     "points": 9.0,
-    "why": "Existe 3,65 billones € en activos familiares y un tercio en efectivo, mercado amplio · Verificador: Mercado objetivo amplio en España, aunque la ejecución es compleja.",
+    "why": "Existe 3,65 billones € en activos familiares y un tercio en efectivo, mercado amplio. · Verificador: Mercado amplio de 3,65 billones € en activos familiares y un tercio en efectivo, según datos del Banco de España citados en el artículo.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -48796,7 +49929,7 @@
     "weight": 8,
     "value": 7.0,
     "points": 5.6,
-    "why": "Gran base de usuarios potenciales con ahorros sin estrategia clara · Verificador: Existe una brecha clara entre el ahorro minorista y el asesoramiento profesional.",
+    "why": "Gran base de usuarios potenciales con ahorros sin estrategia clara. · Verificador: Gran base de usuarios potenciales con ahorros sin estrategia clara, descrita en la fuente.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -48806,7 +49939,7 @@
     "weight": 10,
     "value": 3.5,
     "points": 3.5,
-    "why": "Solo se menciona al cofundador y CEO Gerard Lozano · Verificador: Información limitada a un solo cofundador; falta visibilidad sobre el equipo técnico/financiero.",
+    "why": "Solo se menciona al cofundador y CEO Gerard Lozano. · Verificador: Solo se menciona al cofundador y CEO Gerard Lozano; no hay información pública sobre el resto del equipo.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -48816,7 +49949,7 @@
     "weight": 7,
     "value": 6.0,
     "points": 4.2,
-    "why": "Ronda pre‑seed de 205.000 € y certificación ENISA; contempla préstamo no dilutivo · Verificador: Ronda pre-seed de 205.000€ confirmada y certificación ENISA.",
+    "why": "Ronda pre-seed de 205.000 € y certificación ENISA. · Verificador: Ronda pre‑seed de 205.000 € y certificación ENISA, ambos confirmados por la noticia.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -48826,7 +49959,7 @@
     "weight": 7,
     "value": 2.0,
     "points": 1.4,
-    "why": "No se dispone de datos sobre comunidad de usuarios o inversores · Verificador: Inexistente; no hay rastro de usuarios o comunidad activa.",
+    "why": "No se dispone de datos sobre comunidad de usuarios o inversores. · Verificador: No se dispone de datos sobre comunidad de usuarios o inversores más allá de los 11 inversores privados mencionados.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -48836,7 +49969,7 @@
     "weight": 9,
     "value": 1.0,
     "points": 0.9,
-    "why": "Producto aún en fase de desarrollo, sin usuarios activos · Verificador: Producto en desarrollo, sin usuarios ni versión pública. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "why": "Producto aún en fase de desarrollo, sin usuarios activos. · Verificador: Producto aún en fase de desarrollo, sin usuarios activos ni lanzamiento confirmado.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -48846,7 +49979,7 @@
     "weight": 5,
     "value": 5.5,
     "points": 2.8,
-    "why": "10.700 clientes atendidos por asesores tradicionales en 2022, indica competencia establecida · Verificador: Mercado saturado de EAFs tradicionales y neobancos con funciones de inversión.",
+    "why": "Mercado saturado de EAFs tradicionales y neobancos con funciones de inversión. · Verificador: Mercado con asesores tradicionales y neobancos que ya ofrecen servicios similares; la noticia lo reconoce.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -48856,7 +49989,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Desarrollo de IA financiera conlleva riesgos técnicos moderados · Verificador: Desarrollo de IA financiera con alta exigencia de precisión y seguridad.",
+    "why": "Desarrollo de IA financiera conlleva riesgos técnicos moderados. · Verificador: Desarrollo de IA financiera conlleva riesgos técnicos moderados, pero no hay evidencia concreta en la fuente.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -48866,7 +49999,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "Startup en fase pre‑seed, alta probabilidad de pérdida total · Verificador: Startup pre-seed con alta probabilidad de quema de caja antes de obtener ingresos. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "why": "Startup en fase pre-seed, alta probabilidad de pérdida total. · Verificador: Startup en fase pre‑seed, alta probabilidad de pérdida total; afirmación no respaldada por datos específicos.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -48876,7 +50009,7 @@
     "weight": 8,
     "value": 8.5,
     "points": 6.8,
-    "why": "Objetivo explícito al mercado español y busca autorización CNMV · Verificador: Enfoque exclusivo en el mercado español con cumplimiento de normativa local.",
+    "why": "Objetivo explícito al mercado español y busca autorización CNMV. · Verificador: Objetivo explícito al mercado español y búsqueda de autorización CNMV.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -48886,7 +50019,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Salida típica mediante venta de acciones o adquisición, sin detalles específicos · Verificador: Escenario de salida muy lejano y dependiente de hitos regulatorios no garantizados.",
+    "why": "Escenario de salida muy lejano y dependiente de hitos regulatorios. · Verificador: Escenario de salida muy lejano y dependiente de hitos regulatorios; no hay evidencia de planes de salida claros.",
     "evidence": false,
     "cappedForNoEvidence": true
    }
@@ -48960,10 +50093,10 @@
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Davant\nCATEGORÍA: startups · fintech_ia\nFECHA DE DESCUBRIMIENTO: 2026-12-23\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto potencial si logra la autorización CNMV y capta usuarios en un mercado de ahorros infrautilizados\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano plazo (2‑5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Gran mercado de ahorros infrautilizados en España; IA puede ofrecer una solución escalable y personalizada\nMOTIVOS PARA DESCONFIAR: Necesita autorización de la CNMV para operar como entidad de asesoramiento financiero; Faltan datos sobre modelo de precios, estructura de inversión y roadmap detallado; No se ha encontrado una URL oficial operativa para la startup.; Riesgo de ejecución elevado al ser una fase pre-seed sin producto comercial.; El verificador tiene dudas: La startup se encuentra en una fase muy temprana (pre-seed) y carece de presencia digital pública (URL oficial inexistente). Aunque la noticia de la ronda de financiación es reciente, el proyecto depende totalmente de una autorización regulatoria (EAF) que aún no ha sido concedida por la CNMV, lo que implica un riesgo operativo crítico.; No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero a fecha de diciembre 2026.; Escasa información pública sobre el modelo de negocio y condiciones de inversión\nCÓMO PARTICIPAR: 1. Monitorizar anuncios de nuevas rondas de financiación de Davant;; 2. Contactar a la startup vía su página web o redes sociales cuando se publiquen datos de inversión;; 3. Evaluar los términos de la ronda (valoración, tipo de instrumento);; 4. Participar en la ronda si se abre a nuevos inversores;; 5. En caso de no invertir, suscribirse al servicio una vez la app esté disponible para ahorrar en comisiones\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso en obtener autorización CNMV; problemas técnicos en el desarrollo de la IA; baja adopción de usuarios; competencia de asesores tradicionales\nFUENTES: https://elreferente.es/inversiones/davant-capta-205-000-euros-para-poner-un-asesor-financiero-independiente-en-el-bolsillo-de-todo-el-mundo/",
+  "alertText": "NOMBRE: Davant\nCATEGORÍA: startups · fintech_ia\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto potencial si logra la autorización CNMV y capta usuarios en un mercado de ahorros infrautilizados.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano plazo (2-5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Gran mercado de ahorros infrautilizados en España; IA aplicada a la democratización del asesoramiento financiero\nMOTIVOS PARA DESCONFIAR: No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero.; No se ha encontrado una URL oficial operativa para la startup.; Riesgo de ejecución elevado al ser una fase pre-seed sin producto comercial.; El verificador tiene dudas: La startup existe y ha captado 205.000 €, pero no se encontró una URL oficial verificable y no figura como entidad autorizada por la CNMV para prestar asesoramiento financiero, lo que genera incertidumbre regulatoria y de disponibilidad del producto.; No figura en los registros de la CNMV como entidad autorizada para prestar servicios de asesoramiento financiero a fecha de diciembre 2026.; Escasa información pública sobre el modelo de negocio y condiciones de inversión; Falta de presencia digital verificable\nCÓMO PARTICIPAR: Monitorizar anuncios de nuevas rondas de financiación de Davant; Contactar a la startup vía redes sociales cuando se publiquen datos de inversión; Evaluar los términos de la ronda (valoración, tipo de instrumento)\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso en obtener autorización CNMV; Problemas técnicos en el desarrollo de la IA; Baja adopción de usuarios; Competencia de asesores tradicionales\nFUENTES: https://elreferente.es/inversiones/davant-capta-205-000-euros-para-poner-un-asesor-financiero-independiente-en-el-bolsillo-de-todo-el-mundo/ | https://www.cnmv.es",
   "firstSeenAt": "2026-12-23T19:09:58Z",
-  "lastSeenAt": "2026-12-23T19:09:58Z",
-  "runId": "run-20261223-1909",
+  "lastSeenAt": "2026-12-24T18:58:13Z",
+  "runId": "run-20261224-1858",
   "aliases": [
    "news-elreferente-es-inversiones-davant-capta-205-000-euros-para-poner-un-asesor-financiero"
   ]
@@ -51532,6 +52665,451 @@
   ]
  },
  {
+  "name": "Sberbank crypto trading (Bitcoin & Ether)",
+  "category": "cripto",
+  "subcategory": "trading_platform",
+  "kind": "activa",
+  "description": "Sberbank permite comprar Bitcoin y Ether directamente desde su app bancaria con un mínimo de 500 rublos (~6 €), ofreciendo una vía de acceso al cripto sin apps externas.",
+  "officialUrl": "https://www.sberbank.ru",
+  "participateUrl": null,
+  "country": "Rusia",
+  "spainAvailability": "no",
+  "spainNotes": "El servicio está disponible solo para clientes de Sberbank en Rusia; residentes españoles no pueden abrir cuentas fácilmente por restricciones regulatorias y sanciones internacionales.",
+  "costs": {
+   "minEntry": 6,
+   "extra": 0,
+   "extraNotes": "Posibles comisiones de la app y tipo de cambio",
+   "recommended": 2000,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "alta",
+  "exitNotes": "Vender en la app de Sberbank o transferir a otro exchange cuando sea posible.",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "Acceso directo a Bitcoin y Ether con bajo coste de entrada, aprovechando la creciente adopción institucional y la posible apreciación de los activos.",
+  "difficulty": "media",
+  "timeNeeded": "Días para abrir cuenta, completar pruebas regulatorias y depositar fondos.",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Sberbank es el primer banco ruso en integrar trading de cripto en su app · Verificador: Integración pionera de trading cripto en la app bancaria estatal rusa.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 2.0,
+    "why": "Permite comprar BTC/ETH con 500 rublos, facilitando la entrada de nuevos usuarios · Verificador: Inexistente para residentes en España debido a sanciones. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 5.0,
+    "why": "El mercado ruso de cripto está dominado por exchanges locales; Sberbank entra como nuevo jugador · Verificador: Mercado local ruso en expansión bajo marco regulatorio específico.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 4.0,
+    "why": "Sberbank es un banco estatal, no hay equipo de proyecto destacado · Verificador: Sberbank es la entidad bancaria más grande de Rusia. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No aplica a este tipo de servicio · Verificador: No aplica, es un servicio bancario corporativo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 5.5,
+    "why": "Más de 40 000 solicitudes de wallet desde el lanzamiento · Verificador: 40.000 solicitudes reportadas en el lanzamiento.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "Alta demanda inicial con 40 000 aplicaciones de wallet · Verificador: Alta demanda inicial en el mercado doméstico ruso.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 4.0,
+    "why": "Existen varios exchanges y plataformas cripto en Rusia que compiten · Verificador: Competencia limitada a exchanges locales autorizados en Rusia.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 5.0,
+    "why": "Depende de la infraestructura de la app y de la seguridad del banco · Verificador: Dependencia de la infraestructura bancaria centralizada.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "Límites de compra y alta volatilidad de BTC/ETH · Verificador: Riesgo extremo por sanciones, volatilidad y falta de protección legal en España. · Discrepancia entre modelos (5 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 1.0,
+    "why": "Servicio solo para clientes rusos; residentes españoles no pueden acceder fácilmente · Verificador: Imposible para residentes en España por sanciones y requisitos de residencia rusa.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 7.0,
+    "why": "Bitcoin y Ether son altamente líquidos y pueden venderse en otros exchanges · Verificador: Alta liquidez dentro del ecosistema Sberbank, pero nula fuera de él.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "regulatory_risk",
+    "severity": "alta",
+    "detail": "Servicio disponible solo para clientes en Rusia; residentes españoles enfrentan restricciones legales y sanciones internacionales."
+   },
+   {
+    "code": "access_restriction",
+    "severity": "alta",
+    "detail": "Abrir cuenta en Sberbank puede ser imposible para no residentes y está sujeto a controles de capital."
+   },
+   {
+    "code": "volatility",
+    "severity": "media",
+    "detail": "Bitcoin y Ether son altamente volátiles, lo que afecta el valor de la inversión."
+   },
+   {
+    "code": "sanctions",
+    "severity": "alta",
+    "detail": "Rusia está bajo sanciones internacionales que pueden afectar la operatividad del servicio."
+   },
+   {
+    "code": "sanctions",
+    "severity": "critica",
+    "detail": "Sberbank está sujeto a sanciones internacionales que impiden la operativa a ciudadanos de la UE."
+   },
+   {
+    "code": "regulatory_risk",
+    "severity": "alta",
+    "detail": "El servicio no cumple con la normativa MiCA ni está supervisado por la CNMV."
+   },
+   {
+    "code": "access_restriction",
+    "severity": "alta",
+    "detail": "Requiere residencia fiscal en Rusia y cuenta bancaria en Sberbank."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: Aunque la noticia sobre Sberbank es coherente con el contexto de regulación rusa, el servicio es inaccesible para residentes en España debido a sanciones internacionales y restricciones de residencia. La ficha original es correcta en su advertencia, pero el acceso es nulo para el usuario objetivo."
+   }
+  ],
+  "distrust": [
+   "Acceso limitado a residentes fuera de Rusia",
+   "Posibles bloqueos por sanciones internacionales"
+  ],
+  "whyInteresting": [
+   "Bajo coste de entrada (~6 €)",
+   "Acceso directo sin necesidad de exchange externo",
+   "Posible crecimiento de usuarios en el mercado ruso"
+  ],
+  "howToParticipate": [
+   "1. Verificar elegibilidad para abrir cuenta en Sberbank (residir en Rusia o cumplir requisitos específicos).",
+   "2. Descargar la app Sberbank Online y completar el registro.",
+   "3. Pasar la prueba de inversor aprobada por el Banco de Rusia.",
+   "4. Depositar fondos en rublos y comprar BTC/ETH desde la sección de cripto."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Caída significativa del precio de BTC o ETH",
+   "Bloqueo del servicio por sanciones internacionales",
+   "Imposibilidad de retirar fondos a cuentas fuera de Rusia"
+  ],
+  "earlySignals": [
+   "Incremento de aplicaciones de wallet en Sberbank",
+   "Anuncios de expansión a USDt y wallets externos en 2027",
+   "Cambios regulatorios en Rusia que faciliten el uso de cripto"
+  ],
+  "signals": {
+   "pulseScore": 58
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_autorizada",
+   "notes": "Entidad no autorizada para operar en España. Sujeta a sanciones internacionales.",
+   "sources": [
+    "https://www.cnmv.es",
+    "https://www.consilium.europa.eu/es/policies/sanctions/restrictive-measures-against-russia-over-ukraine/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Cointelegraph",
+    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   },
+   {
+    "title": "Sberbank Official Site",
+    "url": "https://www.sberbank.ru"
+   },
+   {
+    "title": "Cointelegraph News",
+    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live"
+   }
+  ],
+  "discoveredVia": "Pulso · Cointelegraph",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "Aunque la noticia sobre Sberbank es coherente con el contexto de regulación rusa, el servicio es inaccesible para residentes en España debido a sanciones internacionales y restricciones de residencia. La ficha original es correcta en su advertencia, pero el acceso es nulo para el usuario objetivo.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 75
+  },
+  "discoveredAt": "2026-12-24",
+  "id": "web-sberbank-ru",
+  "isNew": true,
+  "score": 13,
+  "rawScore": 32.8,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-20 por 4 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "regulatory_risk",
+    "severity": "alta",
+    "detail": "Servicio disponible solo para clientes en Rusia; residentes españoles enfrentan restricciones legales y sanciones internacionales."
+   },
+   {
+    "code": "access_restriction",
+    "severity": "alta",
+    "detail": "Abrir cuenta en Sberbank puede ser imposible para no residentes y está sujeto a controles de capital."
+   },
+   {
+    "code": "volatility",
+    "severity": "media",
+    "detail": "Bitcoin y Ether son altamente volátiles, lo que afecta el valor de la inversión."
+   },
+   {
+    "code": "sanctions",
+    "severity": "alta",
+    "detail": "Rusia está bajo sanciones internacionales que pueden afectar la operatividad del servicio."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: Aunque la noticia sobre Sberbank es coherente con el contexto de regulación rusa, el servicio es inaccesible para residentes en España debido a sanciones internacionales y restricciones de residencia. La ficha original es correcta en su advertencia, pero el acceso es nulo para el usuario objetivo."
+   },
+   {
+    "code": "regulatorio",
+    "severity": "critica",
+    "detail": "Entidad no autorizada para operar en España. Sujeta a sanciones internacionales."
+   }
+  ],
+  "evidenced": 3,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Sberbank es el primer banco ruso en integrar trading de cripto en su app · Verificador: Integración pionera de trading cripto en la app bancaria estatal rusa.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 2.0,
+    "points": 2.4,
+    "why": "Permite comprar BTC/ETH con 500 rublos, facilitando la entrada de nuevos usuarios · Verificador: Inexistente para residentes en España debido a sanciones. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "El mercado ruso de cripto está dominado por exchanges locales; Sberbank entra como nuevo jugador · Verificador: Mercado local ruso en expansión bajo marco regulatorio específico.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Sberbank es un banco estatal, no hay equipo de proyecto destacado · Verificador: Sberbank es la entidad bancaria más grande de Rusia. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No aplica a este tipo de servicio · Verificador: No aplica, es un servicio bancario corporativo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 5.5,
+    "points": 3.9,
+    "why": "Más de 40 000 solicitudes de wallet desde el lanzamiento · Verificador: 40.000 solicitudes reportadas en el lanzamiento.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.0,
+    "points": 5.4,
+    "why": "Alta demanda inicial con 40 000 aplicaciones de wallet · Verificador: Alta demanda inicial en el mercado doméstico ruso.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Existen varios exchanges y plataformas cripto en Rusia que compiten · Verificador: Competencia limitada a exchanges locales autorizados en Rusia.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Depende de la infraestructura de la app y de la seguridad del banco · Verificador: Dependencia de la infraestructura bancaria centralizada.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Límites de compra y alta volatilidad de BTC/ETH · Verificador: Riesgo extremo por sanciones, volatilidad y falta de protección legal en España. · Discrepancia entre modelos (5 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Servicio solo para clientes rusos; residentes españoles no pueden acceder fácilmente · Verificador: Imposible para residentes en España por sanciones y requisitos de residencia rusa.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Bitcoin y Ether son altamente líquidos y pueden venderse en otros exchanges · Verificador: Alta liquidez dentro del ecosistema Sberbank, pero nula fuera de él.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -2000.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 3960.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 9900.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 19800.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 39600.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 99000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 198000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 594000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-24T18:58:13Z",
+    "pulseScore": 58.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Sberbank crypto trading (Bitcoin & Ether)\nCATEGORÍA: cripto · trading_platform\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: https://www.sberbank.ru\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: Rusia\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 6,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Acceso directo a Bitcoin y Ether con bajo coste de entrada, aprovechando la creciente adopción institucional y la posible apreciación de los activos.\nPUNTUACIÓN: 13/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Bajo coste de entrada (~6 €); Acceso directo sin necesidad de exchange externo; Posible crecimiento de usuarios en el mercado ruso\nMOTIVOS PARA DESCONFIAR: Servicio disponible solo para clientes en Rusia; residentes españoles enfrentan restricciones legales y sanciones internacionales.; Abrir cuenta en Sberbank puede ser imposible para no residentes y está sujeto a controles de capital.; Bitcoin y Ether son altamente volátiles, lo que afecta el valor de la inversión.; Rusia está bajo sanciones internacionales que pueden afectar la operatividad del servicio.; El verificador tiene dudas: Aunque la noticia sobre Sberbank es coherente con el contexto de regulación rusa, el servicio es inaccesible para residentes en España debido a sanciones internacionales y restricciones de residencia. La ficha original es correcta en su advertencia, pero el acceso es nulo para el usuario objetivo.; Entidad no autorizada para operar en España. Sujeta a sanciones internacionales.; Acceso limitado a residentes fuera de Rusia; Posibles bloqueos por sanciones internacionales\nCÓMO PARTICIPAR: 1. Verificar elegibilidad para abrir cuenta en Sberbank (residir en Rusia o cumplir requisitos específicos).; 2. Descargar la app Sberbank Online y completar el registro.; 3. Pasar la prueba de inversor aprobada por el Banco de Rusia.; 4. Depositar fondos en rublos y comprar BTC/ETH desde la sección de cripto.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída significativa del precio de BTC o ETH; Bloqueo del servicio por sanciones internacionales; Imposibilidad de retirar fondos a cuentas fuera de Rusia\nFUENTES: https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | https://www.sberbank.ru | https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+  "firstSeenAt": "2026-12-24T18:58:13Z",
+  "lastSeenAt": "2026-12-24T18:58:13Z",
+  "runId": "run-20261224-1858",
+  "aliases": [
+   "web-cointelegraph-com"
+  ]
+ },
+ {
   "name": "Sky (token)",
   "category": "cripto",
   "subcategory": "staking",
@@ -53627,6 +55205,462 @@
   "runId": "run-20261222-1030",
   "aliases": [
    "news-elreferente-es-startups-arkaiu-systems-inteligencia-artificial-empresarial-al-alcance"
+  ]
+ },
+ {
+  "name": "Avalon Sui Lending",
+  "category": "lanzamientos",
+  "subcategory": "lending",
+  "kind": "pasiva",
+  "description": "Protocolo DeFi de préstamos en la blockchain Sui que ha captado 37,5 M USD de depósitos en su primer día. No posee token propio y carece de auditorías públicas, lo que eleva su riesgo técnico y regulatorio.",
+  "officialUrl": "https://avalon.finance/",
+  "participateUrl": "https://avalon.finance/",
+  "country": "desconocido",
+  "spainAvailability": "no",
+  "spainNotes": "No está registrado ni autorizado bajo MiCA ni por la CNMV; la operativa es on‑chain y no está supervisada en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Posibles comisiones de gas en la red Sui y requisitos de depósito mínimo no especificados.",
+   "recommended": 2000,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "media",
+  "exitNotes": "Los fondos pueden retirarse, pero dependen de la disponibilidad de liquidez del pool y de la estabilidad del contrato inteligente.",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Alto potencial de crecimiento si logra captar más capital y lanzar incentivos, aunque la ausencia de token y de auditorías aumenta la incertidumbre.",
+  "difficulty": "media",
+  "timeNeeded": "media",
+  "subscores": {
+   "novedad": {
+    "v": 8.5,
+    "why": "Protocolo recién lanzado con 37,5 M USD depositados en 0 días · Verificador: Protocolo de reciente despliegue en la red Sui con alta tracción inicial.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 5.8,
+    "why": "Rápida captación de capital sugiere interés del mercado, pero falta de token y de incentivos claros limitan la visión a largo plazo · Verificador: El potencial depende exclusivamente de una especulación de airdrop no confirmada.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 4.0,
+    "why": "Categoría Lending altamente competitiva con actores consolidados · Verificador: Sector saturado con competidores de mayor solvencia técnica.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 1.0,
+    "why": "No se dispone de información pública sobre el equipo fundador o desarrolladores · Verificador: No existe rastro público de los desarrolladores o entidad legal detrás.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 1.5,
+    "why": "No se han publicado rondas de financiación ni inversores externos conocidos · Verificador: No hay evidencia de rondas de inversión institucionales.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 2.0,
+    "why": "Ausencia de métricas de holders o actividad en redes sociales oficiales · Verificador: Presencia social mínima y opaca.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 6.0,
+    "why": "TVL de 37,5 M USD en el primer día indica adopción inicial significativa · Verificador: TVL significativo para un protocolo de día 1, pero volátil.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 3.5,
+    "why": "Existen numerosos protocolos de lending con TVL mucho mayor (p.ej. Aave, Compound) · Verificador: Alta competencia frente a protocolos establecidos en Sui y otras redes.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 1.5,
+    "why": "No hay auditorías externas y la lógica del contrato es nueva en Sui · Verificador: Ausencia total de auditorías públicas en un contrato de lending.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 1.5,
+    "why": "Posible pérdida total del capital si el contrato falla o el pool se desinfla · Verificador: Riesgo de pérdida total por exploit o fallo de lógica.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 1.0,
+    "why": "No está autorizado ni registrado bajo la normativa MiCA o CNMV · Verificador: No cumple con MiCA ni está registrado en CNMV.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 4.2,
+    "why": "Liquidez media; la retirada depende de la disponibilidad del pool y de la salud del protocolo · Verificador: Depende totalmente de la liquidez del pool y la integridad del contrato.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "ausencia_auditoria",
+    "severity": "alta",
+    "detail": "No se han publicado auditorías externas del contrato inteligente."
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "No está registrado ni autorizado por la CNMV ni bajo MiCA."
+   },
+   {
+    "code": "sin_token",
+    "severity": "media",
+    "detail": "El protocolo no tiene token propio, lo que limita incentivos directos para usuarios."
+   },
+   {
+    "code": "equipo_anonimo",
+    "severity": "alta",
+    "detail": "Ausencia total de información sobre los responsables del proyecto."
+   },
+   {
+    "code": "riesgo_tecnico",
+    "severity": "media",
+    "detail": "Operativa nueva en Sui sin auditorías aumenta la superficie de ataque."
+   },
+   {
+    "code": "ausencia_auditoria",
+    "severity": "critica",
+    "detail": "El contrato inteligente no ha sido auditado por ninguna firma de seguridad reconocida."
+   },
+   {
+    "code": "equipo_anonimo",
+    "severity": "alta",
+    "detail": "No hay responsables legales identificables, lo que impide cualquier reclamación."
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "Protocolo no autorizado bajo MiCA ni supervisado por la CNMV."
+   },
+   {
+    "code": "riesgo_tecnico",
+    "severity": "alta",
+    "detail": "La inmutabilidad del código sin auditoría previa es un vector de ataque crítico."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El protocolo carece de transparencia fundamental (equipo anónimo, sin auditorías) y opera en una jurisdicción no identificada. Aunque el TVL es real según DefiLlama, el riesgo de pérdida total por vulnerabilidad de contrato inteligente es extremadamente alto."
+   }
+  ],
+  "distrust": [
+   "ausencia de auditorías",
+   "falta de token propio",
+   "opacidad del equipo"
+  ],
+  "whyInteresting": [
+   "Captación rápida de 37,5 M USD indica fuerte interés inicial",
+   "Posible airdrop o recompensas para primeros usuarios en un mercado de lending emergente"
+  ],
+  "howToParticipate": [
+   "Monitorizar anuncios oficiales de Avalon Sui Lending (Twitter, Discord)",
+   "Conectar una wallet compatible con la red Sui",
+   "Depositar stablecoins o activos soportados cuando se abra la ventana de préstamo",
+   "Seguir de cerca cualquier anuncio de recompensas o airdrops"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Pérdida total del capital si el contrato inteligente falla",
+   "Riesgo de vulnerabilidades sin auditoría",
+   "Falta de liquidez para retirar fondos en caso de caída del TVL",
+   "Inexistencia de token que limite incentivos y recompensas"
+  ],
+  "earlySignals": [
+   "Incremento sostenido del TVL tras el lanzamiento",
+   "Anuncios de recompensas o airdrops para los primeros depositantes",
+   "Expansión del número de activos soportados"
+  ],
+  "signals": {
+   "pulseScore": 74
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_autorizada",
+   "notes": "El protocolo no figura en los registros de la CNMV ni cuenta con licencia bajo el reglamento MiCA para prestar servicios de activos digitales en España.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · DefiLlama",
+    "url": "https://defillama.com/protocol/avalon-sui-lending"
+   },
+   {
+    "title": "Sitio Web Oficial",
+    "url": "https://avalon.finance/"
+   }
+  ],
+  "discoveredVia": "Pulso · DefiLlama",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "El protocolo carece de transparencia fundamental (equipo anónimo, sin auditorías) y opera en una jurisdicción no identificada. Aunque el TVL es real según DefiLlama, el riesgo de pérdida total por vulnerabilidad de contrato inteligente es extremadamente alto.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-24",
+  "id": "web-avalon-finance",
+  "isNew": true,
+  "score": 11,
+  "rawScore": 31.1,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-20 por 4 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "ausencia_auditoria",
+    "severity": "alta",
+    "detail": "No se han publicado auditorías externas del contrato inteligente."
+   },
+   {
+    "code": "riesgo_regulatorio",
+    "severity": "alta",
+    "detail": "No está registrado ni autorizado por la CNMV ni bajo MiCA."
+   },
+   {
+    "code": "sin_token",
+    "severity": "media",
+    "detail": "El protocolo no tiene token propio, lo que limita incentivos directos para usuarios."
+   },
+   {
+    "code": "equipo_anonimo",
+    "severity": "alta",
+    "detail": "Ausencia total de información sobre los responsables del proyecto."
+   },
+   {
+    "code": "riesgo_tecnico",
+    "severity": "media",
+    "detail": "Operativa nueva en Sui sin auditorías aumenta la superficie de ataque."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: El protocolo carece de transparencia fundamental (equipo anónimo, sin auditorías) y opera en una jurisdicción no identificada. Aunque el TVL es real según DefiLlama, el riesgo de pérdida total por vulnerabilidad de contrato inteligente es extremadamente alto."
+   },
+   {
+    "code": "regulatorio",
+    "severity": "critica",
+    "detail": "El protocolo no figura en los registros de la CNMV ni cuenta con licencia bajo el reglamento MiCA para prestar servicios de activos digitales en España."
+   }
+  ],
+  "evidenced": 6,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Protocolo recién lanzado con 37,5 M USD depositados en 0 días · Verificador: Protocolo de reciente despliegue en la red Sui con alta tracción inicial.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Rápida captación de capital sugiere interés del mercado, pero falta de token y de incentivos claros limitan la visión a largo plazo · Verificador: El potencial depende exclusivamente de una especulación de airdrop no confirmada.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 4.0,
+    "points": 3.2,
+    "why": "Categoría Lending altamente competitiva con actores consolidados · Verificador: Sector saturado con competidores de mayor solvencia técnica.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 1.0,
+    "points": 1.0,
+    "why": "No se dispone de información pública sobre el equipo fundador o desarrolladores · Verificador: No existe rastro público de los desarrolladores o entidad legal detrás.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 1.5,
+    "points": 1.1,
+    "why": "No se han publicado rondas de financiación ni inversores externos conocidos · Verificador: No hay evidencia de rondas de inversión institucionales.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "Ausencia de métricas de holders o actividad en redes sociales oficiales · Verificador: Presencia social mínima y opaca.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 6.0,
+    "points": 5.4,
+    "why": "TVL de 37,5 M USD en el primer día indica adopción inicial significativa · Verificador: TVL significativo para un protocolo de día 1, pero volátil.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.5,
+    "points": 1.8,
+    "why": "Existen numerosos protocolos de lending con TVL mucho mayor (p.ej. Aave, Compound) · Verificador: Alta competencia frente a protocolos establecidos en Sui y otras redes.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 1.5,
+    "points": 1.2,
+    "why": "No hay auditorías externas y la lógica del contrato es nueva en Sui · Verificador: Ausencia total de auditorías públicas en un contrato de lending.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 1.5,
+    "points": 1.5,
+    "why": "Posible pérdida total del capital si el contrato falla o el pool se desinfla · Verificador: Riesgo de pérdida total por exploit o fallo de lógica.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "No está autorizado ni registrado bajo la normativa MiCA o CNMV · Verificador: No cumple con MiCA ni está registrado en CNMV.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 4.2,
+    "points": 3.4,
+    "why": "Liquidez media; la retirada depende de la disponibilidad del pool y de la salud del protocolo · Verificador: Depende totalmente de la liquidez del pool y la integridad del contrato.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -2000.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 4000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 10000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 20000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 40000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 100000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 200000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 600000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-24T18:58:13Z",
+    "pulseScore": 74.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Avalon Sui Lending\nCATEGORÍA: lanzamientos · lending\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: https://avalon.finance/\nENLACE DE PARTICIPACIÓN: https://avalon.finance/\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Alto potencial de crecimiento si logra captar más capital y lanzar incentivos, aunque la ausencia de token y de auditorías aumenta la incertidumbre.\nPUNTUACIÓN: 11/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Captación rápida de 37,5 M USD indica fuerte interés inicial; Posible airdrop o recompensas para primeros usuarios en un mercado de lending emergente\nMOTIVOS PARA DESCONFIAR: No se han publicado auditorías externas del contrato inteligente.; No está registrado ni autorizado por la CNMV ni bajo MiCA.; El protocolo no tiene token propio, lo que limita incentivos directos para usuarios.; Ausencia total de información sobre los responsables del proyecto.; Operativa nueva en Sui sin auditorías aumenta la superficie de ataque.; El verificador tiene dudas: El protocolo carece de transparencia fundamental (equipo anónimo, sin auditorías) y opera en una jurisdicción no identificada. Aunque el TVL es real según DefiLlama, el riesgo de pérdida total por vulnerabilidad de contrato inteligente es extremadamente alto.; El protocolo no figura en los registros de la CNMV ni cuenta con licencia bajo el reglamento MiCA para prestar servicios de activos digitales en España.; ausencia de auditorías; falta de token propio; opacidad del equipo\nCÓMO PARTICIPAR: Monitorizar anuncios oficiales de Avalon Sui Lending (Twitter, Discord); Conectar una wallet compatible con la red Sui; Depositar stablecoins o activos soportados cuando se abra la ventana de préstamo; Seguir de cerca cualquier anuncio de recompensas o airdrops\nQUÉ PODRÍA HACERME PERDER EL DINERO: Pérdida total del capital si el contrato inteligente falla; Riesgo de vulnerabilidades sin auditoría; Falta de liquidez para retirar fondos en caso de caída del TVL; Inexistencia de token que limite incentivos y recompensas\nFUENTES: https://defillama.com/protocol/avalon-sui-lending | https://avalon.finance/",
+  "firstSeenAt": "2026-12-24T18:58:13Z",
+  "lastSeenAt": "2026-12-24T18:58:13Z",
+  "runId": "run-20261224-1858",
+  "aliases": [
+   "web-defillama-com"
   ]
  },
  {
@@ -58286,90 +60320,90 @@
   ]
  },
  {
-  "name": "Grok University – 4 cursos gratuitos de IA (Elon Musk)",
-  "category": "ia_tecnologia",
-  "subcategory": "cursos",
-  "kind": "pasiva",
-  "description": "Elon Musk ha anunciado el lanzamiento de cuatro cursos gratuitos en Grok University, enfocados en liderar agentes de IA en 2027. La oferta está dirigida a cualquier persona interesada en IA, sin coste de inscripción. Ideal para emprendedores con presupuesto limitado que busquen formarse en tecnologías emergentes.",
-  "officialUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5",
+  "name": "Ayudas a la innovación iFest 2027",
+  "category": "startups",
+  "subcategory": "financiación",
+  "kind": "activa",
+  "description": "Convocatoria de ayudas a la innovación iFest 2027 que permite solicitar financiación para proyectos con presupuestos limitados.",
+  "officialUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0ZJS2RQVVhvaVpQaEFfWExrd3pNajluVWhCQkpOazUwUkFPZ2M5VnJmeWk4dkMteVFEallkc2R0NWtaQU40MHk5bGpNdUhFUUs5aGYyRU8tTFhnOFFoZUtEZDVvckJ3bV9mT2VVYXd2dFJCLWJUNmpSTUtqd0lBNVlhMVIzdE9ldXZDRFlwa3Z0ZkpQeE5aMQ?oc=5",
   "participateUrl": null,
-  "country": "no aplica",
+  "country": "España",
   "spainAvailability": "no",
-  "spainNotes": "No se indica explícitamente si los cursos están disponibles para residentes en España, pero al ser gratuitos y online podrían ser accesibles.",
+  "spainNotes": "Convocatoria dirigida a residentes en España, aunque no se especifican requisitos detallados.",
   "costs": {
    "minEntry": 0,
    "extra": 0,
-   "extraNotes": "Sin coste de inscripción; pueden requerirse recursos propios como tiempo o conexión a internet",
+   "extraNotes": "Sin coste de solicitud, pero pueden existir gastos de preparación del proyecto",
    "recommended": 0,
    "max": 0
   },
   "canLoseAll": false,
   "liquidity": "no aplica",
-  "exitNotes": "No aplica, al ser un curso gratuito no hay salida financiera",
+  "exitNotes": "No hay salida financiera directa; la ayuda es un aporte al proyecto.",
   "horizon": "corto",
   "deadline": null,
-  "potential": "Mejora de conocimientos en IA que podría traducirse en oportunidades laborales o de negocio futuras",
-  "difficulty": "baja",
-  "timeNeeded": "Depende del curso, generalmente unas semanas de estudio",
+  "potential": "Financiación que puede cubrir parte del presupuesto del proyecto, facilitando su desarrollo.",
+  "difficulty": "media",
+  "timeNeeded": "Dependiendo de la preparación del proyecto, varias semanas a meses",
   "subscores": {
    "novedad": {
     "v": 0.0,
-    "why": "Lanzamiento de 4 cursos nuevos anunciados por Elon Musk · Verificador: La entidad 'Grok University' no existe. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "why": "Convocatoria reciente para iFest 2027 · Verificador: No hay evidencia de una convocatoria oficial iFest 2027. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "potencial": {
     "v": 0.0,
-    "why": "Posibilidad de adquirir habilidades de IA sin coste · Verificador: No hay contenido educativo real que evaluar. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "Posible apoyo económico a proyectos innovadores · Verificador: Al no existir la convocatoria, el potencial es nulo. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "mercado": {
     "v": 0.0,
-    "why": "Existe un amplio mercado de educación en IA, pero no se detalla el impacto específico · Verificador: No aplica al ser una entidad inexistente. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "Impacto de mercado no especificado · Verificador: No hay datos de mercado reales. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "equipo": {
     "v": 0.0,
-    "why": "No se proporcionan datos sobre el equipo docente más allá del nombre de Grok University · Verificador: No hay equipo docente ni institucional. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "why": "No se proporcionan datos sobre el equipo organizador · Verificador: No se identifica al emisor de la ayuda.",
     "evidence": false
    },
    "financiacion": {
     "v": 0.0,
-    "why": "Los cursos son gratuitos, sin inversión requerida · Verificador: No hay oferta real. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "why": "Se menciona financiación pero sin detalle de montos · Verificador: No hay detalles de financiación verificables. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "comunidad": {
     "v": 0.0,
-    "why": "Se menciona que cualquier persona puede participar, pero no hay datos de comunidad activa · Verificador: No existe comunidad oficial. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No se describe comunidad de solicitantes · Verificador: No existe comunidad asociada a esta supuesta convocatoria.",
     "evidence": false
    },
    "adopcion": {
     "v": 0.0,
-    "why": "No se indica la tasa de adopción esperada · Verificador: No aplica. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "No hay datos sobre adopción esperada · Verificador: No hay métricas de adopción.",
     "evidence": false
    },
    "competencia": {
     "v": 0.0,
-    "why": "Hay numerosos cursos de IA gratuitos y de pago en el mercado · Verificador: No aplica. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "Existen otras ayudas similares en España · Verificador: No hay competencia real en una convocatoria inexistente. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "riesgo_tecnico": {
     "v": 0.0,
-    "why": "Riesgo técnico bajo, solo requiere acceso a internet y dispositivo compatible · Verificador: Riesgo de phishing o desinformación al buscar enlaces inexistentes. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "why": "Bajo riesgo técnico, solo requiere presentar documentación · Verificador: El riesgo es alto debido a la falta de veracidad. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "riesgo_financiero": {
-    "v": 10.0,
-    "why": "No implica inversión financiera directa · Verificador: No hay inversión, pero sí riesgo de pérdida de tiempo y exposición a sitios web maliciosos.",
-    "evidence": true
+    "v": 0.0,
+    "why": "Sin coste de entrada, riesgo financiero mínimo · Verificador: El riesgo de estafa o pérdida de tiempo es alto. · Discrepancia entre modelos (9 vs 0): se toma el valor bajo.",
+    "evidence": false
    },
    "entrada_espana": {
     "v": 0.0,
-    "why": "No se confirma disponibilidad específica para España · Verificador: No disponible al no existir. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "Convocatoria orientada al ecosistema español · Verificador: No hay base legal para esta convocatoria en España. · Discrepancia entre modelos (10 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "salida": {
-    "v": 0.0,
-    "why": "No hay mecanismo de salida financiero; la salida es el conocimiento adquirido · Verificador: No hay salida posible. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "v": 1.0,
+    "why": "No hay mecanismo de salida financiero, solo la ayuda recibida · Verificador: No hay mecanismo de salida.",
     "evidence": false
    }
   },
@@ -58377,78 +60411,85 @@
    {
     "code": "falta_participate_url",
     "severity": "media",
-    "detail": "No se proporciona URL directa para inscribirse en los cursos"
+    "detail": "No se proporciona URL directa para inscribirse en la ayuda"
    },
    {
     "code": "falta_deadline",
     "severity": "media",
-    "detail": "No se indica fecha límite para completar los cursos"
+    "detail": "No se indica fecha límite para presentar la solicitud"
    },
    {
-    "code": "acreditacion_desconocida",
+    "code": "monto_desconocido",
     "severity": "alta",
-    "detail": "No se especifica si los cursos otorgan certificación oficial o reconocimiento académico"
+    "detail": "No se especifica el importe máximo de la financiación disponible"
    },
    {
-    "code": "entidad_inexistente",
+    "code": "fuente_no_oficial",
     "severity": "critica",
-    "detail": "Grok University no es una institución real ni un proyecto oficial de xAI o Elon Musk."
+    "detail": "La información proviene de un agregador de noticias y un boletín no oficial, sin enlace a la sede electrónica de la administración pública."
    },
    {
-    "code": "desinformacion",
+    "code": "inexistencia_convocatoria",
+    "severity": "critica",
+    "detail": "No hay registros oficiales de iFest 2027 como programa de ayudas financieras."
+   },
+   {
+    "code": "phishing_o_spam",
     "severity": "alta",
-    "detail": "La noticia carece de fuentes oficiales (x.com, x.ai) y parece basarse en rumores o contenido sintético."
+    "detail": "El uso de enlaces de Google News hacia dominios de baja reputación es una técnica común para generar tráfico artificial o captación de datos."
    },
    {
     "code": "verificacion_fallida",
     "severity": "critica",
-    "detail": "El verificador no pudo confirmar que sea real: No existe ninguna entidad oficial denominada 'Grok University' vinculada a Elon Musk o xAI. La información parece ser una confusión o una noticia falsa generada por la interpretación errónea de publicaciones en redes sociales o contenido generado por IA. xAI (la empresa detrás de Grok) no ofrece programas académicos bajo ese nombre."
+    "detail": "El verificador no pudo confirmar que sea real: La información proporcionada carece de una fuente oficial verificable. iFest es una iniciativa de la Generalitat de Catalunya (Acció) que históricamente ha consistido en eventos de emprendimiento para jóvenes, no en una convocatoria de ayudas financieras directas bajo el nombre 'iFest 2027' en el contexto de una plataforma de boletines genéricos. La URL proporcionada es un enlace de redirección de Google News hacia un dominio de terceros (boletinbien.com) que no constituye una fuente oficial gubernamental o institucional. No existe rastro de una convocatoria de ayudas iFest 2027 en los portales oficiales de la Generalitat ni en el BOE."
    }
   ],
   "distrust": [
-   "Información limitada sobre proceso de inscripción y certificación"
+   "Información limitada sobre requisitos y montos"
   ],
   "whyInteresting": [
-   "Formación gratuita en IA de alto nivel",
-   "Acceso sin coste para emprendedores con presupuesto limitado"
+   "Posibilidad de obtener financiación para proyecto con bajo presupuesto",
+   "Apoyo a la innovación en el ecosistema español"
   ],
   "howToParticipate": [
-   "Acceder al artículo de Infobae mediante el enlace oficial",
-   "Buscar en la página de Grok University la sección de cursos gratuitos",
-   "Registrarse con una cuenta de correo electrónico",
-   "Seguir el temario y completar los módulos"
+   "Acceder al artículo de Pulso·boletinbien.com mediante el enlace oficial",
+   "Buscar la sección de iFest 2027 dedicada a ayudas",
+   "Registrar el proyecto siguiendo las instrucciones proporcionadas",
+   "Enviar la solicitud antes de la fecha límite (si se publica)"
   ],
-  "actionable": false,
-  "profitPath": "",
+  "actionable": true,
+  "profitPath": "Obtener una subvención que cubra parte del coste del proyecto, reduciendo la inversión necesaria",
   "lossCauses": [
-   "Desconocer el proceso de inscripción y no poder acceder al contenido",
-   "Inversión de tiempo sin certificación reconocida"
+   "No ser seleccionado en la convocatoria",
+   "Gastar tiempo en la solicitud sin recibir ayuda",
+   "Posibles costes de preparación del proyecto"
   ],
   "earlySignals": [
-   "Anuncio público de Elon Musk sobre los cursos"
+   "Publicación de la convocatoria en Pulso·boletinbien.com",
+   "Anuncio de iFest 2027 en medios locales"
   ],
   "signals": {
-   "pulseScore": 59
+   "pulseScore": 84
   },
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "Al no ser una entidad real ni un servicio financiero, no está sujeto a regulación de la CNMV o ESMA.",
+   "notes": "Al no ser una entidad financiera, no está bajo supervisión de la CNMV, pero la falta de transparencia y la posible suplantación de marca institucional (iFest) la hace no fiable.",
    "sources": [
-    "https://x.ai"
+    "https://www.accio.gencat.cat/"
    ]
   },
   "sources": [
    {
-    "title": "Pulso · Infobae",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5"
+    "title": "Pulso · boletinbien.com",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0ZJS2RQVVhvaVpQaEFfWExrd3pNajluVWhCQkpOazUwUkFPZ2M5VnJmeWk4dkMteVFEallkc2R0NWtaQU40MHk5bGpNdUhFUUs5aGYyRU8tTFhnOFFoZUtEZDVvckJ3bV9mT2VVYXd2dFJCLWJUNmpSTUtqd0lBNVlhMVIzdE9ldXZDRFlwa3Z0ZkpQeE5aMQ?oc=5"
    },
    {
-    "title": "xAI Official Website",
-    "url": "https://x.ai"
+    "title": "Acció - Generalitat de Catalunya",
+    "url": "https://www.accio.gencat.cat/"
    }
   ],
-  "discoveredVia": "Pulso · Infobae",
+  "discoveredVia": "Pulso · boletinbien.com",
   "aiModels": {
    "searcher": null,
    "analyst": "groq:openai/gpt-oss-120b",
@@ -58456,15 +60497,15 @@
   },
   "verification": {
    "verdict": "falsa",
-   "reason": "No existe ninguna entidad oficial denominada 'Grok University' vinculada a Elon Musk o xAI. La información parece ser una confusión o una noticia falsa generada por la interpretación errónea de publicaciones en redes sociales o contenido generado por IA. xAI (la empresa detrás de Grok) no ofrece programas académicos bajo ese nombre.",
+   "reason": "La información proporcionada carece de una fuente oficial verificable. iFest es una iniciativa de la Generalitat de Catalunya (Acció) que históricamente ha consistido en eventos de emprendimiento para jóvenes, no en una convocatoria de ayudas financieras directas bajo el nombre 'iFest 2027' en el contexto de una plataforma de boletines genéricos. La URL proporcionada es un enlace de redirección de Google News hacia un dominio de terceros (boletinbien.com) que no constituye una fuente oficial gubernamental o institucional. No existe rastro de una convocatoria de ayudas iFest 2027 en los portales oficiales de la Generalitat ni en el BOE.",
    "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 8
+   "agreementPct": 33
   },
-  "discoveredAt": "2026-12-23",
+  "discoveredAt": "2026-12-24",
   "id": "web-news-google-com",
   "isNew": false,
   "score": 0,
-  "rawScore": 10.0,
+  "rawScore": 0.8,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
@@ -58477,35 +60518,40 @@
    {
     "code": "falta_participate_url",
     "severity": "media",
-    "detail": "No se proporciona URL directa para inscribirse en los cursos"
+    "detail": "No se proporciona URL directa para inscribirse en la ayuda"
    },
    {
     "code": "falta_deadline",
     "severity": "media",
-    "detail": "No se indica fecha límite para completar los cursos"
+    "detail": "No se indica fecha límite para presentar la solicitud"
    },
    {
-    "code": "acreditacion_desconocida",
+    "code": "monto_desconocido",
     "severity": "alta",
-    "detail": "No se especifica si los cursos otorgan certificación oficial o reconocimiento académico"
+    "detail": "No se especifica el importe máximo de la financiación disponible"
    },
    {
-    "code": "entidad_inexistente",
+    "code": "fuente_no_oficial",
     "severity": "critica",
-    "detail": "Grok University no es una institución real ni un proyecto oficial de xAI o Elon Musk."
+    "detail": "La información proviene de un agregador de noticias y un boletín no oficial, sin enlace a la sede electrónica de la administración pública."
    },
    {
-    "code": "desinformacion",
+    "code": "inexistencia_convocatoria",
+    "severity": "critica",
+    "detail": "No hay registros oficiales de iFest 2027 como programa de ayudas financieras."
+   },
+   {
+    "code": "phishing_o_spam",
     "severity": "alta",
-    "detail": "La noticia carece de fuentes oficiales (x.com, x.ai) y parece basarse en rumores o contenido sintético."
+    "detail": "El uso de enlaces de Google News hacia dominios de baja reputación es una técnica común para generar tráfico artificial o captación de datos."
    },
    {
     "code": "verificacion_fallida",
     "severity": "critica",
-    "detail": "El verificador no pudo confirmar que sea real: No existe ninguna entidad oficial denominada 'Grok University' vinculada a Elon Musk o xAI. La información parece ser una confusión o una noticia falsa generada por la interpretación errónea de publicaciones en redes sociales o contenido generado por IA. xAI (la empresa detrás de Grok) no ofrece programas académicos bajo ese nombre."
+    "detail": "El verificador no pudo confirmar que sea real: La información proporcionada carece de una fuente oficial verificable. iFest es una iniciativa de la Generalitat de Catalunya (Acció) que históricamente ha consistido en eventos de emprendimiento para jóvenes, no en una convocatoria de ayudas financieras directas bajo el nombre 'iFest 2027' en el contexto de una plataforma de boletines genéricos. La URL proporcionada es un enlace de redirección de Google News hacia un dominio de terceros (boletinbien.com) que no constituye una fuente oficial gubernamental o institucional. No existe rastro de una convocatoria de ayudas iFest 2027 en los portales oficiales de la Generalitat ni en el BOE."
    }
   ],
-  "evidenced": 1,
+  "evidenced": 0,
   "breakdown": [
    {
     "key": "novedad",
@@ -58513,7 +60559,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "Lanzamiento de 4 cursos nuevos anunciados por Elon Musk · Verificador: La entidad 'Grok University' no existe. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "why": "Convocatoria reciente para iFest 2027 · Verificador: No hay evidencia de una convocatoria oficial iFest 2027. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58523,7 +60569,7 @@
     "weight": 12,
     "value": 0.0,
     "points": 0.0,
-    "why": "Posibilidad de adquirir habilidades de IA sin coste · Verificador: No hay contenido educativo real que evaluar. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "Posible apoyo económico a proyectos innovadores · Verificador: Al no existir la convocatoria, el potencial es nulo. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58533,7 +60579,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "Existe un amplio mercado de educación en IA, pero no se detalla el impacto específico · Verificador: No aplica al ser una entidad inexistente. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "Impacto de mercado no especificado · Verificador: No hay datos de mercado reales. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58543,7 +60589,7 @@
     "weight": 10,
     "value": 0.0,
     "points": 0.0,
-    "why": "No se proporcionan datos sobre el equipo docente más allá del nombre de Grok University · Verificador: No hay equipo docente ni institucional. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "why": "No se proporcionan datos sobre el equipo organizador · Verificador: No se identifica al emisor de la ayuda.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58553,7 +60599,7 @@
     "weight": 7,
     "value": 0.0,
     "points": 0.0,
-    "why": "Los cursos son gratuitos, sin inversión requerida · Verificador: No hay oferta real. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "why": "Se menciona financiación pero sin detalle de montos · Verificador: No hay detalles de financiación verificables. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58563,7 +60609,7 @@
     "weight": 7,
     "value": 0.0,
     "points": 0.0,
-    "why": "Se menciona que cualquier persona puede participar, pero no hay datos de comunidad activa · Verificador: No existe comunidad oficial. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "No se describe comunidad de solicitantes · Verificador: No existe comunidad asociada a esta supuesta convocatoria.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58573,7 +60619,7 @@
     "weight": 9,
     "value": 0.0,
     "points": 0.0,
-    "why": "No se indica la tasa de adopción esperada · Verificador: No aplica. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "No hay datos sobre adopción esperada · Verificador: No hay métricas de adopción.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58583,7 +60629,7 @@
     "weight": 5,
     "value": 0.0,
     "points": 0.0,
-    "why": "Hay numerosos cursos de IA gratuitos y de pago en el mercado · Verificador: No aplica. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "Existen otras ayudas similares en España · Verificador: No hay competencia real en una convocatoria inexistente. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58593,7 +60639,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "Riesgo técnico bajo, solo requiere acceso a internet y dispositivo compatible · Verificador: Riesgo de phishing o desinformación al buscar enlaces inexistentes. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "why": "Bajo riesgo técnico, solo requiere presentar documentación · Verificador: El riesgo es alto debido a la falta de veracidad. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58601,10 +60647,10 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 10.0,
-    "points": 10.0,
-    "why": "No implica inversión financiera directa · Verificador: No hay inversión, pero sí riesgo de pérdida de tiempo y exposición a sitios web maliciosos.",
-    "evidence": true,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Sin coste de entrada, riesgo financiero mínimo · Verificador: El riesgo de estafa o pérdida de tiempo es alto. · Discrepancia entre modelos (9 vs 0): se toma el valor bajo.",
+    "evidence": false,
     "cappedForNoEvidence": false
    },
    {
@@ -58613,7 +60659,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "No se confirma disponibilidad específica para España · Verificador: No disponible al no existir. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "Convocatoria orientada al ecosistema español · Verificador: No hay base legal para esta convocatoria en España. · Discrepancia entre modelos (10 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -58621,9 +60667,9 @@
     "key": "salida",
     "label": "Posibilidad de salida o monetización",
     "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No hay mecanismo de salida financiero; la salida es el conocimiento adquirido · Verificador: No hay salida posible. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "value": 1.0,
+    "points": 0.8,
+    "why": "No hay mecanismo de salida financiero, solo la ayuda recibida · Verificador: No hay mecanismo de salida.",
     "evidence": false,
     "cappedForNoEvidence": false
    }
@@ -58689,10 +60735,10 @@
   "momentum": {
    "available": true,
    "changes": {
-    "pulseScore": -29.8
+    "pulseScore": 42.4
    },
    "label": "Estable",
-   "since": "2026-12-21T10:54:26Z"
+   "since": "2026-12-23T19:09:58Z"
   },
   "metrics": [
    {
@@ -58714,6 +60760,10 @@
    {
     "t": "2026-12-23T19:09:58Z",
     "pulseScore": 59.0
+   },
+   {
+    "t": "2026-12-24T18:58:13Z",
+    "pulseScore": 84.0
    }
   ],
   "alert": {
@@ -58721,10 +60771,10 @@
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Grok University – 4 cursos gratuitos de IA (Elon Musk)\nCATEGORÍA: ia_tecnologia · cursos\nFECHA DE DESCUBRIMIENTO: 2026-12-23\nWEB OFICIAL: https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: no aplica\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Mejora de conocimientos en IA que podría traducirse en oportunidades laborales o de negocio futuras\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Formación gratuita en IA de alto nivel; Acceso sin coste para emprendedores con presupuesto limitado\nMOTIVOS PARA DESCONFIAR: No se proporciona URL directa para inscribirse en los cursos; No se indica fecha límite para completar los cursos; No se especifica si los cursos otorgan certificación oficial o reconocimiento académico; Grok University no es una institución real ni un proyecto oficial de xAI o Elon Musk.; La noticia carece de fuentes oficiales (x.com, x.ai) y parece basarse en rumores o contenido sintético.; El verificador no pudo confirmar que sea real: No existe ninguna entidad oficial denominada 'Grok University' vinculada a Elon Musk o xAI. La información parece ser una confusión o una noticia falsa generada por la interpretación errónea de publicaciones en redes sociales o contenido generado por IA. xAI (la empresa detrás de Grok) no ofrece programas académicos bajo ese nombre.; Información limitada sobre proceso de inscripción y certificación\nCÓMO PARTICIPAR: Acceder al artículo de Infobae mediante el enlace oficial; Buscar en la página de Grok University la sección de cursos gratuitos; Registrarse con una cuenta de correo electrónico; Seguir el temario y completar los módulos\nQUÉ PODRÍA HACERME PERDER EL DINERO: Desconocer el proceso de inscripción y no poder acceder al contenido; Inversión de tiempo sin certificación reconocida\nFUENTES: https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5 | https://x.ai",
+  "alertText": "NOMBRE: Ayudas a la innovación iFest 2027\nCATEGORÍA: startups · financiación\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0ZJS2RQVVhvaVpQaEFfWExrd3pNajluVWhCQkpOazUwUkFPZ2M5VnJmeWk4dkMteVFEallkc2R0NWtaQU40MHk5bGpNdUhFUUs5aGYyRU8tTFhnOFFoZUtEZDVvckJ3bV9mT2VVYXd2dFJCLWJUNmpSTUtqd0lBNVlhMVIzdE9ldXZDRFlwa3Z0ZkpQeE5aMQ?oc=5\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Financiación que puede cubrir parte del presupuesto del proyecto, facilitando su desarrollo.\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de obtener financiación para proyecto con bajo presupuesto; Apoyo a la innovación en el ecosistema español\nMOTIVOS PARA DESCONFIAR: No se proporciona URL directa para inscribirse en la ayuda; No se indica fecha límite para presentar la solicitud; No se especifica el importe máximo de la financiación disponible; La información proviene de un agregador de noticias y un boletín no oficial, sin enlace a la sede electrónica de la administración pública.; No hay registros oficiales de iFest 2027 como programa de ayudas financieras.; El uso de enlaces de Google News hacia dominios de baja reputación es una técnica común para generar tráfico artificial o captación de datos.; El verificador no pudo confirmar que sea real: La información proporcionada carece de una fuente oficial verificable. iFest es una iniciativa de la Generalitat de Catalunya (Acció) que históricamente ha consistido en eventos de emprendimiento para jóvenes, no en una convocatoria de ayudas financieras directas bajo el nombre 'iFest 2027' en el contexto de una plataforma de boletines genéricos. La URL proporcionada es un enlace de redirección de Google News hacia un dominio de terceros (boletinbien.com) que no constituye una fuente oficial gubernamental o institucional. No existe rastro de una convocatoria de ayudas iFest 2027 en los portales oficiales de la Generalitat ni en el BOE.; Información limitada sobre requisitos y montos\nCÓMO PARTICIPAR: Acceder al artículo de Pulso·boletinbien.com mediante el enlace oficial; Buscar la sección de iFest 2027 dedicada a ayudas; Registrar el proyecto siguiendo las instrucciones proporcionadas; Enviar la solicitud antes de la fecha límite (si se publica)\nQUÉ PODRÍA HACERME PERDER EL DINERO: No ser seleccionado en la convocatoria; Gastar tiempo en la solicitud sin recibir ayuda; Posibles costes de preparación del proyecto\nFUENTES: https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0ZJS2RQVVhvaVpQaEFfWExrd3pNajluVWhCQkpOazUwUkFPZ2M5VnJmeWk4dkMteVFEallkc2R0NWtaQU40MHk5bGpNdUhFUUs5aGYyRU8tTFhnOFFoZUtEZDVvckJ3bV9mT2VVYXd2dFJCLWJUNmpSTUtqd0lBNVlhMVIzdE9ldXZDRFlwa3Z0ZkpQeE5aMQ?oc=5 | https://www.accio.gencat.cat/",
   "firstSeenAt": "2026-12-10T14:37:35Z",
-  "lastSeenAt": "2026-12-23T19:09:58Z",
-  "runId": "run-20261223-1909",
+  "lastSeenAt": "2026-12-24T18:58:13Z",
+  "runId": "run-20261224-1858",
   "aliases": [
    "web-news-google-com"
   ]
