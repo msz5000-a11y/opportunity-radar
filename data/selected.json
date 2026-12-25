@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:28:36Z",
+ "generatedAt": "2026-12-25T10:50:56Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 163,
+ "studied": 162,
  "selected": [],
  "nearMisses": [
   {
@@ -182,63 +182,6 @@
   }
  ],
  "manuals": {
-  "web-spri-eus": {
-   "segundaOpinion": {
-    "veredicto": "rechazada",
-    "motivo": "No ofrece retorno financiero directo ni mecanismo de salida.",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "El ecosistema no permite invertir dinero ni recibir ingresos; la participación es gratuita y se basa en networking y apoyo institucional."
-   },
-   "resumen": "Ecosistema de startups deep‑tech industriales en Euskadi con apoyo institucional y eventos de networking. No ofrece inversión ni retorno financiero directo.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Confirmar que la participación en BICs y BIND es gratuita.",
-    "Verificar los requisitos de inscripción y los plazos de los programas de incubación.",
-    "Asegurarse de contar con el tiempo necesario para asistir a eventos y reuniones."
-   ],
-   "pasos": [
-    {
-     "titulo": "Contactar BICs",
-     "detalle": "Enviar correo a los Business Innovation Centers de Euskadi solicitando información sobre programas de apoyo.",
-     "tiempo": "1-2 horas"
-    },
-    {
-     "titulo": "Registrarse en BIND",
-     "detalle": "Completar el formulario de inscripción en la plataforma BIND 4.0 y enviar documentación requerida.",
-     "tiempo": "1-2 horas"
-    },
-    {
-     "titulo": "Asistir a eventos",
-     "detalle": "Inscribirse y participar en eventos del Creative Destruction Lab y la sede europea del programa ESA BIC.",
-     "tiempo": "varias horas por evento"
-    },
-    {
-     "titulo": "Presentar proyecto",
-     "detalle": "Elaborar una propuesta alineada con retos industriales estratégicos y enviarla a los programas de incubación.",
-     "tiempo": "3-5 horas"
-    }
-   ],
-   "planDeSalida": "No hay mecanismo de salida financiero; se puede abandonar la participación en cualquier momento sin coste.",
-   "senalesDeAlarma": [
-    "Alto compromiso de tiempo sin retorno económico.",
-    "Dependencia de fondos públicos que pueden cambiar con políticas."
-   ],
-   "erroresTipicos": [
-    "Invertir dinero en servicios no gratuitos.",
-    "Asumir que la participación garantiza financiación futura.",
-    "Dedicar tiempo excesivo sin plan de acción concreto."
-   ],
-   "fiscalidad": "No hay ingresos, por lo que no hay retención ni IRPF a pagar. Si en el futuro se genera una ganancia (por ejemplo, venta de una startup), se tratará como ganancia patrimonial. Se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "Alto compromiso de networking y seguimiento de programas; estimado 10‑15 h/semana.",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": true,
-   "generadoEn": "2026-12-18T13:05:23Z",
-   "fichaScore": 66
-  },
   "web-icex-es": {
    "segundaOpinion": {
     "veredicto": "confirmada",
@@ -665,15 +608,66 @@
    "webLeida": true,
    "generadoEn": "2026-12-22T19:32:50Z",
    "fichaScore": 59
+  },
+  "web-puertos-es": {
+   "segundaOpinion": {
+    "veredicto": "rechazada",
+    "motivo": "La convocatoria 2024 ya está cerrada, por lo que no es posible participar.",
+    "contradicciones": [
+     "El apartado \"howToParticipate\" indica pasos de solicitud, pero el \"deadline\" señala que la convocatoria está cerrada"
+    ]
+   },
+   "viaDeBeneficio": {
+    "existe": false,
+    "explicacion": "El programa ofrece subvenciones, pero sin posibilidad de aplicar en la convocatoria actual, por lo que no hay beneficio económico disponible"
+   },
+   "resumen": "Programa de subvenciones públicas de 10,9 M€ para 28 proyectos pre‑comerciales en el sector portuario, con foco en prototipos y pruebas piloto.",
+   "cuantoPoner": "0 €",
+   "antesDeEmpezar": [
+    "Verificar si la convocatoria 2024 sigue abierta o si existe una nueva convocatoria",
+    "Confirmar que el proyecto pertenece al sector logístico‑portuario y cumple con las áreas prioritarias (eficiencia, digitalización, sostenibilidad, energía, seguridad)",
+    "Revisar la documentación oficial disponible en la web de Puertos 4.0"
+   ],
+   "pasos": [
+    {
+     "titulo": "Consultar estado de la convocatoria",
+     "detalle": "Acceder a https://www.puertos.es/es-es/puertos40 y comprobar la fecha de cierre",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Revisar requisitos de elegibilidad",
+     "detalle": "Leer las áreas prioritarias y criterios de selección en la web oficial",
+     "tiempo": "1 día"
+    }
+   ],
+   "planDeSalida": "No aplica, ya que no se puede participar en la convocatoria cerrada",
+   "senalesDeAlarma": [
+    "Convocatoria cerrada",
+    "No hay fondos disponibles",
+    "Falta de documentación oficial"
+   ],
+   "erroresTipicos": [
+    "Intentar enviar solicitud sin comprobar la fecha de cierre",
+    "Presentar un proyecto fuera del sector logístico‑portuario"
+   ],
+   "fiscalidad": "Las subvenciones públicas pueden considerarse ingresos exentos de IRPF si se destinan a gastos de inversión, pero se recomienda confirmar con un asesor fiscal",
+   "tiempoNecesario": "0 horas",
+   "modelo": "groq:openai/gpt-oss-20b",
+   "independiente": true,
+   "webLeida": false,
+   "generadoEn": "2026-12-25T10:51:00Z",
+   "fichaScore": 66
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-25T01:28:36Z",
+  "at": "2026-12-25T10:51:00Z",
   "status": 200
  }
 }
