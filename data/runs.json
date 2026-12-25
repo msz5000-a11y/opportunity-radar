@@ -1,5 +1,59 @@
 [
  {
+  "id": "run-20261225-0128",
+  "startedAt": "2026-12-25T01:28:09Z",
+  "kind": "exploracion",
+  "status": "parcial",
+  "candidates": 1,
+  "newCount": 0,
+  "updatedCount": 1,
+  "alertsSent": 0,
+  "notes": "Fuentes con fallos: busqueda_ia",
+  "sources": {
+   "tipo_cambio_BCE": {
+    "ok": true,
+    "items": 1,
+    "error": null,
+    "at": "2026-12-25T01:28:09+00:00"
+   },
+   "pulso": {
+    "ok": true,
+    "items": 2,
+    "error": null,
+    "at": "2026-12-25T01:28:09+00:00"
+   },
+   "El Referente": {
+    "ok": true,
+    "items": 4,
+    "error": null,
+    "at": "2026-12-25T01:28:10+00:00"
+   },
+   "busqueda_ia": {
+    "ok": false,
+    "items": 0,
+    "error": "sin resultados: searcher/gemini: HTTP 429; searcher/gemini: búsqueda de Google sin cupo en Gemini",
+    "at": "2026-12-25T01:28:28+00:00"
+   }
+  },
+  "finishedAt": "2026-12-25T01:28:36Z",
+  "ai": {
+   "calls": {
+    "gemini": 2,
+    "groq": 1
+   },
+   "models": {
+    "gemini": "gemini-3.1-flash-lite",
+    "groq": "openai/gpt-oss-120b"
+   },
+   "errors": [
+    "gemini: búsqueda de Google sin cupo (429); se continúa sin búsqueda",
+    "searcher/gemini: HTTP 429",
+    "searcher/gemini: búsqueda de Google sin cupo en Gemini"
+   ],
+   "googleSearch": false
+  }
+ },
+ {
   "id": "run-20261224-1858",
   "startedAt": "2026-12-24T18:58:13Z",
   "kind": "exploracion",

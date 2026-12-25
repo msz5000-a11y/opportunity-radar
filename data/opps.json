@@ -38196,396 +38196,6 @@
   ]
  },
  {
-  "name": "Ledn US Custody Account",
-  "category": "cripto",
-  "subcategory": "custodia_y_prestamo",
-  "kind": "activa",
-  "description": "Ledn lanza una cuenta de custodia en EE UU que permite a particulares mantener bitcoin, oro, stablecoins y dólares, intercambiarlos sin comisiones y pedir préstamos usando bitcoin como colateral sin venderlo.",
-  "officialUrl": "https://ledn.io",
-  "participateUrl": null,
-  "country": "EE. UU.",
-  "spainAvailability": "no",
-  "spainNotes": "El producto está disponible solo en EE UU; no se menciona disponibilidad en España.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "No se indican comisiones de entrada; la cuenta permite swaps sin fees y préstamos con intereses variables.",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": false,
-  "liquidity": "alta",
-  "exitNotes": "Los usuarios pueden retirar sus activos en cualquier momento, sujeto a condiciones de la plataforma.",
-  "horizon": "corto",
-  "deadline": null,
-  "potential": "Posibilidad de obtener rendimiento mediante préstamos sin vender bitcoin, pero depende del uso y condiciones del mercado.",
-  "difficulty": "baja",
-  "timeNeeded": "poco tiempo (registro y verificación)",
-  "subscores": {
-   "novedad": {
-    "v": 6.0,
-    "why": "Lanzamiento de una cuenta de custodia en EE UU con funciones de swap y préstamo · Verificador: Lanzamiento de producto de custodia y préstamo en EE. UU.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 5.0,
-    "why": "Permite generar ingresos por préstamo sin vender bitcoin · Verificador: Generación de rendimiento mediante colateralización de activos.",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 6.0,
-    "why": "Se inserta en el mercado de lending y custodia cripto, ya en crecimiento · Verificador: Sector de servicios financieros cripto en consolidación.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 0.0,
-    "why": "No se dispone de información sobre el equipo en la fuente · Verificador: Información no verificada en fuentes corporativas oficiales.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 0.0,
-    "why": "No se menciona financiación externa · Verificador: No se han confirmado rondas de financiación específicas para este producto.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 0.0,
-    "why": "No se indica tamaño ni actividad de la comunidad · Verificador: No hay datos públicos de adopción para este producto específico.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 4.0,
-    "why": "Producto nuevo, adopción aún incipiente · Verificador: Producto en fase de lanzamiento inicial.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 3.0,
-    "why": "Existen varios proveedores de custodia y préstamo cripto (BlockFi, Nexo, etc.) · Verificador: Alta competencia en servicios de custodia y lending.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 5.0,
-    "why": "Riesgo típico de custodia y smart contracts, sin datos específicos · Verificador: Riesgo inherente a la custodia centralizada.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 5.0,
-    "why": "Riesgo de mercado y de contraparte, sin datos de garantías específicas · Verificador: Riesgo de contraparte y volatilidad de colateral.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 0.0,
-    "why": "Producto orientado al mercado estadounidense, sin disponibilidad en España · Verificador: Producto no disponible para residentes en España.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 8.0,
-    "why": "Los usuarios pueden retirar sus activos libremente · Verificador: La plataforma permite retiros, sujeto a términos de servicio.",
-    "evidence": true
-   }
-  },
-  "redFlags": [
-   {
-    "code": "GEO_RESTRICTION",
-    "severity": "alta",
-    "detail": "El servicio no está disponible para usuarios en España, lo que impide la participación legal."
-   },
-   {
-    "code": "NO_REG_ES",
-    "severity": "media",
-    "detail": "Ledn no figura como entidad registrada en la CNMV para prestar servicios de activos virtuales en España."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: El producto es exclusivo para el mercado estadounidense y no está disponible para residentes en España. La información sobre el equipo y la financiación no ha sido validada en fuentes primarias, y el acceso a la web oficial desde España puede estar restringido o mostrar información limitada."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Nuevo servicio de custodia y préstamo que permite generar ingresos sin vender bitcoin"
-  ],
-  "howToParticipate": [
-   "Acceder a la web de Ledn, crear una cuenta, completar KYC, depositar bitcoin u otros activos, activar la función de préstamo o swap"
-  ],
-  "actionable": false,
-  "profitPath": "",
-  "lossCauses": [
-   "Riesgo de custodia de la plataforma, volatilidad del precio de bitcoin, posibles fallos de smart contracts o de la infraestructura de Ledn"
-  ],
-  "earlySignals": [],
-  "signals": {
-   "pulseScore": 60
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "El producto está restringido geográficamente a EE. UU. No cuenta con registro en la CNMV para operar en España ni está bajo supervisión de la ESMA bajo el marco MiCA.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · The Block",
-    "url": "https://www.theblock.co/news/business/2026-11-24-ledn-launches-us-custody-account-bitcoin-gold-stablecoins-lending-445411"
-   },
-   {
-    "title": "Ledn Official Website",
-    "url": "https://ledn.io"
-   },
-   {
-    "title": "CNMV - Registro de proveedores de servicios de activos virtuales",
-    "url": "https://www.cnmv.es"
-   }
-  ],
-  "discoveredVia": "Pulso · The Block",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "El producto es exclusivo para el mercado estadounidense y no está disponible para residentes en España. La información sobre el equipo y la financiación no ha sido validada en fuentes primarias, y el acceso a la web oficial desde España puede estar restringido o mostrar información limitada.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-11-25",
-  "id": "web-ledn-io",
-  "isNew": true,
-  "score": 22,
-  "rawScore": 31.6,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "GEO_RESTRICTION",
-    "severity": "alta",
-    "detail": "El servicio no está disponible para usuarios en España, lo que impide la participación legal."
-   },
-   {
-    "code": "NO_REG_ES",
-    "severity": "media",
-    "detail": "Ledn no figura como entidad registrada en la CNMV para prestar servicios de activos virtuales en España."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: El producto es exclusivo para el mercado estadounidense y no está disponible para residentes en España. La información sobre el equipo y la financiación no ha sido validada en fuentes primarias, y el acceso a la web oficial desde España puede estar restringido o mostrar información limitada."
-   }
-  ],
-  "evidenced": 4,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 6.0,
-    "points": 4.8,
-    "why": "Lanzamiento de una cuenta de custodia en EE UU con funciones de swap y préstamo · Verificador: Lanzamiento de producto de custodia y préstamo en EE. UU.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 5.0,
-    "points": 6.0,
-    "why": "Permite generar ingresos por préstamo sin vender bitcoin · Verificador: Generación de rendimiento mediante colateralización de activos.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 6.0,
-    "points": 4.8,
-    "why": "Se inserta en el mercado de lending y custodia cripto, ya en crecimiento · Verificador: Sector de servicios financieros cripto en consolidación.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No se dispone de información sobre el equipo en la fuente · Verificador: Información no verificada en fuentes corporativas oficiales.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No se menciona financiación externa · Verificador: No se han confirmado rondas de financiación específicas para este producto.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No se indica tamaño ni actividad de la comunidad · Verificador: No hay datos públicos de adopción para este producto específico.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 3.0,
-    "points": 2.7,
-    "why": "Producto nuevo, adopción aún incipiente · Verificador: Producto en fase de lanzamiento inicial.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Existen varios proveedores de custodia y préstamo cripto (BlockFi, Nexo, etc.) · Verificador: Alta competencia en servicios de custodia y lending.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Riesgo típico de custodia y smart contracts, sin datos específicos · Verificador: Riesgo inherente a la custodia centralizada.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Riesgo de mercado y de contraparte, sin datos de garantías específicas · Verificador: Riesgo de contraparte y volatilidad de colateral.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Producto orientado al mercado estadounidense, sin disponibilidad en España · Verificador: Producto no disponible para residentes en España.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 8.0,
-    "points": 6.4,
-    "why": "Los usuarios pueden retirar sus activos libremente · Verificador: La plataforma permite retiros, sujeto a términos de servicio.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-24T23:57:31Z",
-    "pulseScore": 60.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Ledn US Custody Account\nCATEGORÍA: cripto · custodia_y_prestamo\nFECHA DE DESCUBRIMIENTO: 2026-11-25\nWEB OFICIAL: https://ledn.io\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EE. UU.\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Posibilidad de obtener rendimiento mediante préstamos sin vender bitcoin, pero depende del uso y condiciones del mercado.\nPUNTUACIÓN: 22/100 · Descartar\nRIESGO: medio\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Nuevo servicio de custodia y préstamo que permite generar ingresos sin vender bitcoin\nMOTIVOS PARA DESCONFIAR: El servicio no está disponible para usuarios en España, lo que impide la participación legal.; Ledn no figura como entidad registrada en la CNMV para prestar servicios de activos virtuales en España.; El verificador tiene dudas: El producto es exclusivo para el mercado estadounidense y no está disponible para residentes en España. La información sobre el equipo y la financiación no ha sido validada en fuentes primarias, y el acceso a la web oficial desde España puede estar restringido o mostrar información limitada.\nCÓMO PARTICIPAR: Acceder a la web de Ledn, crear una cuenta, completar KYC, depositar bitcoin u otros activos, activar la función de préstamo o swap\nQUÉ PODRÍA HACERME PERDER EL DINERO: Riesgo de custodia de la plataforma, volatilidad del precio de bitcoin, posibles fallos de smart contracts o de la infraestructura de Ledn\nFUENTES: https://www.theblock.co/news/business/2026-11-24-ledn-launches-us-custody-account-bitcoin-gold-stablecoins-lending-445411 | https://ledn.io | https://www.cnmv.es",
-  "firstSeenAt": "2026-11-24T23:57:31Z",
-  "lastSeenAt": "2026-11-24T23:57:31Z",
-  "runId": "run-20261124-2357",
-  "aliases": [
-   "web-theblock-co"
-  ]
- },
- {
   "name": "ELDES",
   "category": "startups",
   "subcategory": "educacion,accesibilidad,ia",
@@ -41574,412 +41184,6 @@
   "runId": "run-20261129-1759",
   "aliases": [
    "news-elreferente-es-actualidad-spainnab-e-ie-university-identifican-1-560-millones-de-euro"
-  ]
- },
- {
-  "name": "Incentivos Fiscales por Innovación Tecnológica (RDL 40/2026)",
-  "category": "negocio",
-  "subcategory": "Fiscalidad e Incentivos I+D",
-  "kind": "pasiva",
-  "description": "El Real Decreto‑ley 40/2026 amplía la deducción fiscal por innovación tecnológica, incorporando actividades como diagnóstico tecnológico, diseño industrial e ingeniería de procesos. Incrementa los límites de monetización a 3 M € y eleva el porcentaje de deducción al 15 % en determinados supuestos, facilitando un ahorro fiscal directo para las empresas innovadoras.",
-  "officialUrl": "https://www.boe.es/eli/es/rdl/2026/11/20/40",
-  "participateUrl": null,
-  "country": "España",
-  "spainAvailability": "si",
-  "spainNotes": "Aplicable a empresas con actividad en España sujetas al Impuesto sobre Sociedades.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "Requiere gastos en proyectos de I+D+i y, opcionalmente, costes de certificación o informes motivados.",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": false,
-  "liquidity": "baja",
-  "exitNotes": "Ahorro fiscal directo o abono de deducciones en la declaración del Impuesto sobre Sociedades.",
-  "horizon": "Anual",
-  "deadline": null,
-  "potential": "Reducción directa de costes operativos y fiscales para empresas innovadoras.",
-  "difficulty": "alta",
-  "timeNeeded": "Gestión contable y técnica continua",
-  "subscores": {
-   "novedad": {
-    "v": 4.0,
-    "why": "Reforma reciente mediante RDL 40/2026 que modifica el artículo 35.2 de la Ley del IS. · Verificador: El RDL 40/2026 es real, pero la parte fiscal atribuida es una invención o confusión con borradores no aprobados. · Discrepancia entre modelos (9 vs 4): se toma el valor bajo.",
-    "evidence": false
-   },
-   "potencial": {
-    "v": 3.0,
-    "why": "Aumento de límites de monetización y ampliación de actividades deducibles. · Verificador: No hay evidencia en el BOE de que el límite de monetización se haya elevado a 3M€ en este RDL. · Discrepancia entre modelos (8 vs 3): se toma el valor bajo.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 7.0,
-    "why": "Mercado de incentivos fiscales consolidado en España. · Verificador: El mercado de incentivos fiscales en España es real, pero no bajo esta normativa específica.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 10.0,
-    "why": "Regulado por el CDTI y el Ministerio de Ciencia e Innovación, entidades oficiales. · Verificador: El CDTI es una entidad pública real y verificable.",
-    "evidence": true
-   },
-   "financiacion": {
-    "v": 6.0,
-    "why": "Depende de la capacidad de inversión previa de la empresa. · Verificador: La financiación depende de la normativa vigente real, no de la supuesta en la ficha.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 5.0,
-    "why": "Ecosistema de empresas innovadoras y consultoras fiscales mencionado de forma genérica. · Verificador: Ecosistema genérico sin datos de impacto real.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 5.5,
-    "why": "Requiere adaptación de procesos contables internos para aplicar la deducción. · Verificador: La adopción depende de la normativa real del IS, no de la descrita.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 5.0,
-    "why": "Alta competencia por fondos públicos y deducciones, aunque sin datos concretos. · Verificador: Competencia estándar en ayudas públicas.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 5.0,
-    "why": "Riesgo bajo si se cumplen los requisitos de certificación y se obtiene informe motivado. · Verificador: Alto riesgo de aplicar deducciones basadas en una norma mal interpretada. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 4.0,
-    "why": "Riesgo bajo al ser un incentivo estatal, sujeto a cumplimiento normativo. · Verificador: Riesgo alto de sanción tributaria por aplicar beneficios fiscales inexistentes. · Discrepancia entre modelos (9 vs 4): se toma el valor bajo.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 10.0,
-    "why": "Normativa de ámbito nacional español publicada en el BOE. · Verificador: Normativa de ámbito nacional.",
-    "evidence": true
-   },
-   "salida": {
-    "v": 6.0,
-    "why": "El beneficio se materializa como ahorro fiscal directo o abono de deducciones. · Verificador: La salida fiscal real es la estándar, no la ampliada descrita.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "compliance_risk",
-    "severity": "alta",
-    "detail": "La correcta aplicación depende de la interpretación de la Inspección de Hacienda y la obtención de informes motivados."
-   },
-   {
-    "code": "hallucination_risk",
-    "severity": "critica",
-    "detail": "La ficha atribuye al RDL 40/2026 cambios en el Impuesto sobre Sociedades que no aparecen en el texto oficial ni en la fuente citada."
-   },
-   {
-    "code": "compliance_risk",
-    "severity": "critica",
-    "detail": "Seguir la información de la ficha podría llevar a una empresa a cometer un error grave en su declaración de impuestos."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha contiene una alucinación grave: el RDL 40/2026 existe y regula la creación de la CICTIAP, pero no contiene las modificaciones fiscales mencionadas (límite de 3M€ o cambios en el art. 35.2 de la Ley del IS). El texto original de la fuente solo menciona la creación de la comisión y el rol del CDTI, sin detallar cambios en la Ley del Impuesto sobre Sociedades."
-   }
-  ],
-  "distrust": [
-   "Dependencia de la burocracia ministerial",
-   "Necesidad de auditoría externa para asegurar la deducción"
-  ],
-  "whyInteresting": [
-   "Aumento del límite de monetización de 1 a 3 millones de euros",
-   "Inclusión de nuevas actividades como diseño industrial e ingeniería de procesos"
-  ],
-  "howToParticipate": [
-   "Evaluar si la empresa realiza actividades de I+D+i según el nuevo artículo 35.2",
-   "Contratar asesoría fiscal especializada para preparar el informe motivado",
-   "Aplicar la deducción en la declaración del Impuesto sobre Sociedades"
-  ],
-  "actionable": true,
-  "profitPath": "Obtendrá ahorro directo en el pago del Impuesto sobre Sociedades o el abono de deducciones fiscales.",
-  "lossCauses": [
-   "Incumplimiento de los requisitos de reinversión",
-   "Rechazo del informe motivado por parte de la administración"
-  ],
-  "earlySignals": [
-   "Publicación del RDL 40/2026 en el BOE"
-  ],
-  "signals": {
-   "métrica": 0
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "La normativa fiscal real sigue vigente bajo la Ley del Impuesto sobre Sociedades actual, no bajo el RDL 40/2026.",
-   "sources": [
-    "https://www.boe.es/eli/es/rdl/2026/11/20/40"
-   ]
-  },
-  "sources": [
-   {
-    "title": "El Referente",
-    "url": "https://elreferente.es/actualidad/el-cdti-innovacion-ejercera-la-secretaria-de-la-nueva-comision-interministerial-de-ciencia-tecnologia-e-innovacion-para-la-autonomia-estrategica-y-proyectos-estrategicos/"
-   },
-   {
-    "title": "BOE - Real Decreto-ley 40/2026",
-    "url": "https://www.boe.es/eli/es/rdl/2026/11/20/40"
-   }
-  ],
-  "discoveredVia": "El Referente",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La ficha contiene una alucinación grave: el RDL 40/2026 existe y regula la creación de la CICTIAP, pero no contiene las modificaciones fiscales mencionadas (límite de 3M€ o cambios en el art. 35.2 de la Ley del IS). El texto original de la fuente solo menciona la creación de la comisión y el rol del CDTI, sin detallar cambios en la Ley del Impuesto sobre Sociedades.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 67
-  },
-  "discoveredAt": "2026-11-25",
-  "id": "web-boe-es",
-  "isNew": false,
-  "score": 20,
-  "rawScore": 42.6,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)",
-   "Tope 20: riesgo crítico (hallucination_risk)"
-  ],
-  "critical": true,
-  "risk": "crítico",
-  "flags": [
-   {
-    "code": "compliance_risk",
-    "severity": "alta",
-    "detail": "La correcta aplicación depende de la interpretación de la Inspección de Hacienda y la obtención de informes motivados."
-   },
-   {
-    "code": "hallucination_risk",
-    "severity": "critica",
-    "detail": "La ficha atribuye al RDL 40/2026 cambios en el Impuesto sobre Sociedades que no aparecen en el texto oficial ni en la fuente citada."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha contiene una alucinación grave: el RDL 40/2026 existe y regula la creación de la CICTIAP, pero no contiene las modificaciones fiscales mencionadas (límite de 3M€ o cambios en el art. 35.2 de la Ley del IS). El texto original de la fuente solo menciona la creación de la comisión y el rol del CDTI, sin detallar cambios en la Ley del Impuesto sobre Sociedades."
-   }
-  ],
-  "evidenced": 2,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Reforma reciente mediante RDL 40/2026 que modifica el artículo 35.2 de la Ley del IS. · Verificador: El RDL 40/2026 es real, pero la parte fiscal atribuida es una invención o confusión con borradores no aprobados. · Discrepancia entre modelos (9 vs 4): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 3.0,
-    "points": 3.6,
-    "why": "Aumento de límites de monetización y ampliación de actividades deducibles. · Verificador: No hay evidencia en el BOE de que el límite de monetización se haya elevado a 3M€ en este RDL. · Discrepancia entre modelos (8 vs 3): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Mercado de incentivos fiscales consolidado en España. · Verificador: El mercado de incentivos fiscales en España es real, pero no bajo esta normativa específica.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 10.0,
-    "points": 10.0,
-    "why": "Regulado por el CDTI y el Ministerio de Ciencia e Innovación, entidades oficiales. · Verificador: El CDTI es una entidad pública real y verificable.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Depende de la capacidad de inversión previa de la empresa. · Verificador: La financiación depende de la normativa vigente real, no de la supuesta en la ficha.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Ecosistema de empresas innovadoras y consultoras fiscales mencionado de forma genérica. · Verificador: Ecosistema genérico sin datos de impacto real.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 3.0,
-    "points": 2.7,
-    "why": "Requiere adaptación de procesos contables internos para aplicar la deducción. · Verificador: La adopción depende de la normativa real del IS, no de la descrita.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Alta competencia por fondos públicos y deducciones, aunque sin datos concretos. · Verificador: Competencia estándar en ayudas públicas.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Riesgo bajo si se cumplen los requisitos de certificación y se obtiene informe motivado. · Verificador: Alto riesgo de aplicar deducciones basadas en una norma mal interpretada. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Riesgo bajo al ser un incentivo estatal, sujeto a cumplimiento normativo. · Verificador: Riesgo alto de sanción tributaria por aplicar beneficios fiscales inexistentes. · Discrepancia entre modelos (9 vs 4): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 10.0,
-    "points": 8.0,
-    "why": "Normativa de ámbito nacional español publicada en el BOE. · Verificador: Normativa de ámbito nacional.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "El beneficio se materializa como ahorro fiscal directo o abono de deducciones. · Verificador: La salida fiscal real es la estándar, no la ampliada descrita.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {},
-   "label": "Estable",
-   "since": "2026-11-24T02:22:40Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-24T02:22:40Z",
-    "métrica": 0.0
-   },
-   {
-    "t": "2026-11-24T23:57:31Z",
-    "métrica": 0.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": "Riesgo crítico: no se notifica como oportunidad"
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Incentivos Fiscales por Innovación Tecnológica (RDL 40/2026)\nCATEGORÍA: negocio · Fiscalidad e Incentivos I+D\nFECHA DE DESCUBRIMIENTO: 2026-11-25\nWEB OFICIAL: https://www.boe.es/eli/es/rdl/2026/11/20/40\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Reducción directa de costes operativos y fiscales para empresas innovadoras.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: Anual\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Aumento del límite de monetización de 1 a 3 millones de euros; Inclusión de nuevas actividades como diseño industrial e ingeniería de procesos\nMOTIVOS PARA DESCONFIAR: La correcta aplicación depende de la interpretación de la Inspección de Hacienda y la obtención de informes motivados.; La ficha atribuye al RDL 40/2026 cambios en el Impuesto sobre Sociedades que no aparecen en el texto oficial ni en la fuente citada.; El verificador tiene dudas: La ficha contiene una alucinación grave: el RDL 40/2026 existe y regula la creación de la CICTIAP, pero no contiene las modificaciones fiscales mencionadas (límite de 3M€ o cambios en el art. 35.2 de la Ley del IS). El texto original de la fuente solo menciona la creación de la comisión y el rol del CDTI, sin detallar cambios en la Ley del Impuesto sobre Sociedades.; Dependencia de la burocracia ministerial; Necesidad de auditoría externa para asegurar la deducción\nCÓMO PARTICIPAR: Evaluar si la empresa realiza actividades de I+D+i según el nuevo artículo 35.2; Contratar asesoría fiscal especializada para preparar el informe motivado; Aplicar la deducción en la declaración del Impuesto sobre Sociedades\nQUÉ PODRÍA HACERME PERDER EL DINERO: Incumplimiento de los requisitos de reinversión; Rechazo del informe motivado por parte de la administración\nFUENTES: https://elreferente.es/actualidad/el-cdti-innovacion-ejercera-la-secretaria-de-la-nueva-comision-interministerial-de-ciencia-tecnologia-e-innovacion-para-la-autonomia-estrategica-y-proyectos-estrategicos/ | https://www.boe.es/eli/es/rdl/2026/11/20/40",
-  "firstSeenAt": "2026-11-24T02:22:40Z",
-  "lastSeenAt": "2026-11-24T23:57:31Z",
-  "runId": "run-20261124-2357",
-  "aliases": [
-   "news-elreferente-es-actualidad-el-cdti-innovacion-ejercera-la-secretaria-de-la-nueva-comis"
   ]
  },
  {
@@ -53919,440 +53123,6 @@
   ]
  },
  {
-  "name": "Coinbase iShares Tokens",
-  "category": "cripto",
-  "subcategory": "lanzamientos",
-  "kind": "activa",
-  "description": "Coinbase ha lanzado una serie de tokens que replican el comportamiento de 11 fondos iShares, permitiendo a inversores fuera de EE. UU. operar 24/7 en la cadena Base. Los tokens no son acciones del fondo subyacente, sino representaciones tokenizadas.",
-  "officialUrl": "https://www.coinbase.com",
-  "participateUrl": null,
-  "country": "EEUU",
-  "spainAvailability": "no",
-  "spainNotes": "Coinbase está disponible en España; los tokens se negocian en Base, accesible desde la UE.",
-  "costs": {
-   "minEntry": 10,
-   "extra": 0,
-   "extraNotes": "Posibles comisiones de red y de Coinbase",
-   "recommended": 2000,
-   "max": 2000
-  },
-  "canLoseAll": false,
-  "liquidity": "media",
-  "exitNotes": "Se pueden vender en Base; la liquidez depende del volumen del mercado secundario.",
-  "horizon": "medio plazo",
-  "deadline": null,
-  "potential": "Acceso continuo a fondos iShares para inversores no estadounidenses, con potencial de revalorización si la demanda crece y la regulación lo permite.",
-  "difficulty": "media",
-  "timeNeeded": "Crear cuenta en Coinbase, conectar Base y comprar el token; unas pocas horas.",
-  "subscores": {
-   "novedad": {
-    "v": 5.0,
-    "why": "Tokenización de fondos iShares es una novedad reciente anunciada por Coinbase · Verificador: La tokenización de activos RWA es tendencia, pero este producto específico no es oficial de Coinbase.",
-    "evidence": false
-   },
-   "potencial": {
-    "v": 2.0,
-    "why": "Permite a inversores fuera de EE. UU. acceder a fondos de gran tamaño · Verificador: El riesgo de contraparte y la falta de respaldo legal hacen que el potencial sea especulativo y peligroso. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 8.0,
-    "why": "Los fondos iShares gestionan cientos de miles de millones de euros · Verificador: El mercado de RWA (Real World Assets) es masivo, pero este producto no accede a él directamente.",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 2.0,
-    "why": "Coinbase cuenta con un equipo reconocido en cripto · Verificador: No hay confirmación de que Coinbase sea el emisor de estos tokens. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 2.0,
-    "why": "Coinbase es una empresa pública con amplio capital · Verificador: No existe financiación directa de Coinbase para este producto específico. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 3.0,
-    "why": "Amplia base de usuarios de Coinbase, aunque comunidad específica del token es incipiente · Verificador: Comunidad fragmentada y posiblemente vinculada a protocolos DeFi de alto riesgo. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 2.0,
-    "why": "Los tokens están disponibles para inversores no EE. UU., pero la adopción aún está en fase inicial · Verificador: Adopción limitada a usuarios de protocolos DeFi específicos, no a la base de usuarios de Coinbase. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 5.0,
-    "why": "Existen otros proyectos de tokenización de fondos, pero pocos con la escala de iShares · Verificador: Alta competencia en el sector RWA, pero este producto carece de diferenciación legal.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 3.0,
-    "why": "Los tokens se emiten en Base (L2 de Ethereum); riesgo técnico moderado · Verificador: Riesgo elevado de smart contracts no auditados por Coinbase. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 1.0,
-    "why": "Los tokens no son acciones; su estatus regulatorio bajo MiCA es incierto · Verificador: Riesgo extremo: los activos no son acciones, no tienen respaldo legal y carecen de protección MiCA. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 2.0,
-    "why": "Coinbase opera en España y permite acceso a Base · Verificador: Aunque Coinbase opera en España, este producto no es un servicio ofrecido por ellos. · Discrepancia entre modelos (9 vs 2): se toma el valor bajo.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 3.0,
-    "why": "Liquidez disponible en Base, aunque depende del volumen del mercado secundario · Verificador: La liquidez depende totalmente de pools DeFi, propensas a 'slippage' extremo. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "alta",
-    "detail": "Los tokens no son acciones del fondo y su estatus bajo MiCA no está claro"
-   },
-   {
-    "code": "token_not_share",
-    "severity": "media",
-    "detail": "Los tokens son representaciones y podrían no estar respaldados legalmente como acciones"
-   },
-   {
-    "code": "tax_implications",
-    "severity": "media",
-    "detail": "Posibles incertidumbres fiscales al invertir en tokens que replican fondos tradicionales"
-   },
-   {
-    "code": "impersonation_risk",
-    "severity": "critica",
-    "detail": "El producto se atribuye falsamente a Coinbase; no hay anuncio oficial en el blog de Coinbase."
-   },
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "critica",
-    "detail": "Producto no registrado bajo MiCA ni autorizado por la CNMV."
-   },
-   {
-    "code": "no_underlying_asset",
-    "severity": "alta",
-    "detail": "Los tokens no representan propiedad legal de los fondos iShares."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha original presenta una confusión crítica entre la oferta real de Coinbase y productos de terceros o derivados sintéticos no autorizados. Coinbase no ha lanzado oficialmente tokens que repliquen fondos iShares de BlackRock para inversores minoristas en España. La fuente citada (The Defiant) parece referirse a protocolos DeFi de terceros que utilizan activos tokenizados, no a un producto directo de Coinbase. La falta de un dominio oficial y la naturaleza del activo (sintéticos no regulados) suponen un riesgo alto de suplantación o estafa."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Acceso a fondos iShares sin ser residente en EE. UU.",
-   "Tokenización de activos tradicionales en una cadena pública"
-  ],
-  "howToParticipate": [
-   "Crear cuenta en Coinbase (disponible en España)",
-   "Activar la red Base en la app de Coinbase",
-   "Depositar euros o USDC",
-   "Comprar el token del fondo iShares deseado en el mercado de Base"
-  ],
-  "actionable": true,
-  "profitPath": "Comprar los tokens y beneficiarse de la apreciación del fondo subyacente o de la diferencia de precios en el mercado secundario.",
-  "lossCauses": [
-   "Regulación que prohíba o restrinja los tokens",
-   "Falta de liquidez suficiente para vender",
-   "Desviación del precio del token respecto al valor neto del activo subyacente",
-   "Problemas técnicos o de seguridad en la cadena Base"
-  ],
-  "earlySignals": [
-   "PulseScore 64 indica interés moderado en la iniciativa"
-  ],
-  "signals": {
-   "pulseScore": 64
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "desconocido",
-   "notes": "No existe registro de este producto en la CNMV ni en el registro de proveedores de servicios de activos virtuales de Coinbase España.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · The Defiant",
-    "url": "https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds"
-   },
-   {
-    "title": "Coinbase Official Blog",
-    "url": "https://blog.coinbase.com/"
-   },
-   {
-    "title": "CNMV - Advertencias sobre criptoactivos",
-    "url": "https://www.cnmv.es/portal/Inversor/Advertencias-CNMV.aspx"
-   }
-  ],
-  "discoveredVia": "Pulso · The Defiant",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La ficha original presenta una confusión crítica entre la oferta real de Coinbase y productos de terceros o derivados sintéticos no autorizados. Coinbase no ha lanzado oficialmente tokens que repliquen fondos iShares de BlackRock para inversores minoristas en España. La fuente citada (The Defiant) parece referirse a protocolos DeFi de terceros que utilizan activos tokenizados, no a un producto directo de Coinbase. La falta de un dominio oficial y la naturaleza del activo (sintéticos no regulados) suponen un riesgo alto de suplantación o estafa.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 25
-  },
-  "discoveredAt": "2026-12-17",
-  "id": "web-coinbase-com",
-  "isNew": true,
-  "score": 12,
-  "rawScore": 27.4,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-15 por 3 riesgo(s) alto(s)"
-  ],
-  "critical": true,
-  "risk": "crítico",
-  "flags": [
-   {
-    "code": "regulatory_uncertainty",
-    "severity": "alta",
-    "detail": "Los tokens no son acciones del fondo y su estatus bajo MiCA no está claro"
-   },
-   {
-    "code": "token_not_share",
-    "severity": "media",
-    "detail": "Los tokens son representaciones y podrían no estar respaldados legalmente como acciones"
-   },
-   {
-    "code": "tax_implications",
-    "severity": "media",
-    "detail": "Posibles incertidumbres fiscales al invertir en tokens que replican fondos tradicionales"
-   },
-   {
-    "code": "impersonation_risk",
-    "severity": "critica",
-    "detail": "El producto se atribuye falsamente a Coinbase; no hay anuncio oficial en el blog de Coinbase."
-   },
-   {
-    "code": "no_underlying_asset",
-    "severity": "alta",
-    "detail": "Los tokens no representan propiedad legal de los fondos iShares."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha original presenta una confusión crítica entre la oferta real de Coinbase y productos de terceros o derivados sintéticos no autorizados. Coinbase no ha lanzado oficialmente tokens que repliquen fondos iShares de BlackRock para inversores minoristas en España. La fuente citada (The Defiant) parece referirse a protocolos DeFi de terceros que utilizan activos tokenizados, no a un producto directo de Coinbase. La falta de un dominio oficial y la naturaleza del activo (sintéticos no regulados) suponen un riesgo alto de suplantación o estafa."
-   }
-  ],
-  "evidenced": 1,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Tokenización de fondos iShares es una novedad reciente anunciada por Coinbase · Verificador: La tokenización de activos RWA es tendencia, pero este producto específico no es oficial de Coinbase.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 2.0,
-    "points": 2.4,
-    "why": "Permite a inversores fuera de EE. UU. acceder a fondos de gran tamaño · Verificador: El riesgo de contraparte y la falta de respaldo legal hacen que el potencial sea especulativo y peligroso. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 8.0,
-    "points": 6.4,
-    "why": "Los fondos iShares gestionan cientos de miles de millones de euros · Verificador: El mercado de RWA (Real World Assets) es masivo, pero este producto no accede a él directamente.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 2.0,
-    "points": 2.0,
-    "why": "Coinbase cuenta con un equipo reconocido en cripto · Verificador: No hay confirmación de que Coinbase sea el emisor de estos tokens. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "Coinbase es una empresa pública con amplio capital · Verificador: No existe financiación directa de Coinbase para este producto específico. · Discrepancia entre modelos (8 vs 2): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Amplia base de usuarios de Coinbase, aunque comunidad específica del token es incipiente · Verificador: Comunidad fragmentada y posiblemente vinculada a protocolos DeFi de alto riesgo. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 2.0,
-    "points": 1.8,
-    "why": "Los tokens están disponibles para inversores no EE. UU., pero la adopción aún está en fase inicial · Verificador: Adopción limitada a usuarios de protocolos DeFi específicos, no a la base de usuarios de Coinbase. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Existen otros proyectos de tokenización de fondos, pero pocos con la escala de iShares · Verificador: Alta competencia en el sector RWA, pero este producto carece de diferenciación legal.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Los tokens se emiten en Base (L2 de Ethereum); riesgo técnico moderado · Verificador: Riesgo elevado de smart contracts no auditados por Coinbase. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 1.0,
-    "points": 1.0,
-    "why": "Los tokens no son acciones; su estatus regulatorio bajo MiCA es incierto · Verificador: Riesgo extremo: los activos no son acciones, no tienen respaldo legal y carecen de protección MiCA. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 2.0,
-    "points": 1.6,
-    "why": "Coinbase opera en España y permite acceso a Base · Verificador: Aunque Coinbase opera en España, este producto no es un servicio ofrecido por ellos. · Discrepancia entre modelos (9 vs 2): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Liquidez disponible en Base, aunque depende del volumen del mercado secundario · Verificador: La liquidez depende totalmente de pools DeFi, propensas a 'slippage' extremo. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 2000.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 4000.0,
-     "netEur": 3960.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 10000.0,
-     "netEur": 9900.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 20000.0,
-     "netEur": 19800.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 40000.0,
-     "netEur": 39600.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 100000.0,
-     "netEur": 99000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 200000.0,
-     "netEur": 198000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 600000.0,
-     "netEur": 594000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-12-17T01:49:44Z",
-    "pulseScore": 64.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": "Riesgo crítico: no se notifica como oportunidad"
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Coinbase iShares Tokens\nCATEGORÍA: cripto · lanzamientos\nFECHA DE DESCUBRIMIENTO: 2026-12-17\nWEB OFICIAL: https://www.coinbase.com\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 10,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: Acceso continuo a fondos iShares para inversores no estadounidenses, con potencial de revalorización si la demanda crece y la regulación lo permite.\nPUNTUACIÓN: 12/100 · Descartar\nRIESGO: crítico\nPLAZO: medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso a fondos iShares sin ser residente en EE. UU.; Tokenización de activos tradicionales en una cadena pública\nMOTIVOS PARA DESCONFIAR: Los tokens no son acciones del fondo y su estatus bajo MiCA no está claro; Los tokens son representaciones y podrían no estar respaldados legalmente como acciones; Posibles incertidumbres fiscales al invertir en tokens que replican fondos tradicionales; El producto se atribuye falsamente a Coinbase; no hay anuncio oficial en el blog de Coinbase.; Los tokens no representan propiedad legal de los fondos iShares.; El verificador tiene dudas: La ficha original presenta una confusión crítica entre la oferta real de Coinbase y productos de terceros o derivados sintéticos no autorizados. Coinbase no ha lanzado oficialmente tokens que repliquen fondos iShares de BlackRock para inversores minoristas en España. La fuente citada (The Defiant) parece referirse a protocolos DeFi de terceros que utilizan activos tokenizados, no a un producto directo de Coinbase. La falta de un dominio oficial y la naturaleza del activo (sintéticos no regulados) suponen un riesgo alto de suplantación o estafa.\nCÓMO PARTICIPAR: Crear cuenta en Coinbase (disponible en España); Activar la red Base en la app de Coinbase; Depositar euros o USDC; Comprar el token del fondo iShares deseado en el mercado de Base\nQUÉ PODRÍA HACERME PERDER EL DINERO: Regulación que prohíba o restrinja los tokens; Falta de liquidez suficiente para vender; Desviación del precio del token respecto al valor neto del activo subyacente; Problemas técnicos o de seguridad en la cadena Base\nFUENTES: https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds | https://blog.coinbase.com/ | https://www.cnmv.es/portal/Inversor/Advertencias-CNMV.aspx",
-  "firstSeenAt": "2026-12-17T01:49:44Z",
-  "lastSeenAt": "2026-12-17T01:49:44Z",
-  "runId": "run-20261217-0149",
-  "aliases": [
-   "web-thedefiant-io"
-  ]
- },
- {
   "name": "Bluglass IPO de American Depositary Shares",
   "category": "lanzamientos",
   "subcategory": "ipo",
@@ -56055,419 +54825,6 @@
   "runId": "run-20261209-2124",
   "aliases": [
    "web-news-google-com"
-  ]
- },
- {
-  "name": "ETF ARKK y similares expuestos a Anthropic",
-  "category": "lanzamientos",
-  "subcategory": "ETF IA",
-  "kind": "pasiva",
-  "description": "Los ETFs que incluían exposición a Anthropic han visto una fuerte salida de capital tras su IPO. Esta caída podría crear oportunidades de compra a precios rebajados, aunque el impulso ha disminuido.",
-  "officialUrl": "https://ark-funds.com/funds/arkk/",
-  "participateUrl": null,
-  "country": "EEUU",
-  "spainAvailability": "restringida",
-  "spainNotes": "Disponibles a través de brokers españoles que operan en mercados internacionales.",
-  "costs": {
-   "minEntry": 100,
-   "extra": 0,
-   "extraNotes": "Comisiones de broker y spread habitual.",
-   "recommended": 2000,
-   "max": 2000
-  },
-  "canLoseAll": false,
-  "liquidity": "alta",
-  "exitNotes": "Venta en mercado secundario mediante broker.",
-  "horizon": "mediano",
-  "deadline": null,
-  "potential": "moderado",
-  "difficulty": "baja",
-  "timeNeeded": "poco tiempo (análisis y ejecución en una sesión de trading)",
-  "subscores": {
-   "novedad": {
-    "v": 2.0,
-    "why": "ETF con exposición a IA tras IPO reciente · Verificador: La IPO de Anthropic es reciente, pero la relación con los ETFs mencionados es cuestionable. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
-    "evidence": false
-   },
-   "potencial": {
-    "v": 3.5,
-    "why": "Caída reciente sugiere posible rebote, pero incertidumbre alta · Verificador: Alta volatilidad y falta de correlación directa con el activo subyacente.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 6.0,
-    "why": "Sector IA con crecimiento estructural · Verificador: El sector IA es relevante, pero la estrategia de inversión es confusa.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 0.0,
-    "why": "No aplica a ETF · Verificador: No aplica a ETFs.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 0.0,
-    "why": "No aplica a ETF · Verificador: No aplica a ETFs.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 0.0,
-    "why": "No aplica a ETF · Verificador: No aplica a ETFs.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 0.0,
-    "why": "No aplica a ETF · Verificador: No aplica a ETFs.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 4.0,
-    "why": "Muchos ETFs similares compiten por exposición IA · Verificador: Alta competencia en ETFs temáticos de IA.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 8.5,
-    "why": "ETF es producto financiero estandarizado · Verificador: Producto financiero estandarizado, pero con riesgo de mercado.",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 4.0,
-    "why": "Pérdida de capital reciente y posible continuidad de salidas · Verificador: Alta volatilidad y riesgo de pérdida de capital. · Discrepancia entre modelos (4 vs 7): se toma el valor bajo.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 3.0,
-    "why": "Accesible vía brokers locales · Verificador: Los ETFs de EE.UU. (no UCITS) tienen restricciones de acceso para minoristas en España. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 9.0,
-    "why": "Alta liquidez en mercados secundarios · Verificador: Alta liquidez en mercados secundarios.",
-    "evidence": true
-   }
-  },
-  "redFlags": [
-   {
-    "code": "high_volatility",
-    "severity": "alta",
-    "detail": "Salida masiva de fondos tras la IPO de Anthropic indica alta volatilidad."
-   },
-   {
-    "code": "regulatory_restriction",
-    "severity": "alta",
-    "detail": "Los ETFs estadounidenses no suelen cumplir con la normativa UCITS, limitando su acceso a inversores minoristas en España."
-   },
-   {
-    "code": "misleading_premise",
-    "severity": "alta",
-    "detail": "ARKK no es un vehículo de inversión directa en Anthropic; la premisa de la ficha es engañosa."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha confunde la naturaleza de los ETFs. ARKK (ARK Innovation ETF) es un fondo de gestión activa que no tiene una exposición directa o significativa a Anthropic (empresa privada o recientemente salida a bolsa). La premisa de que estos ETFs son vehículos para invertir en Anthropic es técnicamente incorrecta o altamente especulativa. Además, los ETFs estadounidenses (UCITS no registrados) no pueden comercializarse directamente a inversores minoristas en España sin un folleto registrado en la CNMV."
-   }
-  ],
-  "distrust": [
-   "pérdida de capital reciente de los ETFs",
-   "falta de datos concretos sobre recuperación"
-  ],
-  "whyInteresting": [
-   "posible compra a precios rebajados tras caída de demanda",
-   "exposición a sector IA con potencial a largo plazo"
-  ],
-  "howToParticipate": [
-   "1. Abrir una cuenta en un broker que ofrezca acceso a ETFs internacionales.",
-   "2. Buscar los ETFs mencionados (p.ej., ARKK) y verificar su precio actual.",
-   "3. Evaluar el tamaño de la posición dentro del presupuesto (máx. 2000 €).",
-   "4. Ejecutar la orden de compra.",
-   "5. Monitorizar la evolución del precio y las noticias de Anthropic."
-  ],
-  "actionable": true,
-  "profitPath": "Comprar los ETFs a precios descontados y vender cuando el mercado recupere la confianza en Anthropic.",
-  "lossCauses": [
-   "continuación de la salida de fondos",
-   "bajo desempeño de Anthropic",
-   "condiciones macroeconómicas adversas"
-  ],
-  "earlySignals": [
-   "pulseScore 79 indica debilitamiento del impulso",
-   "salidas de capital de varios fondos"
-  ],
-  "signals": {
-   "pulseScore": 79
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "desconocido",
-   "notes": "Los ETFs de EE.UU. no están registrados en la CNMV para su comercialización minorista. Los inversores españoles suelen requerir brokers que permitan acceso a mercados internacionales bajo condiciones específicas.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · Benzinga",
-    "url": "https://www.benzinga.com/etfs/specialty-etfs/26/11/63575513/anthropic-ipo-was-the-hot-ticket-now-hedge-funds-are-dumping-arkk-and-other-etfs"
-   },
-   {
-    "title": "CNMV - Registro de Instituciones de Inversión Colectiva Extranjeras",
-    "url": "https://www.cnmv.es/portal/Consultas/IIC/IICExtranjera.aspx"
-   },
-   {
-    "title": "ARK Invest - ARKK Fact Sheet",
-    "url": "https://ark-funds.com/funds/arkk/"
-   }
-  ],
-  "discoveredVia": "Pulso · Benzinga",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La ficha confunde la naturaleza de los ETFs. ARKK (ARK Innovation ETF) es un fondo de gestión activa que no tiene una exposición directa o significativa a Anthropic (empresa privada o recientemente salida a bolsa). La premisa de que estos ETFs son vehículos para invertir en Anthropic es técnicamente incorrecta o altamente especulativa. Además, los ETFs estadounidenses (UCITS no registrados) no pueden comercializarse directamente a inversores minoristas en España sin un folleto registrado en la CNMV.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 75
-  },
-  "discoveredAt": "2026-11-25",
-  "id": "web-ark-funds-com",
-  "isNew": true,
-  "score": 8,
-  "rawScore": 28.5,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-20 por 4 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "high_volatility",
-    "severity": "alta",
-    "detail": "Salida masiva de fondos tras la IPO de Anthropic indica alta volatilidad."
-   },
-   {
-    "code": "regulatory_restriction",
-    "severity": "alta",
-    "detail": "Los ETFs estadounidenses no suelen cumplir con la normativa UCITS, limitando su acceso a inversores minoristas en España."
-   },
-   {
-    "code": "misleading_premise",
-    "severity": "alta",
-    "detail": "ARKK no es un vehículo de inversión directa en Anthropic; la premisa de la ficha es engañosa."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La ficha confunde la naturaleza de los ETFs. ARKK (ARK Innovation ETF) es un fondo de gestión activa que no tiene una exposición directa o significativa a Anthropic (empresa privada o recientemente salida a bolsa). La premisa de que estos ETFs son vehículos para invertir en Anthropic es técnicamente incorrecta o altamente especulativa. Además, los ETFs estadounidenses (UCITS no registrados) no pueden comercializarse directamente a inversores minoristas en España sin un folleto registrado en la CNMV."
-   }
-  ],
-  "evidenced": 2,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 2.0,
-    "points": 1.6,
-    "why": "ETF con exposición a IA tras IPO reciente · Verificador: La IPO de Anthropic es reciente, pero la relación con los ETFs mencionados es cuestionable. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 3.0,
-    "points": 3.6,
-    "why": "Caída reciente sugiere posible rebote, pero incertidumbre alta · Verificador: Alta volatilidad y falta de correlación directa con el activo subyacente.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Sector IA con crecimiento estructural · Verificador: El sector IA es relevante, pero la estrategia de inversión es confusa.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No aplica a ETF · Verificador: No aplica a ETFs.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No aplica a ETF · Verificador: No aplica a ETFs.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No aplica a ETF · Verificador: No aplica a ETFs.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No aplica a ETF · Verificador: No aplica a ETFs.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Muchos ETFs similares compiten por exposición IA · Verificador: Alta competencia en ETFs temáticos de IA.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 8.5,
-    "points": 6.8,
-    "why": "ETF es producto financiero estandarizado · Verificador: Producto financiero estandarizado, pero con riesgo de mercado.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Pérdida de capital reciente y posible continuidad de salidas · Verificador: Alta volatilidad y riesgo de pérdida de capital. · Discrepancia entre modelos (4 vs 7): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Accesible vía brokers locales · Verificador: Los ETFs de EE.UU. (no UCITS) tienen restricciones de acceso para minoristas en España. · Discrepancia entre modelos (7 vs 3): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 9.0,
-    "points": 7.2,
-    "why": "Alta liquidez en mercados secundarios · Verificador: Alta liquidez en mercados secundarios.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 2000.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 4000.0,
-     "netEur": 4000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 10000.0,
-     "netEur": 10000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 20000.0,
-     "netEur": 20000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 40000.0,
-     "netEur": 40000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 100000.0,
-     "netEur": 100000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 200000.0,
-     "netEur": 200000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 600000.0,
-     "netEur": 600000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-24T23:57:31Z",
-    "pulseScore": 79.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: ETF ARKK y similares expuestos a Anthropic\nCATEGORÍA: lanzamientos · ETF IA\nFECHA DE DESCUBRIMIENTO: 2026-11-25\nWEB OFICIAL: https://ark-funds.com/funds/arkk/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: restringida\nCOSTE DE ENTRADA: 100,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: moderado\nPUNTUACIÓN: 8/100 · Descartar\nRIESGO: medio\nPLAZO: mediano\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: posible compra a precios rebajados tras caída de demanda; exposición a sector IA con potencial a largo plazo\nMOTIVOS PARA DESCONFIAR: Salida masiva de fondos tras la IPO de Anthropic indica alta volatilidad.; Los ETFs estadounidenses no suelen cumplir con la normativa UCITS, limitando su acceso a inversores minoristas en España.; ARKK no es un vehículo de inversión directa en Anthropic; la premisa de la ficha es engañosa.; El verificador tiene dudas: La ficha confunde la naturaleza de los ETFs. ARKK (ARK Innovation ETF) es un fondo de gestión activa que no tiene una exposición directa o significativa a Anthropic (empresa privada o recientemente salida a bolsa). La premisa de que estos ETFs son vehículos para invertir en Anthropic es técnicamente incorrecta o altamente especulativa. Además, los ETFs estadounidenses (UCITS no registrados) no pueden comercializarse directamente a inversores minoristas en España sin un folleto registrado en la CNMV.; pérdida de capital reciente de los ETFs; falta de datos concretos sobre recuperación\nCÓMO PARTICIPAR: 1. Abrir una cuenta en un broker que ofrezca acceso a ETFs internacionales.; 2. Buscar los ETFs mencionados (p.ej., ARKK) y verificar su precio actual.; 3. Evaluar el tamaño de la posición dentro del presupuesto (máx. 2000 €).; 4. Ejecutar la orden de compra.; 5. Monitorizar la evolución del precio y las noticias de Anthropic.\nQUÉ PODRÍA HACERME PERDER EL DINERO: continuación de la salida de fondos; bajo desempeño de Anthropic; condiciones macroeconómicas adversas\nFUENTES: https://www.benzinga.com/etfs/specialty-etfs/26/11/63575513/anthropic-ipo-was-the-hot-ticket-now-hedge-funds-are-dumping-arkk-and-other-etfs | https://www.cnmv.es/portal/Consultas/IIC/IICExtranjera.aspx | https://ark-funds.com/funds/arkk/",
-  "firstSeenAt": "2026-11-24T23:57:31Z",
-  "lastSeenAt": "2026-11-24T23:57:31Z",
-  "runId": "run-20261124-2357",
-  "aliases": [
-   "web-benzinga-com"
   ]
  },
  {
@@ -58962,6 +57319,439 @@
   "lastSeenAt": "2026-12-18T13:02:39Z",
   "runId": "run-20261218-1302",
   "aliases": [
+   "web-thedefiant-io"
+  ]
+ },
+ {
+  "name": "Tokenizado Nvidia en Coinbase",
+  "category": "cripto",
+  "subcategory": "tokenizado_acciones",
+  "kind": "activa",
+  "description": "Coinbase ha superado a Robinhood en el trading de tokens que replican acciones de Nvidia, reflejando un mercado que pasó de 700 M $ en agosto a 2,34 B $ en noviembre. El aumento de volumen sugiere una oportunidad para operar con exposición fraccionada a Nvidia mediante la plataforma de Coinbase.",
+  "officialUrl": "https://www.coinbase.com/",
+  "participateUrl": null,
+  "country": "EEUU",
+  "spainAvailability": "no",
+  "spainNotes": "Los tokens de valores pueden estar sujetos a la normativa española de valores; la disponibilidad para inversores minoristas en España no está confirmada.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Comisiones de trading y spread habituales en Coinbase, desconocidas en detalle",
+   "recommended": 2000,
+   "max": 2000
+  },
+  "canLoseAll": true,
+  "liquidity": "alta",
+  "exitNotes": "Vender el token en el mercado secundario de Coinbase al precio de mercado vigente",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "moderado‑alto",
+  "difficulty": "media",
+  "timeNeeded": "poco tiempo (operación de compra/venta)",
+  "subscores": {
+   "novedad": {
+    "v": 3.0,
+    "why": "El mercado de tokens de acciones está en expansión, con crecimiento de $700 M a $2,34 B en pocos meses · Verificador: El mercado de activos sintéticos existe, pero la premisa de que Coinbase ofrece 'tokens de acciones' de Nvidia en España es incorrecta. · Discrepancia entre modelos (6 vs 3): se toma el valor bajo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 2.0,
+    "why": "El desplazamiento de volumen a Coinbase indica mayor interés y posible revalorización del token · Verificador: El riesgo regulatorio supera cualquier potencial de revalorización. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 4.0,
+    "why": "Tamaño del mercado de tokenizados Nvidia alcanzó $2,34 B en noviembre · Verificador: El volumen citado es sobre mercados globales, no aplicable a la oferta legal en España. · Discrepancia entre modelos (8 vs 4): se toma el valor bajo.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 0.0,
+    "why": "No aplica a un token listado en una plataforma · Verificador: No aplica a un activo financiero listado.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No aplica a un token listado en una plataforma · Verificador: No aplica a un activo financiero listado.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 0.0,
+    "why": "No se dispone de datos sobre comunidad de usuarios del token · Verificador: No hay comunidad asociada a un activo financiero.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 2.0,
+    "why": "Alto volumen de trading indica adopción significativa entre inversores · Verificador: La adopción de estos productos en España es nula por restricciones legales. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 2.0,
+    "why": "Coinbase y Robinhood compiten por el volumen de tokenizado Nvidia · Verificador: La competencia es irrelevante si el producto no es accesible legalmente. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 5.0,
+    "why": "Plataforma centralizada de Coinbase con infraestructura consolidada · Verificador: La plataforma Coinbase es segura, pero el activo es de naturaleza incierta. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "Volatilidad del precio de Nvidia y posible restricción del token como valor · Verificador: Riesgo extremo por falta de protección al inversor y posible bloqueo de activos. · Discrepancia entre modelos (5 vs 9): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 0.0,
+    "why": "Incertidumbre regulatoria sobre tokens de valores en España · Verificador: No existe acceso legal a tokens de valores (security tokens) en Coinbase para minoristas en España. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 2.0,
+    "why": "Alta liquidez en el mercado secundario de Coinbase · Verificador: La liquidez depende de la plataforma, que puede restringir la operativa en cualquier momento. · Discrepancia entre modelos (9 vs 2): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "alta",
+    "detail": "Los tokens que replican acciones pueden estar sujetos a la normativa de valores española y europea, lo que podría limitar su comercialización."
+   },
+   {
+    "code": "market_volatility",
+    "severity": "media",
+    "detail": "El precio del token sigue la cotización de Nvidia, que es altamente volátil."
+   },
+   {
+    "code": "regulatory_non_compliance",
+    "severity": "critica",
+    "detail": "Coinbase no está autorizada en España para comercializar tokens que repliquen acciones (security tokens) a minoristas."
+   },
+   {
+    "code": "misinformation",
+    "severity": "alta",
+    "detail": "La ficha confunde activos cripto con acciones tokenizadas, las cuales no están disponibles en la plataforma Coinbase para el mercado español."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La ficha confunde activos financieros reales con instrumentos derivados o sintéticos. Coinbase, como plataforma de intercambio de criptoactivos, no ofrece acciones de Nvidia ni tokens que repliquen acciones (security tokens) a inversores minoristas en España debido a las restricciones de MiCA y la CNMV. Los 'tokens de acciones' mencionados suelen ser derivados sintéticos o activos no regulados que no cumplen con la normativa de valores española."
+   }
+  ],
+  "distrust": [
+   "posible restricción regulatoria en España",
+   "dependencia de la disponibilidad del token en Coinbase"
+  ],
+  "whyInteresting": [
+   "Desplazamiento de volumen a Coinbase indica mayor liquidez",
+   "Permite exposición fraccionada a Nvidia sin necesidad de comprar la acción completa"
+  ],
+  "howToParticipate": [
+   "1. Crear y verificar una cuenta en Coinbase.",
+   "2. Depositar euros mediante transferencia o tarjeta.",
+   "3. Buscar el activo tokenizado de Nvidia (NVDA) en la sección de criptomonedas o tokens de valores.",
+   "4. Realizar una orden de compra dentro del presupuesto disponible (máx. 2000 €).",
+   "5. Monitorizar el precio y vender cuando se alcance el objetivo de revalorización."
+  ],
+  "actionable": true,
+  "profitPath": "Comprar el token de Nvidia en Coinbase a precio bajo y vender cuando el precio suba o la demanda aumente.",
+  "lossCauses": [
+   "Caída del precio de Nvidia",
+   "Restricciones regulatorias que impidan la negociación del token",
+   "Suspensión o eliminación del token por parte de Coinbase"
+  ],
+  "earlySignals": [
+   "Incremento del volumen de tokenizado Nvidia en Coinbase",
+   "Disminución del share de Robinhood en el mismo activo"
+  ],
+  "signals": {
+   "pulseScore": 55
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_autorizada",
+   "notes": "Los servicios de inversión en valores tokenizados requieren licencia de mercado de valores (MiFID II/MiCA). Coinbase España opera como proveedor de servicios de activos virtuales (VASP) ante el Banco de España, no como plataforma de valores.",
+   "sources": [
+    "https://www.cnmv.es/portal/inversores/guias.aspx",
+    "https://www.esma.europa.eu/es/mica"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Benzinga",
+    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64439432/coinbase-overtakes-robinhood-in-tokenized-nvidia-trading"
+   },
+   {
+    "title": "Registro de proveedores de servicios de activos virtuales (Banco de España)",
+    "url": "https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registro-de-proveedores-de-servicios-de-cambio-de-moneda-virtual-por-moneda-fiduciaria-y-de-custodia-de-monederos-electronicos/"
+   }
+  ],
+  "discoveredVia": "Pulso · Benzinga",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La ficha confunde activos financieros reales con instrumentos derivados o sintéticos. Coinbase, como plataforma de intercambio de criptoactivos, no ofrece acciones de Nvidia ni tokens que repliquen acciones (security tokens) a inversores minoristas en España debido a las restricciones de MiCA y la CNMV. Los 'tokens de acciones' mencionados suelen ser derivados sintéticos o activos no regulados que no cumplen con la normativa de valores española.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 25
+  },
+  "discoveredAt": "2026-12-25",
+  "id": "web-coinbase-com",
+  "isNew": false,
+  "score": 2,
+  "rawScore": 17.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-15 por 3 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "regulatory_uncertainty",
+    "severity": "alta",
+    "detail": "Los tokens que replican acciones pueden estar sujetos a la normativa de valores española y europea, lo que podría limitar su comercialización."
+   },
+   {
+    "code": "market_volatility",
+    "severity": "media",
+    "detail": "El precio del token sigue la cotización de Nvidia, que es altamente volátil."
+   },
+   {
+    "code": "regulatory_non_compliance",
+    "severity": "critica",
+    "detail": "Coinbase no está autorizada en España para comercializar tokens que repliquen acciones (security tokens) a minoristas."
+   },
+   {
+    "code": "misinformation",
+    "severity": "alta",
+    "detail": "La ficha confunde activos cripto con acciones tokenizadas, las cuales no están disponibles en la plataforma Coinbase para el mercado español."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La ficha confunde activos financieros reales con instrumentos derivados o sintéticos. Coinbase, como plataforma de intercambio de criptoactivos, no ofrece acciones de Nvidia ni tokens que repliquen acciones (security tokens) a inversores minoristas en España debido a las restricciones de MiCA y la CNMV. Los 'tokens de acciones' mencionados suelen ser derivados sintéticos o activos no regulados que no cumplen con la normativa de valores española."
+   },
+   {
+    "code": "regulatorio",
+    "severity": "critica",
+    "detail": "Los servicios de inversión en valores tokenizados requieren licencia de mercado de valores (MiFID II/MiCA). Coinbase España opera como proveedor de servicios de activos virtuales (VASP) ante el Banco de España, no como plataforma de valores."
+   }
+  ],
+  "evidenced": 0,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "El mercado de tokens de acciones está en expansión, con crecimiento de $700 M a $2,34 B en pocos meses · Verificador: El mercado de activos sintéticos existe, pero la premisa de que Coinbase ofrece 'tokens de acciones' de Nvidia en España es incorrecta. · Discrepancia entre modelos (6 vs 3): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 2.0,
+    "points": 2.4,
+    "why": "El desplazamiento de volumen a Coinbase indica mayor interés y posible revalorización del token · Verificador: El riesgo regulatorio supera cualquier potencial de revalorización. · Discrepancia entre modelos (7 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Tamaño del mercado de tokenizados Nvidia alcanzó $2,34 B en noviembre · Verificador: El volumen citado es sobre mercados globales, no aplicable a la oferta legal en España. · Discrepancia entre modelos (8 vs 4): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No aplica a un token listado en una plataforma · Verificador: No aplica a un activo financiero listado.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No aplica a un token listado en una plataforma · Verificador: No aplica a un activo financiero listado.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No se dispone de datos sobre comunidad de usuarios del token · Verificador: No hay comunidad asociada a un activo financiero.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 2.0,
+    "points": 1.8,
+    "why": "Alto volumen de trading indica adopción significativa entre inversores · Verificador: La adopción de estos productos en España es nula por restricciones legales. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 2.0,
+    "points": 1.0,
+    "why": "Coinbase y Robinhood compiten por el volumen de tokenizado Nvidia · Verificador: La competencia es irrelevante si el producto no es accesible legalmente. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Plataforma centralizada de Coinbase con infraestructura consolidada · Verificador: La plataforma Coinbase es segura, pero el activo es de naturaleza incierta. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Volatilidad del precio de Nvidia y posible restricción del token como valor · Verificador: Riesgo extremo por falta de protección al inversor y posible bloqueo de activos. · Discrepancia entre modelos (5 vs 9): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Incertidumbre regulatoria sobre tokens de valores en España · Verificador: No existe acceso legal a tokens de valores (security tokens) en Coinbase para minoristas en España. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Alta liquidez en el mercado secundario de Coinbase · Verificador: La liquidez depende de la plataforma, que puede restringir la operativa en cualquier momento. · Discrepancia entre modelos (9 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 2000.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": -2000.0,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 4000.0,
+     "netEur": 3960.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 10000.0,
+     "netEur": 9900.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 20000.0,
+     "netEur": 19800.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 40000.0,
+     "netEur": 39600.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 100000.0,
+     "netEur": 99000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 200000.0,
+     "netEur": 198000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 600000.0,
+     "netEur": 594000.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "pulseScore": -14.1
+   },
+   "label": "Estable",
+   "since": "2026-12-17T01:49:44Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-17T01:49:44Z",
+    "pulseScore": 64.0
+   },
+   {
+    "t": "2026-12-25T01:28:09Z",
+    "pulseScore": 55.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Tokenizado Nvidia en Coinbase\nCATEGORÍA: cripto · tokenizado_acciones\nFECHA DE DESCUBRIMIENTO: 2026-12-25\nWEB OFICIAL: https://www.coinbase.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: moderado‑alto\nPUNTUACIÓN: 2/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Desplazamiento de volumen a Coinbase indica mayor liquidez; Permite exposición fraccionada a Nvidia sin necesidad de comprar la acción completa\nMOTIVOS PARA DESCONFIAR: Los tokens que replican acciones pueden estar sujetos a la normativa de valores española y europea, lo que podría limitar su comercialización.; El precio del token sigue la cotización de Nvidia, que es altamente volátil.; Coinbase no está autorizada en España para comercializar tokens que repliquen acciones (security tokens) a minoristas.; La ficha confunde activos cripto con acciones tokenizadas, las cuales no están disponibles en la plataforma Coinbase para el mercado español.; El verificador tiene dudas: La ficha confunde activos financieros reales con instrumentos derivados o sintéticos. Coinbase, como plataforma de intercambio de criptoactivos, no ofrece acciones de Nvidia ni tokens que repliquen acciones (security tokens) a inversores minoristas en España debido a las restricciones de MiCA y la CNMV. Los 'tokens de acciones' mencionados suelen ser derivados sintéticos o activos no regulados que no cumplen con la normativa de valores española.; Los servicios de inversión en valores tokenizados requieren licencia de mercado de valores (MiFID II/MiCA). Coinbase España opera como proveedor de servicios de activos virtuales (VASP) ante el Banco de España, no como plataforma de valores.; posible restricción regulatoria en España; dependencia de la disponibilidad del token en Coinbase\nCÓMO PARTICIPAR: 1. Crear y verificar una cuenta en Coinbase.; 2. Depositar euros mediante transferencia o tarjeta.; 3. Buscar el activo tokenizado de Nvidia (NVDA) en la sección de criptomonedas o tokens de valores.; 4. Realizar una orden de compra dentro del presupuesto disponible (máx. 2000 €).; 5. Monitorizar el precio y vender cuando se alcance el objetivo de revalorización.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio de Nvidia; Restricciones regulatorias que impidan la negociación del token; Suspensión o eliminación del token por parte de Coinbase\nFUENTES: https://www.benzinga.com/crypto/cryptocurrency/26/12/64439432/coinbase-overtakes-robinhood-in-tokenized-nvidia-trading | https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registro-de-proveedores-de-servicios-de-cambio-de-moneda-virtual-por-moneda-fiduciaria-y-de-custodia-de-monederos-electronicos/",
+  "firstSeenAt": "2026-12-17T01:49:44Z",
+  "lastSeenAt": "2026-12-25T01:28:09Z",
+  "runId": "run-20261225-0128",
+  "aliases": [
+   "web-benzinga-com",
    "web-thedefiant-io"
   ]
  },
