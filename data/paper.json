@@ -12,10 +12,10 @@
    "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
    "benchEntry": 59794.875617000005,
    "status": "abierta",
-   "returnPct": 42.61,
-   "last": 33.1,
-   "lastAt": "2026-12-24",
-   "benchPct": -19.04
+   "returnPct": 39.51,
+   "last": 32.38,
+   "lastAt": "2026-12-25",
+   "benchPct": -17.35
   },
   {
    "id": "cripto-RUNE-2026-11-26",
@@ -67,10 +67,10 @@
    "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
    "benchEntry": 43881.327161099995,
    "status": "abierta",
-   "returnPct": -0.93,
-   "last": 0.065029,
-   "lastAt": "2026-12-24",
-   "benchPct": 10.32
+   "returnPct": -7.82,
+   "last": 0.060508,
+   "lastAt": "2026-12-25",
+   "benchPct": 12.62
   },
   {
    "id": "accion-LPG-2026-12-18",
@@ -84,10 +84,10 @@
    "trigger": "Rebota en su media de 200 sesiones, que va subiendo",
    "benchEntry": 719.14,
    "status": "abierta",
-   "returnPct": 4.62,
-   "last": 49.62,
-   "lastAt": "2026-12-24",
-   "benchPct": 2.13
+   "returnPct": 5.61,
+   "last": 50.09,
+   "lastAt": "2026-12-25",
+   "benchPct": 2.93
   },
   {
    "id": "cripto-EGLD-2026-12-18",
@@ -101,18 +101,32 @@
    "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
    "benchEntry": 45661.897016183386,
    "status": "abierta",
-   "returnPct": -2.01,
-   "last": 2.44,
-   "lastAt": "2026-12-24",
-   "benchPct": 6.02
+   "returnPct": 2.81,
+   "last": 2.56,
+   "lastAt": "2026-12-25",
+   "benchPct": 8.23
+  },
+  {
+   "id": "accion-APA-2026-12-25",
+   "type": "accion",
+   "symbol": "APA",
+   "name": "APA Corporation Common Stock",
+   "date": "2026-12-25",
+   "entry": 41.91,
+   "stop": 37.83,
+   "score": 74,
+   "trigger": "Rebota en su media de 200 sesiones, que va subiendo",
+   "benchEntry": 740.23,
+   "status": "abierta",
+   "returnPct": 0.0
   }
  ],
  "summary": {
-  "signals": 6,
-  "open": 4,
+  "signals": 7,
+  "open": 5,
   "closed": 2,
-  "avgReturn": 1.45,
-  "avgBench": -5.18,
+  "avgReturn": 0.65,
+  "avgBench": -4.02,
   "hitRate": 0.0
  }
 }
