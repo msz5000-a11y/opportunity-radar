@@ -1,10 +1,10 @@
 {
  "version": 2,
  "generatedAt": "2026-12-25T21:44:33Z",
- "checkedAt": "2026-12-25T21:44:33Z",
- "attemptedAt": "2026-12-25T21:44:33Z",
+ "checkedAt": "2026-12-26T01:07:50Z",
+ "attemptedAt": "2026-12-26T01:07:50Z",
  "spend": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "usd": 0.0
  },
  "profiles": {
@@ -252,22 +252,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-25T21:44:33Z",
-    "checkedAt": "2026-12-25T21:44:33Z",
+    "checkedAt": "2026-12-26T01:07:50Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.8-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 3,
-    "descartadas": 0,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 0,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "Se han descartado negocios de alta inversión inicial y modelos complejos de catering o franquicias físicas, priorizando actividades desde casa sin stock pesado.",
+    "nota": "Descartadas ideas de catering a domicilio o repostería fresca por exigencias estrictas de registro sanitario domiciliario en Valencia, enfocando la opción gastronómica en deshidratados envasados de larga conservación y modelos B2B inmobiliarios y familiares de bajo coste de validación.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
@@ -280,7 +280,7 @@
      {
       "id": "c9a8728d1",
       "fecha": "2026-12-25T21:44:33Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Confección y venta online de mantas textiles personalizadas para bebés y niños",
       "gancho": "Diseña y cose mantas acolchadas personalizadas con el nombre o temática favorita del niño para vender en Etsy e Instagram.",
       "que_es": "Creación artesanal de mantas y colchas acolchadas (quilting) personalizadas para cuna o cama infantil. Los clientes eligen colores, patrones y el nombre bordado o aplicado para regalar en nacimientos, bautizos o cumpleaños.",
@@ -335,7 +335,7 @@
      {
       "id": "cad1ec657",
       "fecha": "2026-12-25T21:44:33Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Elaboración y venta artesanal de aliños y vinagretas gourmet botánicas de autor",
       "gancho": "Crea y embotella salsas y aderezos frescos artesanales (cítricos valencianos, hierbas, miel) para ensaladas y platos gourmet.",
       "que_es": "Producción en pequeñas tandas de vinagretas y aliños gourmet sin conservantes artificiales. Combinan ingredientes locales como la naranja valenciana, aceite de oliva virgen extra y especias para vender bajo pedido o en tiendas de delicatessen.",
@@ -388,7 +388,7 @@
      {
       "id": "c51f1c8b5",
       "fecha": "2026-12-25T21:44:33Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de doblaje y adaptación con IA de vídeos inmobiliarios para compradores extranjeros",
       "gancho": "Traduce y dobla los vídeos de visitas guiadas de viviendas al inglés, francés o alemán para que las agencias vendan a clientes internacionales.",
       "que_es": "Servicio digital donde las inmobiliarias de Valencia te envían sus vídeos grabados en español y tú, usando herramientas de IA, generas la traducción, la clonación o voz en off natural en otros idiomas y ajustas los subtítulos.",
@@ -2580,7 +2580,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 22,
+   "n": 21,
    "err": null
   }
  },
