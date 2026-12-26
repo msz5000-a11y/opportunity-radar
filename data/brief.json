@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-26T17:39:10Z",
- "checkedAt": "2026-12-26T17:39:10Z",
- "attemptedAt": "2026-12-26T17:39:10Z",
+ "checkedAt": "2026-12-26T19:54:48Z",
+ "attemptedAt": "2026-12-26T19:54:48Z",
  "spend": {
   "date": "2026-12-26",
   "usd": 0.0
@@ -319,27 +319,37 @@
    },
    "casa": {
     "generatedAt": "2026-12-26T17:39:10Z",
-    "checkedAt": "2026-12-26T17:39:10Z",
+    "checkedAt": "2026-12-26T19:54:48Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.8-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "Buscamos ideas que exploten sus pasiones (cocina, niños, arte y diseño) con baja inversión inicial, descartando opciones con stock pesado o elevadas licencias previas.",
+    "nota": "Se han descartado ideas anteriores como repostería tradicional, dossieres inmobiliarios o cuentos infantiles personalizados para priorizar modelos de bajísima inversión validados internacionalmente (álbumes de arte escolar, focaccias decorativas y amueblamiento virtual B2B).",
     "oportunidades_locales": [
      {
-      "titulo": "Summit Emprende CV y Red Ecosistema Emprendedor",
-      "que_es": "Encuentro de la Generalitat Valenciana y EmprenemJunts para conectar pequeños emprendedores, obtener contactos y orientación técnica.",
+      "titulo": "Plataforma Relevo y Asesoramiento CEEI Valencia",
+      "que_es": "Programa impulsado por la Generalitat y el CEEI Valencia que apoya a personas emprendedoras para poner en marcha o consolidar pequeños negocios locales con formación y acompañamiento.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQblh3R0haamR4aXppMDhVYVVQQ0JRVTFnVy1FRmJuRGR3V3lJdEMxaUpocGVOaTZEQ3J1VlFRX0hGZi1rcGpHSEhkejBkX0pnbU5VaHI4RWx4dWJ5UWlGUVRMaXpqdzB5OGVLckxmS08tQ1NidHZtaDFHZ0cyTi1vQ3JxU21oQUZpYUlGU291NGllT3dlamNCd2plWFdrV19VOXN3WXdTVWZwY0dFQlBkeGd3RmYtb0c5Tm85SlBFQl81MHRibk5EejBoRUVaSTAwY3prVzJoa09aZDkyTEdNdXF5cU5GT21ZYUpfNA?oc=5"
+     },
+     {
+      "titulo": "Red EmprenemJunts y Encuentros Emprende CV",
+      "que_es": "Ecosistema valenciano de emprendimiento con jornadas de formación gratuita, redes de contacto comercial y ferias para proyectos liderados por autónomos.",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
+     },
+     {
+      "titulo": "Promoción Económica y Comercio de Riba-roja de Túria",
+      "que_es": "Iniciativas del Ayuntamiento de Riba-roja de dinamización comercial y campañas de apoyo al consumo en negocios y profesionales de proximidad.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
      }
     ],
     "ayudas": [],
@@ -347,7 +357,7 @@
      {
       "id": "c09ad98ef",
       "fecha": "2026-12-26T17:39:10Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Kits de Manualidades y Experiencias Sensoriales en Caja para Fiestas Infantiles",
       "gancho": "Cajas temáticas con actividades plásticas y sensoriales para entretener creativamente a los niños en casa.",
       "que_es": "Diseño y empaquetado de kits listos para usar con materiales de pintura, arcilla y texturas para talleres creativos infantiles en cumpleaños o fines de semana. Se comercializan online y por encargo directo a familias.",
