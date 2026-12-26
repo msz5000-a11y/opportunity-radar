@@ -37790,372 +37790,6 @@
   ]
  },
  {
-  "name": "Infracap Small Cap Income ETF",
-  "category": "negocio",
-  "subcategory": "ETF",
-  "kind": "pasiva",
-  "description": "ETF que invierte en acciones de pequeña capitalización y ha incrementado su dividendo trimestral en un 2%. Ofrece exposición al segmento de small caps con pagos de dividendos periódicos. Su rendimiento depende del desempeño del mercado de pequeñas empresas.",
-  "officialUrl": null,
-  "participateUrl": null,
-  "country": "EEUU",
-  "spainAvailability": "dudosa",
-  "spainNotes": "Puede adquirirse a través de brokers que ofrezcan acceso a mercados estadounidenses, pero no está listado en plataformas locales habituales.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "Comisiones de broker y posibles spreads no especificados",
-   "recommended": 2000,
-   "max": 2000
-  },
-  "canLoseAll": false,
-  "liquidity": "alta",
-  "exitNotes": "Venta en el mercado secundario mediante el broker utilizado.",
-  "horizon": "mediano",
-  "deadline": null,
-  "potential": "El aumento del dividendo sugiere un potencial de ingresos creciente, aunque depende del desempeño del mercado de small caps.",
-  "difficulty": "baja",
-  "timeNeeded": "bajo",
-  "subscores": {
-   "novedad": {
-    "v": 3,
-    "why": "ETF ya existente en el mercado",
-    "evidence": false
-   },
-   "potencial": {
-    "v": 6,
-    "why": "Dividendo incrementado 2% según la noticia",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 5,
-    "why": "Enfocado en el segmento de small caps",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 2,
-    "why": "No se dispone de información sobre el equipo gestor",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 2,
-    "why": "No hay datos de financiación pública",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 2,
-    "why": "No se menciona comunidad de inversores",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 4,
-    "why": "ETF cotiza en bolsa y es accesible a inversores institucionales y retail",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 5,
-    "why": "Existen otros ETFs de small cap con características similares",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 7,
-    "why": "Producto financiero tradicional sin componentes tecnológicos complejos",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 5,
-    "why": "Exposición a la volatilidad de pequeñas capitalizaciones",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 4,
-    "why": "Requiere broker con acceso a EE.UU.; disponibilidad no garantizada",
-    "evidence": false
-   },
-   "salida": {
-    "v": 8,
-    "why": "Alta liquidez en mercados secundarios",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "sin_verificacion_independiente",
-    "severity": "alta",
-    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
-   }
-  ],
-  "distrust": [
-   "Falta de información oficial accesible (HTTP 403)"
-  ],
-  "whyInteresting": [
-   "Incremento reciente del dividendo que mejora el rendimiento para ingresos pasivos"
-  ],
-  "howToParticipate": [
-   "1. Abrir una cuenta con un broker que permita operar en mercados estadounidenses.",
-   "2. Buscar el ticker del Infracap Small Cap Income ETF (por ejemplo, INFR).",
-   "3. Comprar la cantidad de participaciones que se ajuste al presupuesto disponible."
-  ],
-  "actionable": true,
-  "profitPath": "Obtención de dividendos trimestrales y posible revalorización del precio de la participación.",
-  "lossCauses": [
-   "Caída del mercado de small caps",
-   "Reducción o eliminación del dividendo",
-   "Riesgo de tipo de cambio EUR/USD"
-  ],
-  "earlySignals": [
-   "Disminución del dividendo anunciado",
-   "Caída sostenida del precio del ETF"
-  ],
-  "signals": {
-   "pulseScore": 56
-  },
-  "regulatory": {
-   "checked": false,
-   "status": "desconocido",
-   "notes": "Pendiente de verificación de requisitos regulatorios en España",
-   "sources": []
-  },
-  "sources": [
-   {
-    "title": "Pulso · Seeking Alpha",
-    "url": "https://seekingalpha.com/news/4676553-infracap-small-cap-income-etf-raises-quarterly-dividend-by-2-to-0255share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-   }
-  ],
-  "discoveredVia": "Pulso · Seeking Alpha",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b"
-  },
-  "verification": {
-   "verdict": "sin verificar",
-   "model": null
-  },
-  "discoveredAt": "2026-11-25",
-  "id": "n-infracap-small-cap-income-etf",
-  "isNew": true,
-  "score": 26,
-  "rawScore": 31.2,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-5 por 1 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "sin_verificacion_independiente",
-    "severity": "alta",
-    "detail": "Ningún segundo modelo pudo verificar esta ficha en esta ejecución."
-   }
-  ],
-  "evidenced": 1,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "ETF ya existente en el mercado",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 6.0,
-    "points": 7.2,
-    "why": "Dividendo incrementado 2% según la noticia",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Enfocado en el segmento de small caps",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 2.0,
-    "points": 2.0,
-    "why": "No se dispone de información sobre el equipo gestor",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "No hay datos de financiación pública",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "No se menciona comunidad de inversores",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 3.0,
-    "points": 2.7,
-    "why": "ETF cotiza en bolsa y es accesible a inversores institucionales y retail",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Existen otros ETFs de small cap con características similares",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Producto financiero tradicional sin componentes tecnológicos complejos",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Exposición a la volatilidad de pequeñas capitalizaciones",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Requiere broker con acceso a EE.UU.; disponibilidad no garantizada",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Alta liquidez en mercados secundarios",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 2000.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 4000.0,
-     "netEur": 4000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 10000.0,
-     "netEur": 10000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 20000.0,
-     "netEur": 20000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 40000.0,
-     "netEur": 40000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 100000.0,
-     "netEur": 100000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 200000.0,
-     "netEur": 200000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 600000.0,
-     "netEur": 600000.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-25T19:27:10Z",
-    "pulseScore": 56.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Infracap Small Cap Income ETF\nCATEGORÍA: negocio · ETF\nFECHA DE DESCUBRIMIENTO: 2026-11-25\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: EEUU\nDISPONIBILIDAD EN ESPAÑA: dudosa\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 2.000,00 €\nPOTENCIAL: El aumento del dividendo sugiere un potencial de ingresos creciente, aunque depende del desempeño del mercado de small caps.\nPUNTUACIÓN: 26/100 · Descartar\nRIESGO: medio\nPLAZO: mediano\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Incremento reciente del dividendo que mejora el rendimiento para ingresos pasivos\nMOTIVOS PARA DESCONFIAR: Ningún segundo modelo pudo verificar esta ficha en esta ejecución.; Falta de información oficial accesible (HTTP 403)\nCÓMO PARTICIPAR: 1. Abrir una cuenta con un broker que permita operar en mercados estadounidenses.; 2. Buscar el ticker del Infracap Small Cap Income ETF (por ejemplo, INFR).; 3. Comprar la cantidad de participaciones que se ajuste al presupuesto disponible.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del mercado de small caps; Reducción o eliminación del dividendo; Riesgo de tipo de cambio EUR/USD\nFUENTES: https://seekingalpha.com/news/4676553-infracap-small-cap-income-etf-raises-quarterly-dividend-by-2-to-0255share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-  "firstSeenAt": "2026-11-25T19:27:10Z",
-  "lastSeenAt": "2026-11-25T19:27:10Z",
-  "runId": "run-20261125-1927",
-  "aliases": [
-   "web-seekingalpha-com"
-  ]
- },
- {
   "name": "ELDES",
   "category": "startups",
   "subcategory": "educacion,accesibilidad,ia",
@@ -59098,176 +58732,166 @@
   ]
  },
  {
-  "name": "Ayudas a la innovación iFest 2027",
-  "category": "startups",
-  "subcategory": "financiación",
+  "name": "Flop Labs Airdrop FLOP",
+  "category": "cripto",
+  "subcategory": "airdrop",
   "kind": "activa",
-  "description": "Convocatoria de ayudas a la innovación iFest 2027 que permite solicitar financiación para proyectos con presupuestos limitados.",
-  "officialUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0ZJS2RQVVhvaVpQaEFfWExrd3pNajluVWhCQkpOazUwUkFPZ2M5VnJmeWk4dkMteVFEallkc2R0NWtaQU40MHk5bGpNdUhFUUs5aGYyRU8tTFhnOFFoZUtEZDVvckJ3bV9mT2VVYXd2dFJCLWJUNmpSTUtqd0lBNVlhMVIzdE9ldXZDRFlwa3Z0ZkpQeE5aMQ?oc=5",
+  "description": "Flop Labs ofrece soporte al token FLOP a cerca de 3.000 mineros y permite reclamar recompensas de airdrop con poco esfuerzo.",
+  "officialUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdmY4VzRoZlJMaGRpS0xFR0pURnVOeHBIWDZPUDdKV19EZ0FPS1dObGVnQXVfV1dUUjZsdXNsYUc2WWY4eDBnY1B5dGdwVEMtVm03aXZDdnlJdkxfc3RkME1QeHE2SUpoZmxZTG5yQ29oTnFCQXc?oc=5",
   "participateUrl": null,
-  "country": "España",
-  "spainAvailability": "no",
-  "spainNotes": "Convocatoria dirigida a residentes en España, aunque no se especifican requisitos detallados.",
+  "country": "desconocido",
+  "spainAvailability": "no_disponible",
+  "spainNotes": "No se indica si el airdrop está limitado a residentes en España.",
   "costs": {
    "minEntry": 0,
    "extra": 0,
-   "extraNotes": "Sin coste de solicitud, pero pueden existir gastos de preparación del proyecto",
+   "extraNotes": "No se requiere inversión para reclamar el airdrop.",
    "recommended": 0,
    "max": 0
   },
   "canLoseAll": false,
-  "liquidity": "no aplica",
-  "exitNotes": "No hay salida financiera directa; la ayuda es un aporte al proyecto.",
+  "liquidity": "baja",
+  "exitNotes": "Si el token se lista en exchanges, podrá venderse; de lo contrario, la liquidez es limitada.",
   "horizon": "corto",
   "deadline": null,
-  "potential": "Financiación que puede cubrir parte del presupuesto del proyecto, facilitando su desarrollo.",
-  "difficulty": "media",
-  "timeNeeded": "Dependiendo de la preparación del proyecto, varias semanas a meses",
+  "potential": "Posibilidad de recibir tokens gratuitos que podrían apreciarse si el proyecto gana adopción.",
+  "difficulty": "baja",
+  "timeNeeded": "Pocos minutos para conectar la wallet y solicitar el airdrop.",
   "subscores": {
    "novedad": {
-    "v": 0.0,
-    "why": "Convocatoria reciente para iFest 2027 · Verificador: No hay evidencia de una convocatoria oficial iFest 2027. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "v": 1.0,
+    "why": "Soporte a mineros y airdrop anunciado recientemente. · Verificador: La información proviene de agregadores de noticias de baja calidad sin fuente primaria. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
     "evidence": false
    },
    "potencial": {
     "v": 0.0,
-    "why": "Posible apoyo económico a proyectos innovadores · Verificador: Al no existir la convocatoria, el potencial es nulo. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "Valor potencial del token depende del éxito del proyecto FLOP. · Verificador: No hay evidencia de que el token exista fuera de este anuncio sospechoso. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "mercado": {
     "v": 0.0,
-    "why": "Impacto de mercado no especificado · Verificador: No hay datos de mercado reales. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "Mercado cripto amplio pero altamente volátil. · Verificador: No listado en exchanges ni plataformas de datos como CoinMarketCap o Coingecko. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "equipo": {
     "v": 0.0,
-    "why": "No se proporcionan datos sobre el equipo organizador · Verificador: No se identifica al emisor de la ayuda.",
+    "why": "No se proporcionan datos sobre el equipo de Flop Labs en la fuente. · Verificador: Equipo inexistente o no identificado. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "financiacion": {
-    "v": 0.0,
-    "why": "Se menciona financiación pero sin detalle de montos · Verificador: No hay detalles de financiación verificables. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "v": 1.0,
+    "why": "No hay información de financiación externa; el airdrop es gratuito. · Verificador: Sin datos de financiación o respaldo institucional.",
     "evidence": false
    },
    "comunidad": {
     "v": 0.0,
-    "why": "No se describe comunidad de solicitantes · Verificador: No existe comunidad asociada a esta supuesta convocatoria.",
+    "why": "Casi 3.000 mineros apoyados según la noticia. · Verificador: La cifra de 3.000 mineros no es verificable y carece de contexto. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "adopcion": {
     "v": 0.0,
-    "why": "No hay datos sobre adopción esperada · Verificador: No hay métricas de adopción.",
+    "why": "Adopción del token aún incipiente y no cuantificada. · Verificador: Adopción nula. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "competencia": {
     "v": 0.0,
-    "why": "Existen otras ayudas similares en España · Verificador: No hay competencia real en una convocatoria inexistente. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "Existen otros proyectos cripto con airdrops similares. · Verificador: No aplica al ser un proyecto sin base real. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "riesgo_tecnico": {
-    "v": 0.0,
-    "why": "Bajo riesgo técnico, solo requiere presentar documentación · Verificador: El riesgo es alto debido a la falta de veracidad. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "v": 3.0,
+    "why": "Posible riesgo de phishing o airdrop fraudulento. · Verificador: Alto riesgo de phishing. Conectar una wallet a sitios desconocidos que prometen airdrops es una causa común de robo de activos. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
     "evidence": false
    },
    "riesgo_financiero": {
-    "v": 0.0,
-    "why": "Sin coste de entrada, riesgo financiero mínimo · Verificador: El riesgo de estafa o pérdida de tiempo es alto. · Discrepancia entre modelos (9 vs 0): se toma el valor bajo.",
+    "v": 2.0,
+    "why": "No hay inversión directa, pero el valor del token puede ser nulo. · Verificador: Riesgo total de pérdida de activos en la wallet conectada. · Discrepancia entre modelos (2 vs 10): se toma el valor bajo.",
     "evidence": false
    },
    "entrada_espana": {
     "v": 0.0,
-    "why": "Convocatoria orientada al ecosistema español · Verificador: No hay base legal para esta convocatoria en España. · Discrepancia entre modelos (10 vs 0): se toma el valor bajo.",
+    "why": "No se especifica restricción geográfica para el airdrop. · Verificador: No hay entidad legal ni registro en España. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false
    },
    "salida": {
-    "v": 1.0,
-    "why": "No hay mecanismo de salida financiero, solo la ayuda recibida · Verificador: No hay mecanismo de salida.",
+    "v": 0.0,
+    "why": "Salida depende de la disponibilidad en exchanges. · Verificador: No existe mercado para el token. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false
    }
   },
   "redFlags": [
    {
-    "code": "falta_participate_url",
-    "severity": "media",
-    "detail": "No se proporciona URL directa para inscribirse en la ayuda"
-   },
-   {
     "code": "falta_deadline",
     "severity": "media",
-    "detail": "No se indica fecha límite para presentar la solicitud"
+    "detail": "No se indica fecha límite para reclamar el airdrop."
    },
    {
-    "code": "monto_desconocido",
-    "severity": "alta",
-    "detail": "No se especifica el importe máximo de la financiación disponible"
-   },
-   {
-    "code": "fuente_no_oficial",
+    "code": "phishing_airdrop",
     "severity": "critica",
-    "detail": "La información proviene de un agregador de noticias y un boletín no oficial, sin enlace a la sede electrónica de la administración pública."
+    "detail": "El enlace dirige a una fuente no oficial que promueve la conexión de wallets para un airdrop sin verificar."
    },
    {
-    "code": "inexistencia_convocatoria",
-    "severity": "critica",
-    "detail": "No hay registros oficiales de iFest 2027 como programa de ayudas financieras."
-   },
-   {
-    "code": "phishing_o_spam",
+    "code": "falta_transparencia",
     "severity": "alta",
-    "detail": "El uso de enlaces de Google News hacia dominios de baja reputación es una técnica común para generar tráfico artificial o captación de datos."
+    "detail": "Ausencia total de sitio web oficial, whitepaper o equipo identificable."
+   },
+   {
+    "code": "fuente_no_fiable",
+    "severity": "alta",
+    "detail": "La información proviene de un agregador de noticias (Kriptofoni) que suele replicar contenido generado automáticamente o malicioso."
    },
    {
     "code": "verificacion_fallida",
     "severity": "critica",
-    "detail": "El verificador no pudo confirmar que sea real: La información proporcionada carece de una fuente oficial verificable. iFest es una iniciativa de la Generalitat de Catalunya (Acció) que históricamente ha consistido en eventos de emprendimiento para jóvenes, no en una convocatoria de ayudas financieras directas bajo el nombre 'iFest 2027' en el contexto de una plataforma de boletines genéricos. La URL proporcionada es un enlace de redirección de Google News hacia un dominio de terceros (boletinbien.com) que no constituye una fuente oficial gubernamental o institucional. No existe rastro de una convocatoria de ayudas iFest 2027 en los portales oficiales de la Generalitat ni en el BOE."
+    "detail": "El verificador no pudo confirmar que sea real: La URL proporcionada es un enlace de redirección de Google News que no conduce a un sitio web oficial de 'Flop Labs'. No existe rastro de un proyecto legítimo llamado 'Flop Labs' con un token 'FLOP' en registros de mercado, redes sociales verificadas o repositorios de código. La estructura de la ficha sugiere una campaña de phishing mediante la técnica de 'airdrop' para comprometer wallets."
    }
   ],
   "distrust": [
-   "Información limitada sobre requisitos y montos"
+   "Posible estafa de airdrop sin verificación oficial."
   ],
   "whyInteresting": [
-   "Posibilidad de obtener financiación para proyecto con bajo presupuesto",
-   "Apoyo a la innovación en el ecosistema español"
+   "Obtención gratuita de tokens potencialmente valiosos",
+   "Bajo umbral de entrada (cero euros)"
   ],
   "howToParticipate": [
-   "Acceder al artículo de Pulso·boletinbien.com mediante el enlace oficial",
-   "Buscar la sección de iFest 2027 dedicada a ayudas",
-   "Registrar el proyecto siguiendo las instrucciones proporcionadas",
-   "Enviar la solicitud antes de la fecha límite (si se publica)"
+   "Acceder al anuncio de Flop Labs",
+   "Visitar la página oficial del proyecto",
+   "Conectar una wallet compatible",
+   "Seguir las instrucciones para reclamar el airdrop"
   ],
   "actionable": true,
-  "profitPath": "Obtener una subvención que cubra parte del coste del proyecto, reduciendo la inversión necesaria",
+  "profitPath": "Recibir tokens FLOP que pueden venderse en exchanges si adquieren liquidez.",
   "lossCauses": [
-   "No ser seleccionado en la convocatoria",
-   "Gastar tiempo en la solicitud sin recibir ayuda",
-   "Posibles costes de preparación del proyecto"
+   "El token nunca se lista y permanece sin valor",
+   "Estafa que impide la entrega del airdrop",
+   "Pérdida de acceso a la wallet utilizada"
   ],
   "earlySignals": [
-   "Publicación de la convocatoria en Pulso·boletinbien.com",
-   "Anuncio de iFest 2027 en medios locales"
+   "Anuncio oficial de Flop Labs",
+   "Soporte a casi 3.000 mineros"
   ],
   "signals": {
-   "pulseScore": 84
+   "pulseScore": 74
   },
   "regulatory": {
    "checked": true,
-   "status": "no_aplica",
-   "notes": "Al no ser una entidad financiera, no está bajo supervisión de la CNMV, pero la falta de transparencia y la posible suplantación de marca institucional (iFest) la hace no fiable.",
+   "status": "desconocido",
+   "notes": "No existe registro de este proyecto en la CNMV ni en el registro MiCA de ESMA. Se recomienda extrema precaución.",
    "sources": [
-    "https://www.accio.gencat.cat/"
+    "https://www.cnmv.es"
    ]
   },
   "sources": [
    {
-    "title": "Pulso · boletinbien.com",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0ZJS2RQVVhvaVpQaEFfWExrd3pNajluVWhCQkpOazUwUkFPZ2M5VnJmeWk4dkMteVFEallkc2R0NWtaQU40MHk5bGpNdUhFUUs5aGYyRU8tTFhnOFFoZUtEZDVvckJ3bV9mT2VVYXd2dFJCLWJUNmpSTUtqd0lBNVlhMVIzdE9ldXZDRFlwa3Z0ZkpQeE5aMQ?oc=5"
+    "title": "Pulso · Kriptofoni",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdmY4VzRoZlJMaGRpS0xFR0pURnVOeHBIWDZPUDdKV19EZ0FPS1dObGVnQXVfV1dUUjZsdXNsYUc2WWY4eDBnY1B5dGdwVEMtVm03aXZDdnlJdkxfc3RkME1QeHE2SUpoZmxZTG5yQ29oTnFCQXc?oc=5"
    },
    {
-    "title": "Acció - Generalitat de Catalunya",
-    "url": "https://www.accio.gencat.cat/"
+    "title": "CNMV - Advertencias al inversor",
+    "url": "https://www.cnmv.es/portal/verdoc/verdoc.aspx?t={7d507119-323a-493e-959c-75057713010b}"
    }
   ],
-  "discoveredVia": "Pulso · boletinbien.com",
+  "discoveredVia": "Pulso · Kriptofoni",
   "aiModels": {
    "searcher": null,
    "analyst": "groq:openai/gpt-oss-120b",
@@ -59275,15 +58899,15 @@
   },
   "verification": {
    "verdict": "falsa",
-   "reason": "La información proporcionada carece de una fuente oficial verificable. iFest es una iniciativa de la Generalitat de Catalunya (Acció) que históricamente ha consistido en eventos de emprendimiento para jóvenes, no en una convocatoria de ayudas financieras directas bajo el nombre 'iFest 2027' en el contexto de una plataforma de boletines genéricos. La URL proporcionada es un enlace de redirección de Google News hacia un dominio de terceros (boletinbien.com) que no constituye una fuente oficial gubernamental o institucional. No existe rastro de una convocatoria de ayudas iFest 2027 en los portales oficiales de la Generalitat ni en el BOE.",
+   "reason": "La URL proporcionada es un enlace de redirección de Google News que no conduce a un sitio web oficial de 'Flop Labs'. No existe rastro de un proyecto legítimo llamado 'Flop Labs' con un token 'FLOP' en registros de mercado, redes sociales verificadas o repositorios de código. La estructura de la ficha sugiere una campaña de phishing mediante la técnica de 'airdrop' para comprometer wallets.",
    "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 33
+   "agreementPct": 8
   },
-  "discoveredAt": "2026-12-24",
+  "discoveredAt": "2026-12-26",
   "id": "web-news-google-com",
   "isNew": false,
   "score": 0,
-  "rawScore": 0.8,
+  "rawScore": 5.9,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
@@ -59294,39 +58918,29 @@
   "risk": "crítico",
   "flags": [
    {
-    "code": "falta_participate_url",
-    "severity": "media",
-    "detail": "No se proporciona URL directa para inscribirse en la ayuda"
-   },
-   {
     "code": "falta_deadline",
     "severity": "media",
-    "detail": "No se indica fecha límite para presentar la solicitud"
+    "detail": "No se indica fecha límite para reclamar el airdrop."
    },
    {
-    "code": "monto_desconocido",
-    "severity": "alta",
-    "detail": "No se especifica el importe máximo de la financiación disponible"
-   },
-   {
-    "code": "fuente_no_oficial",
+    "code": "phishing_airdrop",
     "severity": "critica",
-    "detail": "La información proviene de un agregador de noticias y un boletín no oficial, sin enlace a la sede electrónica de la administración pública."
+    "detail": "El enlace dirige a una fuente no oficial que promueve la conexión de wallets para un airdrop sin verificar."
    },
    {
-    "code": "inexistencia_convocatoria",
-    "severity": "critica",
-    "detail": "No hay registros oficiales de iFest 2027 como programa de ayudas financieras."
-   },
-   {
-    "code": "phishing_o_spam",
+    "code": "falta_transparencia",
     "severity": "alta",
-    "detail": "El uso de enlaces de Google News hacia dominios de baja reputación es una técnica común para generar tráfico artificial o captación de datos."
+    "detail": "Ausencia total de sitio web oficial, whitepaper o equipo identificable."
+   },
+   {
+    "code": "fuente_no_fiable",
+    "severity": "alta",
+    "detail": "La información proviene de un agregador de noticias (Kriptofoni) que suele replicar contenido generado automáticamente o malicioso."
    },
    {
     "code": "verificacion_fallida",
     "severity": "critica",
-    "detail": "El verificador no pudo confirmar que sea real: La información proporcionada carece de una fuente oficial verificable. iFest es una iniciativa de la Generalitat de Catalunya (Acció) que históricamente ha consistido en eventos de emprendimiento para jóvenes, no en una convocatoria de ayudas financieras directas bajo el nombre 'iFest 2027' en el contexto de una plataforma de boletines genéricos. La URL proporcionada es un enlace de redirección de Google News hacia un dominio de terceros (boletinbien.com) que no constituye una fuente oficial gubernamental o institucional. No existe rastro de una convocatoria de ayudas iFest 2027 en los portales oficiales de la Generalitat ni en el BOE."
+    "detail": "El verificador no pudo confirmar que sea real: La URL proporcionada es un enlace de redirección de Google News que no conduce a un sitio web oficial de 'Flop Labs'. No existe rastro de un proyecto legítimo llamado 'Flop Labs' con un token 'FLOP' en registros de mercado, redes sociales verificadas o repositorios de código. La estructura de la ficha sugiere una campaña de phishing mediante la técnica de 'airdrop' para comprometer wallets."
    }
   ],
   "evidenced": 0,
@@ -59335,9 +58949,9 @@
     "key": "novedad",
     "label": "Novedad",
     "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Convocatoria reciente para iFest 2027 · Verificador: No hay evidencia de una convocatoria oficial iFest 2027. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Soporte a mineros y airdrop anunciado recientemente. · Verificador: La información proviene de agregadores de noticias de baja calidad sin fuente primaria. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59347,7 +58961,7 @@
     "weight": 12,
     "value": 0.0,
     "points": 0.0,
-    "why": "Posible apoyo económico a proyectos innovadores · Verificador: Al no existir la convocatoria, el potencial es nulo. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "Valor potencial del token depende del éxito del proyecto FLOP. · Verificador: No hay evidencia de que el token exista fuera de este anuncio sospechoso. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59357,7 +58971,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "Impacto de mercado no especificado · Verificador: No hay datos de mercado reales. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
+    "why": "Mercado cripto amplio pero altamente volátil. · Verificador: No listado en exchanges ni plataformas de datos como CoinMarketCap o Coingecko. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59367,7 +58981,7 @@
     "weight": 10,
     "value": 0.0,
     "points": 0.0,
-    "why": "No se proporcionan datos sobre el equipo organizador · Verificador: No se identifica al emisor de la ayuda.",
+    "why": "No se proporcionan datos sobre el equipo de Flop Labs en la fuente. · Verificador: Equipo inexistente o no identificado. · Discrepancia entre modelos (3 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59375,9 +58989,9 @@
     "key": "financiacion",
     "label": "Financiación",
     "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Se menciona financiación pero sin detalle de montos · Verificador: No hay detalles de financiación verificables. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "value": 1.0,
+    "points": 0.7,
+    "why": "No hay información de financiación externa; el airdrop es gratuito. · Verificador: Sin datos de financiación o respaldo institucional.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59387,7 +59001,7 @@
     "weight": 7,
     "value": 0.0,
     "points": 0.0,
-    "why": "No se describe comunidad de solicitantes · Verificador: No existe comunidad asociada a esta supuesta convocatoria.",
+    "why": "Casi 3.000 mineros apoyados según la noticia. · Verificador: La cifra de 3.000 mineros no es verificable y carece de contexto. · Discrepancia entre modelos (7 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59397,7 +59011,7 @@
     "weight": 9,
     "value": 0.0,
     "points": 0.0,
-    "why": "No hay datos sobre adopción esperada · Verificador: No hay métricas de adopción.",
+    "why": "Adopción del token aún incipiente y no cuantificada. · Verificador: Adopción nula. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59407,7 +59021,7 @@
     "weight": 5,
     "value": 0.0,
     "points": 0.0,
-    "why": "Existen otras ayudas similares en España · Verificador: No hay competencia real en una convocatoria inexistente. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
+    "why": "Existen otros proyectos cripto con airdrops similares. · Verificador: No aplica al ser un proyecto sin base real. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59415,9 +59029,9 @@
     "key": "riesgo_tecnico",
     "label": "Riesgo técnico (10 = bajo)",
     "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Bajo riesgo técnico, solo requiere presentar documentación · Verificador: El riesgo es alto debido a la falta de veracidad. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Posible riesgo de phishing o airdrop fraudulento. · Verificador: Alto riesgo de phishing. Conectar una wallet a sitios desconocidos que prometen airdrops es una causa común de robo de activos. · Discrepancia entre modelos (3 vs 10): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59425,9 +59039,9 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Sin coste de entrada, riesgo financiero mínimo · Verificador: El riesgo de estafa o pérdida de tiempo es alto. · Discrepancia entre modelos (9 vs 0): se toma el valor bajo.",
+    "value": 2.0,
+    "points": 2.0,
+    "why": "No hay inversión directa, pero el valor del token puede ser nulo. · Verificador: Riesgo total de pérdida de activos en la wallet conectada. · Discrepancia entre modelos (2 vs 10): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59437,7 +59051,7 @@
     "weight": 8,
     "value": 0.0,
     "points": 0.0,
-    "why": "Convocatoria orientada al ecosistema español · Verificador: No hay base legal para esta convocatoria en España. · Discrepancia entre modelos (10 vs 0): se toma el valor bajo.",
+    "why": "No se especifica restricción geográfica para el airdrop. · Verificador: No hay entidad legal ni registro en España. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -59445,9 +59059,9 @@
     "key": "salida",
     "label": "Posibilidad de salida o monetización",
     "weight": 8,
-    "value": 1.0,
-    "points": 0.8,
-    "why": "No hay mecanismo de salida financiero, solo la ayuda recibida · Verificador: No hay mecanismo de salida.",
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Salida depende de la disponibilidad en exchanges. · Verificador: No existe mercado para el token. · Discrepancia entre modelos (4 vs 0): se toma el valor bajo.",
     "evidence": false,
     "cappedForNoEvidence": false
    }
@@ -59513,10 +59127,10 @@
   "momentum": {
    "available": true,
    "changes": {
-    "pulseScore": 42.4
+    "pulseScore": -11.9
    },
    "label": "Estable",
-   "since": "2026-12-23T19:09:58Z"
+   "since": "2026-12-24T18:58:13Z"
   },
   "metrics": [
    {
@@ -59542,6 +59156,10 @@
    {
     "t": "2026-12-24T18:58:13Z",
     "pulseScore": 84.0
+   },
+   {
+    "t": "2026-12-26T01:23:03Z",
+    "pulseScore": 74.0
    }
   ],
   "alert": {
@@ -59549,10 +59167,10 @@
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Ayudas a la innovación iFest 2027\nCATEGORÍA: startups · financiación\nFECHA DE DESCUBRIMIENTO: 2026-12-24\nWEB OFICIAL: https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0ZJS2RQVVhvaVpQaEFfWExrd3pNajluVWhCQkpOazUwUkFPZ2M5VnJmeWk4dkMteVFEallkc2R0NWtaQU40MHk5bGpNdUhFUUs5aGYyRU8tTFhnOFFoZUtEZDVvckJ3bV9mT2VVYXd2dFJCLWJUNmpSTUtqd0lBNVlhMVIzdE9ldXZDRFlwa3Z0ZkpQeE5aMQ?oc=5\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Financiación que puede cubrir parte del presupuesto del proyecto, facilitando su desarrollo.\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de obtener financiación para proyecto con bajo presupuesto; Apoyo a la innovación en el ecosistema español\nMOTIVOS PARA DESCONFIAR: No se proporciona URL directa para inscribirse en la ayuda; No se indica fecha límite para presentar la solicitud; No se especifica el importe máximo de la financiación disponible; La información proviene de un agregador de noticias y un boletín no oficial, sin enlace a la sede electrónica de la administración pública.; No hay registros oficiales de iFest 2027 como programa de ayudas financieras.; El uso de enlaces de Google News hacia dominios de baja reputación es una técnica común para generar tráfico artificial o captación de datos.; El verificador no pudo confirmar que sea real: La información proporcionada carece de una fuente oficial verificable. iFest es una iniciativa de la Generalitat de Catalunya (Acció) que históricamente ha consistido en eventos de emprendimiento para jóvenes, no en una convocatoria de ayudas financieras directas bajo el nombre 'iFest 2027' en el contexto de una plataforma de boletines genéricos. La URL proporcionada es un enlace de redirección de Google News hacia un dominio de terceros (boletinbien.com) que no constituye una fuente oficial gubernamental o institucional. No existe rastro de una convocatoria de ayudas iFest 2027 en los portales oficiales de la Generalitat ni en el BOE.; Información limitada sobre requisitos y montos\nCÓMO PARTICIPAR: Acceder al artículo de Pulso·boletinbien.com mediante el enlace oficial; Buscar la sección de iFest 2027 dedicada a ayudas; Registrar el proyecto siguiendo las instrucciones proporcionadas; Enviar la solicitud antes de la fecha límite (si se publica)\nQUÉ PODRÍA HACERME PERDER EL DINERO: No ser seleccionado en la convocatoria; Gastar tiempo en la solicitud sin recibir ayuda; Posibles costes de preparación del proyecto\nFUENTES: https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0ZJS2RQVVhvaVpQaEFfWExrd3pNajluVWhCQkpOazUwUkFPZ2M5VnJmeWk4dkMteVFEallkc2R0NWtaQU40MHk5bGpNdUhFUUs5aGYyRU8tTFhnOFFoZUtEZDVvckJ3bV9mT2VVYXd2dFJCLWJUNmpSTUtqd0lBNVlhMVIzdE9ldXZDRFlwa3Z0ZkpQeE5aMQ?oc=5 | https://www.accio.gencat.cat/",
+  "alertText": "NOMBRE: Flop Labs Airdrop FLOP\nCATEGORÍA: cripto · airdrop\nFECHA DE DESCUBRIMIENTO: 2026-12-26\nWEB OFICIAL: https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdmY4VzRoZlJMaGRpS0xFR0pURnVOeHBIWDZPUDdKV19EZ0FPS1dObGVnQXVfV1dUUjZsdXNsYUc2WWY4eDBnY1B5dGdwVEMtVm03aXZDdnlJdkxfc3RkME1QeHE2SUpoZmxZTG5yQ29oTnFCQXc?oc=5\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: no_disponible\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Posibilidad de recibir tokens gratuitos que podrían apreciarse si el proyecto gana adopción.\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Obtención gratuita de tokens potencialmente valiosos; Bajo umbral de entrada (cero euros)\nMOTIVOS PARA DESCONFIAR: No se indica fecha límite para reclamar el airdrop.; El enlace dirige a una fuente no oficial que promueve la conexión de wallets para un airdrop sin verificar.; Ausencia total de sitio web oficial, whitepaper o equipo identificable.; La información proviene de un agregador de noticias (Kriptofoni) que suele replicar contenido generado automáticamente o malicioso.; El verificador no pudo confirmar que sea real: La URL proporcionada es un enlace de redirección de Google News que no conduce a un sitio web oficial de 'Flop Labs'. No existe rastro de un proyecto legítimo llamado 'Flop Labs' con un token 'FLOP' en registros de mercado, redes sociales verificadas o repositorios de código. La estructura de la ficha sugiere una campaña de phishing mediante la técnica de 'airdrop' para comprometer wallets.; Posible estafa de airdrop sin verificación oficial.\nCÓMO PARTICIPAR: Acceder al anuncio de Flop Labs; Visitar la página oficial del proyecto; Conectar una wallet compatible; Seguir las instrucciones para reclamar el airdrop\nQUÉ PODRÍA HACERME PERDER EL DINERO: El token nunca se lista y permanece sin valor; Estafa que impide la entrega del airdrop; Pérdida de acceso a la wallet utilizada\nFUENTES: https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdmY4VzRoZlJMaGRpS0xFR0pURnVOeHBIWDZPUDdKV19EZ0FPS1dObGVnQXVfV1dUUjZsdXNsYUc2WWY4eDBnY1B5dGdwVEMtVm03aXZDdnlJdkxfc3RkME1QeHE2SUpoZmxZTG5yQ29oTnFCQXc?oc=5 | https://www.cnmv.es/portal/verdoc/verdoc.aspx?t={7d507119-323a-493e-959c-75057713010b}",
   "firstSeenAt": "2026-12-10T14:37:35Z",
-  "lastSeenAt": "2026-12-24T18:58:13Z",
-  "runId": "run-20261224-1858",
+  "lastSeenAt": "2026-12-26T01:23:03Z",
+  "runId": "run-20261226-0123",
   "aliases": [
    "web-news-google-com"
   ]
