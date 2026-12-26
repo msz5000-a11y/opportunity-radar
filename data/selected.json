@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:22:43Z",
+ "generatedAt": "2026-12-26T17:46:07Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 162,
+ "studied": 159,
  "selected": [],
  "nearMisses": [
   {
@@ -431,64 +431,51 @@
   "web-blablacar-es": {
    "segundaOpinion": {
     "veredicto": "confirmada",
-    "motivo": "Es una funcionalidad de compra de billetes, no una inversión.",
+    "motivo": "La ficha indica que no hay inversión ni costes adicionales y la web oficial no contradice esta información.",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "No hay forma de obtener ingresos; solo se paga por billetes."
+    "explicacion": "No hay ingresos ni recompensas para el usuario; la función solo ofrece conveniencia y posible ahorro de tiempo."
    },
-   "resumen": "BlaBlaCar integra la compra de billetes de OUIGO en su app, permitiendo búsquedas multimodales entre coche compartido, bus y tren. Es una funcionalidad de servicio sin inversión.",
-   "cuantoPoner": 0,
+   "resumen": "BlaBlaCar permite comprar billetes de OUIGO dentro de su app, facilitando viajes multimodales en España.",
+   "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Verificar que la app de BlaBlaCar esté actualizada y que la opción de compra de billetes de OUIGO esté disponible en España.",
-    "Confirmar que el usuario tenga una tarjeta o método de pago válido para completar la compra.",
-    "Revisar la disponibilidad de billetes y horarios de OUIGO para el destino deseado."
+    "Verificar que la app de BlaBlaCar esté actualizada y que la opción de compra de billetes de OUIGO esté disponible en la zona.",
+    "Confirmar que el usuario tenga una cuenta activa y un método de pago válido."
    ],
    "pasos": [
     {
      "titulo": "Abrir la app",
-     "detalle": "Inicia la aplicación BlaBlaCar en tu móvil.",
+     "detalle": "Inicia la aplicación de BlaBlaCar en tu móvil.",
      "tiempo": "menos de 1 min"
     },
     {
      "titulo": "Seleccionar compra de billetes",
-     "detalle": "En el menú principal, pulsa la opción de “Comprar billetes” o “Tickets”.",
+     "detalle": "En el menú principal pulsa la opción de compra de billetes de tren.",
      "tiempo": "menos de 1 min"
     },
     {
-     "titulo": "Elegir OUIGO",
-     "detalle": "Busca el servicio OUIGO y selecciona la ruta, fecha y asiento deseado.",
+     "titulo": "Elegir OUIGO y pagar",
+     "detalle": "Busca el tren OUIGO deseado, añade al carrito y completa el pago dentro de la app.",
      "tiempo": "1-2 min"
-    },
-    {
-     "titulo": "Pagar",
-     "detalle": "Introduce los datos de pago y confirma la compra dentro de la app.",
-     "tiempo": "1-2 min"
-    },
-    {
-     "titulo": "Recibir billete",
-     "detalle": "El billete se mostrará en la app y se enviará por correo electrónico.",
-     "tiempo": "menos de 1 min"
     }
    ],
-   "planDeSalida": "No aplica; basta con dejar de usar la app en cualquier momento.",
+   "planDeSalida": "El usuario puede dejar de usar la app en cualquier momento sin pérdida de capital.",
    "senalesDeAlarma": [
-    "Tickets no disponibles para la ruta o fecha deseada",
-    "La app no muestra la opción de OUIGO",
-    "El precio de los billetes es excesivamente alto"
+    "La opción de compra de billetes de OUIGO desaparece de la app.",
+    "Se introducen comisiones inesperadas o cargos adicionales no previstos."
    ],
    "erroresTipicos": [
-    "Usar un método de pago no aceptado",
-    "No revisar la política de cancelación y reembolso",
-    "Comprar billetes sin confirmar la disponibilidad"
+    "No revisar si el billete incluye impuestos y cargos adicionales.",
+    "No comparar precios con otras plataformas de venta de billetes."
    ],
-   "fiscalidad": "El gasto en billetes es una compra normal; no hay efectos fiscales especiales. Se recomienda confirmar con un asesor.",
-   "tiempoNecesario": "pocos minutos en la app",
+   "fiscalidad": "Los gastos de viaje no generan ingresos ni deducciones fiscales; no afecta al IRPF. Se recomienda confirmar con un asesor.",
+   "tiempoNecesario": "pocos minutos",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-12-19T17:13:17Z",
+   "generadoEn": "2026-12-26T17:46:10Z",
    "fichaScore": 72
   },
   "web-comunidad-madrid": {
@@ -663,7 +650,7 @@
   }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-26T10:22:47Z",
+  "at": "2026-12-26T17:46:10Z",
   "status": 200
  }
 }
