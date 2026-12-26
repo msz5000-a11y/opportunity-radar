@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:23:29Z",
+ "generatedAt": "2026-12-26T10:22:43Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -612,60 +612,58 @@
   "web-puertos-es": {
    "segundaOpinion": {
     "veredicto": "rechazada",
-    "motivo": "La convocatoria 2024 ya está cerrada, por lo que no es posible participar.",
-    "contradicciones": [
-     "El apartado \"howToParticipate\" indica pasos de solicitud, pero el \"deadline\" señala que la convocatoria está cerrada"
-    ]
+    "motivo": "La convocatoria 2024 ya está cerrada, por lo que no se puede solicitar la subvención.",
+    "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "El programa ofrece subvenciones, pero sin posibilidad de aplicar en la convocatoria actual, por lo que no hay beneficio económico disponible"
+    "explicacion": "La convocatoria ya no está abierta, por lo que no se puede obtener la subvención."
    },
-   "resumen": "Programa de subvenciones públicas de 10,9 M€ para 28 proyectos pre‑comerciales en el sector portuario, con foco en prototipos y pruebas piloto.",
-   "cuantoPoner": "0 €",
+   "resumen": "Programa Puertos 4.0 ofrece subvenciones públicas para proyectos pre‑comerciales en logística portuaria, pero la convocatoria 2024 ya está cerrada.",
+   "cuantoPoner": 0,
    "antesDeEmpezar": [
-    "Verificar si la convocatoria 2024 sigue abierta o si existe una nueva convocatoria",
-    "Confirmar que el proyecto pertenece al sector logístico‑portuario y cumple con las áreas prioritarias (eficiencia, digitalización, sostenibilidad, energía, seguridad)",
-    "Revisar la documentación oficial disponible en la web de Puertos 4.0"
+    "Verificar la fecha de cierre de la convocatoria y confirmar si hay nuevas convocatorias en la web oficial",
+    "Consultar la página oficial del programa para confirmar disponibilidad"
    ],
    "pasos": [
     {
-     "titulo": "Consultar estado de la convocatoria",
-     "detalle": "Acceder a https://www.puertos.es/es-es/puertos40 y comprobar la fecha de cierre",
-     "tiempo": "1 día"
+     "titulo": "Revisar disponibilidad",
+     "detalle": "Acceder a https://www.puertos.es/es-es/puertos40 y comprobar si hay nuevas convocatorias",
+     "tiempo": "30 min"
     },
     {
-     "titulo": "Revisar requisitos de elegibilidad",
-     "detalle": "Leer las áreas prioritarias y criterios de selección en la web oficial",
-     "tiempo": "1 día"
+     "titulo": "Preparar documentación",
+     "detalle": "Reunir plan de negocio, prototipo y documentación requerida si la convocatoria está abierta",
+     "tiempo": "1-2 meses"
     }
    ],
-   "planDeSalida": "No aplica, ya que no se puede participar en la convocatoria cerrada",
+   "planDeSalida": "No aplica, ya que no se puede participar.",
    "senalesDeAlarma": [
     "Convocatoria cerrada",
-    "No hay fondos disponibles",
-    "Falta de documentación oficial"
+    "No hay nuevas fechas anunciadas"
    ],
    "erroresTipicos": [
-    "Intentar enviar solicitud sin comprobar la fecha de cierre",
-    "Presentar un proyecto fuera del sector logístico‑portuario"
+    "Envío de solicitud fuera de plazo",
+    "No cumplir requisitos de la convocatoria"
    ],
-   "fiscalidad": "Las subvenciones públicas pueden considerarse ingresos exentos de IRPF si se destinan a gastos de inversión, pero se recomienda confirmar con un asesor fiscal",
-   "tiempoNecesario": "0 horas",
+   "fiscalidad": "Las subvenciones públicas se incluyen en la base imponible del IRPF como ingresos no sujetos a retención, pero se deben declarar. Se recomienda consultar con un asesor fiscal.",
+   "tiempoNecesario": "Preparación de la solicitud: 1‑2 meses; ejecución del proyecto: varios meses",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-12-25T10:51:00Z",
-   "fichaScore": 66
+   "generadoEn": "2026-12-26T10:22:47Z",
+   "fichaScore": 67
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-26T01:23:29Z",
+  "at": "2026-12-26T10:22:47Z",
   "status": 200
  }
 }

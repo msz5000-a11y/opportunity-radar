@@ -1,13 +1,13 @@
 {
- "lastRunAt": "2026-12-26T01:23:29Z",
+ "lastRunAt": "2026-12-26T10:22:43Z",
  "lastRunOk": false,
- "lastRunId": "run-20261226-0123",
+ "lastRunId": "run-20261226-1020",
  "sources": {
   "tipo_cambio_BCE": {
    "ok": true,
    "items": 1,
    "error": null,
-   "at": "2026-12-26T01:23:03+00:00"
+   "at": "2026-12-26T10:20:59+00:00"
   },
   "dexscreener_tokens": {
    "ok": true,
@@ -49,7 +49,7 @@
    "ok": true,
    "items": 4,
    "error": null,
-   "at": "2026-12-26T01:23:04+00:00"
+   "at": "2026-12-26T10:21:00+00:00"
   },
   "TechCrunch Startups": {
    "ok": true,
@@ -67,19 +67,19 @@
    "ok": false,
    "items": 0,
    "error": "sin resultados: searcher/gemini: HTTP 429; searcher/gemini: búsqueda de Google sin cupo en Gemini",
-   "at": "2026-12-26T01:23:21+00:00"
+   "at": "2026-12-26T10:21:18+00:00"
   },
   "pulso": {
    "ok": true,
    "items": 1,
    "error": null,
-   "at": "2026-12-26T01:23:03+00:00"
+   "at": "2026-12-26T10:20:59+00:00"
   }
  },
  "ai": {
   "calls": {
-   "gemini": 2,
-   "groq": 1
+   "gemini": 4,
+   "groq": 4
   },
   "models": {
    "gemini": "gemini-3.1-flash-lite",
@@ -88,7 +88,8 @@
   "errors": [
    "gemini: búsqueda de Google sin cupo (429); se continúa sin búsqueda",
    "searcher/gemini: HTTP 429",
-   "searcher/gemini: búsqueda de Google sin cupo en Gemini"
+   "searcher/gemini: búsqueda de Google sin cupo en Gemini",
+   "analyst/groq: HTTP 429"
   ],
   "googleSearch": false
  },
