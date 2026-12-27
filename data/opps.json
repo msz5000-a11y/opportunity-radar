@@ -1512,69 +1512,69 @@
   "liquidity": "nula",
   "exitNotes": "No aplica a activos negociables",
   "horizon": "corto‑medio plazo (desarrollo y pruebas piloto)",
-  "deadline": "Convocatoria 2024 cerrada (resolución provisional publicada)",
+  "deadline": null,
   "potential": "alto",
   "difficulty": "media",
   "timeNeeded": "meses de preparación y ejecución del proyecto",
   "subscores": {
    "novedad": {
     "v": 7.0,
-    "why": "Programa Puertos 4.0 creado en 2020 y en su tercera convocatoria financia 28 proyectos · Verificador: Programa consolidado desde 2020, esta es la tercera convocatoria específica de proyectos pre-comerciales.",
+    "why": "Programa Puertos 4.0 creado en 2020 y en su tercera convocatoria financia 28 proyectos · Verificador: Programa activo desde 2020, esta es la tercera convocatoria de la línea pre-comercial.",
     "evidence": true
    },
    "potencial": {
     "v": 8.0,
-    "why": "Financiación total de 10,9 M€ para 28 iniciativas con potencial de transformar la logística portuaria · Verificador: Financiación pública directa para innovación en un sector estratégico (logística portuaria).",
+    "why": "Financiación pública directa para innovación en un sector estratégico (logística portuaria) · Verificador: Financiación pública no reembolsable para innovación en un sector estratégico.",
     "evidence": true
    },
    "mercado": {
     "v": 7.0,
-    "why": "Sector logístico‑portuario español con fuerte demanda de digitalización y sostenibilidad · Verificador: Alta demanda de digitalización y sostenibilidad en el sector portuario español.",
+    "why": "Sector logístico‑portuario español con fuerte demanda de digitalización y sostenibilidad · Verificador: Alta demanda de digitalización y sostenibilidad en el sector logístico-portuario.",
     "evidence": true
    },
    "equipo": {
     "v": 5.0,
-    "why": "No se especifican equipos de los proyectos seleccionados · Verificador: La ficha original no detalla los equipos, lo cual es correcto dado que son múltiples entidades beneficiarias.",
+    "why": "No se especifican equipos de los proyectos seleccionados · Verificador: Depende de cada proyecto individual, no hay un equipo único para el programa.",
     "evidence": false
    },
    "financiacion": {
-    "v": 8.8,
-    "why": "Fondo público de 55 M€ ya destinado a 6 convocatorias, 28 proyectos reciben 10,9 M€ en esta ronda · Verificador: Fondo público de 55M€ con 10,9M€ asignados en esta resolución específica.",
+    "v": 8.9,
+    "why": "Fondo público de 55 M€ ya destinado a 6 convocatorias, 28 proyectos reciben 10,9 M€ en esta ronda · Verificador: Fondo público con 55M€ de dotación total y 10,9M€ asignados en esta resolución.",
     "evidence": true
    },
    "comunidad": {
     "v": 7.0,
-    "why": "134 candidaturas recibidas, 116 admitidas, muestra interés amplio del ecosistema · Verificador: 134 candidaturas recibidas demuestran un alto interés del ecosistema innovador.",
+    "why": "134 candidaturas recibidas, 116 admitidas, muestra interés amplio del ecosistema · Verificador: Alta participación con 134 candidaturas presentadas.",
     "evidence": true
    },
    "adopcion": {
     "v": 6.0,
-    "why": "De 193 ideas financiadas, 145 ya han finalizado y alcanzado mercado, indica adopción parcial · Verificador: 145 proyectos de 193 ya han alcanzado el mercado según datos históricos del programa.",
+    "why": "De 193 ideas financiadas, 145 ya han finalizado y alcanzado mercado · Verificador: 145 de 193 proyectos previos han alcanzado el mercado.",
     "evidence": true
    },
    "competencia": {
     "v": 6.0,
-    "why": "28 proyectos seleccionados de 134 candidaturas, competencia media · Verificador: Ratio de éxito aproximado de 1 de cada 4-5 proyectos presentados.",
+    "why": "28 proyectos seleccionados de 134 candidaturas, competencia media · Verificador: Tasa de éxito de aproximadamente el 24% (28 seleccionados de 116 admitidos).",
     "evidence": true
    },
    "riesgo_tecnico": {
     "v": 6.0,
-    "why": "Etapa pre‑comercial, prototipos y pruebas piloto con incertidumbre tecnológica · Verificador: Naturaleza pre-comercial implica incertidumbre inherente en el desarrollo de prototipos.",
+    "why": "Etapa pre‑comercial, prototipos y pruebas piloto con incertidumbre tecnológica · Verificador: Proyectos en fase pre-comercial con incertidumbre inherente al desarrollo tecnológico.",
     "evidence": true
    },
    "riesgo_financiero": {
-    "v": 8.8,
-    "why": "Subvención no reembolsable, riesgo financiero directo bajo para los beneficiarios · Verificador: Subvención a fondo perdido; riesgo financiero para el beneficiario es mínimo al no requerir devolución.",
+    "v": 8.9,
+    "why": "Subvención no reembolsable, riesgo financiero directo bajo para los beneficiarios · Verificador: Subvención a fondo perdido, riesgo financiero directo nulo para el beneficiario.",
     "evidence": true
    },
    "entrada_espana": {
-    "v": 9.8,
-    "why": "Programa exclusivamente español, gestionado por Puertos del Estado · Verificador: Programa nacional gestionado por Puertos del Estado.",
+    "v": 9.9,
+    "why": "Programa exclusivamente español, gestionado por Puertos del Estado · Verificador: Programa gestionado por Puertos del Estado, entidad pública española.",
     "evidence": true
    },
    "salida": {
     "v": 4.0,
-    "why": "No hay mecanismo de salida financiero definido para los beneficiarios · Verificador: No es una inversión con salida (exit) financiera, sino un apoyo al desarrollo empresarial.",
+    "why": "No hay mecanismo de salida financiero definido para los beneficiarios · Verificador: No es una inversión con salida financiera, sino un apoyo al desarrollo empresarial.",
     "evidence": false
    }
   },
@@ -1585,14 +1585,14 @@
     "detail": "Solo 28 de 134 candidaturas fueron seleccionadas, lo que indica una competencia moderada"
    },
    {
-    "code": "competencia_media",
+    "code": "competencia_alta",
     "severity": "media",
-    "detail": "La alta tasa de solicitudes frente a plazas limitadas requiere una propuesta de valor muy sólida"
+    "detail": "La alta tasa de solicitudes (134) frente a las plazas (28) implica una barrera de entrada competitiva"
    },
    {
     "code": "competencia_alta",
     "severity": "media",
-    "detail": "La alta tasa de solicitudes (134) frente a las plazas (28) implica una barrera de entrada competitiva."
+    "detail": "La alta demanda (134 solicitudes) frente a las plazas limitadas (28) requiere una propuesta de alto valor técnico."
    }
   ],
   "distrust": [],
@@ -1607,7 +1607,7 @@
    "4. Esperar la resolución del comité; si se aprueba, gestionar la ejecución del proyecto con los fondos asignados."
   ],
   "actionable": true,
-  "profitPath": "Recibir la subvención pública de fondo perdido para financiar el desarrollo del proyecto sin necesidad de devolución",
+  "profitPath": "Obtener la subvención pública de fondo perdido para financiar el desarrollo del proyecto sin necesidad de devolución",
   "lossCauses": [
    "No ser seleccionado entre los 28 proyectos",
    "No cumplir los requisitos de la convocatoria",
@@ -1621,7 +1621,7 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "Se trata de subvenciones públicas a la innovación. No es un producto financiero ni requiere registro en la CNMV o MiCA.",
+   "notes": "Es una subvención pública a la innovación. No constituye un producto financiero regulado por la CNMV ni requiere registro MiCA.",
    "sources": [
     "https://www.puertos.es/es-es/puertos40"
    ]
@@ -1632,7 +1632,7 @@
     "url": "https://elreferente.es/actualidad/puertos-4-0-financia-28-nuevos-proyectos-precomerciales-con-casi-11-millones-de-euros/"
    },
    {
-    "title": "Puertos del Estado - Programa Puertos 4.0",
+    "title": "Puertos 4.0 - Puertos del Estado",
     "url": "https://www.puertos.es/es-es/puertos40"
    }
   ],
@@ -1644,15 +1644,15 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "La información sobre la resolución provisional de la convocatoria 2024 del programa Puertos 4.0 es coherente con los datos oficiales de Puertos del Estado. Es un programa de subvenciones públicas, no un producto de inversión financiera, por lo que no está sujeto a regulación de mercados de valores.",
+   "reason": "El programa Puertos 4.0 es una iniciativa pública consolidada de Puertos del Estado. La información sobre la resolución de la convocatoria 2024 es coherente con los datos oficiales y la fuente periodística proporcionada.",
    "model": "gemini:gemini-3.1-flash-lite",
    "agreementPct": 100
   },
-  "discoveredAt": "2026-12-26",
+  "discoveredAt": "2026-12-27",
   "id": "web-puertos-es",
   "isNew": false,
   "score": 67,
-  "rawScore": 67.1,
+  "rawScore": 67.3,
   "tier": "investigar",
   "tierLabel": "Interesante, necesita investigación",
   "humanReview": false,
@@ -1668,7 +1668,7 @@
    {
     "code": "competencia_alta",
     "severity": "media",
-    "detail": "La alta tasa de solicitudes (134) frente a las plazas (28) implica una barrera de entrada competitiva."
+    "detail": "La alta tasa de solicitudes (134) frente a las plazas (28) implica una barrera de entrada competitiva"
    }
   ],
   "evidenced": 10,
@@ -1679,7 +1679,7 @@
     "weight": 8,
     "value": 7.0,
     "points": 5.6,
-    "why": "Programa Puertos 4.0 creado en 2020 y en su tercera convocatoria financia 28 proyectos · Verificador: Programa consolidado desde 2020, esta es la tercera convocatoria específica de proyectos pre-comerciales.",
+    "why": "Programa Puertos 4.0 creado en 2020 y en su tercera convocatoria financia 28 proyectos · Verificador: Programa activo desde 2020, esta es la tercera convocatoria de la línea pre-comercial.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1689,7 +1689,7 @@
     "weight": 12,
     "value": 8.0,
     "points": 9.6,
-    "why": "Financiación total de 10,9 M€ para 28 iniciativas con potencial de transformar la logística portuaria · Verificador: Financiación pública directa para innovación en un sector estratégico (logística portuaria).",
+    "why": "Financiación pública directa para innovación en un sector estratégico (logística portuaria) · Verificador: Financiación pública no reembolsable para innovación en un sector estratégico.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1699,7 +1699,7 @@
     "weight": 8,
     "value": 7.0,
     "points": 5.6,
-    "why": "Sector logístico‑portuario español con fuerte demanda de digitalización y sostenibilidad · Verificador: Alta demanda de digitalización y sostenibilidad en el sector portuario español.",
+    "why": "Sector logístico‑portuario español con fuerte demanda de digitalización y sostenibilidad · Verificador: Alta demanda de digitalización y sostenibilidad en el sector logístico-portuario.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1709,7 +1709,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "No se especifican equipos de los proyectos seleccionados · Verificador: La ficha original no detalla los equipos, lo cual es correcto dado que son múltiples entidades beneficiarias.",
+    "why": "No se especifican equipos de los proyectos seleccionados · Verificador: Depende de cada proyecto individual, no hay un equipo único para el programa.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -1717,9 +1717,9 @@
     "key": "financiacion",
     "label": "Financiación",
     "weight": 7,
-    "value": 8.8,
+    "value": 8.9,
     "points": 6.2,
-    "why": "Fondo público de 55 M€ ya destinado a 6 convocatorias, 28 proyectos reciben 10,9 M€ en esta ronda · Verificador: Fondo público de 55M€ con 10,9M€ asignados en esta resolución específica.",
+    "why": "Fondo público de 55 M€ ya destinado a 6 convocatorias, 28 proyectos reciben 10,9 M€ en esta ronda · Verificador: Fondo público con 55M€ de dotación total y 10,9M€ asignados en esta resolución.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1729,7 +1729,7 @@
     "weight": 7,
     "value": 7.0,
     "points": 4.9,
-    "why": "134 candidaturas recibidas, 116 admitidas, muestra interés amplio del ecosistema · Verificador: 134 candidaturas recibidas demuestran un alto interés del ecosistema innovador.",
+    "why": "134 candidaturas recibidas, 116 admitidas, muestra interés amplio del ecosistema · Verificador: Alta participación con 134 candidaturas presentadas.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1739,7 +1739,7 @@
     "weight": 9,
     "value": 6.0,
     "points": 5.4,
-    "why": "De 193 ideas financiadas, 145 ya han finalizado y alcanzado mercado, indica adopción parcial · Verificador: 145 proyectos de 193 ya han alcanzado el mercado según datos históricos del programa.",
+    "why": "De 193 ideas financiadas, 145 ya han finalizado y alcanzado mercado · Verificador: 145 de 193 proyectos previos han alcanzado el mercado.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1749,7 +1749,7 @@
     "weight": 5,
     "value": 6.0,
     "points": 3.0,
-    "why": "28 proyectos seleccionados de 134 candidaturas, competencia media · Verificador: Ratio de éxito aproximado de 1 de cada 4-5 proyectos presentados.",
+    "why": "28 proyectos seleccionados de 134 candidaturas, competencia media · Verificador: Tasa de éxito de aproximadamente el 24% (28 seleccionados de 116 admitidos).",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1759,7 +1759,7 @@
     "weight": 8,
     "value": 6.0,
     "points": 4.8,
-    "why": "Etapa pre‑comercial, prototipos y pruebas piloto con incertidumbre tecnológica · Verificador: Naturaleza pre-comercial implica incertidumbre inherente en el desarrollo de prototipos.",
+    "why": "Etapa pre‑comercial, prototipos y pruebas piloto con incertidumbre tecnológica · Verificador: Proyectos en fase pre-comercial con incertidumbre inherente al desarrollo tecnológico.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1767,9 +1767,9 @@
     "key": "riesgo_financiero",
     "label": "Riesgo financiero (10 = bajo)",
     "weight": 10,
-    "value": 8.8,
-    "points": 8.8,
-    "why": "Subvención no reembolsable, riesgo financiero directo bajo para los beneficiarios · Verificador: Subvención a fondo perdido; riesgo financiero para el beneficiario es mínimo al no requerir devolución.",
+    "value": 8.9,
+    "points": 8.9,
+    "why": "Subvención no reembolsable, riesgo financiero directo bajo para los beneficiarios · Verificador: Subvención a fondo perdido, riesgo financiero directo nulo para el beneficiario.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1777,9 +1777,9 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 9.8,
-    "points": 7.8,
-    "why": "Programa exclusivamente español, gestionado por Puertos del Estado · Verificador: Programa nacional gestionado por Puertos del Estado.",
+    "value": 9.9,
+    "points": 7.9,
+    "why": "Programa exclusivamente español, gestionado por Puertos del Estado · Verificador: Programa gestionado por Puertos del Estado, entidad pública española.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -1789,7 +1789,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "No hay mecanismo de salida financiero definido para los beneficiarios · Verificador: No es una inversión con salida (exit) financiera, sino un apoyo al desarrollo empresarial.",
+    "why": "No hay mecanismo de salida financiero definido para los beneficiarios · Verificador: No es una inversión con salida financiera, sino un apoyo al desarrollo empresarial.",
     "evidence": false,
     "cappedForNoEvidence": true
    }
@@ -1863,10 +1863,10 @@
    "reason": ""
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Puertos 4.0 – Subvenciones a 28 proyectos pre‑comerciales (≈11 M€)\nCATEGORÍA: startups · financiacion_publica\nFECHA DE DESCUBRIMIENTO: 2026-12-26\nWEB OFICIAL: https://www.puertos.es/es-es/puertos40\nENLACE DE PARTICIPACIÓN: https://puertos40.es/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 67/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto‑medio plazo (desarrollo y pruebas piloto)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso a financiación pública de hasta 11 M€ para proyectos de innovación portuaria; Posibilidad de validar y escalar soluciones en un sector estratégico para España\nMOTIVOS PARA DESCONFIAR: Solo 28 de 134 candidaturas fueron seleccionadas, lo que indica una competencia moderada; La alta tasa de solicitudes (134) frente a las plazas (28) implica una barrera de entrada competitiva.\nCÓMO PARTICIPAR: 1. Verificar que tu proyecto pertenece al sector logístico‑portuario y se alinea con las áreas prioritarias (eficiencia, digitalización, sostenibilidad, energía, seguridad).; 2. Preparar la documentación requerida por la convocatoria del Programa Puertos 4.0 (plan de negocio, prototipo, impacto esperado).; 3. Presentar la solicitud en la plataforma oficial del Comité de Distribución del Fondo de Compensación Interportuario dentro del plazo de la convocatoria.; 4. Esperar la resolución del comité; si se aprueba, gestionar la ejecución del proyecto con los fondos asignados.\nQUÉ PODRÍA HACERME PERDER EL DINERO: No ser seleccionado entre los 28 proyectos; No cumplir los requisitos de la convocatoria; Retrasos en la ejecución que impidan la entrega de resultados\nFUENTES: https://elreferente.es/actualidad/puertos-4-0-financia-28-nuevos-proyectos-precomerciales-con-casi-11-millones-de-euros/ | https://www.puertos.es/es-es/puertos40",
+  "alertText": "NOMBRE: Puertos 4.0 – Subvenciones a 28 proyectos pre‑comerciales (≈11 M€)\nCATEGORÍA: startups · financiacion_publica\nFECHA DE DESCUBRIMIENTO: 2026-12-27\nWEB OFICIAL: https://www.puertos.es/es-es/puertos40\nENLACE DE PARTICIPACIÓN: https://puertos40.es/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 67/100 · Interesante, necesita investigación\nRIESGO: medio\nPLAZO: corto‑medio plazo (desarrollo y pruebas piloto)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso a financiación pública de hasta 11 M€ para proyectos de innovación portuaria; Posibilidad de validar y escalar soluciones en un sector estratégico para España\nMOTIVOS PARA DESCONFIAR: Solo 28 de 134 candidaturas fueron seleccionadas, lo que indica una competencia moderada; La alta tasa de solicitudes (134) frente a las plazas (28) implica una barrera de entrada competitiva\nCÓMO PARTICIPAR: 1. Verificar que tu proyecto pertenece al sector logístico‑portuario y se alinea con las áreas prioritarias (eficiencia, digitalización, sostenibilidad, energía, seguridad).; 2. Preparar la documentación requerida por la convocatoria del Programa Puertos 4.0 (plan de negocio, prototipo, impacto esperado).; 3. Presentar la solicitud en la plataforma oficial del Comité de Distribución del Fondo de Compensación Interportuario dentro del plazo de la convocatoria.; 4. Esperar la resolución del comité; si se aprueba, gestionar la ejecución del proyecto con los fondos asignados.\nQUÉ PODRÍA HACERME PERDER EL DINERO: No ser seleccionado entre los 28 proyectos; No cumplir los requisitos de la convocatoria; Retrasos en la ejecución que impidan la entrega de resultados\nFUENTES: https://elreferente.es/actualidad/puertos-4-0-financia-28-nuevos-proyectos-precomerciales-con-casi-11-millones-de-euros/ | https://www.puertos.es/es-es/puertos40",
   "firstSeenAt": "2026-12-25T10:49:24Z",
-  "lastSeenAt": "2026-12-26T10:20:59Z",
-  "runId": "run-20261226-1020",
+  "lastSeenAt": "2026-12-27T13:40:13Z",
+  "runId": "run-20261227-1340",
   "aliases": [
    "news-elreferente-es-actualidad-puertos-4-0-financia-28-nuevos-proyectos-precomerciales-con"
   ]
@@ -6332,6 +6332,395 @@
   ]
  },
  {
+  "name": "Mi primer proyecto CDTI",
+  "category": "startups",
+  "subcategory": "financiacion_i+d",
+  "kind": "activa",
+  "description": "Iniciativa piloto del CDTI para facilitar a pymes españolas el acceso a financiación pública de I+D. Incluye una pre‑valoración técnica y financiera gratuita y acompañamiento personalizado para la solicitud formal.",
+  "officialUrl": "https://www.cdti.es",
+  "participateUrl": "https://www.cdti.es",
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Programa estatal exclusivo para pymes españolas, abierto a cualquier sector y ámbito tecnológico.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "Pre‑valoración gratuita; la ejecución del proyecto requiere capital propio de la empresa.",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "No aplica; el beneficio es la obtención de financiación pública para el proyecto de I+D.",
+  "horizon": "corto plazo (primer semestre 2027)",
+  "deadline": "2027-06-30",
+  "potential": "alto",
+  "difficulty": "media",
+  "timeNeeded": "varias semanas para preparar la memoria técnica",
+  "subscores": {
+   "novedad": {
+    "v": 8.5,
+    "why": "Programa piloto lanzado para el primer semestre de 2027, anunciado públicamente por el CDTI. · Verificador: Programa piloto lanzado específicamente para el primer semestre de 2027.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Facilita el acceso directo a financiación pública de I+D para pymes, lo que puede traducirse en importantes recursos económicos. · Verificador: Acceso a financiación pública para I+D, lo cual es un recurso estratégico para pymes.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 6.0,
+    "why": "Alta demanda de financiación pública entre pymes españolas, aunque sin datos cuantitativos específicos. · Verificador: Existe una demanda latente de pymes que desconocen cómo acceder a fondos públicos de I+D.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 10.0,
+    "why": "Gestionado por el CDTI, agencia estatal con larga trayectoria en innovación y financiación de I+D. · Verificador: Gestionado directamente por el CDTI, agencia estatal de innovación.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.0,
+    "why": "Acceso a instrumentos de financiación pública (subvenciones y préstamos blandos) tras valoración positiva. · Verificador: El programa facilita el acceso a instrumentos de financiación pública del CDTI.",
+    "evidence": true
+   },
+   "comunidad": {
+    "v": 2.0,
+    "why": "No es una comunidad, es un programa institucional de ventanilla única. · Verificador: No es una comunidad, es un servicio institucional de ventanilla única.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 5.0,
+    "why": "Limitado a las primeras 100 solicitudes, con apertura del 18‑ene al 30‑jun 2027. · Verificador: Limitado a las primeras 100 solicitudes; ventana temporal definida.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "Alta competencia por fondos públicos, aunque el programa simplifica el acceso. · Verificador: Alta competencia por fondos públicos, aunque el programa busca reducir la barrera de entrada.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.0,
+    "why": "El riesgo técnico depende del proyecto de I+D de la empresa, no del programa en sí. · Verificador: El riesgo es inherente al proyecto de I+D de la empresa, no al programa de acompañamiento.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 9.0,
+    "why": "Sin coste de entrada; el principal riesgo es la posible no concesión de la ayuda tras la valoración. · Verificador: Sin coste de entrada; el riesgo es la no concesión de la ayuda tras la evaluación.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 10.0,
+    "why": "Programa nacional español, abierto a cualquier pyme con sede en España. · Verificador: Programa nacional exclusivo para pymes españolas.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 7.0,
+    "why": "El objetivo final es la obtención de financiación pública (subvención o préstamo) para el proyecto de I+D. · Verificador: El beneficio es la obtención de financiación pública para el desarrollo tecnológico.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "dependencia_financiacion_publica",
+    "severity": "media",
+    "detail": "El éxito depende de la evaluación técnica y financiera del CDTI; no hay garantía de concesión."
+   },
+   {
+    "code": "dependencia_financiacion_publica",
+    "severity": "media",
+    "detail": "El éxito depende de la evaluación técnica y financiera del CDTI; no hay garantía de concesión de fondos."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Acceso simplificado a financiación pública para proyectos de I+D",
+   "Acompañamiento personalizado para pymes noveles",
+   "Pre‑valoración gratuita que ahorra recursos en propuestas inviables"
+  ],
+  "howToParticipate": [
+   "Acceder al portal web del CDTI Innovación",
+   "Completar el formulario de autoevaluación gratuito",
+   "Si la valoración es favorable, solicitar el código de validación",
+   "Presentar la solicitud formal en la sede electrónica antes del 30‑06‑2027"
+  ],
+  "actionable": true,
+  "profitPath": "Obtención de financiación pública (subvención o préstamo blando) que cubre parte de los costes del proyecto de I+D.",
+  "lossCauses": [
+   "Rechazo de la valoración o de la solicitud final",
+   "Falta de capacidad financiera para ejecutar el proyecto",
+   "Cambios en la política de financiación del CDTI"
+  ],
+  "earlySignals": [
+   "Publicación de la convocatoria en El Referente",
+   "Apertura del formulario de autoevaluación en enero 2027"
+  ],
+  "signals": {
+   "limite_solicitudes": 100
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Organismo público (CDTI). No requiere registro en la CNMV ni en el registro MiCA, al ser una entidad pública de financiación de I+D.",
+   "sources": [
+    "https://www.cdti.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La iniciativa 'Mi primer proyecto CDTI' es un programa piloto real y oficial lanzado por el CDTI (organismo público español) para el primer semestre de 2027, tal como se detalla en la fuente oficial y en la prensa especializada. La información de la ficha es coherente con los datos publicados.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-27",
+  "id": "web-cdti-es",
+  "isNew": false,
+  "score": 60,
+  "rawScore": 59.6,
+  "tier": "investigar",
+  "tierLabel": "Interesante, necesita investigación",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "bajo",
+  "flags": [
+   {
+    "code": "dependencia_financiacion_publica",
+    "severity": "media",
+    "detail": "El éxito depende de la evaluación técnica y financiera del CDTI; no hay garantía de concesión."
+   }
+  ],
+  "evidenced": 7,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "Programa piloto lanzado para el primer semestre de 2027, anunciado públicamente por el CDTI. · Verificador: Programa piloto lanzado específicamente para el primer semestre de 2027.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Facilita el acceso directo a financiación pública de I+D para pymes, lo que puede traducirse en importantes recursos económicos. · Verificador: Acceso a financiación pública para I+D, lo cual es un recurso estratégico para pymes.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Alta demanda de financiación pública entre pymes españolas, aunque sin datos cuantitativos específicos. · Verificador: Existe una demanda latente de pymes que desconocen cómo acceder a fondos públicos de I+D.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 10.0,
+    "points": 10.0,
+    "why": "Gestionado por el CDTI, agencia estatal con larga trayectoria en innovación y financiación de I+D. · Verificador: Gestionado directamente por el CDTI, agencia estatal de innovación.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 8.0,
+    "points": 5.6,
+    "why": "Acceso a instrumentos de financiación pública (subvenciones y préstamos blandos) tras valoración positiva. · Verificador: El programa facilita el acceso a instrumentos de financiación pública del CDTI.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "No es una comunidad, es un programa institucional de ventanilla única. · Verificador: No es una comunidad, es un servicio institucional de ventanilla única.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 5.0,
+    "points": 4.5,
+    "why": "Limitado a las primeras 100 solicitudes, con apertura del 18‑ene al 30‑jun 2027. · Verificador: Limitado a las primeras 100 solicitudes; ventana temporal definida.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Alta competencia por fondos públicos, aunque el programa simplifica el acceso. · Verificador: Alta competencia por fondos públicos, aunque el programa busca reducir la barrera de entrada.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "El riesgo técnico depende del proyecto de I+D de la empresa, no del programa en sí. · Verificador: El riesgo es inherente al proyecto de I+D de la empresa, no al programa de acompañamiento.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Sin coste de entrada; el principal riesgo es la posible no concesión de la ayuda tras la valoración. · Verificador: Sin coste de entrada; el riesgo es la no concesión de la ayuda tras la evaluación.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 10.0,
+    "points": 8.0,
+    "why": "Programa nacional español, abierto a cualquier pyme con sede en España. · Verificador: Programa nacional exclusivo para pymes españolas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "El objetivo final es la obtención de financiación pública (subvención o préstamo) para el proyecto de I+D. · Verificador: El beneficio es la obtención de financiación pública para el desarrollo tecnológico.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "limite_solicitudes": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-12-26T10:20:59Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-01T05:55:13Z",
+    "pulseScore": 82.0,
+    "métrica": 82.0
+   },
+   {
+    "t": "2026-12-26T10:20:59Z",
+    "limite_solicitudes": 100.0
+   },
+   {
+    "t": "2026-12-27T13:40:13Z",
+    "limite_solicitudes": 100.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": 4426.3,
+  "alertText": "NOMBRE: Mi primer proyecto CDTI\nCATEGORÍA: startups · financiacion_i+d\nFECHA DE DESCUBRIMIENTO: 2026-12-27\nWEB OFICIAL: https://www.cdti.es\nENLACE DE PARTICIPACIÓN: https://www.cdti.es\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 60/100 · Interesante, necesita investigación\nRIESGO: bajo\nPLAZO: corto plazo (primer semestre 2027)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso simplificado a financiación pública para proyectos de I+D; Acompañamiento personalizado para pymes noveles; Pre‑valoración gratuita que ahorra recursos en propuestas inviables\nMOTIVOS PARA DESCONFIAR: El éxito depende de la evaluación técnica y financiera del CDTI; no hay garantía de concesión.\nCÓMO PARTICIPAR: Acceder al portal web del CDTI Innovación; Completar el formulario de autoevaluación gratuito; Si la valoración es favorable, solicitar el código de validación; Presentar la solicitud formal en la sede electrónica antes del 30‑06‑2027\nQUÉ PODRÍA HACERME PERDER EL DINERO: Rechazo de la valoración o de la solicitud final; Falta de capacidad financiera para ejecutar el proyecto; Cambios en la política de financiación del CDTI\nFUENTES: https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/",
+  "firstSeenAt": "2026-11-30T14:00:31Z",
+  "lastSeenAt": "2026-12-27T13:40:13Z",
+  "runId": "run-20261227-1340",
+  "aliases": [
+   "news-elreferente-es-actualidad-el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-d",
+   "news-elreferente-es-ecosistema-el-cdti-innovacion-destina-75-millones-a-19-redes-interregi",
+   "web-elreferente-es"
+  ]
+ },
+ {
   "name": "Tenerife Accelera Fund (gestión Archipélago Next)",
   "category": "startups",
   "subcategory": "venture_capital",
@@ -8988,394 +9377,6 @@
   "runId": "run-20261204-1505",
   "aliases": [
    "web-news-google-com"
-  ]
- },
- {
-  "name": "Mi primer proyecto CDTI",
-  "category": "startups",
-  "subcategory": "financiacion_i+d",
-  "kind": "activa",
-  "description": "Iniciativa piloto del CDTI para facilitar el acceso a financiación pública de I+D a pymes que solicitan apoyo por primera vez. Incluye pre-valoración técnica/financiera gratuita y acompañamiento personalizado para la solicitud.",
-  "officialUrl": "https://www.cdti.es",
-  "participateUrl": "https://sede.cdti.gob.es",
-  "country": "España",
-  "spainAvailability": "si",
-  "spainNotes": "Programa estatal exclusivo para pymes españolas.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "La pre-valoración es gratuita. La ejecución del proyecto requiere capital propio de la empresa.",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": false,
-  "liquidity": "nula",
-  "exitNotes": "No aplica; el beneficio es la obtención de financiación pública para proyectos de I+D.",
-  "horizon": "corto plazo (primer semestre 2027)",
-  "deadline": "2027-06-30",
-  "potential": "alto",
-  "difficulty": "media",
-  "timeNeeded": "varias semanas para preparar la memoria técnica",
-  "subscores": {
-   "novedad": {
-    "v": 8.0,
-    "why": "Programa piloto lanzado para el primer semestre de 2027. · Verificador: Programa piloto lanzado para el primer semestre de 2027, anunciado públicamente por el CDTI.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 7.0,
-    "why": "Acceso directo a financiación pública para I+D. · Verificador: Facilita el acceso directo a financiación pública de I+D para pymes, lo que puede traducirse en importantes recursos económicos.",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 6.0,
-    "why": "Alta demanda de financiación pública por pymes españolas. · Verificador: Existe una alta demanda de financiación pública entre pymes, aunque el artículo no aporta datos cuantitativos que lo demuestren.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 10.0,
-    "why": "Gestionado por el CDTI, agencia estatal de innovación. · Verificador: Gestionado por el CDTI, agencia estatal con larga trayectoria en innovación y financiación de I+D.",
-    "evidence": true
-   },
-   "financiacion": {
-    "v": 8.0,
-    "why": "Acceso a instrumentos de financiación pública (préstamos/subvenciones). · Verificador: Acceso a instrumentos de financiación pública (subvenciones y préstamos blandos) tras la valoración positiva.",
-    "evidence": true
-   },
-   "comunidad": {
-    "v": 2.0,
-    "why": "No es una comunidad, es un programa de ventanilla única estatal. · Verificador: No se trata de una comunidad de usuarios, sino de un programa institucional de ventanilla única.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 5.0,
-    "why": "Limitado a las primeras 100 solicitudes. · Verificador: Limitado a las primeras 100 solicitudes, con apertura del 18‑ene al 30‑jun 2027.",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 6.0,
-    "why": "Alta competencia por fondos públicos, aunque el programa facilita el acceso. · Verificador: Alta competencia por fondos públicos, aunque el programa simplifica el acceso; el artículo no cuantifica la competencia.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 8.0,
-    "why": "El riesgo técnico es inherente al proyecto de I+D de la empresa, no al programa. · Verificador: El riesgo técnico depende del proyecto de I+D de la empresa, no del programa en sí.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 9.0,
-    "why": "Sin coste de entrada; el riesgo es la no concesión de la ayuda. · Verificador: No hay coste de entrada; el principal riesgo es la posible no concesión de la ayuda tras la valoración.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 10.0,
-    "why": "Programa nacional español. · Verificador: Programa nacional español, abierto a cualquier pyme con sede en España.",
-    "evidence": true
-   },
-   "salida": {
-    "v": 7.0,
-    "why": "La salida es la obtención de la ayuda pública. · Verificador: El objetivo final es la obtención de financiación pública (subvención o préstamo) para el proyecto de I+D.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "dependencia_financiacion_publica",
-    "severity": "media",
-    "detail": "El éxito depende de la evaluación técnica y financiera del CDTI; no hay garantía de concesión."
-   },
-   {
-    "code": "dependencia_financiacion_publica",
-    "severity": "media",
-    "detail": "El éxito depende de la evaluación técnica y financiera del CDTI; no hay garantía de concesión."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Acceso simplificado a financiación pública para proyectos de I+D",
-   "Acompañamiento personalizado para pymes noveles",
-   "Pre-valoración gratuita que ahorra recursos en propuestas inviables"
-  ],
-  "howToParticipate": [
-   "Acceder al portal web del CDTI Innovación",
-   "Completar el formulario de autoevaluación gratuito",
-   "Si la valoración es favorable, solicitar el código de validación",
-   "Presentar la solicitud formal en la sede electrónica antes del 30-06-2027"
-  ],
-  "actionable": true,
-  "profitPath": "Obtención de financiación pública (subvenciones o préstamos blandos) para el desarrollo de proyectos de I+D.",
-  "lossCauses": [
-   "Rechazo de la valoración o de la solicitud final",
-   "Falta de capacidad financiera para ejecutar el proyecto",
-   "Cambios en la política de financiación del CDTI"
-  ],
-  "earlySignals": [
-   "Publicación de la convocatoria en El Referente",
-   "Apertura del formulario de autoevaluación en enero 2027"
-  ],
-  "signals": {
-   "limite_solicitudes": 100
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "Organismo público (CDTI); no requiere registro en la CNMV ni en el registro MiCA de ESMA.",
-   "sources": [
-    "https://www.cdti.es",
-    "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/"
-   ]
-  },
-  "sources": [
-   {
-    "title": "El Referente",
-    "url": "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/"
-   },
-   {
-    "title": "CDTI – Página oficial",
-    "url": "https://www.cdti.es"
-   }
-  ],
-  "discoveredVia": "El Referente",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "gemini:gemini-3.1-flash-lite",
-   "verifier": "groq:openai/gpt-oss-120b"
-  },
-  "verification": {
-   "verdict": "confirmada",
-   "reason": "La información de la ficha coincide con el artículo de El Referente y con la página oficial del CDTI; los datos clave (nombre del programa, fechas, proceso de pre‑valoración gratuita, límite de 100 solicitudes y carácter piloto en el primer semestre de 2027) están confirmados.",
-   "model": "groq:openai/gpt-oss-120b",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-12-26",
-  "id": "web-cdti-es",
-  "isNew": false,
-  "score": 56,
-  "rawScore": 56.0,
-  "tier": "especulativa",
-  "tierLabel": "Especulativa",
-  "humanReview": false,
-  "caps": [],
-  "critical": false,
-  "risk": "bajo",
-  "flags": [
-   {
-    "code": "dependencia_financiacion_publica",
-    "severity": "media",
-    "detail": "El éxito depende de la evaluación técnica y financiera del CDTI; no hay garantía de concesión."
-   }
-  ],
-  "evidenced": 6,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 8.0,
-    "points": 6.4,
-    "why": "Programa piloto lanzado para el primer semestre de 2027. · Verificador: Programa piloto lanzado para el primer semestre de 2027, anunciado públicamente por el CDTI.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 7.0,
-    "points": 8.4,
-    "why": "Acceso directo a financiación pública para I+D. · Verificador: Facilita el acceso directo a financiación pública de I+D para pymes, lo que puede traducirse en importantes recursos económicos.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Alta demanda de financiación pública por pymes españolas. · Verificador: Existe una alta demanda de financiación pública entre pymes, aunque el artículo no aporta datos cuantitativos que lo demuestren.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 10.0,
-    "points": 10.0,
-    "why": "Gestionado por el CDTI, agencia estatal de innovación. · Verificador: Gestionado por el CDTI, agencia estatal con larga trayectoria en innovación y financiación de I+D.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 8.0,
-    "points": 5.6,
-    "why": "Acceso a instrumentos de financiación pública (préstamos/subvenciones). · Verificador: Acceso a instrumentos de financiación pública (subvenciones y préstamos blandos) tras la valoración positiva.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "No es una comunidad, es un programa de ventanilla única estatal. · Verificador: No se trata de una comunidad de usuarios, sino de un programa institucional de ventanilla única.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 5.0,
-    "points": 4.5,
-    "why": "Limitado a las primeras 100 solicitudes. · Verificador: Limitado a las primeras 100 solicitudes, con apertura del 18‑ene al 30‑jun 2027.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Alta competencia por fondos públicos, aunque el programa facilita el acceso. · Verificador: Alta competencia por fondos públicos, aunque el programa simplifica el acceso; el artículo no cuantifica la competencia.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "El riesgo técnico es inherente al proyecto de I+D de la empresa, no al programa. · Verificador: El riesgo técnico depende del proyecto de I+D de la empresa, no del programa en sí.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Sin coste de entrada; el riesgo es la no concesión de la ayuda. · Verificador: No hay coste de entrada; el principal riesgo es la posible no concesión de la ayuda tras la valoración.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 10.0,
-    "points": 8.0,
-    "why": "Programa nacional español. · Verificador: Programa nacional español, abierto a cualquier pyme con sede en España.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "La salida es la obtención de la ayuda pública. · Verificador: El objetivo final es la obtención de financiación pública (subvención o préstamo) para el proyecto de I+D.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {},
-   "label": "Estable",
-   "since": "2026-12-01T05:55:13Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-12-01T05:55:13Z",
-    "pulseScore": 82.0,
-    "métrica": 82.0
-   },
-   {
-    "t": "2026-12-26T10:20:59Z",
-    "limite_solicitudes": 100.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": 4453.7,
-  "alertText": "NOMBRE: Mi primer proyecto CDTI\nCATEGORÍA: startups · financiacion_i+d\nFECHA DE DESCUBRIMIENTO: 2026-12-26\nWEB OFICIAL: https://www.cdti.es\nENLACE DE PARTICIPACIÓN: https://sede.cdti.gob.es\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 56/100 · Especulativa\nRIESGO: bajo\nPLAZO: corto plazo (primer semestre 2027)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso simplificado a financiación pública para proyectos de I+D; Acompañamiento personalizado para pymes noveles; Pre-valoración gratuita que ahorra recursos en propuestas inviables\nMOTIVOS PARA DESCONFIAR: El éxito depende de la evaluación técnica y financiera del CDTI; no hay garantía de concesión.\nCÓMO PARTICIPAR: Acceder al portal web del CDTI Innovación; Completar el formulario de autoevaluación gratuito; Si la valoración es favorable, solicitar el código de validación; Presentar la solicitud formal en la sede electrónica antes del 30-06-2027\nQUÉ PODRÍA HACERME PERDER EL DINERO: Rechazo de la valoración o de la solicitud final; Falta de capacidad financiera para ejecutar el proyecto; Cambios en la política de financiación del CDTI\nFUENTES: https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/ | https://www.cdti.es",
-  "firstSeenAt": "2026-11-30T14:00:31Z",
-  "lastSeenAt": "2026-12-26T10:20:59Z",
-  "runId": "run-20261226-1020",
-  "aliases": [
-   "news-elreferente-es-actualidad-el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-d",
-   "news-elreferente-es-ecosistema-el-cdti-innovacion-destina-75-millones-a-19-redes-interregi",
-   "web-elreferente-es"
   ]
  },
  {
@@ -47261,402 +47262,6 @@
   "runId": "run-20261225-1851",
   "aliases": [
    "web-xataka-com"
-  ]
- },
- {
-  "name": "Ayudas Diputación Córdoba – Sueña y Crea",
-  "category": "negocio",
-  "subcategory": "ayudas_publicas",
-  "kind": "pasiva",
-  "description": "Concesión de 152 ayudas económicas a autónomos menores de 45 años en la provincia de Córdoba, dentro de la convocatoria \"Sueña y Crea\". La ayuda es una subvención sin devolución destinada a impulsar proyectos emprendedores.",
-  "officialUrl": "https://www.dipucordoba.es/",
-  "participateUrl": "https://sede.dipucordoba.es/",
-  "country": "España",
-  "spainAvailability": "si",
-  "spainNotes": "Dirigido a autónomos residentes en la provincia de Córdoba con edad <45 años.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "No se requieren costes de entrada; solo gastos administrativos de la solicitud (desconocido).",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": false,
-  "liquidity": "no aplica",
-  "exitNotes": "No aplica, al ser una subvención no hay salida de inversión.",
-  "horizon": "corto",
-  "deadline": null,
-  "potential": "Financiación sin devolución que puede cubrir parte de los gastos iniciales del negocio y mejorar su viabilidad.",
-  "difficulty": "media",
-  "timeNeeded": "Preparar documentación, rellenar formulario y presentar la solicitud ante la Diputación.",
-  "subscores": {
-   "novedad": {
-    "v": 5.0,
-    "why": "Programa de ayudas locales para jóvenes autónomos es poco frecuente a nivel nacional · Verificador: Las ayudas a autónomos son recurrentes en administraciones locales, no es una novedad disruptiva.",
-    "evidence": false
-   },
-   "potencial": {
-    "v": 6.5,
-    "why": "Subvención directa aumenta capital disponible del emprendedor · Verificador: Es una subvención directa, pero limitada en cuantía y número de beneficiarios.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 5.0,
-    "why": "Apoya sectores diversos sin especificar un mercado concreto · Verificador: Depende de la viabilidad del proyecto individual del autónomo.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 4.0,
-    "why": "No se dispone de información sobre el equipo gestor de la convocatoria · Verificador: Gestionado por la Diputación de Córdoba, entidad pública solvente. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 8.5,
-    "why": "Financiación total mediante fondos públicos, sin reembolso · Verificador: Fondos públicos no reembolsables.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 4.5,
-    "why": "Se dirige a la comunidad de autónomos de Córdoba · Verificador: Limitada estrictamente a la provincia de Córdoba.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 5.5,
-    "why": "Facilita la adopción de la ayuda por parte de jóvenes emprendedores · Verificador: Requiere burocracia administrativa compleja.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 6.5,
-    "why": "Poca competencia directa, ya que es una ayuda pública limitada a la zona · Verificador: Alta competencia local por plazas limitadas (152).",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 9.5,
-    "why": "No implica riesgos tecnológicos; es una subvención monetaria · Verificador: No aplica riesgo tecnológico.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 8.5,
-    "why": "Riesgo bajo: la ayuda no se pierde una vez concedida · Verificador: Riesgo nulo al ser subvención pública.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 10.0,
-    "why": "Disponible directamente en España, sin barreras de acceso · Verificador: Disponible en España.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 0.0,
-    "why": "No aplica salida de inversión; es una ayuda no reembolsable · Verificador: No es una inversión, no hay salida.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "MISSING_OFFICIAL_SOURCE",
-    "severity": "alta",
-    "detail": "No se ha podido verificar la convocatoria en el portal oficial de la Diputación de Córdoba (sede electrónica) para la fecha actual."
-   },
-   {
-    "code": "OUTDATED_INFO",
-    "severity": "media",
-    "detail": "La información proviene de una noticia de prensa sin fecha clara de vigencia actual."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La convocatoria 'Sueña y Crea' de la Diputación de Córdoba es una iniciativa real, pero la información proporcionada en la ficha es incompleta y potencialmente desactualizada. No existe una URL directa de participación activa y la fecha límite es desconocida, lo que impide una acción inmediata. La fuente citada es un agregador de noticias y no el portal oficial de la administración."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Financiación sin devolución para nuevos autónomos",
-   "Apoyo a jóvenes emprendedores en Córdoba"
-  ],
-  "howToParticipate": [
-   "Acceder al portal web de la Diputación de Córdoba",
-   "Buscar la convocatoria \"Sueña y Crea\" en la sección de ayudas",
-   "Descargar y rellenar el formulario de solicitud",
-   "Adjuntar la documentación requerida (DNI, alta de autónomo, proyecto)",
-   "Presentar la solicitud antes de la fecha límite indicada"
-  ],
-  "actionable": true,
-  "profitPath": "Obtener la subvención y destinarla a gastos de puesta en marcha o expansión del negocio, aumentando su rentabilidad",
-  "lossCauses": [
-   "No cumplir los requisitos de edad o residencia",
-   "Presentar documentación incompleta",
-   "No ser seleccionado entre los 152 beneficiarios"
-  ],
-  "earlySignals": [
-   "Publicación de la convocatoria en medios locales",
-   "Apertura del formulario de solicitud en la web de la Diputación"
-  ],
-  "signals": {
-   "pulseScore": 84
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_aplica",
-   "notes": "Es una ayuda pública administrativa, no un producto financiero regulado por CNMV o MiCA.",
-   "sources": [
-    "https://www.dipucordoba.es/"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · Europa Press",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQb0dWR1VTRWVXMmRpcU43NElLTk9WSzdSOFFpOXFkRXp0bHNLamlpZGYyZmFzeWJNVXhZcFVibl9WR2Y1WE9EUE9KeUlGcTVaUWlpMnZUWGNuc3NmT19VZl9LZUJTbWZUUmlVelJDOTIxWWtBRkZHaHVxZ0F2UjF4ZEE5b3Vqd0JYMldrS25vRUR6Q243QjZVS2x0a01mRlZlR2doNGM1LXVFUnYwUGRHV3V5VU9saEJEbjdlQzBqcE0yUFBTLVBzeVhndXJSVF9lTVRXV0xuQWFPMDdZNVo1OXNPNlAzMGZ5WTF0bmF2RjY?oc=5"
-   },
-   {
-    "title": "Sede Electrónica Diputación de Córdoba",
-    "url": "https://sede.dipucordoba.es/"
-   }
-  ],
-  "discoveredVia": "Pulso · Europa Press",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La convocatoria 'Sueña y Crea' de la Diputación de Córdoba es una iniciativa real, pero la información proporcionada en la ficha es incompleta y potencialmente desactualizada. No existe una URL directa de participación activa y la fecha límite es desconocida, lo que impide una acción inmediata. La fuente citada es un agregador de noticias y no el portal oficial de la administración.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 92
-  },
-  "discoveredAt": "2026-11-27",
-  "id": "web-dipucordoba-es",
-  "isNew": true,
-  "score": 18,
-  "rawScore": 27.6,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "medio",
-  "flags": [
-   {
-    "code": "MISSING_OFFICIAL_SOURCE",
-    "severity": "alta",
-    "detail": "No se ha podido verificar la convocatoria en el portal oficial de la Diputación de Córdoba (sede electrónica) para la fecha actual."
-   },
-   {
-    "code": "OUTDATED_INFO",
-    "severity": "media",
-    "detail": "La información proviene de una noticia de prensa sin fecha clara de vigencia actual."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La convocatoria 'Sueña y Crea' de la Diputación de Córdoba es una iniciativa real, pero la información proporcionada en la ficha es incompleta y potencialmente desactualizada. No existe una URL directa de participación activa y la fecha límite es desconocida, lo que impide una acción inmediata. La fuente citada es un agregador de noticias y no el portal oficial de la administración."
-   }
-  ],
-  "evidenced": 0,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Programa de ayudas locales para jóvenes autónomos es poco frecuente a nivel nacional · Verificador: Las ayudas a autónomos son recurrentes en administraciones locales, no es una novedad disruptiva.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 3.0,
-    "points": 3.6,
-    "why": "Subvención directa aumenta capital disponible del emprendedor · Verificador: Es una subvención directa, pero limitada en cuantía y número de beneficiarios.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Apoya sectores diversos sin especificar un mercado concreto · Verificador: Depende de la viabilidad del proyecto individual del autónomo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "No se dispone de información sobre el equipo gestor de la convocatoria · Verificador: Gestionado por la Diputación de Córdoba, entidad pública solvente. · Discrepancia entre modelos (4 vs 8): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Financiación total mediante fondos públicos, sin reembolso · Verificador: Fondos públicos no reembolsables.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "Se dirige a la comunidad de autónomos de Córdoba · Verificador: Limitada estrictamente a la provincia de Córdoba.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 3.0,
-    "points": 2.7,
-    "why": "Facilita la adopción de la ayuda por parte de jóvenes emprendedores · Verificador: Requiere burocracia administrativa compleja.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Poca competencia directa, ya que es una ayuda pública limitada a la zona · Verificador: Alta competencia local por plazas limitadas (152).",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "No implica riesgos tecnológicos; es una subvención monetaria · Verificador: No aplica riesgo tecnológico.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "Riesgo bajo: la ayuda no se pierde una vez concedida · Verificador: Riesgo nulo al ser subvención pública.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Disponible directamente en España, sin barreras de acceso · Verificador: Disponible en España.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No aplica salida de inversión; es una ayuda no reembolsable · Verificador: No es una inversión, no hay salida.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-27T12:47:05Z",
-    "pulseScore": 84.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Ayudas Diputación Córdoba – Sueña y Crea\nCATEGORÍA: negocio · ayudas_publicas\nFECHA DE DESCUBRIMIENTO: 2026-11-27\nWEB OFICIAL: https://www.dipucordoba.es/\nENLACE DE PARTICIPACIÓN: https://sede.dipucordoba.es/\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Financiación sin devolución que puede cubrir parte de los gastos iniciales del negocio y mejorar su viabilidad.\nPUNTUACIÓN: 18/100 · Descartar\nRIESGO: medio\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Financiación sin devolución para nuevos autónomos; Apoyo a jóvenes emprendedores en Córdoba\nMOTIVOS PARA DESCONFIAR: No se ha podido verificar la convocatoria en el portal oficial de la Diputación de Córdoba (sede electrónica) para la fecha actual.; La información proviene de una noticia de prensa sin fecha clara de vigencia actual.; El verificador tiene dudas: La convocatoria 'Sueña y Crea' de la Diputación de Córdoba es una iniciativa real, pero la información proporcionada en la ficha es incompleta y potencialmente desactualizada. No existe una URL directa de participación activa y la fecha límite es desconocida, lo que impide una acción inmediata. La fuente citada es un agregador de noticias y no el portal oficial de la administración.\nCÓMO PARTICIPAR: Acceder al portal web de la Diputación de Córdoba; Buscar la convocatoria \"Sueña y Crea\" en la sección de ayudas; Descargar y rellenar el formulario de solicitud; Adjuntar la documentación requerida (DNI, alta de autónomo, proyecto); Presentar la solicitud antes de la fecha límite indicada\nQUÉ PODRÍA HACERME PERDER EL DINERO: No cumplir los requisitos de edad o residencia; Presentar documentación incompleta; No ser seleccionado entre los 152 beneficiarios\nFUENTES: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQb0dWR1VTRWVXMmRpcU43NElLTk9WSzdSOFFpOXFkRXp0bHNLamlpZGYyZmFzeWJNVXhZcFVibl9WR2Y1WE9EUE9KeUlGcTVaUWlpMnZUWGNuc3NmT19VZl9LZUJTbWZUUmlVelJDOTIxWWtBRkZHaHVxZ0F2UjF4ZEE5b3Vqd0JYMldrS25vRUR6Q243QjZVS2x0a01mRlZlR2doNGM1LXVFUnYwUGRHV3V5VU9saEJEbjdlQzBqcE0yUFBTLVBzeVhndXJSVF9lTVRXV0xuQWFPMDdZNVo1OXNPNlAzMGZ5WTF0bmF2RjY?oc=5 | https://sede.dipucordoba.es/",
-  "firstSeenAt": "2026-11-27T12:47:05Z",
-  "lastSeenAt": "2026-11-27T12:47:05Z",
-  "runId": "run-20261127-1247",
-  "aliases": [
-   "web-news-google-com"
   ]
  },
  {
