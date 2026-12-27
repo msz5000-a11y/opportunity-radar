@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-27T05:38:44Z",
- "checkedAt": "2026-12-27T05:38:44Z",
- "attemptedAt": "2026-12-27T05:38:44Z",
+ "generatedAt": "2026-12-27T06:31:18Z",
+ "checkedAt": "2026-12-27T06:31:18Z",
+ "attemptedAt": "2026-12-27T06:31:18Z",
  "spend": {
   "date": "2026-12-27",
   "usd": 0.0
@@ -33,13 +33,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-26T08:02:44Z",
-   "checkedAt": "2026-12-26T08:02:44Z",
+   "generatedAt": "2026-12-27T06:31:18Z",
+   "checkedAt": "2026-12-27T06:31:18Z",
    "ok": true,
    "error": null,
-   "fingerprint": "bc6e99adcc11529a",
+   "fingerprint": "f0fc53f0e195ab90",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -48,34 +48,33 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 9,
+    "startups": 4,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 13
+    "extra": 9
    },
-   "resumen": "Hoy para ti: 2 rondas abiertas que encajan contigo, 2 ideas para clonar, acción del día: DORIAN LPG LTD (LPG), ninguna ayuda abierta que encaje, 1 oportunidad más.",
-   "descartado": "Descartadas las acciones con señal de cuchillo cayendo (FSM, EXE) y las ideas de negocio que exigen desarrollo informático a medida o presupuestos superiores a 1.000 €.",
+   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 1 idea para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
+   "descartado": "He descartado todas las ideas de negocio que requieren programación avanzada y los activos cripto especulativos de alta volatilidad.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st1",
-       "titulo": "Bono Microwd 2026 (Startupxplore)",
-       "resumen": "Bono de renta fija al 10 % de cupón anual emitido por Microwd para financiar microcréditos de impacto social.",
-       "por_que": "Ajustado a tu ticket máximo de 1.000 € y perfil de riesgo medio. Ofrece rentabilidad fija predecible en una plataforma regulada por la CNMV.",
+       "ref": "st3",
+       "titulo": "Bono Microwd 2026",
+       "resumen": "Bono de inversión en préstamos de impacto social con cupón del 10%.",
+       "por_que": "Se ajusta a tu ticket máximo de 1.000€ y es una plataforma regulada, ideal para tu perfil de riesgo medio.",
        "pasos": [
-        "Crear y verificar tu cuenta en Startupxplore.",
-        "Revisar el folleto informativo y las condiciones del bono Microwd 2026.",
-        "Realizar la suscripción con tu ticket de 1.000 € antes del cierre."
+        "Regístrate en Startupxplore",
+        "Verifica tu identidad",
+        "Selecciona el Bono Microwd y realiza la transferencia"
        ],
-       "coste": "1.000 € (ticket mínimo)",
-       "plazo": "Hasta el 2 de marzo de 2028",
-       "potencial": "Cupón del 10 % anual",
+       "coste": "1.000€",
+       "plazo": "2028-03-02",
+       "potencial": "10% anual",
        "riesgos": [
-        "Riesgo de impago o mora del emisor",
-        "Iliquidez del bono hasta su vencimiento",
-        "Riesgo de crédito en los micropréstamos subyacentes"
+        "Impago de los préstamos subyacentes",
+        "Falta de liquidez hasta el vencimiento"
        ],
        "confianza": "alta",
        "datos": {
@@ -83,196 +82,90 @@
         "Ticket mínimo": "1.000 €",
         "Tipo": "bono",
         "Cierre": "2028-03-02",
-        "Completado": "23.2 %",
-        "Tipo de activo": "Bono de renta fija",
-        "Cupón anual": "10 %"
+        "Completado": "23.3 %"
        },
        "fuentes": [
         "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
        ],
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
-      },
-      {
-       "ref": "st7",
-       "titulo": "MSInsight (Capital Cell)",
-       "resumen": "Empresa de diagnóstico biomédico para seleccionar qué pacientes de cáncer responderán eficazmente a inmunoterapia.",
-       "por_que": "Permite acceder a una fase de crecimiento en biotecnología con un ticket exacto de 1.000 € a través de una plataforma autorizada por la CNMV.",
-       "pasos": [
-        "Registrarte en la plataforma Capital Cell.",
-        "Estudiar la presentación de la ronda y la valoración pre-money (4,6 M€).",
-        "Confirmar tu inversión de 1.000 € antes de agotar la ampliación."
-       ],
-       "coste": "1.000 € (ticket mínimo)",
-       "plazo": "Quedan 49 días",
-       "potencial": "Salida estratégica estimada en 2029 con revalorización del capital",
-       "riesgos": [
-        "Riesgo de regulación o fracaso en ensayos clínicos",
-        "Ausencia de mercado secundario (iliquidez)",
-        "Riesgo de pérdida total del capital"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Plataforma": "Capital Cell",
-        "Ticket mínimo": "1.000 €",
-        "Tipo": "acciones",
-        "Cierre": "quedan 49 días",
-        "Completado": "67.6 %",
-        "Sector": "Diagnóstico / Biotecnología",
-        "Valoración pre-money": "4.600.000 €"
-       },
-       "fuentes": [
-        "https://capitalcell.com/campaign/msinsight/"
-       ],
-       "enlace": "https://capitalcell.com/campaign/msinsight/"
       }
      ],
-     "nota": "Seleccionadas dos alternativas dentro de tu ticket máximo de 1.000 € en plataformas españolas reguladas por la CNMV."
+     "nota": "He descartado las rondas de acciones (MATCH, IOPark) por ser inversiones de capital riesgo de alto riesgo y baja liquidez, poco recomendables para un capital de 2.000€."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl16",
-       "titulo": "Automatizador de DMs de Instagram para PyMEs",
-       "resumen": "Herramienta B2B que automatiza el envío y seguimiento de mensajes directos en Instagram para agencias y negocios.",
-       "por_que": "Tiene ingresos verificados en EE. UU. (2.550 $/mes, +440 %). Puedes montarlo como servicio o app no-code desde el móvil usando Make/n8n y vendérselo a comercios locales.",
+       "ref": "cl11",
+       "titulo": "Agentes de voz AI para PYMES",
+       "resumen": "Implementación de agentes de voz para atención al cliente usando herramientas sin código.",
+       "por_que": "El modelo de Smallest AI demuestra que hay demanda masiva. Puedes ofrecer este servicio a negocios locales en Valencia usando plataformas como Voiceflow o Vapi.",
        "pasos": [
-        "Diseñar los flujos de respuesta y envío con plataformas no-code (n8n/Make).",
-        "Crear una página de aterrizaje sencilla orientada a negocios o agencias de Valencia.",
-        "Ofrecer un piloto gratuito de 14 días a 5 comercios locales para validar el interés."
+        "Aprende a usar Voiceflow (no requiere código)",
+        "Crea un prototipo para un negocio local (ej. restaurante)",
+        "Ofrece el servicio como suscripción mensual"
        ],
-       "coste": "500 € - 1.000 € (herramientas no-code y dominio)",
-       "plazo": "Sin plazo",
-       "potencial": "Suscripciones recurrentes de 30 € a 90 €/mes por cliente",
+       "coste": "500€",
+       "plazo": "sin plazo",
+       "potencial": "Ingresos recurrentes mensuales",
        "riesgos": [
-        "Restricciones y límites de envío en la API de Instagram",
-        "Dependencia de plataformas de terceros",
-        "Competencia de herramientas de automatización existentes"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Fuente": "TrustMRR (ingresos verificados)",
-        "Ingresos 30 días": "2.550 $",
-        "Ingresos origen": "2.550 $/mes (+440 %)",
-        "Coste estimado MVP": "500 € - 1.000 €",
-        "Requisito técnico": "Sin código (No-code / Automatizaciones)"
-       },
-       "fuentes": [
-        "https://trustmrr.com/startup/instadm"
-       ],
-       "enlace": "https://trustmrr.com/startup/instadm"
-      },
-      {
-       "ref": "cl8",
-       "titulo": "Calculadora de Combustible para Repartidores y Autónomos",
-       "resumen": "Aplicación web que calcula el gasto real de carburante en cada ruta antes de aceptar un pedido de entrega o transporte.",
-       "por_que": "Resuelve un problema directo para transportistas y repartidores. Se puede programar fácilmente con generadores de apps no-code (Glide o FlutterFlow) desde tu smartphone.",
-       "pasos": [
-        "Crear la plantilla de cálculo conectando datos de consumo y precios de gasolineras.",
-        "Montar la interfaz en GlideApp o FlutterFlow sin escribir código.",
-        "Presentar la herramienta en comunidades y grupos de repartidores o autónomos."
-       ],
-       "coste": "300 € - 500 €",
-       "plazo": "Sin plazo",
-       "potencial": "Suscripción de 3 € a 5 €/mes o patrocinio de estaciones de servicio",
-       "riesgos": [
-        "Baja disposición a pagar en usuarios particulares",
-        "Volatilidad diaria en los costes de carburante",
-        "Facilidad de réplica por otros competidores"
+        "Dificultad de venta B2B",
+        "Curva de aprendizaje de herramientas AI"
        ],
        "confianza": "media",
        "datos": {
         "Fuente": "Ideas del radar",
-        "País de origen": "Kenya",
-        "Coste estimado MVP": "300 € - 500 €",
-        "Ejecución": "No-code (gestionable desde el móvil)"
+        "País de origen": "USA",
+        "MVP": "500€"
        },
        "fuentes": [
-        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+        "https://yourstory.com/2026/12/smallest-ai-sees-20x-revenue-growth-names-anant-singh-third-co-founder-"
        ],
-       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+       "enlace": "https://yourstory.com/2026/12/smallest-ai-sees-20x-revenue-growth-names-anant-singh-third-co-founder-"
       }
      ],
-     "nota": "Propuestas adaptadas a tu presupuesto e ideadas para ejecutarse mediante herramientas no-code sin necesidad de programar."
+     "nota": "He descartado ideas que requieren desarrollo complejo o gran capital (cl9, cl10) y me he centrado en servicios de implementación de IA para negocios locales."
     },
     "accion": {
-     "picks": [
-      {
-       "ref": "LPG",
-       "titulo": "DORIAN LPG LTD (LPG)",
-       "resumen": "Empresa naviera especializada en transporte marítimo de gas licuado de petróleo (GLP) con alto ROI (27,7 %) y PER bajo (4,4x).",
-       "por_que": "Ha cruzado al alza su media móvil de 50 sesiones con aumento de volumen y RSI en 56, ofreciendo un punto claro de entrada técnica.",
-       "pasos": [
-        "Comprobar cotización previa a la entrada cerca de 50,09 $.",
-        "Fijar una orden de stop loss estricta en 42,73 $ (-14,7 %).",
-        "Establecer objetivo de venta parcial en 68,85 $ (+37,4 %)."
-       ],
-       "coste": "Desde ~50 $ por acción",
-       "plazo": "Sin plazo",
-       "potencial": "Objetivo técnico en 68,85 $ (+37,4 %)",
-       "riesgos": [
-        "Sector cíclico expuesto a tarifas de fletes",
-        "Fluctuación en la demanda global de gas GLP",
-        "Volatilidad por factores geopolíticos marítimos"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Señal": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50 y volumen alto",
-        "Precio": "50.09 $",
-        "Stop": "42.73 $",
-        "Valor razonable": "47.93-68.85 $",
-        "PER": "4.4",
-        "Nota del radar": "83",
-        "Precio entrada": "50,09 $",
-        "Stop loss": "42,73 $"
-       },
-       "fuentes": [
-        "https://finance.yahoo.com/quote/LPG"
-       ],
-       "enlace": "https://finance.yahoo.com/quote/LPG"
-      }
-     ],
-     "nota": "Dorian LPG muestra una ruptura alcista confirmada sobre su media de 50 sesiones con un ratio riesgo/beneficio superior a 1:2,5."
+     "picks": [],
+     "nota": "He descartado las acciones con señal de 'cuchillo cayendo' (FSM, EXE) para proteger tu capital."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No constan convocatorias abiertas en el radar de hoy que se adapten a tu perfil de persona física/autónomo en la Comunidad Valenciana."
+     "nota": "No existen convocatorias estatales o autonómicas (GVA) abiertas actualmente que encajen con tu perfil de persona física sin proyecto empresarial ya constituido."
     },
     "extra": {
      "picks": [
       {
-       "ref": "n:daad1ffee85d",
-       "titulo": "Airdrop del token VAR (20 de enero)",
-       "resumen": "Reparto gratuito de tokens VAR programado para el 20 de enero para usuarios que cumplan ciertos criterios de interacción en la red.",
-       "por_que": "Permite acceder a recompensas cripto sin arriesgar capital ni usar apalancamiento, encajando con tu objetivo de ahorro.",
+       "ref": "dn:usdd-smart-allocator",
+       "titulo": "USDD Smart Allocator (Airdrop)",
+       "resumen": "Protocolo DeFi de asignación de capital con gran volumen inicial.",
+       "por_que": "Es una oportunidad de posicionarse en un protocolo nuevo sin inversión de riesgo, solo depositando capital estable, con potencial de recibir tokens futuros.",
        "pasos": [
-        "Consultar la guía oficial del proyecto para verificar si tu cartera cumple requisitos.",
-        "Revisar el procedimiento de reclamo sin conectar tu cartera a webs dudosas.",
-        "Ejecutar la solicitud el 20 de enero abonando únicamente la tarifa de gas de la red."
+        "Accede a DefiLlama",
+        "Conecta tu wallet (ej. MetaMask)",
+        "Deposita capital en el protocolo"
        ],
-       "coste": "0 € (salvo comisión de red)",
-       "plazo": "20 de enero de 2027",
-       "potencial": "Captura de valor de mercado en tokens sin inversión inicial",
+       "coste": "Variable",
+       "plazo": "sin plazo",
+       "potencial": "Airdrop de tokens",
        "riesgos": [
-        "Enlaces fraudulentos de suplantación de identidad (phishing)",
-        "Alta volatilidad del precio al salir al mercado",
-        "Baja liquidez al momento del reclamo"
+        "Riesgo de smart contract",
+        "Pérdida de capital por fallo del protocolo"
        ],
-       "confianza": "media",
+       "confianza": "baja",
        "datos": {
-        "Tipo": "Airdrop cripto",
-        "Fecha de reclamación": "20 de enero de 2027",
-        "Coste inicial": "0 €"
+        "TVL": "986M$"
        },
        "fuentes": [
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93aHRsbFV4akUxWUptMG1sWF83Zy14Mjljc19FREFoQVRwTElkOTc0YUYxc1ZQNW11MlBwS29nWDBpYk5JYVdiaVozSVl3YzJtLWZDaTNOenZSeHNDRUo5cUdR?oc=5"
+        "https://defillama.com/protocol/usdd-smart-allocator"
        ],
-       "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93aHRsbFV4akUxWUptMG1sWF83Zy14Mjljc19FREFoQVRwTElkOTc0YUYxc1ZQNW11MlBwS29nWDBpYk5JYVdiaVozSVl3YzJtLWZDaTNOenZSeHNDRUo5cUdR?oc=5"
+       "enlace": "https://defillama.com/protocol/usdd-smart-allocator"
       }
      ],
-     "nota": "Oportunidad de airdrop legítimo extraída del pulso de mercado sin requerir aportación de capital."
+     "nota": "He descartado SkyAI por ser un activo de alta volatilidad y especulación pura, lo cual contradice tu perfil de riesgo medio."
     }
    },
-   "descartados_por_validacion": 0
+   "descartados_por_validacion": 1
   },
   "ella": {
    "profile": {
@@ -296,8 +189,8 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-25T09:31:52Z",
-   "checkedAt": "2026-12-26T08:02:44Z",
+   "generatedAt": "2026-12-27T06:31:18Z",
+   "checkedAt": "2026-12-27T06:31:18Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -311,11 +204,11 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 9,
+    "startups": 4,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 21
+    "extra": 9
    },
    "casa": {
     "generatedAt": "2026-12-27T05:38:44Z",
@@ -2470,11 +2363,11 @@
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "Se han descartado el resto de secciones no solicitadas y no se incluye ninguna ayuda al no haber registros válidos hoy en la BDNS.",
+   "descartado": "No se han incluido convocatorias genéricas o no verificadas al estar la lista de candidatas vacía hoy.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "No constan convocatorias vigentes en concurrencia competitiva en la base de datos oficial para tu perfil y ubicación en el rastreo de hoy."
+     "nota": "Actualmente no constan convocatorias abiertas en concurrencia competitiva en la BDNS para autónomos o personas físicas en Riba-roja de Túria o Comunitat Valenciana que se ajusten a tus intereses. Monitorizamos nuevas aperturas para avisarte en cuanto salgan."
     }
    },
    "descartados_por_validacion": 0
@@ -2502,13 +2395,13 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-26T08:02:44Z",
-   "checkedAt": "2026-12-26T08:02:44Z",
+   "generatedAt": "2026-12-27T06:31:18Z",
+   "checkedAt": "2026-12-27T06:31:18Z",
    "ok": true,
    "error": null,
-   "fingerprint": "192f76552f925d57",
+   "fingerprint": "a8d94bb6e7274cb9",
    "provider": "gemini",
-   "model": "gemini-3.6-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -2517,97 +2410,216 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 9,
+    "startups": 4,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 13
+    "extra": 9
    },
-   "resumen": "Today for you: no round that fits, 2 ideas to clone, no undervalued stock breaking out.",
-   "descartado": "Discarded speculative crypto volatility (STRK, ZEC, PUMP) and unverified European crowdfunding rounds exceeding ticket limits or requiring local tax status.",
+   "resumen": "Today for you: 1 open round that fits you, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
+   "descartado": "Discarded SkyAI and other crypto 'move' assets due to high volatility and speculative nature, which contradicts your risk profile.",
    "secciones": {
     "startups": {
-     "picks": [],
-     "nota": "There are currently no licensed retail equity crowdfunding platforms regulated by Egypt's Financial Regulatory Authority (FRA) offering fractional micro-tickets (<$1,000), and EU platforms like Startupxplore/Capital Cell require EU tax residency or accredited investor status."
+     "picks": [
+      {
+       "ref": "st3",
+       "titulo": "MICROWD - Bono Microwd 2026",
+       "resumen": "Fixed-income bond offering 10% coupon in the financial sector.",
+       "por_que": "Regulated platform with a low ticket minimum (1,000 EUR) that fits your capital constraints.",
+       "pasos": [
+        "Register on Startupxplore",
+        "Verify investor profile",
+        "Allocate 1,000 EUR to the bond"
+       ],
+       "coste": "1,000 EUR",
+       "plazo": "2028-03-02",
+       "potencial": "10% annual return",
+       "riesgos": [
+        "Platform risk",
+        "Liquidity risk",
+        "Credit risk of the issuer"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Platform": "Startupxplore",
+        "Minimum ticket": "1.000 €",
+        "Type": "bono",
+        "Closes": "2028-03-02",
+        "Funded": "23.3 %",
+        "Ticket mínimo": "1,000 EUR",
+        "Tipo": "Bono"
+       },
+       "fuentes": [
+        "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+       ],
+       "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
+      }
+     ],
+     "nota": "Most startup equity rounds are currently over your ticket limit or lack sufficient regulatory oversight for your profile. MICROWD is the only viable option."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl8",
-       "titulo": "Calculate Fuel (Egyptian Driver Edition)",
-       "resumen": "A micro-app that calculates exact fuel consumption and net profit per trip for Uber, InDrive, and delivery drivers before accepting orders.",
-       "por_que": "With frequent fuel price adjustments in Egypt, gig drivers struggle to calculate true profit margins per ride. A localized app solves a daily pain point.",
+       "ref": "cl9",
+       "titulo": "Idea to Market (Vibe Coding)",
+       "resumen": "AI platform to generate MVPs from natural language (Arabic/English) connected to a developer marketplace.",
+       "por_que": "High relevance for the Egyptian market; solves the technical barrier for local entrepreneurs.",
        "pasos": [
-        "Gather local Egyptian vehicle models, gas consumption specs, and current fuel prices.",
-        "Build a lightweight Flutter or React Native mobile calculator app.",
-        "Distribute directly via Facebook driver groups and WhatsApp communities in Cairo/Alexandria.",
-        "Monetize via unobtrusive ads or premium route-optimization subscriptions ($1/month)."
+        "Analyze the Resquad AI model",
+        "Identify local developer talent in Egypt",
+        "Build a simplified Arabic-first interface",
+        "Partner with local software houses"
        ],
-       "coste": "$300 - $800 (no-code build + domain/hosting)",
-       "plazo": "Sin plazo",
-       "potencial": "High organic adoption among gig drivers; potential acquisition by fleet managers.",
+       "coste": "10,000 - 60,000 EUR",
+       "plazo": "sin plazo",
+       "potencial": "High scalability in the MENA region",
        "riesgos": [
-        "Low willingness to pay among individual drivers requiring ad-based monetization",
-        "Platform policy changes from ride-hailing APIs"
+        "High development cost",
+        "Competition from global AI tools",
+        "Execution complexity"
        ],
        "confianza": "alta",
        "datos": {
         "Source": "Ideas del radar",
-        "Origin": "Kenya",
-        "Ticket de ejecución": "$500",
-        "Modelo de negocio": "Freemium / B2C Ads"
+        "Encaje Egipto": "8/10"
        },
        "fuentes": [
-        "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+        "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
        ],
-       "enlace": "https://techcabal.com/2026/12/08/calculate-fuel-to-ease-fuel-estimations/"
+       "enlace": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
       },
       {
-       "ref": "cl3",
-       "titulo": "Offline-First Exam Prep App for Egyptian Students",
-       "resumen": "An offline-first educational app providing past exam questions, mock tests, and concise revision notes for local curricula (e.g., Thanaweya Amma).",
-       "por_que": "Egyptian students face high stakes in national exams and variable internet connectivity. An offline test bank reduces data costs and boosts study efficiency.",
+       "ref": "cl1",
+       "titulo": "Omni Retail Data Platform",
+       "resumen": "Digitalizing informal retail sales and providing data to distributors.",
+       "por_que": "Strong fit for Egypt's fragmented retail market; proven model in similar emerging economies.",
        "pasos": [
-        "Digitize and tag past ministry exams and solution keys into a structured database.",
-        "Develop an Android app featuring local offline storage (SQLite) and self-grading quizzes.",
-        "Partner with local tutors or student ambassadors for initial user acquisition.",
-        "Charge a small one-time fee per subject pack (~100-200 EGP)."
+        "Map local informal retail clusters",
+        "Develop a lightweight mobile app for shopkeepers",
+        "Aggregate sales data for FMCG brands",
+        "Monetize via data insights"
        ],
-       "coste": "$500 - $1,200",
-       "plazo": "Sin plazo",
-       "potencial": "Recurring annual student cohorts driven by high demand for exam preparation.",
+       "coste": "500 - 5,000 EUR",
+       "plazo": "sin plazo",
+       "potencial": "Significant market share in informal trade",
        "riesgos": [
-        "Seasonality (revenue drops significantly post-exam season)",
-        "Content copyright and accuracy verification overhead"
+        "Low digital adoption in informal sector",
+        "Logistics complexity",
+        "Local competition"
        ],
        "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
         "Origin": "Nigeria",
-        "Ticket de ejecución": "$800",
-        "Modelo de negocio": "One-time subject unlock"
+        "Encaje Egipto": "7/10"
        },
        "fuentes": [
-        "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
+        "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/"
        ],
-       "enlace": "https://techcabal.com/2026/12/12/day-1-1000-of-class54-offline-edtech/"
+       "enlace": "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/"
       }
      ],
-     "nota": "Selected two localized micro-SaaS concepts fitting your technical/low-capital execution capability."
+     "nota": "Prioritize these two as they address specific regional pain points in Egypt."
     },
     "accion": {
      "picks": [],
-     "nota": "STNG meets radar criteria for technical breakout bounce without falling-knife patterns. Note sector cyclicality risks."
+     "nota": "Energy shipping is cyclical; monitor closely as these stocks are near peak profits."
     },
     "extra": {
-     "picks": [],
-     "nota": "Crypto moves (STRK, ZEC, PUMP) and speculative penny stocks in today's pulse were filtered out to comply with your rules against day trading and high-leverage assets."
+     "picks": [
+      {
+       "ref": "dn:usdd-smart-allocator",
+       "titulo": "USDD Smart Allocator",
+       "resumen": "DeFi protocol for capital allocation.",
+       "por_que": "Potential for future airdrops for early users; low barrier to entry.",
+       "pasos": [
+        "Research the protocol's security",
+        "Deposit small capital to qualify for potential rewards",
+        "Monitor governance updates"
+       ],
+       "coste": "Variable",
+       "plazo": "sin plazo",
+       "potencial": "Airdrop eligibility",
+       "riesgos": [
+        "Smart contract risk",
+        "DeFi protocol failure",
+        "No guaranteed return"
+       ],
+       "confianza": "baja",
+       "datos": {
+        "TVL": "986.3 M USD"
+       },
+       "fuentes": [
+        "https://defillama.com/protocol/usdd-smart-allocator"
+       ],
+       "enlace": "https://defillama.com/protocol/usdd-smart-allocator"
+      }
+     ],
+     "nota": "Only for speculative capital; do not use core funds."
     }
    },
    "descartados_por_validacion": 1
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 0,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 0,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 9,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 63,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2621,10 +2633,11 @@
     "abiertas": 0
    }
   },
-  "casa_historias_ella": {
+  "ayudas_eg": {
    "ok": true,
-   "n": 20,
-   "err": null
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
