@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-27T13:08:40Z",
- "checkedAt": "2026-12-27T16:01:42Z",
- "attemptedAt": "2026-12-27T16:01:42Z",
+ "generatedAt": "2026-12-27T19:42:32Z",
+ "checkedAt": "2026-12-27T19:42:32Z",
+ "attemptedAt": "2026-12-27T19:42:32Z",
  "spend": {
   "date": "2026-12-27",
   "usd": 0.0
@@ -211,32 +211,150 @@
     "extra": 9
    },
    "casa": {
-    "generatedAt": "2026-12-27T13:08:40Z",
-    "checkedAt": "2026-12-27T16:01:42Z",
+    "generatedAt": "2026-12-27T19:42:32Z",
+    "checkedAt": "2026-12-27T19:42:32Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3.6-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 0,
-    "descartadas": 3,
+    "nuevas": 2,
+    "descartadas": 1,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 3,
+     "sin_caso": 1,
      "vacia": 0
     },
-    "nota": "He descartado ideas de productos físicos con stock grande por tu capital limitado, priorizando servicios digitales y de bajo riesgo operativo.",
+    "nota": "He buscado modelos validados en confección artesanal, alimentación gourmet y servicios digitales gráficos, descartando franquicias con stock elevado, servicios de consultoría compleja y esquemas de intermediación inmobiliaria tradicional.",
     "oportunidades_locales": [
      {
+      "titulo": "Riba-roja activa el comercio local con 2.000 bonos que duplican el poder de compra",
+      "que_es": "Iniciativa del Ayuntamiento de Riba-roja de Túria para estimular las compras en comercios locales; puedes usar la red comercial local para colaborar o promocionar tus productos.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
+     },
+     {
+      "titulo": "Plataforma Relevo de la Generalitat Valenciana y CEEI Valencia",
+      "que_es": "Programa que conecta a emprendedores valencianos con apoyo técnico y red de contactos para poner en marcha o consolidar pequeños negocios locales.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
+     },
+     {
       "titulo": "Summit Emprende CV",
-      "que_es": "Encuentros y eventos periódicos organizados por la Generalitat y el IVACE para conectar con el ecosistema emprendedor e informarse sobre redes de mentoría gratuita.",
+      "que_es": "Encuentro del ecosistema emprendedor valenciano para conocer a otros creadores, observar tendencias de venta directa e integrarse en redes de apoyo.",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
+     {
+      "id": "c13a91db2",
+      "fecha": "2026-12-27T19:42:32Z",
+      "nueva": true,
+      "titulo": "Elaboración y Venta Online de Mezclas de Especias, Sal Aromatizada y Sazonadores Gourmet de Autor",
+      "gancho": "Crea mezclas exclusivas de especias artesanales envasadas en tarros de cristal para apasionados de la cocina y regalos.",
+      "que_es": "Consiste en formular y envasar artesanalmente mezclas gourmet de especias, rub de barbacoa, sales aromatizadas (con cítricos valencianos o hierbas mediterráneas) y sazonadores naturales sin aditivos. Se venden en frascos elegantes por internet y en mercados gastronómicos artesanales.",
+      "casos": [
+       {
+        "quien": "The Economic Times",
+        "pais": "",
+        "resultado": "Meet Brock Giles, who started a hot-sauce side hustle while working in finance in the early 2020s; years l",
+        "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNb2swMkxxWUg2RDJTSWpJaXp2cFJYR3ZWamRLT3FFb283VDFNMnhsN2cxZ2V5SG5NMGJlYWlwTEd4bGFZSHREcVEtOFkyUFkzMjhEb01RWVRpcGhLN01maGhkUXZPQ0ZuaDJaXzJWUlg4eGhXNzZkU1l3X2Q2aHhVSjVqX1IyS3pLYi03aHBscE5pQUdTM293aml5SDdnU3hyV1NwNlltUDlrMjJ2RWxNV2ZqT251UDB6T3BXZi02eHlJMm9walhITVJyMHBMUFd0eVI1T2U1elp0T0UzODRBZHZFeEoybktQNm5qc25LTFRldnRNVkExbVpaMkhfQkFQRUM4RVlOa3RicHFrdTVJUFZ3TVZyaGhpVGRCV2ViLW1FZm4tbFNuWVBudDU2My10RnMxa29GQ0pBZEw3OVVNRDM1WXJSbFZF0gHOAkFVX3lxTE5qckJMdTBYMVVCZlZQbW9QSzdNLWQzY0h5bG92cGJ1WTZ4TGhBM3FTZjM1UDR3S2NEaTAzWkZTSExidU5UZFVmdk8tT21pR1JLdmFBWmU0dXNlOWxsZTgtNmZYR21UNzBZbnhFT2xQd2xXS2JuNlJad0dXa0VKOEs1QURXVWtXVnY5SW5sc1RjOGpnZDloT0N1Q0g3alNFM0xBM1ZDYzV1WTE1QWg0VWlod3h5WU9kbXlVNzQxdTRSRTNlOFNndEJkek9PNmMtT3hFVkpuVHNTcTVWZ1duRFRHWVR5d3phR09oWW5ZSktkMjBfdm9sak96NUJuLVNmbXFpdzNNQ3d2X0Jlb0F3WkJ2MnpLMDlhTFdDX3NkS1g2cEphNXZuWEN1S0dPQnQ1RUxSSDktekFtbUdzSjNObU5mY25FbkJXUTRlZzZ4VWc?oc=5"
+       }
+      ],
+      "por_que_tu": "Aprovecha tu pasión por la cocina para crear recetas únicas de sazonadores y tu capacidad visual para diseñar un etiquetado gourmet muy atractivo.",
+      "como_empezar": [
+       "Semana 1: Define 4 mezclas estrella (ej. Sal Maldon con corteza de naranja valenciana, Rub Barbacoa ahumado, Sazonador mediterráneo).",
+       "Semana 2: Adquiere tarros de cristal herméticos, especias al por mayor y diseña etiquetas elegantes en Canva.",
+       "Semana 3: Envasa las primeras tandas, fotografía el producto y abre tienda en Etsy / Shopify.",
+       "Semana 4: Ofrece packs regalo a conocidos, tiendas delicatessen de Riba-roja/Valencia y promociona recetas breves en Instagram."
+      ],
+      "coste_inicial": "150 € (especias al por mayor, botes de cristal, balanza de precisión, etiquetas e imprenta).",
+      "herramientas": [
+       "Balanza digital gramera",
+       "Canva para diseño de etiquetado",
+       "Impresora de etiquetas o imprenta online",
+       "Tienda online (Etsy o Shopify)"
+      ],
+      "precio": "6,50 € a 9 € por tarro individual (100g); packs regalo de 3 tarros a 22 €.",
+      "primeras_clientas": [
+       "Instagram Reels enseñando cómo adobar carnes o verduras con tus mezclas en 15 segundos.",
+       "Contacta con pequeñas fruterías gourmet y carnicerías de Riba-roja de Túria para venta en depósito.",
+       "Ventas directas en mercadillos artesanales de fin de semana en la provincia de Valencia."
+      ],
+      "ingresos_posibles": "Estimación prudente: 250 € a 650 €/mes vendiendo de 40 a 90 tarros mensuales.",
+      "horas_semana": "8 - 12 horas a la semana.",
+      "tramites": [
+       "Registro Sanitario de Alimentación / Notificación Sanitaria de Comercio Minorista o Alimentos de Bajo Riesgo en la Comunitat Valenciana.",
+       "Cumplimiento del Reglamento (UE) 1169/2011 sobre etiquetado alimentario (alérgenos, lote, fecha consumo preferente).",
+       "Alta en autónomos e IAE."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Bajas ventas iniciales si no se cuida la imagen del packaging.",
+       "Rotura o caducidad del stock si no se envasa bajo demanda.",
+       "Exigencias de normativas sanitarias locales para manipulación de alimentos."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "cocina",
+       "diseño"
+      ]
+     },
+     {
+      "id": "c2712c0f2",
+      "fecha": "2026-12-27T19:42:32Z",
+      "nueva": true,
+      "titulo": "Servicio Digital de Conversión e Ilustración Vectorial de Plantillas (Stencils) con IA para Artesanos y Creadores",
+      "gancho": "Transforma fotos y dibujos de clientes en plantillas vectoriales perfectas para estampar, grabar o decorar.",
+      "que_es": "Servicio 100% online que convierte fotos de mascotas, logotipos, imágenes o bocetos en archivos vectoriales limpios y plantillas (stencils) listas para impresión, grabado láser o corte. Se utiliza software gráfico asistido por herramientas de IA para agilizar la preparación de los archivos.",
+      "casos": [
+       {
+        "quien": "Stencil AI",
+        "pais": "",
+        "resultado": "Ingresos verificados en TrustMRR: 58.606 $ en 30 días",
+        "url": "https://trustmrr.com/startup/stencil-ai"
+       }
+      ],
+      "por_que_tu": "Aplica tus conocimientos de arte y diseño para ofrecer un servicio digital altamente demandado por artesanos y aficionados a las manualidades.",
+      "como_empezar": [
+       "Semana 1: Configura herramientas de IA visual y aprende a procesar imágenes a trazados vectoriales limpios en Illustrator/Inkscape.",
+       "Semana 2: Prepara un portfolio digital con 10 ejemplos (retratos de mascotas convertidos en stencil, logotipos, motivos decorativos).",
+       "Semana 3: Crea tu perfil de servicios en Etsy, Fiverr y tu web/Instagram.",
+       "Semana 4: Promociona el servicio en comunidades de artesanos de madera, grabado láser, repostería y pintura decorativa."
+      ],
+      "coste_inicial": "40 € (dominio web sencillo y suscripción mensual a herramientas de diseño con IA).",
+      "herramientas": [
+       "Adobe Illustrator o Inkscape",
+       "Herramientas IA de vectorización gráfica (Vectorizer.AI / Stencil AI)",
+       "Plataforma Etsy o Fiverr",
+       "Canva para presentación de catálogo"
+      ],
+      "precio": "12 € a 25 € por diseño o archivo vectorial convertido listo para cortar o imprimir.",
+      "primeras_clientas": [
+       "Publica tutoriales antes/después en Instagram y Pinterest mostrando cómo se transforma una foto en plantilla perfecta.",
+       "Contacta con pequeños creadores de Etsy que vendan cuadros, camisetas o galletas decoradas ofreciendo una muestra gratuita.",
+       "Anúnciate en grupos de Facebook de aficionados al bricolaje, manualidades y corte láser."
+      ],
+      "ingresos_posibles": "Estimación prudente: 200 € a 600 €/mes realizando de 15 a 30 conversiones digitales al mes sin salir de casa.",
+      "horas_semana": "6 - 10 horas a la semana.",
+      "tramites": [
+       "Alta en Autónomos (Tarifa Plana de 80 €/mes o Cuota Cero en la CV) e IAE en epígrafe de servicios de diseño gráfico (844).",
+       "Servicio exento de envíos físicos (comercio de bienes digitales). Factura con IVA 21% para clientes en España."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Competencia de herramientas de conversión gratuitas poco pulidas.",
+       "Clientes con imágenes originales de muy baja resolución.",
+       "Revisión de diseños para garantizar que no infringen derechos de autor."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "diseño",
+       "arte",
+       "otros"
+      ]
+     },
      {
       "id": "c817767ed",
       "fecha": "2026-12-27T13:08:40Z",
@@ -2249,116 +2367,6 @@
        "niños",
        "arte",
        "diseño"
-      ]
-     },
-     {
-      "id": "ca3ef500c",
-      "fecha": "2026-12-21T01:20:40Z",
-      "nueva": false,
-      "titulo": "Elaboración y Venta de Aceites Picantes Infusionados y Salsas Fermentadas Gourmet de Autor",
-      "gancho": "Convierte la pasión por la cocina en botes gourmet de aceites aromatizados con cítricos valencianos y chiles artesanales.",
-      "que_es": "Creación artesanal de condimentos y aceites de oliva virgen extra infusionados con guindillas locales, piel de naranja valenciana y hierbas mediterráneas, envasados con diseño cuidado. Se comercializan para regalos gastronómicos, barbacoas gourmet, restaurantes locales y amantes del picante suave y aromático.",
-      "casos": [
-       {
-        "quien": "Entrepreneur",
-        "pais": "",
-        "resultado": "The ‘Flavorful’ Side Hustle He Started While Working at UPS Made $30K a Month — Then 7 Figures a Year: ‘Completely Bootstrapped’",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdG1JenByZGkwNF80SmtidEg0SnNWN2swTVdwWlRCSmd4RUJ3WEVjci1mT2hJVlZOa3dVdUt0cHcxeFdBM3NNNXZTa2tqZU9VOVpXcU5wbXdzbW9ValFlSm1KNFNSTG1fZ3Q2c3lMQ2NTUEZPbm9TenRTTDBKdHA3M0J1djAwdXcwQ2JhQmUzV1BDYXhqV2w4SUlVd1YtSmtxR2l2RkdobzJqSVVKVmRCOTV6emNyZw?oc=5"
-       }
-      ],
-      "por_que_tu": "Combina tu pasión culinaria con tu gusto por el diseño de etiquetas y packaging, usando los excepcionales productos agrícolas de la huerta valenciana.",
-      "como_empezar": [
-       "Semana 1: Formula y prueba 3 recetas maestras (ejemplo: aceite picante con romero y naranja amarga, y salsa fermentada suave de pimientos del terreno).",
-       "Semana 2: Alquila por horas un obrador compartido registrado en Valencia o pacta la elaboración en la cocina certificada de un restaurante colaborador en horario de cierre.",
-       "Semana 3: Diseña etiquetas atractivas con información de ingredientes, lote y caducidad, y envasa una primera tirada de 40 botellas.",
-       "Semana 4: Ofrece catas a pequeñas charcuterías, tiendas gourmet de Valencia y Camp de Túria, y lánzalo en redes sociales para pedidos directos."
-      ],
-      "coste_inicial": "220 € - 290 € (ingredientes base, botellas de vidrio oscuro de 250 ml con tapón dosificador, alquiler por horas de obrador e impresión de etiquetas).",
-      "herramientas": [
-       "Alquiler puntual de obrador compartido o cocina con registro sanitario",
-       "Botellas y tapones dosificadores herméticos",
-       "Canva para diseño de etiquetas",
-       "Instagram y tienda online básica"
-      ],
-      "precio": "9,50 € a 14 € por botella de aceite infusionado gourmet de 250 ml; packs de cata regalo a 25 €.",
-      "primeras_clientas": [
-       "Tiendas de ultramarinos finos, fruterías selectas y carnicerías gourmet de Riba-roja, l'Eliana y Valencia centro.",
-       "Compradores de cestas navideñas o regalos de empresa y celebraciones a través de Instagram.",
-       "Puntos de venta en mercadillos de productores locales y ferias gastronómicas."
-      ],
-      "ingresos_posibles": "Estimación prudente: 500 € a 1.100 €/mes vendiendo entre 50 y 100 botellas al mes con un margen bruto superior al 65%.",
-      "horas_semana": "8 a 12 horas semanales.",
-      "tramites": [
-       "Carné oficial de manipulador de alimentos y plan simplificado APPCC.",
-       "Elaboración en cocina u obrador autorizado con Registro General Sanitario de Empresas Alimentarias y Alimentos (RGSEAA) o registro autonómico.",
-       "Etiquetado conforme al Reglamento Europeo 1169/2011 (alérgenos, lote, fecha de consumo preferente).",
-       "Alta censal e IVA alimentario correspondiente."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Imposibilidad legal de envasar y comercializar directamente desde la cocina particular sin instalación homologada.",
-       "Control estricto de temperaturas y procesos para evitar riesgos biológicos en conservas.",
-       "Competencia de marcas industriales si no se destaca bien el valor artesanal y de origen."
-      ],
-      "confianza": "media",
-      "temas": [
-       "cocina",
-       "diseño"
-      ]
-     },
-     {
-      "id": "c27078b46",
-      "fecha": "2026-12-21T01:20:40Z",
-      "nueva": false,
-      "titulo": "Consultoría y Diseño de 'Outdoor Staging': Transformación Rápida de Terrazas y Patios de Chalés",
-      "gancho": "Ayuda a propietarios y agentes inmobiliarios a revalorizar terrazas y parcelas de chalés con estilismo rápido y lista de compra.",
-      "que_es": "Servicio de diseño y estilismo exterior ('outdoor staging') para chalés, adosados y áticos en venta o alquiler en Camp de Túria y Valencia. Sin realizar reformas pesadas, diseñas la distribución óptima de zonas chill-out, iluminación solar, plantas mediterráneas de bajo mantenimiento y mobiliario accesible, entregando un dossier visual y catálogo de compras.",
-      "casos": [
-       {
-        "quien": "El Periódico",
-        "pais": "",
-        "resultado": "César Frías, el arquitecto que convirtió las terrazas en un negocio millonario",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY0c4RWtTMV9oMS1vMGdRNnkwZm1qX2pKVjdQZ3QzZ09EWUI4aUtkeHdyV2xzQkEyLTk3Y2IxVVQ1dnVUZ2JhV0hSNUhtbGhkNFZvS3V5Rk8zTGNpR1cwVnNSeXBkSzVnaDlzNVlGQUdXSDBKdE94X1liSTBlNjRBMFliWF8tdC1GbWpVOTdxR3lBVWh2bnNnUkV4b0UzLVZvYjJYTdIBpAFBVV95cUxNc01WaUlUMUVMNkx2NF9IV2JlSnpOMlJ2ME4yYU5XblFxYjc5ZjVianBJa0FlU0tEOElPeldxVEZNVGhzS0RLVW5kalRqa0VDRzdtNU5pNWFRVTFEOFNOSGEwZmhweWpaa2JoRk5MWFJIRU9xM1I0Y01qaHk4THdZalVtc3VDak9ERzc0ckxWVzlPS3lYS20yS3g1VGNzQkNrUkZGaA?oc=5"
-       }
-      ],
-      "por_que_tu": "Aprovecha al máximo tu conocimiento del sector inmobiliario local y tu ojo para el diseño espacial en una zona como Riba-roja y alrededores llena de urbanizaciones con jardín y terraza.",
-      "como_empezar": [
-       "Semana 1: Crea una plantilla de dossier tipo 'Guía de Transformación de Terraza' en Canva con renders sencillos o moodboards de mobiliario de exterior y vegetación autóctona.",
-       "Semana 2: Realiza el proyecto piloto gratis para la terraza de un amigo o tu propia casa para tener el caso de 'antes y después'.",
-       "Semana 3: Contacta con 5 inmobiliarias que gestionen chalés en Riba-roja, l'Eliana y Bétera ofreciéndoles el pack como servicio extra para acelerar sus ventas.",
-       "Semana 4: Publica fotos y carruseles del antes y después en LinkedIn e Instagram y presupuesta tus dos primeros encargos."
-      ],
-      "coste_inicial": "50 € - 90 € (dominio web sencillo o portafolio digital, suscripción a herramienta de diseño visual e impresiones de dossiers muestra).",
-      "herramientas": [
-       "Canva o SketchUp para tableros de inspiración y planos de distribución",
-       "Cámara de smartphone para fotos de inspección",
-       "Perfil profesional en LinkedIn e Instagram",
-       "Google Drive para entrega de dossiers descargables"
-      ],
-      "precio": "180 € a 250 € por proyecto de estilismo digital (moodboard, plano de distribución, gama cromática y lista de compra con enlaces directos); 390 € si incluye montaje presencial con el cliente.",
-      "primeras_clientas": [
-       "Agentes inmobiliarios independientes de Camp de Túria que tienen chalés estancados a la venta por exteriores descuidados.",
-       "Particulares que acaban de comprar un adosado o chalé y no saben cómo amueblar el exterior.",
-       "Grupos de Facebook y comunidades vecinales de urbanizaciones de Riba-roja (ej. Santa Rosa, Els Pous, La Reva)."
-      ],
-      "ingresos_posibles": "Estimación prudente: 600 € a 1.500 €/mes realizando entre 3 y 6 asesorías al mes sin coste de materiales propios.",
-      "horas_semana": "8 a 15 horas semanales.",
-      "tramites": [
-       "Alta en censo de Hacienda (epígrafe de diseñadores o consultoría de interiores) y RETA con Tarifa Plana o Cuota Cero autonómica.",
-       "Factura con 21% de IVA y retención de IRPF habitual si se factura a empresas o agencias.",
-       "Contrato estándar de prestación de servicios de asesoría de diseño (sin intervención en estructuras portantes para no requerir visado técnico de obra)."
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Clientes particulares que soliciten reformas de albañilería que exceden la consultoría puramente decorativa.",
-       "Estacionalidad con mayor demanda en primavera y verano que en invierno.",
-       "Dificultad inicial de que los agentes inmobiliarios entiendan el retorno de inversión del estilismo exterior."
-      ],
-      "confianza": "alta",
-      "temas": [
-       "inmobiliaria",
-       "diseño",
-       "arte"
       ]
      }
     ]
