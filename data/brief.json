@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-27T13:08:40Z",
- "checkedAt": "2026-12-27T13:56:21Z",
- "attemptedAt": "2026-12-27T13:56:21Z",
+ "checkedAt": "2026-12-27T16:01:42Z",
+ "attemptedAt": "2026-12-27T16:01:42Z",
  "spend": {
   "date": "2026-12-27",
   "usd": 0.0
@@ -212,22 +212,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-27T13:08:40Z",
-    "checkedAt": "2026-12-27T13:08:40Z",
+    "checkedAt": "2026-12-27T16:01:42Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "Se han descartado ideas que requerían stock de alto coste o locales comerciales, priorizando la creación de productos artesanales de autor y servicios digitales desde el hogar.",
+    "nota": "He descartado ideas de productos físicos con stock grande por tu capital limitado, priorizando servicios digitales y de bajo riesgo operativo.",
     "oportunidades_locales": [
      {
       "titulo": "Summit Emprende CV",
@@ -240,7 +240,7 @@
      {
       "id": "c817767ed",
       "fecha": "2026-12-27T13:08:40Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Agencia micro-digital de maquetación y rediseño de 'Dossieres Inmobiliarios' interactivamente artísticos",
       "gancho": "Transforma fichas de inmuebles aburridas en revistas digitales e interactivas que ayudan a captar compradores e inversores exigentes.",
       "que_es": "Ofrece a pequeñas agencias inmobiliarias independientes el servicio de adaptar la información y fotografías de sus inmuebles captados a dossiers visuales elegantes en formato PDF o revista digital interactiva (flipbook), diferenciando su marca sin que ellos pierdan tiempo maquetando.",
@@ -2562,6 +2562,25 @@
    "descartados_por_validacion": 1
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 63,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 21,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
