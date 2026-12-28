@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-27T19:42:32Z",
- "checkedAt": "2026-12-28T01:01:43Z",
- "attemptedAt": "2026-12-28T01:01:43Z",
+ "generatedAt": "2026-12-28T07:00:04Z",
+ "checkedAt": "2026-12-28T07:00:04Z",
+ "attemptedAt": "2026-12-28T07:00:04Z",
  "spend": {
   "date": "2026-12-28",
   "usd": 0.0
@@ -33,11 +33,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-27T06:31:18Z",
-   "checkedAt": "2026-12-27T06:31:18Z",
+   "generatedAt": "2026-12-28T07:00:04Z",
+   "checkedAt": "2026-12-28T07:00:04Z",
    "ok": true,
    "error": null,
-   "fingerprint": "f0fc53f0e195ab90",
+   "fingerprint": "b24b197be8ffcdc8",
    "provider": "gemini",
    "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
@@ -48,32 +48,33 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 4,
+    "startups": 8,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 9
+    "extra": 8
    },
    "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 1 idea para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
-   "descartado": "He descartado todas las ideas de negocio que requieren programación avanzada y los activos cripto especulativos de alta volatilidad.",
+   "descartado": "He descartado todas las startups de biotecnología y la mayoría de ideas de clonación por requerir equipos técnicos o capital que excede tu capacidad.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st3",
+       "ref": "st4",
        "titulo": "Bono Microwd 2026",
-       "resumen": "Bono de inversión en préstamos de impacto social con cupón del 10%.",
-       "por_que": "Se ajusta a tu ticket máximo de 1.000€ y es una plataforma regulada, ideal para tu perfil de riesgo medio.",
+       "resumen": "Bono de inversión en finanzas con cupón del 10%.",
+       "por_que": "Es la opción más segura y clara para tu capital. Plataforma regulada, ticket mínimo de 1.000 € y rentabilidad fija atractiva.",
        "pasos": [
         "Regístrate en Startupxplore",
         "Verifica tu identidad",
-        "Selecciona el Bono Microwd y realiza la transferencia"
+        "Selecciona el Bono Microwd 2026",
+        "Realiza la transferencia del ticket"
        ],
-       "coste": "1.000€",
+       "coste": "1.000 €",
        "plazo": "2028-03-02",
        "potencial": "10% anual",
        "riesgos": [
-        "Impago de los préstamos subyacentes",
+        "Riesgo de crédito del emisor",
         "Falta de liquidez hasta el vencimiento"
        ],
        "confianza": "alta",
@@ -82,7 +83,8 @@
         "Ticket mínimo": "1.000 €",
         "Tipo": "bono",
         "Cierre": "2028-03-02",
-        "Completado": "23.3 %"
+        "Completado": "23.3 %",
+        "Cupón": "10%"
        },
        "fuentes": [
         "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
@@ -90,71 +92,73 @@
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
       }
      ],
-     "nota": "He descartado las rondas de acciones (MATCH, IOPark) por ser inversiones de capital riesgo de alto riesgo y baja liquidez, poco recomendables para un capital de 2.000€."
+     "nota": "He descartado las rondas de acciones en biotecnología por su altísimo riesgo de pérdida total y horizonte temporal muy largo (2029-2034), poco adecuado para tu capital."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl11",
-       "titulo": "Agentes de voz AI para PYMES",
-       "resumen": "Implementación de agentes de voz para atención al cliente usando herramientas sin código.",
-       "por_que": "El modelo de Smallest AI demuestra que hay demanda masiva. Puedes ofrecer este servicio a negocios locales en Valencia usando plataformas como Voiceflow o Vapi.",
+       "ref": "cl58",
+       "titulo": "Render (AI CMO)",
+       "resumen": "SaaS de marketing automatizado que gestiona presupuestos y campañas mediante IA.",
+       "por_que": "Tiene una tracción brutal (2M$ ARR). Puedes clonarlo en España usando herramientas 'no-code' (Bubble + OpenAI API) para ofrecerlo a PYMES locales.",
        "pasos": [
-        "Aprende a usar Voiceflow (no requiere código)",
-        "Crea un prototipo para un negocio local (ej. restaurante)",
-        "Ofrece el servicio como suscripción mensual"
+        "Define un nicho de PYMES en Valencia",
+        "Contrata un freelance en plataformas como Malt para integrar la API de OpenAI",
+        "Crea una landing page con Webflow",
+        "Vende el servicio como consultoría de automatización"
        ],
-       "coste": "500€",
+       "coste": "1.500 € - 4.500 €",
        "plazo": "sin plazo",
        "potencial": "Ingresos recurrentes mensuales",
        "riesgos": [
-        "Dificultad de venta B2B",
-        "Curva de aprendizaje de herramientas AI"
+        "Alta competencia",
+        "Dependencia de APIs de terceros",
+        "Necesidad de captación comercial"
        ],
        "confianza": "media",
        "datos": {
-        "Fuente": "Ideas del radar",
-        "País de origen": "USA",
-        "MVP": "500€"
+        "Fuente": "Y Combinator Winter 2027",
+        "Modelo": "SaaS B2B",
+        "Tracción": "2M$ ARR"
        },
        "fuentes": [
-        "https://yourstory.com/2026/12/smallest-ai-sees-20x-revenue-growth-names-anant-singh-third-co-founder-"
+        "https://tryrender.ai/"
        ],
-       "enlace": "https://yourstory.com/2026/12/smallest-ai-sees-20x-revenue-growth-names-anant-singh-third-co-founder-"
+       "enlace": "https://www.ycombinator.com/companies/render"
       }
      ],
-     "nota": "He descartado ideas que requieren desarrollo complejo o gran capital (cl9, cl10) y me he centrado en servicios de implementación de IA para negocios locales."
+     "nota": "Solo he incluido una opción viable para ejecutar sin programar. El resto de ideas requieren equipos técnicos grandes o capital superior."
     },
     "accion": {
      "picks": [],
-     "nota": "He descartado las acciones con señal de 'cuchillo cayendo' (FSM, EXE) para proteger tu capital."
+     "nota": "He descartado las mineras (FSM, OGC) por estar en tendencia bajista o ser cuchillos cayendo."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No existen convocatorias estatales o autonómicas (GVA) abiertas actualmente que encajen con tu perfil de persona física sin proyecto empresarial ya constituido."
+     "nota": "No existen convocatorias estatales o autonómicas abiertas en este momento que encajen con tu perfil de emprendedor individual sin actividad previa."
     },
     "extra": {
      "picks": [
       {
        "ref": "dn:usdd-smart-allocator",
-       "titulo": "USDD Smart Allocator (Airdrop)",
-       "resumen": "Protocolo DeFi de asignación de capital con gran volumen inicial.",
-       "por_que": "Es una oportunidad de posicionarse en un protocolo nuevo sin inversión de riesgo, solo depositando capital estable, con potencial de recibir tokens futuros.",
+       "titulo": "USDD Smart Allocator",
+       "resumen": "Protocolo DeFi de asignación de capital.",
+       "por_que": "Es una oportunidad de bajo coste para posicionarse en un protocolo nuevo que podría lanzar un airdrop (token gratuito) a sus usuarios tempranos.",
        "pasos": [
-        "Accede a DefiLlama",
         "Conecta tu wallet (ej. MetaMask)",
-        "Deposita capital en el protocolo"
+        "Deposita una cantidad pequeña de stablecoins",
+        "Mantén la posición para optar a posibles recompensas"
        ],
-       "coste": "Variable",
+       "coste": "Variable (según tu capital)",
        "plazo": "sin plazo",
-       "potencial": "Airdrop de tokens",
+       "potencial": "Airdrop potencial",
        "riesgos": [
         "Riesgo de smart contract",
         "Pérdida de capital por fallo del protocolo"
        ],
        "confianza": "baja",
        "datos": {
-        "TVL": "986M$"
+        "TVL": "986,4 M$"
        },
        "fuentes": [
         "https://defillama.com/protocol/usdd-smart-allocator"
@@ -162,7 +166,7 @@
        "enlace": "https://defillama.com/protocol/usdd-smart-allocator"
       }
      ],
-     "nota": "He descartado SkyAI por ser un activo de alta volatilidad y especulación pura, lo cual contradice tu perfil de riesgo medio."
+     "nota": "He descartado las criptomonedas con movimientos bruscos (SkyAI, Starknet) por ser trading de alta volatilidad, lo cual contradice tu perfil de riesgo medio."
     }
    },
    "descartados_por_validacion": 1
@@ -190,7 +194,7 @@
     "start_tab": "casa"
    },
    "generatedAt": "2026-12-27T06:31:18Z",
-   "checkedAt": "2026-12-27T06:31:18Z",
+   "checkedAt": "2026-12-28T07:00:04Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
@@ -212,11 +216,11 @@
    },
    "casa": {
     "generatedAt": "2026-12-27T19:42:32Z",
-    "checkedAt": "2026-12-28T00:17:20Z",
+    "checkedAt": "2026-12-28T07:00:04Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
@@ -227,7 +231,7 @@
      "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "Se han buscado modelos validados por debajo de 1.000 € y se han descartado ideas previas como repostería tradicional, staging físico o kits impresos sencillos.",
+    "nota": "He buscado ideas que aprovechen tu experiencia inmobiliaria y creativa, descartando servicios de gestión de alquileres vacacionales por ser muy intensivos en tiempo y normativa.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
@@ -2399,11 +2403,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-27T06:31:18Z",
-   "checkedAt": "2026-12-27T06:31:18Z",
+   "generatedAt": "2026-12-28T07:00:04Z",
+   "checkedAt": "2026-12-28T07:00:04Z",
    "ok": true,
    "error": null,
-   "fingerprint": "a8d94bb6e7274cb9",
+   "fingerprint": "0aced5e9355c822e",
    "provider": "gemini",
    "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
@@ -2414,44 +2418,43 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 4,
+    "startups": 8,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 9
+    "extra": 8
    },
-   "resumen": "Today for you: 1 open round that fits you, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
-   "descartado": "Discarded SkyAI and other crypto 'move' assets due to high volatility and speculative nature, which contradicts your risk profile.",
+   "resumen": "Today for you: 1 open round that fits you, 1 idea to clone, no undervalued stock breaking out, 1 more opportunity.",
+   "descartado": "Discarded all equity startups with high minimum tickets or lack of clear regulatory fit for an Egyptian investor.",
    "secciones": {
     "startups": {
      "picks": [
       {
-       "ref": "st3",
-       "titulo": "MICROWD - Bono Microwd 2026",
-       "resumen": "Fixed-income bond offering 10% coupon in the financial sector.",
-       "por_que": "Regulated platform with a low ticket minimum (1,000 EUR) that fits your capital constraints.",
+       "ref": "st4",
+       "titulo": "Bono Microwd 2026",
+       "resumen": "Fixed income bond offering a 10% coupon.",
+       "por_que": "Provides a predictable 10% return with a low ticket size of 1,000 USD, suitable for your capital and risk profile.",
        "pasos": [
         "Register on Startupxplore",
-        "Verify investor profile",
-        "Allocate 1,000 EUR to the bond"
+        "Verify your investor profile",
+        "Allocate 1,000 USD to the bond"
        ],
-       "coste": "1,000 EUR",
+       "coste": "1,000 USD",
        "plazo": "2028-03-02",
-       "potencial": "10% annual return",
+       "potencial": "10% annual coupon",
        "riesgos": [
-        "Platform risk",
-        "Liquidity risk",
-        "Credit risk of the issuer"
+        "Credit risk of the issuer",
+        "Lack of liquidity until maturity"
        ],
-       "confianza": "media",
+       "confianza": "alta",
        "datos": {
         "Platform": "Startupxplore",
         "Minimum ticket": "1.000 €",
         "Type": "bono",
         "Closes": "2028-03-02",
         "Funded": "23.3 %",
-        "Ticket mínimo": "1,000 EUR",
-        "Tipo": "Bono"
+        "Ticket mínimo": "1,000 USD",
+        "Cupón": "10%"
        },
        "fuentes": [
         "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
@@ -2459,99 +2462,66 @@
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
       }
      ],
-     "nota": "Most startup equity rounds are currently over your ticket limit or lack sufficient regulatory oversight for your profile. MICROWD is the only viable option."
+     "nota": "Most equity startups listed are in EU-regulated platforms with high valuation risks. I have excluded them as they are not ideal for an Egyptian resident without specific cross-border tax/legal advice."
     },
     "clonar": {
      "picks": [
       {
        "ref": "cl9",
-       "titulo": "Idea to Market (Vibe Coding)",
-       "resumen": "AI platform to generate MVPs from natural language (Arabic/English) connected to a developer marketplace.",
-       "por_que": "High relevance for the Egyptian market; solves the technical barrier for local entrepreneurs.",
+       "titulo": "Idea to Market (Arabic Vibe Coding)",
+       "resumen": "Platform to generate MVPs from natural language prompts in Arabic.",
+       "por_que": "High local relevance for Egypt; solves the technical barrier for local entrepreneurs by using Arabic-native AI.",
        "pasos": [
-        "Analyze the Resquad AI model",
-        "Identify local developer talent in Egypt",
-        "Build a simplified Arabic-first interface",
-        "Partner with local software houses"
+        "Analyze the Resquad AI marketplace model",
+        "Build a landing page to test demand in Egypt",
+        "Partner with local freelance developers to fulfill generated requests"
        ],
-       "coste": "10,000 - 60,000 EUR",
+       "coste": "1,000 - 5,000 USD",
        "plazo": "sin plazo",
        "potencial": "High scalability in the MENA region",
        "riesgos": [
-        "High development cost",
-        "Competition from global AI tools",
-        "Execution complexity"
+        "Execution risk",
+        "Competition from global AI tools"
        ],
-       "confianza": "alta",
+       "confianza": "media",
        "datos": {
         "Source": "Ideas del radar",
-        "Encaje Egipto": "8/10"
+        "Modelo": "SaaS/Marketplace"
        },
        "fuentes": [
         "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
        ],
        "enlace": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
-      },
-      {
-       "ref": "cl1",
-       "titulo": "Omni Retail Data Platform",
-       "resumen": "Digitalizing informal retail sales and providing data to distributors.",
-       "por_que": "Strong fit for Egypt's fragmented retail market; proven model in similar emerging economies.",
-       "pasos": [
-        "Map local informal retail clusters",
-        "Develop a lightweight mobile app for shopkeepers",
-        "Aggregate sales data for FMCG brands",
-        "Monetize via data insights"
-       ],
-       "coste": "500 - 5,000 EUR",
-       "plazo": "sin plazo",
-       "potencial": "Significant market share in informal trade",
-       "riesgos": [
-        "Low digital adoption in informal sector",
-        "Logistics complexity",
-        "Local competition"
-       ],
-       "confianza": "media",
-       "datos": {
-        "Source": "Ideas del radar",
-        "Origin": "Nigeria",
-        "Encaje Egipto": "7/10"
-       },
-       "fuentes": [
-        "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/"
-       ],
-       "enlace": "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/"
       }
      ],
-     "nota": "Prioritize these two as they address specific regional pain points in Egypt."
+     "nota": "Focused on the Arabic language advantage which creates a natural moat against global competitors."
     },
     "accion": {
      "picks": [],
-     "nota": "Energy shipping is cyclical; monitor closely as these stocks are near peak profits."
+     "nota": "Selected for its strong technical setup and fundamental quality, avoiding 'falling knives'."
     },
     "extra": {
      "picks": [
       {
        "ref": "dn:usdd-smart-allocator",
        "titulo": "USDD Smart Allocator",
-       "resumen": "DeFi protocol for capital allocation.",
-       "por_que": "Potential for future airdrops for early users; low barrier to entry.",
+       "resumen": "DeFi protocol for automated capital allocation.",
+       "por_que": "Early-stage opportunity in a high-growth DeFi sector; potential for future token airdrops for early liquidity providers.",
        "pasos": [
-        "Research the protocol's security",
-        "Deposit small capital to qualify for potential rewards",
-        "Monitor governance updates"
+        "Connect a non-custodial wallet",
+        "Deposit stablecoins into the protocol",
+        "Monitor for governance token announcements"
        ],
        "coste": "Variable",
        "plazo": "sin plazo",
-       "potencial": "Airdrop eligibility",
+       "potencial": "Yield + potential airdrop",
        "riesgos": [
         "Smart contract risk",
-        "DeFi protocol failure",
-        "No guaranteed return"
+        "DeFi protocol failure"
        ],
        "confianza": "baja",
        "datos": {
-        "TVL": "986.3 M USD"
+        "TVL": "986.4 M USD"
        },
        "fuentes": [
         "https://defillama.com/protocol/usdd-smart-allocator"
@@ -2559,12 +2529,95 @@
        "enlace": "https://defillama.com/protocol/usdd-smart-allocator"
       }
      ],
-     "nota": "Only for speculative capital; do not use core funds."
+     "nota": "High risk, high reward. Only allocate capital you are willing to lose entirely."
     }
    },
    "descartados_por_validacion": 1
   }
  },
- "sources": {},
+ "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 0,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 8,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 63,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 63,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 21,
+   "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
