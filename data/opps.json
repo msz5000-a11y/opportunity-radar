@@ -9380,6 +9380,401 @@
   ]
  },
  {
+  "name": "Sipay",
+  "category": "startups",
+  "subcategory": "fintech",
+  "kind": "pasiva",
+  "description": "Fintech española que procesa más de 15.000 millones de euros en pagos (2026) y ha crecido más del 20 % interanual. Ha adquirido Sipos, integrado Bizum Pay y participará en el piloto del euro digital en 2027.",
+  "officialUrl": "https://www.sipay.es",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Ofrece soluciones de pago a comercios españoles, con más de 1.000 clientes activos.",
+  "costs": {
+   "minEntry": null,
+   "extra": null,
+   "extraNotes": "No hay inversión directa disponible para usuarios; la información es informativa.",
+   "recommended": null,
+   "max": null
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "No aplica (no hay mecanismo de salida para inversores).",
+  "horizon": "medio plazo (piloto euro digital 2027)",
+  "deadline": null,
+  "potential": "Alto crecimiento orgánico en volumen de pagos y expansión de servicios (Bizum, euro digital).",
+  "difficulty": "baja",
+  "timeNeeded": "Seguimiento periódico de noticias y comunicados de Sipay.",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Integración de Bizum Pay y participación en piloto del euro digital",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 8.0,
+    "why": "Crecimiento >20 % YoY y 15.000 M€ procesados en 2026 · Verificador: Crecimiento >20% YoY y 15.000 M€ procesados en 2026",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 7.0,
+    "why": "Mercado de pagos amplio en España, pero con alta competencia",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 6.0,
+    "why": "Fundador José Luis Nevado, equipo no detallado públicamente · Verificador: Fundador José Luis Nevado, equipo directivo consolidado",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 5.0,
+    "why": "No se reportan rondas de financiación recientes · Verificador: No se reportan rondas de inversión pública recientes para inversores externos",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 6.0,
+    "why": "Más de 1.000 clientes activos · Verificador: Más de 1.000 clientes activos confirmados",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 7.0,
+    "why": "Incremento del 21,4 % en clientes activos y 19,3 % en terminales · Verificador: Incremento del 21,4% en clientes activos y 19,3% en terminales",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Sector de pagos altamente competido · Verificador: Sector de pagos altamente competido (Stripe, Adyen, bancos tradicionales)",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 6.0,
+    "why": "Integraciones tecnológicas (Bizum, euro digital) con riesgos moderados · Verificador: Integraciones complejas (Bizum, euro digital) con riesgos operativos moderados",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "Cifras de pagos procesados, no de facturación; falta de datos financieros · Verificador: Cifras de pagos procesados no equivalen a ingresos netos",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 9.0,
+    "why": "Operaciones ya consolidadas en territorio español · Verificador: Operaciones plenamente consolidadas en territorio español",
+    "evidence": true
+   },
+   "salida": {
+    "v": 4.0,
+    "why": "No existe vía clara de salida para inversores externos · Verificador: No existe vía de salida para inversores externos al ser una empresa privada sin oferta pública",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "sin_inversion_directa",
+    "severity": "alta",
+    "detail": "No se ofrece participación accionarial ni token para inversores particulares."
+   },
+   {
+    "code": "crecimiento_pagos_no_facturacion",
+    "severity": "media",
+    "detail": "Los 15.000 M€ son pagos procesados, no ingresos de la empresa."
+   },
+   {
+    "code": "sin_inversion_directa",
+    "severity": "alta",
+    "detail": "No se ofrece participación accionarial ni token para inversores particulares."
+   },
+   {
+    "code": "crecimiento_pagos_no_facturacion",
+    "severity": "media",
+    "detail": "Los 15.000 M€ son pagos procesados, no ingresos de la empresa."
+   }
+  ],
+  "distrust": [
+   "Cifras basadas en volumen de pagos, no en ingresos netos",
+   "Dependencia de regulaciones del Banco de España para el piloto del euro digital"
+  ],
+  "whyInteresting": [
+   "Crecimiento sostenido en volumen de pagos",
+   "Integración de Bizum, una herramienta muy usada en España",
+   "Participación anticipada en el piloto del euro digital, posible ventaja competitiva"
+  ],
+  "howToParticipate": [
+   "1. Seguir los comunicados oficiales de Sipay y de Uinku Payments.",
+   "2. Evaluar oportunidades de empleo o colaboración comercial si se dispone de un negocio propio.",
+   "3. Utilizar los servicios de Sipay para optimizar pagos en su empresa."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [
+   "Incremento del número de operaciones (+22,6 % YoY)",
+   "Adquisición completa de Sipos",
+   "Acuerdo con KPMG para el piloto del euro digital"
+  ],
+  "signals": {
+   "growthPaymentsPct": 20.0
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "autorizada",
+   "notes": "Uinku Payments (filial de Sipay) figura en el registro de Entidades de Pago del Banco de España. No hay advertencias de la CNMV contra Sipay.",
+   "sources": [
+    "https://www.bde.es/wbe/es/para-el-ciudadano/servicios/registros-de-entidades/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/startups/sipay-supera-los-15-000-millones-de-euros-en-pagos-procesados-y-crece-mas-de-un-20-en-2026/"
+   },
+   {
+    "title": "Banco de España - Registro de Entidades de Pago",
+    "url": "https://www.bde.es"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La información sobre la actividad operativa de Sipay y su participación en el piloto del euro digital a través de Uinku Payments es coherente con los registros públicos y la información sectorial. Se confirma que no es una oportunidad de inversión directa para particulares.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-28",
+  "id": "web-sipay-es",
+  "isNew": true,
+  "score": 56,
+  "rawScore": 61.3,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "sin_inversion_directa",
+    "severity": "alta",
+    "detail": "No se ofrece participación accionarial ni token para inversores particulares."
+   },
+   {
+    "code": "crecimiento_pagos_no_facturacion",
+    "severity": "media",
+    "detail": "Los 15.000 M€ son pagos procesados, no ingresos de la empresa."
+   }
+  ],
+  "evidenced": 10,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Integración de Bizum Pay y participación en piloto del euro digital",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 8.0,
+    "points": 9.6,
+    "why": "Crecimiento >20 % YoY y 15.000 M€ procesados en 2026 · Verificador: Crecimiento >20% YoY y 15.000 M€ procesados en 2026",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Mercado de pagos amplio en España, pero con alta competencia",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 6.0,
+    "points": 6.0,
+    "why": "Fundador José Luis Nevado, equipo no detallado públicamente · Verificador: Fundador José Luis Nevado, equipo directivo consolidado",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se reportan rondas de financiación recientes · Verificador: No se reportan rondas de inversión pública recientes para inversores externos",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 6.0,
+    "points": 4.2,
+    "why": "Más de 1.000 clientes activos · Verificador: Más de 1.000 clientes activos confirmados",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 7.0,
+    "points": 6.3,
+    "why": "Incremento del 21,4 % en clientes activos y 19,3 % en terminales · Verificador: Incremento del 21,4% en clientes activos y 19,3% en terminales",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.0,
+    "points": 2.5,
+    "why": "Sector de pagos altamente competido · Verificador: Sector de pagos altamente competido (Stripe, Adyen, bancos tradicionales)",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Integraciones tecnológicas (Bizum, euro digital) con riesgos moderados · Verificador: Integraciones complejas (Bizum, euro digital) con riesgos operativos moderados",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 5.0,
+    "points": 5.0,
+    "why": "Cifras de pagos procesados, no de facturación; falta de datos financieros · Verificador: Cifras de pagos procesados no equivalen a ingresos netos",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 9.0,
+    "points": 7.2,
+    "why": "Operaciones ya consolidadas en territorio español · Verificador: Operaciones plenamente consolidadas en territorio español",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No existe vía clara de salida para inversores externos · Verificador: No existe vía de salida para inversores externos al ser una empresa privada sin oferta pública",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-28T11:55:33Z",
+    "growthPaymentsPct": 20.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Sipay\nCATEGORÍA: startups · fintech\nFECHA DE DESCUBRIMIENTO: 2026-12-28\nWEB OFICIAL: https://www.sipay.es\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Alto crecimiento orgánico en volumen de pagos y expansión de servicios (Bizum, euro digital).\nPUNTUACIÓN: 56/100 · Especulativa\nRIESGO: medio\nPLAZO: medio plazo (piloto euro digital 2027)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Crecimiento sostenido en volumen de pagos; Integración de Bizum, una herramienta muy usada en España; Participación anticipada en el piloto del euro digital, posible ventaja competitiva\nMOTIVOS PARA DESCONFIAR: No se ofrece participación accionarial ni token para inversores particulares.; Los 15.000 M€ son pagos procesados, no ingresos de la empresa.; Cifras basadas en volumen de pagos, no en ingresos netos; Dependencia de regulaciones del Banco de España para el piloto del euro digital\nCÓMO PARTICIPAR: 1. Seguir los comunicados oficiales de Sipay y de Uinku Payments.; 2. Evaluar oportunidades de empleo o colaboración comercial si se dispone de un negocio propio.; 3. Utilizar los servicios de Sipay para optimizar pagos en su empresa.\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/startups/sipay-supera-los-15-000-millones-de-euros-en-pagos-procesados-y-crece-mas-de-un-20-en-2026/ | https://www.bde.es",
+  "firstSeenAt": "2026-12-28T11:55:33Z",
+  "lastSeenAt": "2026-12-28T11:55:33Z",
+  "runId": "run-20261228-1155",
+  "aliases": [
+   "news-elreferente-es-startups-sipay-supera-los-15-000-millones-de-euros-en-pagos-procesados"
+  ]
+ },
+ {
   "name": "Lampsy",
   "category": "startups",
   "subcategory": "healthtech|ia|medical_devices",
@@ -22551,6 +22946,386 @@
   "runId": "run-20261126-1706",
   "aliases": [
    "news-elreferente-es-ecosistema-la-inversion-en-id-supera-por-primera-vez-los-25-000-millon"
+  ]
+ },
+ {
+  "name": "INGECID",
+  "category": "startups",
+  "subcategory": "Ingeniería y Tecnología Avanzada",
+  "kind": "pasiva",
+  "description": "Empresa de ingeniería cántabra especializada en energía, industria e infraestructuras críticas. Desarrollan soluciones propias de cálculo y plataformas digitales para sectores de alta exigencia técnica como el nuclear y renovables.",
+  "officialUrl": "https://ingecid.com/",
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Empresa con sede en Cantabria, operando a nivel nacional e internacional.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No es una oportunidad de inversión abierta al público minorista; es una empresa privada consolidada.",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "nula",
+  "exitNotes": "Al ser una empresa privada sin rondas de inversión externas mencionadas, no existe un mercado secundario para inversores minoristas.",
+  "horizon": "largo plazo",
+  "deadline": null,
+  "potential": "Crecimiento sostenido basado en contratos de ingeniería técnica y desarrollo de I+D.",
+  "difficulty": "alta",
+  "timeNeeded": "no aplica",
+  "subscores": {
+   "novedad": {
+    "v": 6.0,
+    "why": "Desarrollo de herramientas propias de cálculo y digitalización en ingeniería.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 7.0,
+    "why": "Posicionamiento en sectores críticos (nuclear, renovables) con alta barrera de entrada.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 8.0,
+    "why": "Alta demanda de ingeniería especializada en infraestructuras críticas.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 9.0,
+    "why": "Liderazgo técnico con doctorado y trayectoria consolidada desde 2012.",
+    "evidence": true
+   },
+   "financiacion": {
+    "v": 8.0,
+    "why": "Crecimiento orgánico sin inversores externos, apoyado por SODERCAN.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 2.0,
+    "why": "No es un proyecto orientado a comunidad, sino a clientes industriales.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 7.0,
+    "why": "Operan en proyectos de alta complejidad y relevancia nacional.",
+    "evidence": true
+   },
+   "competencia": {
+    "v": 6.0,
+    "why": "Compiten en un sector de ingeniería técnica con jugadores establecidos.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.0,
+    "why": "Alta capacidad técnica demostrada en proyectos críticos.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 7.0,
+    "why": "Crecimiento sostenido y autofinanciado reduce riesgo de quiebra por deuda.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 10.0,
+    "why": "Empresa española consolidada.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 2.0,
+    "why": "No hay mecanismos de salida para inversores minoristas.",
+    "evidence": true
+   }
+  },
+  "redFlags": [
+   {
+    "code": "no_investment_opportunity",
+    "severity": "alta",
+    "detail": "La empresa no busca capital minorista ni tiene instrumentos financieros disponibles para el usuario."
+   },
+   {
+    "code": "no_investment_opportunity",
+    "severity": "alta",
+    "detail": "La empresa no busca capital minorista ni tiene instrumentos financieros disponibles para el usuario."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información básica sobre INGECID (actividad, origen, equipo) está confirmada por la entrevista en El Referente y el sitio web oficial. Sin embargo, algunos datos de financiación (apoyo de SODERCAN) y de mercado no aparecen en fuentes verificables, lo que genera incertidumbre sobre la exactitud completa de la ficha."
+   }
+  ],
+  "distrust": [
+   "Falta de transparencia en estados financieros públicos al ser empresa privada."
+  ],
+  "whyInteresting": [
+   "Ejemplo de éxito de ingeniería española con crecimiento orgánico y enfoque en I+D propia."
+  ],
+  "howToParticipate": [
+   "No es posible participar como inversor minorista."
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "Inversión no disponible"
+  ],
+  "earlySignals": [
+   "Crecimiento sostenido desde 2012",
+   "Colaboración con SODERCAN"
+  ],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "INGECID es una empresa privada de ingeniería sin oferta pública de valores; no está sujeta a supervisión de la CNMV ni a registro MiCA/ESMA.",
+   "sources": [
+    "https://elreferente.es/entrevistas/ingecid-empresa-de-ingenieria-y-tecnologia-avanzada/",
+    "https://ingecid.com/"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/entrevistas/ingecid-empresa-de-ingenieria-y-tecnologia-avanzada/"
+   },
+   {
+    "title": "Sitio web oficial de INGECID",
+    "url": "https://ingecid.com/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "gemini:gemini-3.1-flash-lite",
+   "verifier": "groq:openai/gpt-oss-120b"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La información básica sobre INGECID (actividad, origen, equipo) está confirmada por la entrevista en El Referente y el sitio web oficial. Sin embargo, algunos datos de financiación (apoyo de SODERCAN) y de mercado no aparecen en fuentes verificables, lo que genera incertidumbre sobre la exactitud completa de la ficha.",
+   "model": "groq:openai/gpt-oss-120b",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-28",
+  "id": "web-ingecid-com",
+  "isNew": true,
+  "score": 45,
+  "rawScore": 54.9,
+  "tier": "especulativa",
+  "tierLabel": "Especulativa",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "no_investment_opportunity",
+    "severity": "alta",
+    "detail": "La empresa no busca capital minorista ni tiene instrumentos financieros disponibles para el usuario."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información básica sobre INGECID (actividad, origen, equipo) está confirmada por la entrevista en El Referente y el sitio web oficial. Sin embargo, algunos datos de financiación (apoyo de SODERCAN) y de mercado no aparecen en fuentes verificables, lo que genera incertidumbre sobre la exactitud completa de la ficha."
+   }
+  ],
+  "evidenced": 8,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 6.0,
+    "points": 4.8,
+    "why": "Desarrollo de herramientas propias de cálculo y digitalización en ingeniería.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 7.0,
+    "points": 8.4,
+    "why": "Posicionamiento en sectores críticos (nuclear, renovables) con alta barrera de entrada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Alta demanda de ingeniería especializada en infraestructuras críticas.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 9.0,
+    "points": 9.0,
+    "why": "Liderazgo técnico con doctorado y trayectoria consolidada desde 2012.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Crecimiento orgánico sin inversores externos, apoyado por SODERCAN.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "No es un proyecto orientado a comunidad, sino a clientes industriales.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 7.0,
+    "points": 6.3,
+    "why": "Operan en proyectos de alta complejidad y relevancia nacional.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Compiten en un sector de ingeniería técnica con jugadores establecidos.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.0,
+    "points": 6.4,
+    "why": "Alta capacidad técnica demostrada en proyectos críticos.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "Crecimiento sostenido y autofinanciado reduce riesgo de quiebra por deuda.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 10.0,
+    "points": 8.0,
+    "why": "Empresa española consolidada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "No hay mecanismos de salida para inversores minoristas.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: INGECID\nCATEGORÍA: startups · Ingeniería y Tecnología Avanzada\nFECHA DE DESCUBRIMIENTO: 2026-12-28\nWEB OFICIAL: https://ingecid.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Crecimiento sostenido basado en contratos de ingeniería técnica y desarrollo de I+D.\nPUNTUACIÓN: 45/100 · Especulativa\nRIESGO: medio\nPLAZO: largo plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Ejemplo de éxito de ingeniería española con crecimiento orgánico y enfoque en I+D propia.\nMOTIVOS PARA DESCONFIAR: La empresa no busca capital minorista ni tiene instrumentos financieros disponibles para el usuario.; El verificador tiene dudas: La información básica sobre INGECID (actividad, origen, equipo) está confirmada por la entrevista en El Referente y el sitio web oficial. Sin embargo, algunos datos de financiación (apoyo de SODERCAN) y de mercado no aparecen en fuentes verificables, lo que genera incertidumbre sobre la exactitud completa de la ficha.; Falta de transparencia en estados financieros públicos al ser empresa privada.\nCÓMO PARTICIPAR: No es posible participar como inversor minorista.\nQUÉ PODRÍA HACERME PERDER EL DINERO: Inversión no disponible\nFUENTES: https://elreferente.es/entrevistas/ingecid-empresa-de-ingenieria-y-tecnologia-avanzada/ | https://ingecid.com/",
+  "firstSeenAt": "2026-12-28T11:55:33Z",
+  "lastSeenAt": "2026-12-28T11:55:33Z",
+  "runId": "run-20261228-1155",
+  "aliases": [
+   "news-elreferente-es-entrevistas-ingecid-empresa-de-ingenieria-y-tecnologia-avanzada"
   ]
  },
  {
@@ -39929,420 +40704,6 @@
   ]
  },
  {
-  "name": "Franklin Templeton adds Hyperliquid’s HYPE to Crypto Index ETF",
-  "category": "cripto",
-  "subcategory": "etf",
-  "kind": "activa",
-  "description": "Franklin Templeton incorporará el token nativo HYPE de Hyperliquid al ETF Franklin Crypto Index (ticker EZPZ) a partir del 1 de dic.  La inclusión permite a inversores acceder al token mediante una inversión mínima en el fondo, sin necesidad de poseerlo directamente.",
-  "officialUrl": "https://www.franklintempleton.com/",
-  "participateUrl": null,
-  "country": "Estados Unidos",
-  "spainAvailability": "no",
-  "spainNotes": "El ETF cotiza en EE.UU.; los residentes españoles solo pueden acceder a través de brokers internacionales y podrían enfrentar restricciones regulatorias bajo MiCA.",
-  "costs": {
-   "minEntry": null,
-   "extra": null,
-   "extraNotes": "Comisiones de broker y posible coste de conversión de divisas.",
-   "recommended": null,
-   "max": null
-  },
-  "canLoseAll": false,
-  "liquidity": "alta",
-  "exitNotes": "Se puede vender el ETF en cualquier momento durante el horario de mercado del exchange donde cotiza.",
-  "horizon": "medio plazo",
-  "deadline": null,
-  "potential": "Exposición al crecimiento del token HYPE y al ecosistema Hyperliquid mediante un vehículo financiero regulado.",
-  "difficulty": "baja",
-  "timeNeeded": "Horas para abrir cuenta con broker que ofrezca ETFs estadounidenses y ejecutar la compra.",
-  "subscores": {
-   "novedad": {
-    "v": 7.0,
-    "why": "Primera inclusión de HYPE en un ETF tradicional · Verificador: Primera inclusión de HYPE en un ETF de Franklin Templeton",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 5.5,
-    "why": "Precio de HYPE $63.92 y TVL creciente indican upside potencial · Verificador: Depende de la volatilidad del token HYPE y el éxito del DEX Hyperliquid",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 5.0,
-    "why": "Productos US spot tracking HYPE acumulan $266.5 M AUM · Verificador: AUM de $266.5M en ETPs de HYPE reportados por Coinperps",
-    "evidence": true
-   },
-   "equipo": {
-    "v": 7.5,
-    "why": "Franklin Templeton es gestor de activos global con larga trayectoria; Hyperliquid es una L1 con DEX de futuros · Verificador: Franklin Templeton es una gestora de activos global consolidada",
-    "evidence": true
-   },
-   "financiacion": {
-    "v": 3.5,
-    "why": "No se dispone de datos públicos sobre financiación del proyecto HYPE · Verificador: No hay datos públicos de financiación externa de Hyperliquid",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 4.0,
-    "why": "No se citan métricas de comunidad de usuarios o desarrolladores de HYPE · Verificador: No se aportan métricas verificables de comunidad",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 6.0,
-    "why": "Tres ETPs US tracking HYPE lanzados desde mayo 2024; ahora incluido en ETF · Verificador: Crecimiento del TVL a $7.3B reportado por DefiLlama",
-    "evidence": true
-   },
-   "competencia": {
-    "v": 5.0,
-    "why": "Otros ETFs cripto existen pero ninguno incluye HYPE hasta ahora · Verificador: El ETF EZPZ es un producto específico de Franklin Templeton",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 6.5,
-    "why": "Token usado para fees y staking; buy‑back vincula demanda a actividad del exchange · Verificador: Dependencia de la seguridad del protocolo L1 Hyperliquid",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 6.0,
-    "why": "Volatilidad del token HYPE y posible restricción regulatoria en España · Verificador: Alta volatilidad del activo subyacente y riesgo de divisa/regulatorio",
-    "evidence": true
-   },
-   "entrada_espana": {
-    "v": 2.0,
-    "why": "Acceso indirecto vía brokers internacionales, sin claridad regulatoria local · Verificador: Los ETFs de EE.UU. no son comercializables para minoristas en España bajo normativa UCITS",
-    "evidence": false
-   },
-   "salida": {
-    "v": 8.0,
-    "why": "ETF cotiza en mercados líquidos, venta inmediata posible · Verificador: Alta liquidez en mercados secundarios estadounidenses",
-    "evidence": true
-   }
-  },
-  "redFlags": [
-   {
-    "code": "regulatory_risk",
-    "severity": "alta",
-    "detail": "Posibles limitaciones bajo la normativa MiCA para ETFs de cripto en España"
-   },
-   {
-    "code": "token_volatility",
-    "severity": "media",
-    "detail": "El precio de HYPE es altamente volátil"
-   },
-   {
-    "code": "regulatory_risk",
-    "severity": "critica",
-    "detail": "Los inversores minoristas en España no pueden comprar ETFs estadounidenses (no UCITS) directamente en brokers europeos debido a la normativa PRIIPs/UCITS."
-   },
-   {
-    "code": "token_volatility",
-    "severity": "alta",
-    "detail": "HYPE es un activo altamente volátil y el ETF traslada ese riesgo al inversor."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La información proviene de un medio de noticias cripto y reporta un filing ante la SEC, pero el acceso a ETFs estadounidenses para inversores minoristas en España está severamente restringido por la normativa UCITS (los ETFs de EE.UU. no suelen estar registrados para su comercialización en la UE)."
-   }
-  ],
-  "distrust": [
-   "Incertidumbre sobre la elegibilidad de inversores europeos para ETFs de cripto en EE.UU."
-  ],
-  "whyInteresting": [
-   "Acceso a HYPE sin necesidad de custodiar el token",
-   "Diversificación mediante un ETF regulado",
-   "Potencial upside del ecosistema Hyperliquid"
-  ],
-  "howToParticipate": [
-   "Abrir cuenta con broker que ofrezca ETFs estadounidenses",
-   "Verificar que el broker permita residentes españoles",
-   "Comprar acciones del ticker EZPZ en la bolsa correspondiente"
-  ],
-  "actionable": true,
-  "profitPath": "Comprar acciones del ETF EZPZ y beneficiarse de la apreciación del token HYPE dentro del fondo.",
-  "lossCauses": [
-   "Caída del precio de HYPE",
-   "Restricciones regulatorias que impidan la compra o venta del ETF en España",
-   "Delistado o cierre del ETF"
-  ],
-  "earlySignals": [
-   "Incorporación de HYPE al benchmark del ETF (1 dic)",
-   "TVL de Hyperliquid sube a $7.3 B",
-   "Ingresos mensuales de $80.3 M en la plataforma"
-  ],
-  "signals": {
-   "pulseScore": 55
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "no_autorizada",
-   "notes": "Los ETFs domiciliados en EE.UU. no cumplen con la directiva UCITS necesaria para ser comercializados a inversores minoristas en España.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · Cointelegraph",
-    "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-   },
-   {
-    "title": "Franklin Templeton Adds Hyperliquid’s HYPE to Crypto Index ETF",
-    "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf"
-   }
-  ],
-  "discoveredVia": "Pulso · Cointelegraph",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La información proviene de un medio de noticias cripto y reporta un filing ante la SEC, pero el acceso a ETFs estadounidenses para inversores minoristas en España está severamente restringido por la normativa UCITS (los ETFs de EE.UU. no suelen estar registrados para su comercialización en la UE).",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 100
-  },
-  "discoveredAt": "2026-11-28",
-  "id": "web-franklintempleton-com",
-  "isNew": true,
-  "score": 20,
-  "rawScore": 51.2,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)",
-   "Tope 20: riesgo crítico (regulatorio)"
-  ],
-  "critical": true,
-  "risk": "crítico",
-  "flags": [
-   {
-    "code": "regulatory_risk",
-    "severity": "alta",
-    "detail": "Posibles limitaciones bajo la normativa MiCA para ETFs de cripto en España"
-   },
-   {
-    "code": "token_volatility",
-    "severity": "media",
-    "detail": "El precio de HYPE es altamente volátil"
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La información proviene de un medio de noticias cripto y reporta un filing ante la SEC, pero el acceso a ETFs estadounidenses para inversores minoristas en España está severamente restringido por la normativa UCITS (los ETFs de EE.UU. no suelen estar registrados para su comercialización en la UE)."
-   },
-   {
-    "code": "regulatorio",
-    "severity": "critica",
-    "detail": "Los ETFs domiciliados en EE.UU. no cumplen con la directiva UCITS necesaria para ser comercializados a inversores minoristas en España."
-   }
-  ],
-  "evidenced": 7,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Primera inclusión de HYPE en un ETF tradicional · Verificador: Primera inclusión de HYPE en un ETF de Franklin Templeton",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 5.5,
-    "points": 6.6,
-    "why": "Precio de HYPE $63.92 y TVL creciente indican upside potencial · Verificador: Depende de la volatilidad del token HYPE y el éxito del DEX Hyperliquid",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 5.0,
-    "points": 4.0,
-    "why": "Productos US spot tracking HYPE acumulan $266.5 M AUM · Verificador: AUM de $266.5M en ETPs de HYPE reportados por Coinperps",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 7.5,
-    "points": 7.5,
-    "why": "Franklin Templeton es gestor de activos global con larga trayectoria; Hyperliquid es una L1 con DEX de futuros · Verificador: Franklin Templeton es una gestora de activos global consolidada",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "No se dispone de datos públicos sobre financiación del proyecto HYPE · Verificador: No hay datos públicos de financiación externa de Hyperliquid",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "No se citan métricas de comunidad de usuarios o desarrolladores de HYPE · Verificador: No se aportan métricas verificables de comunidad",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 6.0,
-    "points": 5.4,
-    "why": "Tres ETPs US tracking HYPE lanzados desde mayo 2024; ahora incluido en ETF · Verificador: Crecimiento del TVL a $7.3B reportado por DefiLlama",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Otros ETFs cripto existen pero ninguno incluye HYPE hasta ahora · Verificador: El ETF EZPZ es un producto específico de Franklin Templeton",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Token usado para fees y staking; buy‑back vincula demanda a actividad del exchange · Verificador: Dependencia de la seguridad del protocolo L1 Hyperliquid",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 6.0,
-    "points": 6.0,
-    "why": "Volatilidad del token HYPE y posible restricción regulatoria en España · Verificador: Alta volatilidad del activo subyacente y riesgo de divisa/regulatorio",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 2.0,
-    "points": 1.6,
-    "why": "Acceso indirecto vía brokers internacionales, sin claridad regulatoria local · Verificador: Los ETFs de EE.UU. no son comercializables para minoristas en España bajo normativa UCITS",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 8.0,
-    "points": 6.4,
-    "why": "ETF cotiza en mercados líquidos, venta inmediata posible · Verificador: Alta liquidez en mercados secundarios estadounidenses",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-28T08:06:10Z",
-    "pulseScore": 55.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": "Riesgo crítico: no se notifica como oportunidad"
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Franklin Templeton adds Hyperliquid’s HYPE to Crypto Index ETF\nCATEGORÍA: cripto · etf\nFECHA DE DESCUBRIMIENTO: 2026-11-28\nWEB OFICIAL: https://www.franklintempleton.com/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: Estados Unidos\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Exposición al crecimiento del token HYPE y al ecosistema Hyperliquid mediante un vehículo financiero regulado.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Acceso a HYPE sin necesidad de custodiar el token; Diversificación mediante un ETF regulado; Potencial upside del ecosistema Hyperliquid\nMOTIVOS PARA DESCONFIAR: Posibles limitaciones bajo la normativa MiCA para ETFs de cripto en España; El precio de HYPE es altamente volátil; El verificador tiene dudas: La información proviene de un medio de noticias cripto y reporta un filing ante la SEC, pero el acceso a ETFs estadounidenses para inversores minoristas en España está severamente restringido por la normativa UCITS (los ETFs de EE.UU. no suelen estar registrados para su comercialización en la UE).; Los ETFs domiciliados en EE.UU. no cumplen con la directiva UCITS necesaria para ser comercializados a inversores minoristas en España.; Incertidumbre sobre la elegibilidad de inversores europeos para ETFs de cripto en EE.UU.\nCÓMO PARTICIPAR: Abrir cuenta con broker que ofrezca ETFs estadounidenses; Verificar que el broker permita residentes españoles; Comprar acciones del ticker EZPZ en la bolsa correspondiente\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio de HYPE; Restricciones regulatorias que impidan la compra o venta del ETF en España; Delistado o cierre del ETF\nFUENTES: https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound | https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf",
-  "firstSeenAt": "2026-11-28T08:06:10Z",
-  "lastSeenAt": "2026-11-28T08:06:10Z",
-  "runId": "run-20261128-0806",
-  "aliases": [
-   "web-cointelegraph-com"
-  ]
- },
- {
   "name": "Peninsula Capital reinvierte en Galenicum",
   "category": "startups",
   "subcategory": "healthcare_pharma",
@@ -47288,6 +47649,420 @@
   ]
  },
  {
+  "name": "Lifinity USDC & NFT Flare Claim Deadline",
+  "category": "cripto",
+  "subcategory": "airdrop_claim",
+  "kind": "pasiva",
+  "description": "Los usuarios que posean USDC o NFT Flare deben reclamar sus activos antes del 31‑12‑2026. Tras la fecha, la web de Lifinity dejará de ofrecer soporte y los fondos quedarán inaccesibles.",
+  "officialUrl": "https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31",
+  "participateUrl": null,
+  "country": "desconocido",
+  "spainAvailability": "dudosa",
+  "spainNotes": "Accesible mediante wallet Solana; no se indican restricciones específicas para residentes en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 5,
+   "extraNotes": "Tarifa de gas de la red Solana (aprox. 0,01 USDC ≈ 0,01 €) y posible coste de conexión a la web.",
+   "recommended": 0,
+   "max": 5
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "Una vez reclamados, los USDC pueden venderse en cualquier exchange con alta liquidez; los NFT Flare pueden intercambiarse en mercados secundarios de Solana.",
+  "horizon": "corto plazo",
+  "deadline": "2026-12-31",
+  "potential": "Recuperar los USDC y NFT Flare que te correspondan sin coste adicional, pudiendo venderlos o utilizarlos posteriormente.",
+  "difficulty": "baja",
+  "timeNeeded": "unos minutos para conectar la wallet y confirmar la transacción.",
+  "subscores": {
+   "novedad": {
+    "v": 2.5,
+    "why": "El anuncio de cierre de reclamos es una noticia puntual, no una innovación. · Verificador: Es una noticia de cierre de servicio, no una oportunidad de inversión.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 1.5,
+    "why": "El valor exacto de los USDC/NFT no se especifica; el beneficio depende del saldo del usuario. · Verificador: Depende totalmente de activos previos del usuario; no es una ganancia nueva.",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 4.5,
+    "why": "USDC tiene alta liquidez, pero el proceso de reclamo no implica un mercado secundario propio. · Verificador: USDC es líquido, pero el acceso al reclamo es incierto.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 0.5,
+    "why": "No se dispone de información pública sobre el equipo detrás de Lifinity. · Verificador: No hay información verificable sobre los desarrolladores actuales.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No hay datos de financiación asociados al proceso de reclamo. · Verificador: No hay datos públicos de financiación.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 1.0,
+    "why": "No se encontró evidencia de una comunidad activa vinculada al reclamo. · Verificador: Baja actividad verificable en canales oficiales.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 1.5,
+    "why": "Desconocida la adopción del token/NFT entre usuarios fuera del ecosistema Lifinity. · Verificador: Proyecto con soporte web discontinuado.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.5,
+    "why": "Otros proyectos ofrecen reclamos similares; la barrera de entrada es baja. · Verificador: El sector DeFi en Solana es altamente competitivo.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 8.5,
+    "why": "El proceso es sencillo; el principal riesgo es un error de transacción o phishing. · Verificador: Riesgo extremo de phishing al no existir una web de reclamo confirmada.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "El riesgo financiero se limita a perder el reclamo si no se actúa antes de la fecha límite. · Verificador: Pérdida total de activos si no se reclama o si se interactúa con una web falsa. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 6.0,
+    "why": "No existen restricciones regulatorias explícitas para usuarios españoles. · Verificador: Sin restricciones regulatorias específicas, pero sin soporte legal en España.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 8.5,
+    "why": "USDC se puede vender inmediatamente en exchanges con alta liquidez; los NFT pueden listarse en mercados secundarios. · Verificador: Si se recuperan los activos, la salida es sencilla en exchanges.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "deadline_risk",
+    "severity": "media",
+    "detail": "Si no se reclama antes del 31‑12‑2026 los USDC y NFT quedarán inaccesibles."
+   },
+   {
+    "code": "phishing_risk",
+    "severity": "critica",
+    "detail": "La web oficial devuelve error 403. Cualquier sitio que prometa el reclamo puede ser una estafa para robar la wallet."
+   },
+   {
+    "code": "deadline_risk",
+    "severity": "alta",
+    "detail": "Fecha límite inminente (31-12-2026) que presiona al usuario a actuar sin verificar la seguridad."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información proviene de un artículo de prensa (The Defiant) sobre un proyecto (Lifinity) cuya web oficial no es accesible (error 403) y no presenta una plataforma de reclamo verificable. Existe un alto riesgo de phishing al no poder confirmar la URL oficial de reclamo."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Posibilidad de recuperar USDC y NFT Flare antes de que caduque la ventana de reclamo",
+   "Sin coste de entrada más allá de la tarifa de gas"
+  ],
+  "howToParticipate": [
+   "Acceder al portal de reclamos de Lifinity (enlace oficial)",
+   "Conectar una wallet compatible con Solana",
+   "Localizar la sección de reclamo de USDC/NFT Flare",
+   "Confirmar la transacción y pagar la tarifa de gas"
+  ],
+  "actionable": true,
+  "profitPath": "Recuperar los USDC y NFT Flare que te correspondan y venderlos o utilizarlos posteriormente.",
+  "lossCauses": [
+   "No reclamar antes del 31‑12‑2026",
+   "Error al conectar la wallet o al firmar la transacción",
+   "Gas insuficiente para la operación"
+  ],
+  "earlySignals": [
+   "Anuncio público del cierre de reclamos en The Defiant"
+  ],
+  "signals": {
+   "pulseScore": 58
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "Lifinity no figura en los registros de la CNMV ni en el registro MiCA de ESMA. Al ser un protocolo DeFi sin entidad centralizada clara, no está supervisado.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La información proviene de un artículo de prensa (The Defiant) sobre un proyecto (Lifinity) cuya web oficial no es accesible (error 403) y no presenta una plataforma de reclamo verificable. Existe un alto riesgo de phishing al no poder confirmar la URL oficial de reclamo.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 92
+  },
+  "discoveredAt": "2026-12-28",
+  "id": "web-thedefiant-io",
+  "isNew": false,
+  "score": 20,
+  "rawScore": 24.8,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-5 por 1 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "deadline_risk",
+    "severity": "media",
+    "detail": "Si no se reclama antes del 31‑12‑2026 los USDC y NFT quedarán inaccesibles."
+   },
+   {
+    "code": "phishing_risk",
+    "severity": "critica",
+    "detail": "La web oficial devuelve error 403. Cualquier sitio que prometa el reclamo puede ser una estafa para robar la wallet."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información proviene de un artículo de prensa (The Defiant) sobre un proyecto (Lifinity) cuya web oficial no es accesible (error 403) y no presenta una plataforma de reclamo verificable. Existe un alto riesgo de phishing al no poder confirmar la URL oficial de reclamo."
+   }
+  ],
+  "evidenced": 3,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 2.5,
+    "points": 2.0,
+    "why": "El anuncio de cierre de reclamos es una noticia puntual, no una innovación. · Verificador: Es una noticia de cierre de servicio, no una oportunidad de inversión.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 1.5,
+    "points": 1.8,
+    "why": "El valor exacto de los USDC/NFT no se especifica; el beneficio depende del saldo del usuario. · Verificador: Depende totalmente de activos previos del usuario; no es una ganancia nueva.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "USDC tiene alta liquidez, pero el proceso de reclamo no implica un mercado secundario propio. · Verificador: USDC es líquido, pero el acceso al reclamo es incierto.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 0.5,
+    "points": 0.5,
+    "why": "No se dispone de información pública sobre el equipo detrás de Lifinity. · Verificador: No hay información verificable sobre los desarrolladores actuales.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay datos de financiación asociados al proceso de reclamo. · Verificador: No hay datos públicos de financiación.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 1.0,
+    "points": 0.7,
+    "why": "No se encontró evidencia de una comunidad activa vinculada al reclamo. · Verificador: Baja actividad verificable en canales oficiales.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 1.5,
+    "points": 1.4,
+    "why": "Desconocida la adopción del token/NFT entre usuarios fuera del ecosistema Lifinity. · Verificador: Proyecto con soporte web discontinuado.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Otros proyectos ofrecen reclamos similares; la barrera de entrada es baja. · Verificador: El sector DeFi en Solana es altamente competitivo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 8.5,
+    "points": 6.8,
+    "why": "El proceso es sencillo; el principal riesgo es un error de transacción o phishing. · Verificador: Riesgo extremo de phishing al no existir una web de reclamo confirmada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "El riesgo financiero se limita a perder el reclamo si no se actúa antes de la fecha límite. · Verificador: Pérdida total de activos si no se reclama o si se interactúa con una web falsa. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No existen restricciones regulatorias explícitas para usuarios españoles. · Verificador: Sin restricciones regulatorias específicas, pero sin soporte legal en España.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "USDC se puede vender inmediatamente en exchanges con alta liquidez; los NFT pueden listarse en mercados secundarios. · Verificador: Si se recuperan los activos, la salida es sencilla en exchanges.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 5.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "pulseScore": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-12-19T00:42:52Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-09T05:56:08Z",
+    "pulseScore": 76.0
+   },
+   {
+    "t": "2026-12-11T07:41:27Z",
+    "pulseScore": 81.0
+   },
+   {
+    "t": "2026-12-12T18:34:46Z",
+    "pulseScore": 81.0
+   },
+   {
+    "t": "2026-12-19T00:42:52Z",
+    "pulseScore": 58.0
+   },
+   {
+    "t": "2026-12-28T11:55:33Z",
+    "pulseScore": 58.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": 60.1,
+  "alertText": "NOMBRE: Lifinity USDC & NFT Flare Claim Deadline\nCATEGORÍA: cripto · airdrop_claim\nFECHA DE DESCUBRIMIENTO: 2026-12-28\nWEB OFICIAL: https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: dudosa\nCOSTE DE ENTRADA: 0,00 € (+ 5,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Recuperar los USDC y NFT Flare que te correspondan sin coste adicional, pudiendo venderlos o utilizarlos posteriormente.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de recuperar USDC y NFT Flare antes de que caduque la ventana de reclamo; Sin coste de entrada más allá de la tarifa de gas\nMOTIVOS PARA DESCONFIAR: Si no se reclama antes del 31‑12‑2026 los USDC y NFT quedarán inaccesibles.; La web oficial devuelve error 403. Cualquier sitio que prometa el reclamo puede ser una estafa para robar la wallet.; El verificador tiene dudas: La información proviene de un artículo de prensa (The Defiant) sobre un proyecto (Lifinity) cuya web oficial no es accesible (error 403) y no presenta una plataforma de reclamo verificable. Existe un alto riesgo de phishing al no poder confirmar la URL oficial de reclamo.\nCÓMO PARTICIPAR: Acceder al portal de reclamos de Lifinity (enlace oficial); Conectar una wallet compatible con Solana; Localizar la sección de reclamo de USDC/NFT Flare; Confirmar la transacción y pagar la tarifa de gas\nQUÉ PODRÍA HACERME PERDER EL DINERO: No reclamar antes del 31‑12‑2026; Error al conectar la wallet o al firmar la transacción; Gas insuficiente para la operación\nFUENTES: https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31",
+  "firstSeenAt": "2026-12-09T05:56:08Z",
+  "lastSeenAt": "2026-12-28T11:55:33Z",
+  "runId": "run-20261228-1155",
+  "aliases": [
+   "web-thedefiant-io"
+  ]
+ },
+ {
   "name": "Monad (MON)",
   "category": "lanzamientos",
   "subcategory": "cripto",
@@ -48131,6 +48906,347 @@
   "runId": "run-20261215-1529",
   "aliases": [
    "web-news-google-com"
+  ]
+ },
+ {
+  "name": "Propuesta de Sam Altman para crear una agencia federal de supervisión de IA",
+  "category": "ia_tecnologia",
+  "subcategory": "regulación",
+  "kind": "pasiva",
+  "description": "Sam Altman, CEO de OpenAI, ha propuesto al Gobierno de EE. UU. la creación de una agencia federal que supervise los sistemas de IA más avanzados, establezca estándares y limite riesgos catastróficos. La iniciativa busca proteger a la población y fomentar el acceso a los beneficios de la IA, aunque aún no cuenta con respaldo legislativo.",
+  "officialUrl": "https://openai.com/news/",
+  "participateUrl": null,
+  "country": "Estados Unidos",
+  "spainAvailability": "no",
+  "spainNotes": "No hay disponibilidad directa en España; es una propuesta de política estadounidense.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se requiere inversión financiera",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "No aplica",
+  "horizon": "corto-medio plazo",
+  "deadline": null,
+  "potential": "Podría influir en la regulación global de IA y afectar a empresas del sector, creando oportunidades indirectas para actores que adapten sus productos a futuros estándares.",
+  "difficulty": "baja",
+  "timeNeeded": "poco tiempo de seguimiento de noticias y debates públicos",
+  "subscores": {
+   "novedad": {
+    "v": 7.0,
+    "why": "Propuesta inédita de crear una agencia federal específica para IA · Verificador: Propuesta de alto perfil para la gobernanza de la IA a nivel federal en EE. UU.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 6.0,
+    "why": "Puede cambiar el marco regulatorio y abrir mercados para soluciones conformes · Verificador: Podría influir en el marco regulatorio global y en el cumplimiento normativo de empresas del sector",
+    "evidence": true
+   },
+   "mercado": {
+    "v": 5.0,
+    "why": "Impacto potencial en el amplio mercado de IA, pero aún incierto · Verificador: Impacto indirecto en el mercado de IA al establecer estándares de seguridad",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 0.0,
+    "why": "No aplica a una propuesta de política · Verificador: No aplica, es una propuesta de política pública",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No hay financiación asociada a la propuesta · Verificador: No existe financiación ni oportunidad de inversión",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 0.0,
+    "why": "No hay comunidad de inversores detrás · Verificador: No hay comunidad de inversores",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 0.0,
+    "why": "No hay adopción comercial directa · Verificador: No es un producto comercial",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 0.0,
+    "why": "No es un producto competitivo · Verificador: No aplica",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 0.0,
+    "why": "No implica riesgo técnico para el inversor · Verificador: No hay riesgo técnico para el usuario",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 0.0,
+    "why": "No hay inversión financiera vinculada · Verificador: No hay riesgo financiero al no haber inversión",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 0.0,
+    "why": "No hay mecanismo de entrada para España · Verificador: No hay mecanismo de participación en España",
+    "evidence": false
+   },
+   "salida": {
+    "v": 0.0,
+    "why": "No hay salida financiera posible · Verificador: No hay salida financiera",
+    "evidence": false
+   }
+  },
+  "redFlags": [],
+  "distrust": [],
+  "whyInteresting": [
+   "Podría sentar precedentes regulatorios que afecten a empresas de IA en Europa",
+   "Influir en la percepción de riesgos de IA, lo que puede mover la valoración de startups del sector"
+  ],
+  "howToParticipate": [
+   "Seguir la evolución de la propuesta a través de medios especializados",
+   "Participar en consultas públicas o foros de política tecnológica si se abren"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [],
+  "earlySignals": [],
+  "signals": {},
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser una propuesta de política pública y no un producto financiero, no está sujeto a supervisión de la CNMV ni registro MiCA.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "El Referente",
+    "url": "https://elreferente.es/actualidad/sam-altman-propone-crear-una-agencia-federal-para-supervisar-los-sistemas-de-ia-mas-avanzados/"
+   }
+  ],
+  "discoveredVia": "El Referente",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "confirmada",
+   "reason": "La propuesta de Sam Altman es un hecho público y documentado en el contexto de la política tecnológica estadounidense. La ficha refleja correctamente que se trata de una iniciativa de carácter informativo/político sin componente de inversión directa.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 100
+  },
+  "discoveredAt": "2026-12-28",
+  "id": "web-openai-com",
+  "isNew": true,
+  "score": 17,
+  "rawScore": 16.8,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [],
+  "critical": false,
+  "risk": "medio",
+  "flags": [],
+  "evidenced": 3,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Propuesta inédita de crear una agencia federal específica para IA · Verificador: Propuesta de alto perfil para la gobernanza de la IA a nivel federal en EE. UU.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 6.0,
+    "points": 7.2,
+    "why": "Puede cambiar el marco regulatorio y abrir mercados para soluciones conformes · Verificador: Podría influir en el marco regulatorio global y en el cumplimiento normativo de empresas del sector",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 5.0,
+    "points": 4.0,
+    "why": "Impacto potencial en el amplio mercado de IA, pero aún incierto · Verificador: Impacto indirecto en el mercado de IA al establecer estándares de seguridad",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No aplica a una propuesta de política · Verificador: No aplica, es una propuesta de política pública",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay financiación asociada a la propuesta · Verificador: No existe financiación ni oportunidad de inversión",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay comunidad de inversores detrás · Verificador: No hay comunidad de inversores",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay adopción comercial directa · Verificador: No es un producto comercial",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No es un producto competitivo · Verificador: No aplica",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No implica riesgo técnico para el inversor · Verificador: No hay riesgo técnico para el usuario",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay inversión financiera vinculada · Verificador: No hay riesgo financiero al no haber inversión",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay mecanismo de entrada para España · Verificador: No hay mecanismo de participación en España",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay salida financiera posible · Verificador: No hay salida financiera",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Propuesta de Sam Altman para crear una agencia federal de supervisión de IA\nCATEGORÍA: ia_tecnologia · regulación\nFECHA DE DESCUBRIMIENTO: 2026-12-28\nWEB OFICIAL: https://openai.com/news/\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: Estados Unidos\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Podría influir en la regulación global de IA y afectar a empresas del sector, creando oportunidades indirectas para actores que adapten sus productos a futuros estándares.\nPUNTUACIÓN: 17/100 · Descartar\nRIESGO: medio\nPLAZO: corto-medio plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Podría sentar precedentes regulatorios que afecten a empresas de IA en Europa; Influir en la percepción de riesgos de IA, lo que puede mover la valoración de startups del sector\nMOTIVOS PARA DESCONFIAR: ninguno detectado (eso no significa que no existan)\nCÓMO PARTICIPAR: Seguir la evolución de la propuesta a través de medios especializados; Participar en consultas públicas o foros de política tecnológica si se abren\nQUÉ PODRÍA HACERME PERDER EL DINERO: —\nFUENTES: https://elreferente.es/actualidad/sam-altman-propone-crear-una-agencia-federal-para-supervisar-los-sistemas-de-ia-mas-avanzados/",
+  "firstSeenAt": "2026-12-28T11:55:33Z",
+  "lastSeenAt": "2026-12-28T11:55:33Z",
+  "runId": "run-20261228-1155",
+  "aliases": [
+   "news-elreferente-es-actualidad-sam-altman-propone-crear-una-agencia-federal-para-supervisa"
   ]
  },
  {
@@ -50392,416 +51508,6 @@
   "runId": "run-20261224-1858",
   "aliases": [
    "web-cointelegraph-com"
-  ]
- },
- {
-  "name": "Sky (token)",
-  "category": "cripto",
-  "subcategory": "staking",
-  "kind": "activa",
-  "description": "Sky ha aumentado las recompensas para los stakers y ha reducido los límites de deuda de sus vaults. Los nuevos ajustes entraron en vigor el 23 de noviembre. La propuesta de transferir 25 M USDS para el pago de deuda no fue aprobada aún.",
-  "officialUrl": "https://sky.money/",
-  "participateUrl": "https://app.sky.money/",
-  "country": "internacional",
-  "spainAvailability": "disponible_globalmente",
-  "spainNotes": "No se ha confirmado disponibilidad o cumplimiento normativo para usuarios en España.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "Puede requerir compra de SKY en exchanges y pagar gas; esos costes no están incluidos.",
-   "recommended": 0,
-   "max": 2000
-  },
-  "canLoseAll": true,
-  "liquidity": "baja",
-  "exitNotes": "Dependerá de la disponibilidad en exchanges y del precio del token; no hay mercado secundario garantizado.",
-  "horizon": "corto plazo",
-  "deadline": null,
-  "potential": "El aumento de recompensas puede atraer más stakers, pero el valor y la adopción del token SKY siguen sin datos claros.",
-  "difficulty": "media",
-  "timeNeeded": "Crear una wallet compatible, adquirir SKY, delegar en el contrato de staking y monitorizar las recompensas.",
-  "subscores": {
-   "novedad": {
-    "v": 5.0,
-    "why": "Incremento de recompensas y reducción de deuda es una novedad operativa para el protocolo · Verificador: La transición de Maker a Sky es un evento reciente y relevante en DeFi.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 4.5,
-    "why": "Mayor recompensa puede impulsar la participación, aunque depende del valor del token · Verificador: Depende totalmente de la adopción del ecosistema Sky y la estabilidad de USDS.",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 2.0,
-    "why": "No se dispone de datos de capitalización, volumen o exchanges donde cotice SKY · Verificador: Sky (SKY) tiene liquidez en exchanges centralizados y descentralizados, a diferencia de lo que indicaba la ficha. · Discrepancia entre modelos (2 vs 7): se toma el valor bajo.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 1.0,
-    "why": "No se menciona información del equipo en la fuente · Verificador: El equipo detrás de Sky es el mismo que el de MakerDAO, con amplia trayectoria. · Discrepancia entre modelos (1 vs 8): se toma el valor bajo.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 1.0,
-    "why": "No hay información sobre financiación o respaldo institucional · Verificador: Protocolo con gran capitalización y respaldo institucional en el ecosistema DeFi. · Discrepancia entre modelos (1 vs 8): se toma el valor bajo.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 2.0,
-    "why": "PulseScore 55 indica interés moderado en la comunidad · Verificador: Comunidad muy activa y consolidada bajo la gobernanza de Sky/Maker. · Discrepancia entre modelos (2 vs 7): se toma el valor bajo.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 3.0,
-    "why": "Staking ya está activo, pero la adopción real del token es desconocida · Verificador: Protocolo ampliamente utilizado en el sector DeFi. · Discrepancia entre modelos (3 vs 7): se toma el valor bajo.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 5.0,
-    "why": "Existen muchos tokens con staking; la propuesta no destaca frente a competidores · Verificador: Alta competencia en el sector de stablecoins y protocolos de préstamo.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 5.0,
-    "why": "Riesgo de bugs o vulnerabilidades en el contrato de staking, sin auditorías públicas visibles · Verificador: Riesgo inherente a contratos inteligentes complejos en Ethereum.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 6.0,
-    "why": "No se requiere inversión directa, pero la pérdida de valor del token o fallos del contrato pueden generar pérdidas · Verificador: Volatilidad del token SKY y riesgos de desanclaje de USDS.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 2.5,
-    "why": "No hay confirmación de disponibilidad o cumplimiento regulatorio en España · Verificador: No existe registro MiCA específico para este protocolo en España.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 2.0,
-    "why": "Liquidez limitada y ausencia de mercados secundarios claros para SKY · Verificador: Alta liquidez en mercados secundarios globales. · Discrepancia entre modelos (2 vs 8): se toma el valor bajo.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "falta_transparencia",
-    "severity": "alta",
-    "detail": "Escasa información pública sobre el proyecto, equipo y auditorías."
-   },
-   {
-    "code": "riesgo_tecnico",
-    "severity": "media",
-    "detail": "Staking en fase de cambios; posibles bugs o vulnerabilidades en el contrato."
-   },
-   {
-    "code": "falta_transparencia",
-    "severity": "media",
-    "detail": "La ficha original no identificó correctamente el sitio oficial (sky.money), lo que expone al usuario a sitios de phishing."
-   },
-   {
-    "code": "riesgo_regulatorio",
-    "severity": "alta",
-    "detail": "El staking de tokens de gobernanza no está regulado bajo MiCA en España, lo que implica falta de protección al inversor."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: El proyecto Sky (anteriormente MakerDAO) es una entidad conocida, pero la ficha original carece de enlaces oficiales y confunde la marca con un token genérico. La falta de verificación de la URL oficial y la ausencia de un marco regulatorio claro para el staking de este token en España lo hacen de alto riesgo."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Incremento de recompensas para stakers",
-   "Reducción de límites de deuda del vault"
-  ],
-  "howToParticipate": [
-   "Crear una wallet compatible (e.g., Metamask)",
-   "Adquirir tokens SKY en un exchange",
-   "Delegar los tokens en el contrato de staking indicado por Sky",
-   "Monitorizar las recompensas y retirar cuando convenga"
-  ],
-  "actionable": true,
-  "profitPath": "Staking de SKY genera recompensas adicionales en el mismo token, que pueden venderse o reinvertirse.",
-  "lossCauses": [
-   "Caída del precio del token SKY",
-   "Fallos o hackeos del contrato de staking",
-   "Cambios futuros en la política de recompensas"
-  ],
-  "earlySignals": [
-   "PulseScore 55 indica interés moderado"
-  ],
-  "signals": {
-   "pulseScore": 55
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "desconocido",
-   "notes": "No consta en el registro de proveedores de servicios de activos virtuales del Banco de España ni en la CNMV como entidad autorizada. El staking es una actividad no regulada específicamente bajo MiCA en este momento.",
-   "sources": [
-    "https://www.cnmv.es",
-    "https://www.bde.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · The Defiant",
-    "url": "https://thedefiant.io/news/defi/sky-allocates-more-sky-to-stakers-cuts-vault-debt-limits"
-   },
-   {
-    "title": "Sky Protocol Official Website",
-    "url": "https://sky.money/"
-   }
-  ],
-  "discoveredVia": "Pulso · The Defiant",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "El proyecto Sky (anteriormente MakerDAO) es una entidad conocida, pero la ficha original carece de enlaces oficiales y confunde la marca con un token genérico. La falta de verificación de la URL oficial y la ausencia de un marco regulatorio claro para el staking de este token en España lo hacen de alto riesgo.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 50
-  },
-  "discoveredAt": "2026-11-28",
-  "id": "web-sky-money",
-  "isNew": true,
-  "score": 12,
-  "rawScore": 27.3,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-15 por 3 riesgo(s) alto(s)"
-  ],
-  "critical": false,
-  "risk": "muy alto",
-  "flags": [
-   {
-    "code": "falta_transparencia",
-    "severity": "alta",
-    "detail": "Escasa información pública sobre el proyecto, equipo y auditorías."
-   },
-   {
-    "code": "riesgo_tecnico",
-    "severity": "media",
-    "detail": "Staking en fase de cambios; posibles bugs o vulnerabilidades en el contrato."
-   },
-   {
-    "code": "riesgo_regulatorio",
-    "severity": "alta",
-    "detail": "El staking de tokens de gobernanza no está regulado bajo MiCA en España, lo que implica falta de protección al inversor."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: El proyecto Sky (anteriormente MakerDAO) es una entidad conocida, pero la ficha original carece de enlaces oficiales y confunde la marca con un token genérico. La falta de verificación de la URL oficial y la ausencia de un marco regulatorio claro para el staking de este token en España lo hacen de alto riesgo."
-   }
-  ],
-  "evidenced": 2,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 5.0,
-    "points": 4.0,
-    "why": "Incremento de recompensas y reducción de deuda es una novedad operativa para el protocolo · Verificador: La transición de Maker a Sky es un evento reciente y relevante en DeFi.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 4.5,
-    "points": 5.4,
-    "why": "Mayor recompensa puede impulsar la participación, aunque depende del valor del token · Verificador: Depende totalmente de la adopción del ecosistema Sky y la estabilidad de USDS.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 2.0,
-    "points": 1.6,
-    "why": "No se dispone de datos de capitalización, volumen o exchanges donde cotice SKY · Verificador: Sky (SKY) tiene liquidez en exchanges centralizados y descentralizados, a diferencia de lo que indicaba la ficha. · Discrepancia entre modelos (2 vs 7): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 1.0,
-    "points": 1.0,
-    "why": "No se menciona información del equipo en la fuente · Verificador: El equipo detrás de Sky es el mismo que el de MakerDAO, con amplia trayectoria. · Discrepancia entre modelos (1 vs 8): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 1.0,
-    "points": 0.7,
-    "why": "No hay información sobre financiación o respaldo institucional · Verificador: Protocolo con gran capitalización y respaldo institucional en el ecosistema DeFi. · Discrepancia entre modelos (1 vs 8): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 2.0,
-    "points": 1.4,
-    "why": "PulseScore 55 indica interés moderado en la comunidad · Verificador: Comunidad muy activa y consolidada bajo la gobernanza de Sky/Maker. · Discrepancia entre modelos (2 vs 7): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 3.0,
-    "points": 2.7,
-    "why": "Staking ya está activo, pero la adopción real del token es desconocida · Verificador: Protocolo ampliamente utilizado en el sector DeFi. · Discrepancia entre modelos (3 vs 7): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Existen muchos tokens con staking; la propuesta no destaca frente a competidores · Verificador: Alta competencia en el sector de stablecoins y protocolos de préstamo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "Riesgo de bugs o vulnerabilidades en el contrato de staking, sin auditorías públicas visibles · Verificador: Riesgo inherente a contratos inteligentes complejos en Ethereum.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "No se requiere inversión directa, pero la pérdida de valor del token o fallos del contrato pueden generar pérdidas · Verificador: Volatilidad del token SKY y riesgos de desanclaje de USDS.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 2.5,
-    "points": 2.0,
-    "why": "No hay confirmación de disponibilidad o cumplimiento regulatorio en España · Verificador: No existe registro MiCA específico para este protocolo en España.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 2.0,
-    "points": 1.6,
-    "why": "Liquidez limitada y ausencia de mercados secundarios claros para SKY · Verificador: Alta liquidez en mercados secundarios globales. · Discrepancia entre modelos (2 vs 8): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -0.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
-  },
-  "metrics": [
-   {
-    "t": "2026-11-28T08:06:10Z",
-    "pulseScore": 55.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": ""
-  },
-  "hoursLeft": null,
-  "alertText": "NOMBRE: Sky (token)\nCATEGORÍA: cripto · staking\nFECHA DE DESCUBRIMIENTO: 2026-11-28\nWEB OFICIAL: https://sky.money/\nENLACE DE PARTICIPACIÓN: https://app.sky.money/\nPAÍS: internacional\nDISPONIBILIDAD EN ESPAÑA: disponible_globalmente\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: El aumento de recompensas puede atraer más stakers, pero el valor y la adopción del token SKY siguen sin datos claros.\nPUNTUACIÓN: 12/100 · Descartar\nRIESGO: muy alto\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Incremento de recompensas para stakers; Reducción de límites de deuda del vault\nMOTIVOS PARA DESCONFIAR: Escasa información pública sobre el proyecto, equipo y auditorías.; Staking en fase de cambios; posibles bugs o vulnerabilidades en el contrato.; El staking de tokens de gobernanza no está regulado bajo MiCA en España, lo que implica falta de protección al inversor.; El verificador tiene dudas: El proyecto Sky (anteriormente MakerDAO) es una entidad conocida, pero la ficha original carece de enlaces oficiales y confunde la marca con un token genérico. La falta de verificación de la URL oficial y la ausencia de un marco regulatorio claro para el staking de este token en España lo hacen de alto riesgo.\nCÓMO PARTICIPAR: Crear una wallet compatible (e.g., Metamask); Adquirir tokens SKY en un exchange; Delegar los tokens en el contrato de staking indicado por Sky; Monitorizar las recompensas y retirar cuando convenga\nQUÉ PODRÍA HACERME PERDER EL DINERO: Caída del precio del token SKY; Fallos o hackeos del contrato de staking; Cambios futuros en la política de recompensas\nFUENTES: https://thedefiant.io/news/defi/sky-allocates-more-sky-to-stakers-cuts-vault-debt-limits | https://sky.money/",
-  "firstSeenAt": "2026-11-28T08:06:10Z",
-  "lastSeenAt": "2026-11-28T08:06:10Z",
-  "runId": "run-20261128-0806",
-  "aliases": [
-   "web-thedefiant-io"
   ]
  },
  {
@@ -56779,425 +57485,6 @@
   "runId": "run-20261222-0244",
   "aliases": [
    "web-coindesk-com"
-  ]
- },
- {
-  "name": "MON Bridge Closure Withdrawal",
-  "category": "cripto",
-  "subcategory": "bridge",
-  "kind": "pasiva",
-  "description": "Cierre de la unidad MON Bridge entre Monad y Hyperliquid. Los titulares deben retirar sus MON antes del 29‑01‑2027 para evitar la pérdida total de los fondos depositados.",
-  "officialUrl": "https://thedefiant.io/news/defi/unit-to-close-mon-bridge-between-monad-and-hyperliquid",
-  "participateUrl": null,
-  "country": "desconocido",
-  "spainAvailability": "no",
-  "spainNotes": "Accesible vía wallet; no hay restricción específica para usuarios en España.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 0,
-   "extraNotes": "Tarifa de gas de la red correspondiente al retirar los tokens",
-   "recommended": 0,
-   "max": 0
-  },
-  "canLoseAll": true,
-  "liquidity": "no aplica",
-  "exitNotes": "Una vez retirado, los MON quedan en tu wallet y pueden venderse en exchanges compatibles.",
-  "horizon": "corto plazo",
-  "deadline": "2027-01-29",
-  "potential": "Recuperar los MON existentes; no genera ganancia adicional más allá de evitar la pérdida total.",
-  "difficulty": "baja",
-  "timeNeeded": "Algunos minutos para conectar la wallet y confirmar la transacción de retiro.",
-  "subscores": {
-   "novedad": {
-    "v": 2.0,
-    "why": "Cierre anunciado del bridge MON entre Monad y Hyperliquid · Verificador: La noticia no es verificable en fuentes oficiales.",
-    "evidence": false
-   },
-   "potencial": {
-    "v": 1.0,
-    "why": "Permite recuperar fondos, sin upside adicional · Verificador: No hay activo real que recuperar si el bridge no existe.",
-    "evidence": false
-   },
-   "mercado": {
-    "v": 0.0,
-    "why": "No aplica mercado secundario en la acción de retiro · Verificador: No aplica.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 0.0,
-    "why": "No hay información relevante sobre un equipo detrás de la acción de retiro · Verificador: No se ha podido verificar la existencia de 'Unit' como entidad responsable.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 0.0,
-    "why": "No hay financiación asociada a la operación de retiro · Verificador: No aplica.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 0.0,
-    "why": "No se evalúa comunidad para esta acción puntual · Verificador: No hay rastro de esta noticia en comunidades oficiales.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 0.0,
-    "why": "No hay adopción a medir para el retiro de tokens · Verificador: No aplica.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 0.0,
-    "why": "No hay competencia directa en el proceso de retiro · Verificador: No aplica.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 1.0,
-    "why": "El proceso de retiro es técnicamente sencillo; riesgo principal es error de transacción o gas insuficiente · Verificador: Riesgo extremo de phishing al intentar conectar una wallet a un sitio no verificado. · Discrepancia entre modelos (7 vs 1): se toma el valor bajo.",
-    "evidence": false
-   },
-   "riesgo_financiero": {
-    "v": 1.0,
-    "why": "Si no se retira antes de la fecha, se pierde el 100 % del capital; el acto de retirar tiene bajo riesgo financiero · Verificador: Riesgo de pérdida total de fondos por interacción con contratos maliciosos. · Discrepancia entre modelos (6 vs 1): se toma el valor bajo.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 0.0,
-    "why": "Accesible desde cualquier wallet; no hay restricciones regulatorias específicas para España · Verificador: No hay base legal ni operativa para esta entidad en España. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 0.0,
-    "why": "Una vez en wallet, los MON pueden venderse en exchanges con liquidez media · Verificador: No hay liquidez verificable. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "deadline_risk",
-    "severity": "media",
-    "detail": "Si no se retira antes del 29‑01‑2027 los fondos se perderán totalmente"
-   },
-   {
-    "code": "phishing_risk",
-    "severity": "critica",
-    "detail": "La URL y el servicio no tienen respaldo oficial. Existe un riesgo inminente de robo de fondos al conectar la wallet."
-   },
-   {
-    "code": "unverified_entity",
-    "severity": "alta",
-    "detail": "No hay registros de 'Unit' o del bridge mencionado en el ecosistema Monad/Hyperliquid."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La información sobre un 'MON Bridge' entre Monad y Hyperliquid no es verificable mediante fuentes oficiales. Monad es una red L1 que aún no ha lanzado su mainnet pública (a fecha de 2026-12-19), y no existe evidencia técnica de un bridge operativo de este tipo. La URL proporcionada (The Defiant) devuelve error 403, y no hay confirmación en canales oficiales de Monad o Hyperliquid. Existe un alto riesgo de que sea una estafa de phishing o información errónea."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Cierre inminente del bridge MON",
-   "Necesario para evitar pérdida total de fondos"
-  ],
-  "howToParticipate": [
-   "Conectar tu wallet que contiene MON al portal del MON Bridge",
-   "Seleccionar la opción de retirar/withdraw MON",
-   "Confirmar la transacción y pagar la tarifa de gas",
-   "Verificar que los MON aparecen en tu wallet antes del 29‑01‑2027"
-  ],
-  "actionable": true,
-  "profitPath": "Recuperar los MON que posees, evitando su pérdida total",
-  "lossCauses": [
-   "No retirar antes de la fecha límite",
-   "Fallo de transacción por gas insuficiente",
-   "Error al usar la interfaz del bridge"
-  ],
-  "earlySignals": [
-   "Anuncio oficial del cierre del MON Bridge"
-  ],
-  "signals": {
-   "pulseScore": 58
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "desconocido",
-   "notes": "No existe registro de esta entidad en la CNMV ni en el registro MiCA de ESMA. El servicio parece ser una suplantación.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · The Defiant",
-    "url": "https://thedefiant.io/news/defi/unit-to-close-mon-bridge-between-monad-and-hyperliquid"
-   },
-   {
-    "title": "CNMV - Advertencias sobre entidades no autorizadas",
-    "url": "https://www.cnmv.es/portal/verdoc/verdoc.aspx?t={t}&id={id}"
-   }
-  ],
-  "discoveredVia": "Pulso · The Defiant",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La información sobre un 'MON Bridge' entre Monad y Hyperliquid no es verificable mediante fuentes oficiales. Monad es una red L1 que aún no ha lanzado su mainnet pública (a fecha de 2026-12-19), y no existe evidencia técnica de un bridge operativo de este tipo. La URL proporcionada (The Defiant) devuelve error 403, y no hay confirmación en canales oficiales de Monad o Hyperliquid. Existe un alto riesgo de que sea una estafa de phishing o información errónea.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 67
-  },
-  "discoveredAt": "2026-12-19",
-  "id": "web-thedefiant-io",
-  "isNew": false,
-  "score": 0,
-  "rawScore": 4.6,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-10 por 2 riesgo(s) alto(s)"
-  ],
-  "critical": true,
-  "risk": "crítico",
-  "flags": [
-   {
-    "code": "deadline_risk",
-    "severity": "media",
-    "detail": "Si no se retira antes del 29‑01‑2027 los fondos se perderán totalmente"
-   },
-   {
-    "code": "phishing_risk",
-    "severity": "critica",
-    "detail": "La URL y el servicio no tienen respaldo oficial. Existe un riesgo inminente de robo de fondos al conectar la wallet."
-   },
-   {
-    "code": "unverified_entity",
-    "severity": "alta",
-    "detail": "No hay registros de 'Unit' o del bridge mencionado en el ecosistema Monad/Hyperliquid."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La información sobre un 'MON Bridge' entre Monad y Hyperliquid no es verificable mediante fuentes oficiales. Monad es una red L1 que aún no ha lanzado su mainnet pública (a fecha de 2026-12-19), y no existe evidencia técnica de un bridge operativo de este tipo. La URL proporcionada (The Defiant) devuelve error 403, y no hay confirmación en canales oficiales de Monad o Hyperliquid. Existe un alto riesgo de que sea una estafa de phishing o información errónea."
-   }
-  ],
-  "evidenced": 0,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 2.0,
-    "points": 1.6,
-    "why": "Cierre anunciado del bridge MON entre Monad y Hyperliquid · Verificador: La noticia no es verificable en fuentes oficiales.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 1.0,
-    "points": 1.2,
-    "why": "Permite recuperar fondos, sin upside adicional · Verificador: No hay activo real que recuperar si el bridge no existe.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No aplica mercado secundario en la acción de retiro · Verificador: No aplica.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No hay información relevante sobre un equipo detrás de la acción de retiro · Verificador: No se ha podido verificar la existencia de 'Unit' como entidad responsable.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No hay financiación asociada a la operación de retiro · Verificador: No aplica.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No se evalúa comunidad para esta acción puntual · Verificador: No hay rastro de esta noticia en comunidades oficiales.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No hay adopción a medir para el retiro de tokens · Verificador: No aplica.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No hay competencia directa en el proceso de retiro · Verificador: No aplica.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 1.0,
-    "points": 0.8,
-    "why": "El proceso de retiro es técnicamente sencillo; riesgo principal es error de transacción o gas insuficiente · Verificador: Riesgo extremo de phishing al intentar conectar una wallet a un sitio no verificado. · Discrepancia entre modelos (7 vs 1): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 1.0,
-    "points": 1.0,
-    "why": "Si no se retira antes de la fecha, se pierde el 100 % del capital; el acto de retirar tiene bajo riesgo financiero · Verificador: Riesgo de pérdida total de fondos por interacción con contratos maliciosos. · Discrepancia entre modelos (6 vs 1): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Accesible desde cualquier wallet; no hay restricciones regulatorias específicas para España · Verificador: No hay base legal ni operativa para esta entidad en España. · Discrepancia entre modelos (8 vs 0): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "Una vez en wallet, los MON pueden venderse en exchanges con liquidez media · Verificador: No hay liquidez verificable. · Discrepancia entre modelos (5 vs 0): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 0.0,
-   "lossScenarioEur": -0.0,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": 0.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {
-    "pulseScore": -28.4
-   },
-   "label": "Estable",
-   "since": "2026-12-12T18:34:46Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-12-09T05:56:08Z",
-    "pulseScore": 76.0
-   },
-   {
-    "t": "2026-12-11T07:41:27Z",
-    "pulseScore": 81.0
-   },
-   {
-    "t": "2026-12-12T18:34:46Z",
-    "pulseScore": 81.0
-   },
-   {
-    "t": "2026-12-19T00:42:52Z",
-    "pulseScore": 58.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": "Riesgo crítico: no se notifica como oportunidad"
-  },
-  "hoursLeft": 983.3,
-  "alertText": "NOMBRE: MON Bridge Closure Withdrawal\nCATEGORÍA: cripto · bridge\nFECHA DE DESCUBRIMIENTO: 2026-12-19\nWEB OFICIAL: https://thedefiant.io/news/defi/unit-to-close-mon-bridge-between-monad-and-hyperliquid\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Recuperar los MON existentes; no genera ganancia adicional más allá de evitar la pérdida total.\nPUNTUACIÓN: 0/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Cierre inminente del bridge MON; Necesario para evitar pérdida total de fondos\nMOTIVOS PARA DESCONFIAR: Si no se retira antes del 29‑01‑2027 los fondos se perderán totalmente; La URL y el servicio no tienen respaldo oficial. Existe un riesgo inminente de robo de fondos al conectar la wallet.; No hay registros de 'Unit' o del bridge mencionado en el ecosistema Monad/Hyperliquid.; El verificador tiene dudas: La información sobre un 'MON Bridge' entre Monad y Hyperliquid no es verificable mediante fuentes oficiales. Monad es una red L1 que aún no ha lanzado su mainnet pública (a fecha de 2026-12-19), y no existe evidencia técnica de un bridge operativo de este tipo. La URL proporcionada (The Defiant) devuelve error 403, y no hay confirmación en canales oficiales de Monad o Hyperliquid. Existe un alto riesgo de que sea una estafa de phishing o información errónea.\nCÓMO PARTICIPAR: Conectar tu wallet que contiene MON al portal del MON Bridge; Seleccionar la opción de retirar/withdraw MON; Confirmar la transacción y pagar la tarifa de gas; Verificar que los MON aparecen en tu wallet antes del 29‑01‑2027\nQUÉ PODRÍA HACERME PERDER EL DINERO: No retirar antes de la fecha límite; Fallo de transacción por gas insuficiente; Error al usar la interfaz del bridge\nFUENTES: https://thedefiant.io/news/defi/unit-to-close-mon-bridge-between-monad-and-hyperliquid | https://www.cnmv.es/portal/verdoc/verdoc.aspx?t={t}&id={id}",
-  "firstSeenAt": "2026-12-09T05:56:08Z",
-  "lastSeenAt": "2026-12-19T00:42:52Z",
-  "runId": "run-20261219-0042",
-  "aliases": [
-   "web-thedefiant-io"
   ]
  },
  {
