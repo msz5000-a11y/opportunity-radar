@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T11:57:06Z",
+ "generatedAt": "2026-12-28T22:45:47Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 156,
+ "studied": 157,
  "selected": [],
  "nearMisses": [
   {
@@ -402,59 +402,61 @@
   "web-comunidad-madrid": {
    "segundaOpinion": {
     "veredicto": "confirmada",
-    "motivo": "Servicio gratuito sin coste para beneficiarios",
-    "contradicciones": []
+    "motivo": "El programa es gratuito y no requiere inversión, con un coste de 0 € y sin riesgo de pérdida de capital.",
+    "contradicciones": [
+     "No se pudo leer la web oficial, por lo que no se puede confirmar la vigencia exacta del programa"
+    ]
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "No hay retorno económico directo, solo asesoría gratuita"
+    "explicacion": "El beneficio es la asesoría gratuita; no hay retorno económico directo."
    },
-   "resumen": "Servicio gratuito de asesoría y mentoría para emprendedores en la Comunidad de Madrid, con hasta 10 horas de apoyo en finanzas, fiscalidad, tecnología, legal, RR.HH., marketing y comunicación.",
+   "resumen": "La Comunidad de Madrid ofrece hasta 10 h de mentoría gratuita a emprendedores, autónomos y pymes. El servicio cubre finanzas, fiscalidad, tecnología, legal, RR.HH., marketing y comunicación.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Verificar requisitos de elegibilidad",
-    "Confirmar disponibilidad de plazas y fechas",
-    "Revisar que la solicitud esté completa"
+    "Verificar que la empresa esté registrada en la Comunidad de Madrid y que el proyecto esté en fase de inicio o crecimiento.",
+    "Consultar la disponibilidad de plazas y la fecha de apertura de la convocatoria en el portal de Emprendedores del Gobierno regional.",
+    "Reunir la documentación necesaria (plan de negocio, datos fiscales, etc.) para la solicitud."
    ],
    "pasos": [
     {
      "titulo": "Acceder al portal",
-     "detalle": "Ir a https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores y registrarse",
-     "tiempo": "1-2 días"
+     "detalle": "Ir a https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores y crear o iniciar sesión con tu cuenta de Emprendedor.",
+     "tiempo": "5 min"
     },
     {
      "titulo": "Presentar solicitud",
-     "detalle": "Completar formulario indicando fase del proyecto y necesidades",
-     "tiempo": "1 día"
+     "detalle": "Completar el formulario indicando la fase del proyecto y los temas de asesoría requeridos.",
+     "tiempo": "15 min"
     },
     {
-     "titulo": "Esperar selección",
-     "detalle": "Espera de valoración por parte del equipo de asesores",
-     "tiempo": "1-2 semanas"
+     "titulo": "Esperar valoración",
+     "detalle": "El equipo de asesores revisará la solicitud y te contactará para la selección.",
+     "tiempo": "varias semanas"
     },
     {
-     "titulo": "Coordinar sesiones",
-     "detalle": "Programar sesiones presenciales o virtuales",
-     "tiempo": "10 horas totales (1-2 h cada sesión)"
+     "titulo": "Coordinar mentoría",
+     "detalle": "Una vez seleccionado, programar las sesiones presenciales o virtuales y recibir las 10 h de asesoría.",
+     "tiempo": "varias semanas"
     }
    ],
-   "planDeSalida": "No aplica, ya que no hay inversión; se puede abandonar en cualquier momento si no se recibe la mentoría",
+   "planDeSalida": "No aplica, ya que no hay inversión ni retorno financiero. Se puede abandonar el programa en cualquier momento tras la última sesión.",
    "senalesDeAlarma": [
-    "No ser seleccionado",
-    "Horas insuficientes",
-    "Falta de seguimiento"
+    "No ser seleccionado en la convocatoria",
+    "Horas de mentoría insuficientes para cubrir todas las necesidades",
+    "Falta de tiempo para aplicar las recomendaciones"
    ],
    "erroresTipicos": [
-    "No preparar la solicitud con detalle",
-    "No seguir recomendaciones",
-    "No aprovechar las sesiones"
+    "No seguir las recomendaciones de los mentores",
+    "No registrar las acciones realizadas",
+    "No solicitar seguimiento adicional tras las sesiones"
    ],
-   "fiscalidad": "No hay ingresos, por lo que no afecta al IRPF; las recomendaciones pueden implicar gastos futuros que deben declararse",
-   "tiempoNecesario": "varias semanas para solicitar y recibir mentoría; 10 horas de mentoría en total",
+   "fiscalidad": "No hay implicaciones fiscales directas, ya que el servicio es gratuito. Se recomienda confirmar con un asesor fiscal si se generan ingresos derivados de la aplicación de la asesoría.",
+   "tiempoNecesario": "varias semanas para la solicitud y coordinación, más 10 h de mentoría distribuidas en 1‑2 meses",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-12-21T21:13:46Z",
+   "generadoEn": "2026-12-28T22:45:49Z",
    "fichaScore": 76
   },
   "web-cardano-org": {
@@ -623,12 +625,14 @@
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-28T11:57:07Z",
+  "at": "2026-12-28T22:45:49Z",
   "status": 200
  }
 }
