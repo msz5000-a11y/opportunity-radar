@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-28T11:20:17Z",
- "checkedAt": "2026-12-29T01:18:02Z",
- "attemptedAt": "2026-12-29T01:18:02Z",
+ "generatedAt": "2026-12-29T06:59:54Z",
+ "checkedAt": "2026-12-29T06:59:54Z",
+ "attemptedAt": "2026-12-29T06:59:54Z",
  "spend": {
   "date": "2026-12-29",
   "usd": 0.0
@@ -33,11 +33,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-28T07:00:04Z",
-   "checkedAt": "2026-12-28T07:00:04Z",
+   "generatedAt": "2026-12-29T06:59:54Z",
+   "checkedAt": "2026-12-29T06:59:54Z",
    "ok": true,
    "error": null,
-   "fingerprint": "b24b197be8ffcdc8",
+   "fingerprint": "b0c240b674c19be7",
    "provider": "gemini",
    "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
@@ -52,10 +52,10 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 8
+    "extra": 16
    },
-   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 1 idea para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje, 1 oportunidad más.",
-   "descartado": "He descartado todas las startups de biotecnología y la mayoría de ideas de clonación por requerir equipos técnicos o capital que excede tu capacidad.",
+   "resumen": "Hoy para ti: 1 ronda abierta que encaja contigo, 1 idea para clonar, ninguna acción infravalorada rompe al alza, ninguna ayuda abierta que encaje.",
+   "descartado": "He descartado todas las criptomonedas y startups sin licencia, ya que su volatilidad y falta de regulación contravienen tus reglas de inversión.",
    "secciones": {
     "startups": {
      "picks": [
@@ -63,21 +63,22 @@
        "ref": "st4",
        "titulo": "Bono Microwd 2026",
        "resumen": "Bono de inversión en finanzas con cupón del 10%.",
-       "por_que": "Es la opción más segura y clara para tu capital. Plataforma regulada, ticket mínimo de 1.000 € y rentabilidad fija atractiva.",
+       "por_que": "Es una opción regulada, con ticket mínimo de 1.000€ que encaja en tu capital y ofrece una rentabilidad fija superior a la media, ideal para un perfil de riesgo medio.",
        "pasos": [
         "Regístrate en Startupxplore",
         "Verifica tu identidad",
         "Selecciona el Bono Microwd 2026",
-        "Realiza la transferencia del ticket"
+        "Realiza la transferencia del ticket mínimo"
        ],
-       "coste": "1.000 €",
+       "coste": "1.000 EUR",
        "plazo": "2028-03-02",
        "potencial": "10% anual",
        "riesgos": [
-        "Riesgo de crédito del emisor",
-        "Falta de liquidez hasta el vencimiento"
+        "Riesgo de impago del emisor",
+        "Falta de liquidez hasta el vencimiento",
+        "Concentración en un solo activo"
        ],
-       "confianza": "alta",
+       "confianza": "media",
        "datos": {
         "Plataforma": "Startupxplore",
         "Ticket mínimo": "1.000 €",
@@ -92,81 +93,54 @@
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
       }
      ],
-     "nota": "He descartado las rondas de acciones en biotecnología por su altísimo riesgo de pérdida total y horizonte temporal muy largo (2029-2034), poco adecuado para tu capital."
+     "nota": "He descartado el resto de startups por no ser plataformas reguladas en España o por tener tickets mínimos que superan tu capacidad de diversificación."
     },
     "clonar": {
      "picks": [
       {
-       "ref": "cl58",
-       "titulo": "Render (AI CMO)",
-       "resumen": "SaaS de marketing automatizado que gestiona presupuestos y campañas mediante IA.",
-       "por_que": "Tiene una tracción brutal (2M$ ARR). Puedes clonarlo en España usando herramientas 'no-code' (Bubble + OpenAI API) para ofrecerlo a PYMES locales.",
+       "ref": "cl4",
+       "titulo": "Fly Media (Clon de IA para contenido)",
+       "resumen": "Creación de vídeos animados con personajes mediante IA para redes sociales.",
+       "por_que": "No requiere programación. Puedes usar herramientas como HeyGen o InVideo para crear contenido similar y monetizarlo en TikTok/Instagram sin ser creador humano.",
        "pasos": [
-        "Define un nicho de PYMES en Valencia",
-        "Contrata un freelance en plataformas como Malt para integrar la API de OpenAI",
-        "Crea una landing page con Webflow",
-        "Vende el servicio como consultoría de automatización"
+        "Elige un nicho (ej. curiosidades, historia)",
+        "Usa herramientas sin código para generar guiones y avatares",
+        "Publica en redes sociales para ganar tracción",
+        "Monetiza mediante afiliados o patrocinios"
        ],
-       "coste": "1.500 € - 4.500 €",
+       "coste": "1.500 - 4.500 EUR",
        "plazo": "sin plazo",
-       "potencial": "Ingresos recurrentes mensuales",
+       "potencial": "Ingresos recurrentes por publicidad y patrocinios",
        "riesgos": [
-        "Alta competencia",
-        "Dependencia de APIs de terceros",
-        "Necesidad de captación comercial"
+        "Alta competencia en redes",
+        "Cambios en algoritmos de plataformas",
+        "Dependencia de herramientas de terceros"
        ],
        "confianza": "media",
        "datos": {
-        "Fuente": "Y Combinator Winter 2027",
-        "Modelo": "SaaS B2B",
-        "Tracción": "2M$ ARR"
+        "Fuente": "Ideas del radar",
+        "País de origen": "Brasil",
+        "MVP": "1.500 - 4.500 EUR"
        },
        "fuentes": [
-        "https://tryrender.ai/"
+        "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
        ],
-       "enlace": "https://www.ycombinator.com/companies/render"
+       "enlace": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
       }
      ],
-     "nota": "Solo he incluido una opción viable para ejecutar sin programar. El resto de ideas requieren equipos técnicos grandes o capital superior."
+     "nota": "He descartado los SaaS complejos (como los de YC) porque requieren un equipo técnico que no tienes y el coste de desarrollo superaría tu capital."
     },
     "accion": {
      "picks": [],
-     "nota": "He descartado las mineras (FSM, OGC) por estar en tendencia bajista o ser cuchillos cayendo."
+     "nota": "He descartado las cíclicas en máximos y aquellas con riesgo de 'cuchillo cayendo' para proteger tu capital."
     },
     "ayudas": {
      "picks": [],
-     "nota": "No existen convocatorias estatales o autonómicas abiertas en este momento que encajen con tu perfil de emprendedor individual sin actividad previa."
+     "nota": "No hay convocatorias estatales o autonómicas (Valencia) abiertas hoy que encajen específicamente con tu perfil de persona física sin actividad empresarial previa."
     },
     "extra": {
-     "picks": [
-      {
-       "ref": "dn:usdd-smart-allocator",
-       "titulo": "USDD Smart Allocator",
-       "resumen": "Protocolo DeFi de asignación de capital.",
-       "por_que": "Es una oportunidad de bajo coste para posicionarse en un protocolo nuevo que podría lanzar un airdrop (token gratuito) a sus usuarios tempranos.",
-       "pasos": [
-        "Conecta tu wallet (ej. MetaMask)",
-        "Deposita una cantidad pequeña de stablecoins",
-        "Mantén la posición para optar a posibles recompensas"
-       ],
-       "coste": "Variable (según tu capital)",
-       "plazo": "sin plazo",
-       "potencial": "Airdrop potencial",
-       "riesgos": [
-        "Riesgo de smart contract",
-        "Pérdida de capital por fallo del protocolo"
-       ],
-       "confianza": "baja",
-       "datos": {
-        "TVL": "986,4 M$"
-       },
-       "fuentes": [
-        "https://defillama.com/protocol/usdd-smart-allocator"
-       ],
-       "enlace": "https://defillama.com/protocol/usdd-smart-allocator"
-      }
-     ],
-     "nota": "He descartado las criptomonedas con movimientos bruscos (SkyAI, Starknet) por ser trading de alta volatilidad, lo cual contradice tu perfil de riesgo medio."
+     "picks": [],
+     "nota": "He descartado las oportunidades de cripto del pulso por ser demasiado volátiles y no encajar con tu perfil de riesgo medio."
     }
    },
    "descartados_por_validacion": 1
@@ -193,13 +167,13 @@
     "casa": true,
     "start_tab": "casa"
    },
-   "generatedAt": "2026-12-27T06:31:18Z",
-   "checkedAt": "2026-12-28T07:00:04Z",
+   "generatedAt": "2026-12-29T06:59:54Z",
+   "checkedAt": "2026-12-29T06:59:54Z",
    "ok": true,
    "error": null,
    "fingerprint": "49e1144607610d3c",
    "provider": "gemini",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
    "searches": 0,
    "tokens": {
@@ -208,19 +182,19 @@
     "cache_read_input_tokens": 0
    },
    "candidates": {
-    "startups": 4,
+    "startups": 8,
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 9
+    "extra": 16
    },
    "casa": {
     "generatedAt": "2026-12-28T11:20:17Z",
-    "checkedAt": "2026-12-29T01:18:02Z",
+    "checkedAt": "2026-12-29T06:59:54Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
@@ -231,7 +205,7 @@
      "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado ideas enfocadas en tus aficiones de arte, niños y experiencia inmobiliaria, descartando negocios que requieran manipulado de alimentos frescos o un stock inicial costoso.",
+    "nota": "He buscado opciones que aprovechen tus habilidades creativas y culinarias, descartando ideas de trading o multinivel por no ser sostenibles a largo plazo.",
     "oportunidades_locales": [
      {
       "titulo": "Summit Emprende CV y Red CEEI Valencia",
@@ -2367,11 +2341,11 @@
     ]
    },
    "resumen": "Hoy para ti: ninguna ayuda abierta que encaje.",
-   "descartado": "No se han incluido convocatorias genéricas o no verificadas al estar la lista de candidatas vacía hoy.",
+   "descartado": "He descartado todas las secciones excepto ayudas, tal como solicitaste, y no he encontrado convocatorias vigentes en la base de datos nacional.",
    "secciones": {
     "ayudas": {
      "picks": [],
-     "nota": "Actualmente no constan convocatorias abiertas en concurrencia competitiva en la BDNS para autónomos o personas físicas en Riba-roja de Túria o Comunitat Valenciana que se ajusten a tus intereses. Monitorizamos nuevas aperturas para avisarte en cuanto salgan."
+     "nota": "Actualmente no hay convocatorias abiertas en la BDNS para emprendedores en la Comunitat Valenciana que cumplan con tus criterios. Te recomiendo revisar el portal 'EmprenemJunts' de la Generalitat Valenciana a partir de enero, ya que suelen publicar las líneas de apoyo al autoempleo y digitalización."
     }
    },
    "descartados_por_validacion": 0
@@ -2399,11 +2373,11 @@
     "casa": false,
     "start_tab": "parati"
    },
-   "generatedAt": "2026-12-28T07:00:04Z",
-   "checkedAt": "2026-12-28T07:00:04Z",
+   "generatedAt": "2026-12-29T06:59:54Z",
+   "checkedAt": "2026-12-29T06:59:54Z",
    "ok": true,
    "error": null,
-   "fingerprint": "0aced5e9355c822e",
+   "fingerprint": "3ee50c1935f25c57",
    "provider": "gemini",
    "model": "gemini-3.1-flash-lite",
    "cost_usd": 0.0,
@@ -2418,38 +2392,39 @@
     "clonar": 69,
     "accion": 12,
     "ayudas": 0,
-    "extra": 8
+    "extra": 16
    },
-   "resumen": "Today for you: 1 open round that fits you, 1 idea to clone, no undervalued stock breaking out, 1 more opportunity.",
-   "descartado": "Discarded all equity startups with high minimum tickets or lack of clear regulatory fit for an Egyptian investor.",
+   "resumen": "Today for you: 1 open round that fits you, 2 ideas to clone, no undervalued stock breaking out, 1 more opportunity.",
+   "descartado": "Discarded all crypto-related 'move' opportunities (Magma Finance, Bitway, Starknet) due to extreme volatility and high risk of loss, which contradicts your 'medium' risk profile.",
    "secciones": {
     "startups": {
      "picks": [
       {
        "ref": "st4",
        "titulo": "Bono Microwd 2026",
-       "resumen": "Fixed income bond offering a 10% coupon.",
-       "por_que": "Provides a predictable 10% return with a low ticket size of 1,000 USD, suitable for your capital and risk profile.",
+       "resumen": "Fixed-income bond offering a 10% coupon, focused on microfinance.",
+       "por_que": "Matches your risk profile and capital constraints with a clear, regulated structure and a manageable ticket size.",
        "pasos": [
         "Register on Startupxplore",
         "Verify your investor profile",
-        "Allocate 1,000 USD to the bond"
+        "Allocate the minimum ticket of 1,000 EUR"
        ],
-       "coste": "1,000 USD",
+       "coste": "1,000 EUR",
        "plazo": "2028-03-02",
-       "potencial": "10% annual coupon",
+       "potencial": "10% annual return",
        "riesgos": [
-        "Credit risk of the issuer",
-        "Lack of liquidity until maturity"
+        "Credit risk of the underlying micro-loans",
+        "Lack of liquidity until maturity",
+        "Currency fluctuation risk"
        ],
-       "confianza": "alta",
+       "confianza": "media",
        "datos": {
         "Platform": "Startupxplore",
         "Minimum ticket": "1.000 €",
         "Type": "bono",
         "Closes": "2028-03-02",
         "Funded": "23.3 %",
-        "Ticket mínimo": "1,000 USD",
+        "Ticket mínimo": "1,000 EUR",
         "Cupón": "10%"
        },
        "fuentes": [
@@ -2458,28 +2433,29 @@
        "enlace": "https://startupxplore.com/es/inversores/invertir-startups/bonomicrowd2026"
       }
      ],
-     "nota": "Most equity startups listed are in EU-regulated platforms with high valuation risks. I have excluded them as they are not ideal for an Egyptian resident without specific cross-border tax/legal advice."
+     "nota": "Most startup equity rounds in the EU require higher tickets or are not accessible to non-EU residents. Microwd is the only option fitting your ticket size and risk profile."
     },
     "clonar": {
      "picks": [
       {
        "ref": "cl9",
        "titulo": "Idea to Market (Arabic Vibe Coding)",
-       "resumen": "Platform to generate MVPs from natural language prompts in Arabic.",
-       "por_que": "High local relevance for Egypt; solves the technical barrier for local entrepreneurs by using Arabic-native AI.",
+       "resumen": "AI platform that generates MVPs from natural language prompts, specifically supporting Arabic.",
+       "por_que": "High relevance for the Egyptian market; solves the technical barrier for local entrepreneurs.",
        "pasos": [
         "Analyze the Resquad AI marketplace model",
-        "Build a landing page to test demand in Egypt",
-        "Partner with local freelance developers to fulfill generated requests"
+        "Develop a localized interface for Egyptian SMEs",
+        "Partner with local freelance developers to handle complex custom requests"
        ],
-       "coste": "1,000 - 5,000 USD",
+       "coste": "10,000 - 60,000 EUR",
        "plazo": "sin plazo",
        "potencial": "High scalability in the MENA region",
        "riesgos": [
-        "Execution risk",
-        "Competition from global AI tools"
+        "High competition from global AI tools",
+        "Execution complexity",
+        "Market adoption speed"
        ],
-       "confianza": "media",
+       "confianza": "alta",
        "datos": {
         "Source": "Ideas del radar",
         "Modelo": "SaaS/Marketplace"
@@ -2488,50 +2464,138 @@
         "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
        ],
        "enlace": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform"
+      },
+      {
+       "ref": "cl1",
+       "titulo": "Omni Retail Data Platform",
+       "resumen": "Digitalization platform for informal retail shops to track sales and access financing.",
+       "por_que": "Directly addresses the fragmented retail landscape in Egypt, similar to the successful Pika Insights model.",
+       "pasos": [
+        "Map local distributors in Cairo/Alexandria",
+        "Develop a lightweight mobile app for shopkeepers",
+        "Integrate with local payment gateways"
+       ],
+       "coste": "5,000 EUR (MVP)",
+       "plazo": "sin plazo",
+       "potencial": "Significant market share in informal retail",
+       "riesgos": [
+        "Low digital literacy of target users",
+        "High operational costs",
+        "Regulatory hurdles in fintech"
+       ],
+       "confianza": "media",
+       "datos": {
+        "Source": "Ideas del radar",
+        "Origin": "Nigeria",
+        "Modelo": "B2B SaaS"
+       },
+       "fuentes": [
+        "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/"
+       ],
+       "enlace": "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/"
       }
      ],
-     "nota": "Focused on the Arabic language advantage which creates a natural moat against global competitors."
+     "nota": "Prioritize these two as they address specific regional pain points in Egypt where local competition is either absent or inefficient."
     },
     "accion": {
      "picks": [],
-     "nota": "Selected for its strong technical setup and fundamental quality, avoiding 'falling knives'."
+     "nota": "Energy stocks are currently in a strong technical position, but be mindful of their cyclical nature."
     },
     "extra": {
      "picks": [
       {
-       "ref": "dn:usdd-smart-allocator",
-       "titulo": "USDD Smart Allocator",
-       "resumen": "DeFi protocol for automated capital allocation.",
-       "por_que": "Early-stage opportunity in a high-growth DeFi sector; potential for future token airdrops for early liquidity providers.",
+       "ref": "in:HOOD:2026-W53",
+       "titulo": "Robinhood (HOOD) Insider Buying",
+       "resumen": "Significant insider buying activity (14.9 M$ in 30 days).",
+       "por_que": "Insider confidence is a strong signal for potential long-term growth.",
        "pasos": [
-        "Connect a non-custodial wallet",
-        "Deposit stablecoins into the protocol",
-        "Monitor for governance token announcements"
+        "Review recent SEC filings for HOOD",
+        "Assess long-term growth strategy",
+        "Consider as a long-term hold"
        ],
-       "coste": "Variable",
+       "coste": "Market price",
        "plazo": "sin plazo",
-       "potencial": "Yield + potential airdrop",
+       "potencial": "Capital appreciation",
        "riesgos": [
-        "Smart contract risk",
-        "DeFi protocol failure"
+        "Regulatory risks in fintech",
+        "Market competition",
+        "Insider buying does not guarantee immediate price increases"
        ],
-       "confianza": "baja",
+       "confianza": "media",
        "datos": {
-        "TVL": "986.4 M USD"
+        "Señal": "Insider Buying"
        },
        "fuentes": [
-        "https://defillama.com/protocol/usdd-smart-allocator"
+        "https://finance.yahoo.com/quote/HOOD/insider-transactions"
        ],
-       "enlace": "https://defillama.com/protocol/usdd-smart-allocator"
+       "enlace": "https://finance.yahoo.com/quote/HOOD/insider-transactions"
       }
      ],
-     "nota": "High risk, high reward. Only allocate capital you are willing to lose entirely."
+     "nota": "Focus on fundamental signals like insider buying rather than volatile crypto movements."
     }
    },
    "descartados_por_validacion": 1
   }
  },
  "sources": {
+  "startupxplore": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "capitalcell": {
+   "ok": true,
+   "n": 4,
+   "err": null
+  },
+  "dozen": {
+   "ok": true,
+   "n": 0,
+   "err": null
+  },
+  "ideas": {
+   "ok": true,
+   "n": 14,
+   "err": null
+  },
+  "trustmrr": {
+   "ok": true,
+   "n": 20,
+   "err": null
+  },
+  "ycombinator": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  },
+  "producthunt": {
+   "ok": true,
+   "n": 10,
+   "err": null
+  },
+  "acciones": {
+   "ok": true,
+   "n": 12,
+   "err": null
+  },
+  "pulso": {
+   "ok": true,
+   "n": 16,
+   "err": null
+  },
+  "ayudas_es": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 63,
+    "sin_relacion": 37,
+    "directa": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2547,8 +2611,14 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 23,
+   "n": 25,
    "err": null
+  },
+  "ayudas_eg": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": null
   }
  },
  "model": "claude-opus-5-5"
