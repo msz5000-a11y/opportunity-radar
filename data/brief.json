@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-29T06:59:54Z",
- "checkedAt": "2026-12-29T17:12:53Z",
- "attemptedAt": "2026-12-29T17:12:53Z",
+ "checkedAt": "2026-12-29T18:02:10Z",
+ "attemptedAt": "2026-12-29T18:02:10Z",
  "spend": {
   "date": "2026-12-29",
   "usd": 0.0
@@ -190,11 +190,11 @@
    },
    "casa": {
     "generatedAt": "2026-12-28T11:20:17Z",
-    "checkedAt": "2026-12-29T15:24:59Z",
+    "checkedAt": "2026-12-29T18:02:10Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
@@ -205,7 +205,7 @@
      "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado opciones con baja inversión inicial enfocadas en confección artesanal, personalización de arte textil y servicios creativos de presentación que no requieran local ni stock elevado.",
+    "nota": "He buscado opciones que aprovechen tus habilidades creativas y culinarias, descartando ideas de trading o multinivel por tu perfil de riesgo bajo.",
     "oportunidades_locales": [
      {
       "titulo": "Summit Emprende CV y Red CEEI Valencia",
@@ -2537,6 +2537,25 @@
    "descartados_por_validacion": 1
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 62,
+    "sin_relacion": 36,
+    "directa": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 25,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
