@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:26:29Z",
+ "generatedAt": "2026-12-29T17:28:28Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 158,
+ "studied": 161,
  "selected": [],
  "nearMisses": [
   {
@@ -239,59 +239,6 @@
    "webLeida": true,
    "generadoEn": "2026-12-21T10:56:57Z",
    "fichaScore": 57
-  },
-  "web-busup-com": {
-   "segundaOpinion": {
-    "veredicto": "rechazada",
-    "motivo": "No existe canal de inversión directa para particulares.",
-    "contradicciones": []
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "La financiación de BUSUP es deuda de BBVA Spark; no hay mecanismo para que un inversor individual obtenga retorno económico."
-   },
-   "resumen": "Busup es una startup española que gestiona la movilidad corporativa con rutas de autobús flexibles y utiliza IA para optimizar el transporte de empleados. Ha recibido 3,5 M€ de BBVA Spark en forma de deuda para expandirse en EE. UU.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar que no exista ninguna oferta de participación accionarial o de deuda para inversores minoristas.",
-    "Confirmar en la web oficial y en comunicados que la financiación es deuda y no capital.",
-    "Revisar si la empresa anuncia futuras rondas abiertas a inversores.",
-    "Consultar con un asesor financiero si se dispone de un vehículo de inversión que pueda participar en rondas de deuda."
-   ],
-   "pasos": [
-    {
-     "titulo": "Seguir comunicados oficiales",
-     "detalle": "Suscribirse al boletín de la web oficial y revisar la sección de prensa para detectar nuevas rondas de financiación.",
-     "tiempo": "1–2 h al mes"
-    },
-    {
-     "titulo": "Monitorizar plataformas de venture capital",
-     "detalle": "Buscar menciones de BUSUP en plataformas como Crunchbase, PitchBook o AngelList para identificar oportunidades de inversión futura.",
-     "tiempo": "1–2 h al mes"
-    },
-    {
-     "titulo": "Contactar fondos de inversión",
-     "detalle": "En caso de que se anuncie una ronda abierta, contactar a fondos que ya hayan invertido en BUSUP para solicitar información sobre la posibilidad de participar.",
-     "tiempo": "2–3 h"
-    }
-   ],
-   "planDeSalida": "No aplica, ya que no se realiza inversión.",
-   "senalesDeAlarma": [
-    "No hay forma de invertir directamente; cualquier anuncio de oferta pública debe ser verificado con la CNMV.",
-    "Si la empresa cambia su modelo de financiación a capital abierto, se debe evaluar la legalidad y riesgos."
-   ],
-   "erroresTipicos": [
-    "Intentar invertir sin canal oficial.",
-    "Asumir que la deuda de BBVA Spark implica participación accionarial.",
-    "Invertir en fondos sin autorización para participar en rondas de deuda."
-   ],
-   "fiscalidad": "No aplica, ya que no se realiza inversión ni se generan ingresos.",
-   "tiempoNecesario": "Bajo, solo tiempo de seguimiento mensual",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": true,
-   "generadoEn": "2026-12-22T19:32:48Z",
-   "fichaScore": 60
   },
   "web-biomixing-es": {
    "segundaOpinion": {
@@ -630,7 +577,7 @@
   "calls": {}
  },
  "geminiDiagnostic": {
-  "at": "2026-12-29T07:26:29Z",
-  "status": 200
+  "at": "2026-12-29T17:28:28Z",
+  "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)"
  }
 }
