@@ -1,8 +1,8 @@
 {
  "version": 2,
- "generatedAt": "2026-12-30T00:48:57Z",
- "checkedAt": "2026-12-30T03:05:49Z",
- "attemptedAt": "2026-12-30T03:05:49Z",
+ "generatedAt": "2026-12-30T06:13:35Z",
+ "checkedAt": "2026-12-30T06:13:35Z",
+ "attemptedAt": "2026-12-30T06:13:35Z",
  "spend": {
   "date": "2026-12-30",
   "usd": 0.0
@@ -189,42 +189,89 @@
     "extra": 16
    },
    "casa": {
-    "generatedAt": "2026-12-30T00:48:57Z",
-    "checkedAt": "2026-12-30T03:05:49Z",
+    "generatedAt": "2026-12-30T06:13:35Z",
+    "checkedAt": "2026-12-30T06:13:35Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3.6-flash",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 0,
-    "descartadas": 3,
+    "nuevas": 1,
+    "descartadas": 2,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 3,
+     "sin_caso": 2,
      "vacia": 0
     },
-    "nota": "He buscado ideas que aprovechen tus habilidades específicas (inmobiliaria, diseño, cocina, niños) y las he adaptado a un modelo de bajo coste y alta escalabilidad digital, descartando esquemas multinivel o de inversión compleja.",
+    "nota": "He buscado y descartado ideas de alta inversión como franquicias físicas o proyectos que requerían licencias de obra mayor, priorizando negocios desde casa validados con menos de 300 € y encaje directo con niños, cocina e inmobiliaria.",
     "oportunidades_locales": [
      {
-      "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
-      "que_es": "Campaña municipal de bonos que duplican el valor de compra en establecimientos locales adheridos. Útil para comprar insumos de papelería/materiales o promocionar servicios entre vecinos.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXBVYUdSZ1FrZ3ZDVkNiRTdjRnhaRFRReGRUckl4amhBaXZKbWNxUjdxTUMwY2tVemRfQ0VRNThKdWxSQ25IQWhzRGNEakFvUDZEWDhFM2dTcFhZYi1HNXlXc0hib29CM3NrOHlBcWtOMXdYc2dfZmFPY0l2MGIxNHpSeEZHTl9BR193OXJyeG1jQVBqV210bHJtc0FZb243Zi0xZ1NEMTlZX2ZqbU5UQU1hLTloVmNpRzZRaHlhYkFoX0RHQnh0MjVwQ2NzYzBRVG5XTUZB?oc=5"
-     },
-     {
-      "titulo": "Summit Emprende Comunitat Valenciana",
-      "que_es": "Encuentro del ecosistema emprendedor promovido por la Generalitat para conectar emprendedores, recibir asesoramiento gratuito e inspirarse con proyectos valencianos.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
-     },
-     {
-      "titulo": "Plataforma 'Relevo' de la Generalitat Valenciana",
-      "que_es": "Iniciativa oficial para poner en contacto a emprendedores que desean iniciar una actividad con negocios consolidados o líneas de negocio en traspaso en la Comunitat Valenciana.",
+      "titulo": "Plataforma Relevo de la Generalitat Valenciana",
+      "que_es": "Plataforma autonómica que conecta a emprendedores con negocios locales listos para operar o traspasar en la Comunitat Valenciana.",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
+     },
+     {
+      "titulo": "Summit Emprende CV",
+      "que_es": "Encuentro de la red de emprendimiento de la Comunitat Valenciana para conectar con otros creadores, inversores y programas de mentoría locales.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
      }
     ],
     "ayudas": [],
     "ideas": [
+     {
+      "id": "c0bceef26",
+      "fecha": "2026-12-30T06:13:35Z",
+      "nueva": true,
+      "titulo": "Servicio de Organización Visual y Decoración Funcional de Dormitorios y Zonas de Juego Infantiles",
+      "gancho": "Transforma el caos de los juguetes y habitaciones infantiles en espacios bonitos, ordenados y educativos para familias con poco tiempo.",
+      "que_es": "Consiste en ofrecer asesoría a domicilio u online para reorganizar dormitorios y zonas de juego infantiles. Creas un sistema visual con cajas clasificadoras, etiquetas ilustradas de autor y rincones de lectura o actividades que fomentan la autonomía de los niños según el método Montessori.",
+      "casos": [
+       {
+        "quien": "MoneyWise.com",
+        "pais": "",
+        "resultado": "Women are paying a 29-year-old to move them out after breakups — her side hustle now brings in $13K/month",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQREUwbDRwY1FPTmxwaXFmQ01PM2NVNjJIb1BLQVYyZjRZbXIzeldubnZSeVZrYV9SUVhZcEFybTNCOHJIWDRXWWlHWXRJLWFJNGlJVEhOcU9CcDlGOXlXbXVxa255dDBITWhfQlo5NU9wSmdPNVE2d2FJaGFRbFg3STJKbTJfaFFsbGpVU2IwX0Jya1BkbWZVUUJ1RHZiWVltbmVXRzRB?oc=5"
+       }
+      ],
+      "por_que_tu": "Combina tu pasión por los niños y el diseño visual con la necesidad real de padres que trabajan y sufren el desorden constante en casa.",
+      "como_empezar": [
+       "Semana 1: Diseña 3 plantillas de etiquetado visual infantil (dibujos + texto) e imprime muestras en vinilo adhesivo lavable.",
+       "Semana 2: Aplica el método en la habitación de tus hijos o de un familiar, haz fotos de 'antes y después' y graba un reel del proceso.",
+       "Semana 3: Publica el portafolio en Instagram/TikTok y en grupos de mamás y papás de Riba-roja y Camp de Túria ofreciendo 2 asesorías de lanzamiento.",
+       "Semana 4: Entrega las primeras asesorías, recoge testimonios en vídeo y lanza el paquete estándar a domicilio y la versión digital descargable."
+      ],
+      "coste_inicial": "Unos 75 € (impresión de vinilos de muestra, cajas contenedoras básicas para demo y tarjeta de presentación digital).",
+      "herramientas": [
+       "Canva (diseño de etiquetas y dossiers)",
+       "Instagram / TikTok (captación visual)",
+       "WhatsApp Business (atención a familias)",
+       "Impresora de etiquetas o vinilos adhesivos"
+      ],
+      "precio": "120 € a 250 € por servicio presencial completo de habitación/zona de juego (3-4 horas) o 49 € por la asesoría online con guía visual de compra y etiquetas personalizadas en PDF.",
+      "primeras_clientas": [
+       "Publica el 'antes y después' en grupos locales de Facebook y canales de WhatsApp de padres de colegios o guarderías de Riba-roja de Túria.",
+       "Ofrece charlas cortas gratuitas o talleres de 'Orden infantil divertido' en centros de ocio o ludotecas de Valencia a cambio de captar datos de clientes."
+      ],
+      "ingresos_posibles": "Estimación prudente: 400 € a 900 €/mes realizando 3 a 5 proyectos al mes a tiempo parcial, según tarifas del sector de home organizing en España.",
+      "horas_semana": "8 a 12 horas semanales.",
+      "tramites": [
+       "Alta en el Régimen Especial de Trabajadores Autónomos (RETA) al consolidar ingresos regulares (tarifa plana de 80 €/mes el primer año).",
+       "Alta en el censo empresarial (IAE) epígrafe de servicios de diseño/asesoría estética.",
+       "Emisión de facturas con el 21% de IVA y retención IRPF."
+      ],
+      "ayudas": [],
+      "riesgos": [
+       "Baja recurrencia directa con una misma familia a corto plazo (mitigado vendiendo actualizaciones por cambio de edad o temporada).",
+       "Tiempos de ejecución mayores de lo previsto en las primeras visitas presenciales."
+      ],
+      "confianza": "alta",
+      "temas": [
+       "niños",
+       "diseño"
+      ]
+     },
      {
       "id": "ccd1e0142",
       "fecha": "2026-12-30T00:48:57Z",
@@ -2292,59 +2339,6 @@
        "diseño",
        "arte"
       ]
-     },
-     {
-      "id": "c2b29b712",
-      "fecha": "2026-12-21T21:34:02Z",
-      "nueva": false,
-      "titulo": "Organización de 'Fiestas de Cumpleaños en Casa' con Kits de Actividades Temáticas",
-      "gancho": "Crea experiencias inolvidables para niños sin que los padres tengan que planificar nada.",
-      "que_es": "Diseñas y envías kits completos (decoración, juegos, materiales de manualidades y guía paso a paso) para fiestas infantiles temáticas. Es un negocio de 'fiesta en una caja' que permite a los padres organizar eventos profesionales en casa.",
-      "casos": [
-       {
-        "quien": "Yahoo Finance Australia",
-        "pais": "",
-        "resultado": "Mum turns spare bedroom into base for $2,000 side hustle as Aussies search for extra income",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWHhqVE40V3NSMk9SVjhfUk1QMDJqeUUyX253RGo2a3cwcXJxaUtrX2pPWHlKeW42VGY2OW5XNEtQa1JicWJtajlBWU9KV2J5c2pnX2Q0YWl2aXRZaVRLaFBXSUdnSXc3cHZ0NEhPLTZCZF9VaUtQMG55Qms5R1pIdDlZT3NoazRiNmNUMDZ0bkNacE1ZWkdBaFByYWthZmhZWVhzUkFadjI4T0NXSW1SWHVRU3Q3SGx4SnB5bmMyMFJ4MkxMdlhGbGxjNnNXbTdyREpQcg?oc=5"
-       }
-      ],
-      "por_que_tu": "Aprovecha tu experiencia con niños y tu habilidad en diseño para crear kits visualmente atractivos y educativos.",
-      "como_empezar": [
-       "Semana 1: Define 3 temáticas (ej. piratas, espacio, hadas) y diseña el contenido del kit.",
-       "Semana 2: Compra materiales al por mayor y crea prototipos. Haz fotos profesionales.",
-       "Semana 3: Crea una cuenta de Instagram/TikTok mostrando el 'unboxing' del kit.",
-       "Semana 4: Lanza en grupos de Facebook de Riba-roja y Valencia."
-      ],
-      "coste_inicial": "150 € - 200 € (materiales, packaging y publicidad inicial).",
-      "herramientas": [
-       "Canva (diseño de guías)",
-       "Instagram/TikTok",
-       "WhatsApp Business"
-      ],
-      "precio": "40 € - 70 € por kit, dependiendo de la complejidad.",
-      "primeras_clientas": [
-       "Grupos de madres en Facebook de Riba-roja",
-       "Colegios y AMPAs locales",
-       "Instagram local con hashtags #RibaRoja #FiestasInfantiles"
-      ],
-      "ingresos_posibles": "Estimación de 300-600 €/mes al inicio, basándose en la venta de 10-15 kits mensuales.",
-      "horas_semana": "10-15 horas.",
-      "tramites": [
-       "Alta en Hacienda (modelo 036/037)",
-       "Seguridad Social (autónomos)",
-       "Cumplimiento RGPD para datos de clientes"
-      ],
-      "ayudas": [],
-      "riesgos": [
-       "Baja demanda estacional",
-       "Gestión de stock de materiales",
-       "Logística de envíos"
-      ],
-      "confianza": "alta",
-      "temas": [
-       "niños",
-       "diseño"
-      ]
      }
     ]
    },
@@ -2551,8 +2545,8 @@
    "n": 0,
    "err": null,
    "filtro": {
-    "encontradas": 62,
-    "sin_relacion": 36,
+    "encontradas": 63,
+    "sin_relacion": 37,
     "directa": 8,
     "no_para_ti": 9,
     "cerradas": 9,
