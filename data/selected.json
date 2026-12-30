@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:28:28Z",
+ "generatedAt": "2026-12-29T23:48:39Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 161,
+ "studied": 160,
  "selected": [],
  "nearMisses": [
   {
@@ -409,61 +409,58 @@
   "web-cardano-org": {
    "segundaOpinion": {
     "veredicto": "confirmada",
-    "motivo": "La acción de re‑delegar ADA es necesaria para evitar la pérdida de recompensas y mantener el derecho a voto, y no implica riesgo de pérdida de capital.",
+    "motivo": "La información coincide con la noticia oficial y no hay indicios de riesgo adicional",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "No genera ingresos adicionales, solo evita la pérdida de recompensas de staking."
+    "explicacion": "No hay beneficio económico adicional; solo se evita la pérdida de recompensas de staking habituales."
    },
-   "resumen": "EMURGO y Yoroi han dejado de ser delegados de voto en Cardano, por lo que los holders deben re‑delegar su ADA a otro pool para seguir recibiendo recompensas y derechos de voto. Re‑delegar evita la pérdida de ingresos de staking y mantiene la participación en la gobernanza.",
+   "resumen": "EMURGO y Yoroi han dejado de delegar ADA, por lo que los holders deben re‑delegar a otro pool para seguir recibiendo recompensas y derechos de voto.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Verificar que tu wallet (Daedalus, Yoroi, Nami, etc.) esté actualizado y sea compatible con Cardano.",
-    "Confirmar que posees ADA suficiente para cubrir la tarifa de transacción (≈0,5 €).",
-    "Comprobar que los pools EMURGO y Yoroi ya no están activos o que no producirán recompensas.",
-    "Tener a mano el ID del pool al que deseas delegar."
+    "Verificar que tu wallet sea compatible y que poseas ADA",
+    "Confirmar que los pools EMURGO y Yoroi ya no generan recompensas",
+    "Seleccionar un pool activo y con buena reputación"
    ],
    "pasos": [
     {
      "titulo": "Abrir wallet",
-     "detalle": "Inicia tu wallet compatible con Cardano (Daedalus, Yoroi, Nami, etc.).",
-     "tiempo": "1 min"
+     "detalle": "Inicia tu wallet compatible (Daedalus, Yoroi, Nami)",
+     "tiempo": "1 minuto"
     },
     {
      "titulo": "Ir a delegación",
-     "detalle": "En la sección de staking, selecciona la opción de delegar ADA.",
-     "tiempo": "1 min"
+     "detalle": "Accede a la sección de delegación en la wallet",
+     "tiempo": "1 minuto"
     },
     {
-     "titulo": "Elegir nuevo pool",
-     "detalle": "Busca un pool diferente a EMURGO o Yoroi y selecciona el que prefieras.",
-     "tiempo": "1 min"
+     "titulo": "Seleccionar nuevo pool",
+     "detalle": "Busca un pool distinto a EMURGO/Yoroi y elige el que prefieras",
+     "tiempo": "1 minuto"
     },
     {
      "titulo": "Confirmar transacción",
-     "detalle": "Revisa la tarifa y confirma la delegación. La transacción se procesa en la red Cardano.",
-     "tiempo": "2 min"
+     "detalle": "Revisa la tarifa y confirma la delegación",
+     "tiempo": "1 minuto"
     }
    ],
-   "planDeSalida": "No hay salida de beneficios, solo mantener recompensas. Puedes re‑delegar a cualquier pool en cualquier momento sin penalización.",
+   "planDeSalida": "No es necesario salir; simplemente mantén la delegación. Si quieres cambiar, repite los pasos anteriores.",
    "senalesDeAlarma": [
-    "No re‑delegar antes de que los pools EMURGO/Yoroi dejen de producir recompensas.",
-    "Transacción fallida o cancelada.",
-    "Pérdida de ADA por hack o error de wallet."
+    "No re‑delegar antes de que los pools dejen de producir recompensas",
+    "Transacción fallida o con tarifa insuficiente"
    ],
    "erroresTipicos": [
-    "Olvidar re‑delegar antes del cierre de los pools.",
-    "Seleccionar el mismo pool EMURGO/Yoroi por error.",
-    "Usar una wallet no compatible con Cardano.",
-    "No confirmar la transacción y perder la tarifa."
+    "Olvidar re‑delegar",
+    "Seleccionar un pool incorrecto",
+    "Usar una wallet no compatible"
    ],
-   "fiscalidad": "Las recompensas de staking se consideran ingresos en el IRPF y deben declararse. No hay ganancia de capital, pero sí ingresos sujetos a tributación. Se recomienda confirmar con un asesor fiscal.",
-   "tiempoNecesario": "5‑10 min",
+   "fiscalidad": "Las recompensas de staking se consideran ingresos en el IRPF y deben declararse. Se recomienda confirmar con un asesor fiscal.",
+   "tiempoNecesario": "unos minutos",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": true,
-   "generadoEn": "2026-12-22T19:32:50Z",
+   "generadoEn": "2026-12-29T23:48:42Z",
    "fichaScore": 59
   },
   "web-puertos-es": {
@@ -572,12 +569,14 @@
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-29T17:28:28Z",
-  "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=30)"
+  "at": "2026-12-29T23:48:42Z",
+  "status": 200
  }
 }
