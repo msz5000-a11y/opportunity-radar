@@ -47186,420 +47186,6 @@
   ]
  },
  {
-  "name": "Lifinity USDC & NFT Flare Claim Deadline",
-  "category": "cripto",
-  "subcategory": "airdrop_claim",
-  "kind": "pasiva",
-  "description": "Los usuarios que posean USDC o NFT Flare deben reclamar sus activos antes del 31‑12‑2026. Tras la fecha, la web de Lifinity dejará de ofrecer soporte y los fondos quedarán inaccesibles.",
-  "officialUrl": "https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31",
-  "participateUrl": null,
-  "country": "desconocido",
-  "spainAvailability": "dudosa",
-  "spainNotes": "Accesible mediante wallet Solana; no se indican restricciones específicas para residentes en España.",
-  "costs": {
-   "minEntry": 0,
-   "extra": 5,
-   "extraNotes": "Tarifa de gas de la red Solana (aprox. 0,01 USDC ≈ 0,01 €) y posible coste de conexión a la web.",
-   "recommended": 0,
-   "max": 5
-  },
-  "canLoseAll": false,
-  "liquidity": "no aplica",
-  "exitNotes": "Una vez reclamados, los USDC pueden venderse en cualquier exchange con alta liquidez; los NFT Flare pueden intercambiarse en mercados secundarios de Solana.",
-  "horizon": "corto plazo",
-  "deadline": "2026-12-31",
-  "potential": "Recuperar los USDC y NFT Flare que te correspondan sin coste adicional, pudiendo venderlos o utilizarlos posteriormente.",
-  "difficulty": "baja",
-  "timeNeeded": "unos minutos para conectar la wallet y confirmar la transacción.",
-  "subscores": {
-   "novedad": {
-    "v": 2.5,
-    "why": "El anuncio de cierre de reclamos es una noticia puntual, no una innovación. · Verificador: Es una noticia de cierre de servicio, no una oportunidad de inversión.",
-    "evidence": true
-   },
-   "potencial": {
-    "v": 1.5,
-    "why": "El valor exacto de los USDC/NFT no se especifica; el beneficio depende del saldo del usuario. · Verificador: Depende totalmente de activos previos del usuario; no es una ganancia nueva.",
-    "evidence": true
-   },
-   "mercado": {
-    "v": 4.5,
-    "why": "USDC tiene alta liquidez, pero el proceso de reclamo no implica un mercado secundario propio. · Verificador: USDC es líquido, pero el acceso al reclamo es incierto.",
-    "evidence": false
-   },
-   "equipo": {
-    "v": 0.5,
-    "why": "No se dispone de información pública sobre el equipo detrás de Lifinity. · Verificador: No hay información verificable sobre los desarrolladores actuales.",
-    "evidence": false
-   },
-   "financiacion": {
-    "v": 0.0,
-    "why": "No hay datos de financiación asociados al proceso de reclamo. · Verificador: No hay datos públicos de financiación.",
-    "evidence": false
-   },
-   "comunidad": {
-    "v": 1.0,
-    "why": "No se encontró evidencia de una comunidad activa vinculada al reclamo. · Verificador: Baja actividad verificable en canales oficiales.",
-    "evidence": false
-   },
-   "adopcion": {
-    "v": 1.5,
-    "why": "Desconocida la adopción del token/NFT entre usuarios fuera del ecosistema Lifinity. · Verificador: Proyecto con soporte web discontinuado.",
-    "evidence": false
-   },
-   "competencia": {
-    "v": 5.5,
-    "why": "Otros proyectos ofrecen reclamos similares; la barrera de entrada es baja. · Verificador: El sector DeFi en Solana es altamente competitivo.",
-    "evidence": false
-   },
-   "riesgo_tecnico": {
-    "v": 8.5,
-    "why": "El proceso es sencillo; el principal riesgo es un error de transacción o phishing. · Verificador: Riesgo extremo de phishing al no existir una web de reclamo confirmada.",
-    "evidence": true
-   },
-   "riesgo_financiero": {
-    "v": 5.0,
-    "why": "El riesgo financiero se limita a perder el reclamo si no se actúa antes de la fecha límite. · Verificador: Pérdida total de activos si no se reclama o si se interactúa con una web falsa. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
-    "evidence": false
-   },
-   "entrada_espana": {
-    "v": 6.0,
-    "why": "No existen restricciones regulatorias explícitas para usuarios españoles. · Verificador: Sin restricciones regulatorias específicas, pero sin soporte legal en España.",
-    "evidence": false
-   },
-   "salida": {
-    "v": 8.5,
-    "why": "USDC se puede vender inmediatamente en exchanges con alta liquidez; los NFT pueden listarse en mercados secundarios. · Verificador: Si se recuperan los activos, la salida es sencilla en exchanges.",
-    "evidence": false
-   }
-  },
-  "redFlags": [
-   {
-    "code": "deadline_risk",
-    "severity": "media",
-    "detail": "Si no se reclama antes del 31‑12‑2026 los USDC y NFT quedarán inaccesibles."
-   },
-   {
-    "code": "phishing_risk",
-    "severity": "critica",
-    "detail": "La web oficial devuelve error 403. Cualquier sitio que prometa el reclamo puede ser una estafa para robar la wallet."
-   },
-   {
-    "code": "deadline_risk",
-    "severity": "alta",
-    "detail": "Fecha límite inminente (31-12-2026) que presiona al usuario a actuar sin verificar la seguridad."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La información proviene de un artículo de prensa (The Defiant) sobre un proyecto (Lifinity) cuya web oficial no es accesible (error 403) y no presenta una plataforma de reclamo verificable. Existe un alto riesgo de phishing al no poder confirmar la URL oficial de reclamo."
-   }
-  ],
-  "distrust": [],
-  "whyInteresting": [
-   "Posibilidad de recuperar USDC y NFT Flare antes de que caduque la ventana de reclamo",
-   "Sin coste de entrada más allá de la tarifa de gas"
-  ],
-  "howToParticipate": [
-   "Acceder al portal de reclamos de Lifinity (enlace oficial)",
-   "Conectar una wallet compatible con Solana",
-   "Localizar la sección de reclamo de USDC/NFT Flare",
-   "Confirmar la transacción y pagar la tarifa de gas"
-  ],
-  "actionable": true,
-  "profitPath": "Recuperar los USDC y NFT Flare que te correspondan y venderlos o utilizarlos posteriormente.",
-  "lossCauses": [
-   "No reclamar antes del 31‑12‑2026",
-   "Error al conectar la wallet o al firmar la transacción",
-   "Gas insuficiente para la operación"
-  ],
-  "earlySignals": [
-   "Anuncio público del cierre de reclamos en The Defiant"
-  ],
-  "signals": {
-   "pulseScore": 58
-  },
-  "regulatory": {
-   "checked": true,
-   "status": "desconocido",
-   "notes": "Lifinity no figura en los registros de la CNMV ni en el registro MiCA de ESMA. Al ser un protocolo DeFi sin entidad centralizada clara, no está supervisado.",
-   "sources": [
-    "https://www.cnmv.es"
-   ]
-  },
-  "sources": [
-   {
-    "title": "Pulso · The Defiant",
-    "url": "https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31"
-   }
-  ],
-  "discoveredVia": "Pulso · The Defiant",
-  "aiModels": {
-   "searcher": null,
-   "analyst": "groq:openai/gpt-oss-120b",
-   "verifier": "gemini:gemini-3.1-flash-lite"
-  },
-  "verification": {
-   "verdict": "dudosa",
-   "reason": "La información proviene de un artículo de prensa (The Defiant) sobre un proyecto (Lifinity) cuya web oficial no es accesible (error 403) y no presenta una plataforma de reclamo verificable. Existe un alto riesgo de phishing al no poder confirmar la URL oficial de reclamo.",
-   "model": "gemini:gemini-3.1-flash-lite",
-   "agreementPct": 92
-  },
-  "discoveredAt": "2026-12-28",
-  "id": "web-thedefiant-io",
-  "isNew": false,
-  "score": 20,
-  "rawScore": 24.8,
-  "tier": "descartar",
-  "tierLabel": "Descartar",
-  "humanReview": false,
-  "caps": [
-   "-5 por 1 riesgo(s) alto(s)"
-  ],
-  "critical": true,
-  "risk": "crítico",
-  "flags": [
-   {
-    "code": "deadline_risk",
-    "severity": "media",
-    "detail": "Si no se reclama antes del 31‑12‑2026 los USDC y NFT quedarán inaccesibles."
-   },
-   {
-    "code": "phishing_risk",
-    "severity": "critica",
-    "detail": "La web oficial devuelve error 403. Cualquier sitio que prometa el reclamo puede ser una estafa para robar la wallet."
-   },
-   {
-    "code": "verificacion_dudosa",
-    "severity": "alta",
-    "detail": "El verificador tiene dudas: La información proviene de un artículo de prensa (The Defiant) sobre un proyecto (Lifinity) cuya web oficial no es accesible (error 403) y no presenta una plataforma de reclamo verificable. Existe un alto riesgo de phishing al no poder confirmar la URL oficial de reclamo."
-   }
-  ],
-  "evidenced": 3,
-  "breakdown": [
-   {
-    "key": "novedad",
-    "label": "Novedad",
-    "weight": 8,
-    "value": 2.5,
-    "points": 2.0,
-    "why": "El anuncio de cierre de reclamos es una noticia puntual, no una innovación. · Verificador: Es una noticia de cierre de servicio, no una oportunidad de inversión.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "potencial",
-    "label": "Potencial de crecimiento",
-    "weight": 12,
-    "value": 1.5,
-    "points": 1.8,
-    "why": "El valor exacto de los USDC/NFT no se especifica; el beneficio depende del saldo del usuario. · Verificador: Depende totalmente de activos previos del usuario; no es una ganancia nueva.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "mercado",
-    "label": "Tamaño del mercado",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "USDC tiene alta liquidez, pero el proceso de reclamo no implica un mercado secundario propio. · Verificador: USDC es líquido, pero el acceso al reclamo es incierto.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "equipo",
-    "label": "Calidad del equipo",
-    "weight": 10,
-    "value": 0.5,
-    "points": 0.5,
-    "why": "No se dispone de información pública sobre el equipo detrás de Lifinity. · Verificador: No hay información verificable sobre los desarrolladores actuales.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "financiacion",
-    "label": "Financiación",
-    "weight": 7,
-    "value": 0.0,
-    "points": 0.0,
-    "why": "No hay datos de financiación asociados al proceso de reclamo. · Verificador: No hay datos públicos de financiación.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "comunidad",
-    "label": "Comunidad",
-    "weight": 7,
-    "value": 1.0,
-    "points": 0.7,
-    "why": "No se encontró evidencia de una comunidad activa vinculada al reclamo. · Verificador: Baja actividad verificable en canales oficiales.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "adopcion",
-    "label": "Adopción",
-    "weight": 9,
-    "value": 1.5,
-    "points": 1.4,
-    "why": "Desconocida la adopción del token/NFT entre usuarios fuera del ecosistema Lifinity. · Verificador: Proyecto con soporte web discontinuado.",
-    "evidence": false,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "competencia",
-    "label": "Competencia (10 = poca)",
-    "weight": 5,
-    "value": 3.0,
-    "points": 1.5,
-    "why": "Otros proyectos ofrecen reclamos similares; la barrera de entrada es baja. · Verificador: El sector DeFi en Solana es altamente competitivo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "riesgo_tecnico",
-    "label": "Riesgo técnico (10 = bajo)",
-    "weight": 8,
-    "value": 8.5,
-    "points": 6.8,
-    "why": "El proceso es sencillo; el principal riesgo es un error de transacción o phishing. · Verificador: Riesgo extremo de phishing al no existir una web de reclamo confirmada.",
-    "evidence": true,
-    "cappedForNoEvidence": false
-   },
-   {
-    "key": "riesgo_financiero",
-    "label": "Riesgo financiero (10 = bajo)",
-    "weight": 10,
-    "value": 3.0,
-    "points": 3.0,
-    "why": "El riesgo financiero se limita a perder el reclamo si no se actúa antes de la fecha límite. · Verificador: Pérdida total de activos si no se reclama o si se interactúa con una web falsa. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "entrada_espana",
-    "label": "Facilidad de entrada desde tu región",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "No existen restricciones regulatorias explícitas para usuarios españoles. · Verificador: Sin restricciones regulatorias específicas, pero sin soporte legal en España.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   },
-   {
-    "key": "salida",
-    "label": "Posibilidad de salida o monetización",
-    "weight": 8,
-    "value": 3.0,
-    "points": 2.4,
-    "why": "USDC se puede vender inmediatamente en exchanges con alta liquidez; los NFT pueden listarse en mercados secundarios. · Verificador: Si se recuperan los activos, la salida es sencilla en exchanges.",
-    "evidence": false,
-    "cappedForNoEvidence": true
-   }
-  ],
-  "scenarios": {
-   "stakeEur": 0.0,
-   "extraCostsEur": 5.0,
-   "lossScenarioEur": null,
-   "rows": [
-    {
-     "multiple": 2,
-     "grossEur": 0.0,
-     "netEur": -5.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 5,
-     "grossEur": 0.0,
-     "netEur": -5.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 10,
-     "grossEur": 0.0,
-     "netEur": -5.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 20,
-     "grossEur": 0.0,
-     "netEur": -5.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 50,
-     "grossEur": 0.0,
-     "netEur": -5.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 100,
-     "grossEur": 0.0,
-     "netEur": -5.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    },
-    {
-     "multiple": 300,
-     "grossEur": 0.0,
-     "netEur": -5.0,
-     "exitImpactPct": 0.0,
-     "exitNote": null
-    }
-   ],
-   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
-   "basis": "capital"
-  },
-  "momentum": {
-   "available": true,
-   "changes": {
-    "pulseScore": 0.0
-   },
-   "label": "Estable",
-   "since": "2026-12-19T00:42:52Z"
-  },
-  "metrics": [
-   {
-    "t": "2026-12-09T05:56:08Z",
-    "pulseScore": 76.0
-   },
-   {
-    "t": "2026-12-11T07:41:27Z",
-    "pulseScore": 81.0
-   },
-   {
-    "t": "2026-12-12T18:34:46Z",
-    "pulseScore": 81.0
-   },
-   {
-    "t": "2026-12-19T00:42:52Z",
-    "pulseScore": 58.0
-   },
-   {
-    "t": "2026-12-28T11:55:33Z",
-    "pulseScore": 58.0
-   }
-  ],
-  "alert": {
-   "level": "ninguna",
-   "reason": "Riesgo crítico: no se notifica como oportunidad"
-  },
-  "hoursLeft": 60.1,
-  "alertText": "NOMBRE: Lifinity USDC & NFT Flare Claim Deadline\nCATEGORÍA: cripto · airdrop_claim\nFECHA DE DESCUBRIMIENTO: 2026-12-28\nWEB OFICIAL: https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: dudosa\nCOSTE DE ENTRADA: 0,00 € (+ 5,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Recuperar los USDC y NFT Flare que te correspondan sin coste adicional, pudiendo venderlos o utilizarlos posteriormente.\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de recuperar USDC y NFT Flare antes de que caduque la ventana de reclamo; Sin coste de entrada más allá de la tarifa de gas\nMOTIVOS PARA DESCONFIAR: Si no se reclama antes del 31‑12‑2026 los USDC y NFT quedarán inaccesibles.; La web oficial devuelve error 403. Cualquier sitio que prometa el reclamo puede ser una estafa para robar la wallet.; El verificador tiene dudas: La información proviene de un artículo de prensa (The Defiant) sobre un proyecto (Lifinity) cuya web oficial no es accesible (error 403) y no presenta una plataforma de reclamo verificable. Existe un alto riesgo de phishing al no poder confirmar la URL oficial de reclamo.\nCÓMO PARTICIPAR: Acceder al portal de reclamos de Lifinity (enlace oficial); Conectar una wallet compatible con Solana; Localizar la sección de reclamo de USDC/NFT Flare; Confirmar la transacción y pagar la tarifa de gas\nQUÉ PODRÍA HACERME PERDER EL DINERO: No reclamar antes del 31‑12‑2026; Error al conectar la wallet o al firmar la transacción; Gas insuficiente para la operación\nFUENTES: https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31",
-  "firstSeenAt": "2026-12-09T05:56:08Z",
-  "lastSeenAt": "2026-12-28T11:55:33Z",
-  "runId": "run-20261228-1155",
-  "aliases": [
-   "web-thedefiant-io"
-  ]
- },
- {
   "name": "Axon Partners – Fondo de Capital Riesgo (España 2026)",
   "category": "startups",
   "subcategory": "venture_capital",
@@ -50106,6 +49692,432 @@
   "runId": "run-20261229-2347",
   "aliases": [
    "web-infosubvenciones-es"
+  ]
+ },
+ {
+  "name": "App IA para gestión de reclamaciones bajo Ley SAC",
+  "category": "ia_tecnologia",
+  "subcategory": "apps_consumo",
+  "kind": "activa",
+  "description": "Un despacho de abogados ha lanzado una aplicación con inteligencia artificial que permite a los consumidores españoles gestionar sus reclamaciones bajo la Ley de Servicios de Atención al Cliente (SAC) y la normativa de crédito al consumo sin necesidad de asesoría legal. La herramienta genera automáticamente cartas y documentos para reclamar derechos. Está dirigida al público general y se ofrece a través de dispositivos móviles.",
+  "officialUrl": null,
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "si",
+  "spainNotes": "Disponible para consumidores españoles",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se menciona coste de suscripción; se asume gratuito o modelo freemium",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "No hay salida financiera; el beneficio es el ahorro en costes de reclamación",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Puede reducir costes de asesoría legal y acelerar la obtención de indemnizaciones, mejorando la experiencia del consumidor",
+  "difficulty": "media",
+  "timeNeeded": "Descarga e instalación en minutos; uso continuo según necesidad",
+  "subscores": {
+   "novedad": {
+    "v": 2.0,
+    "why": "Se anuncia como una nueva app con IA para reclamaciones, pero no hay datos de mercado que lo confirmen · Verificador: No hay evidencia de lanzamiento real; la información es genérica y carece de fecha de publicación específica o nombre del producto. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 5.0,
+    "why": "Promete ahorro y mayor efectividad en reclamaciones, aunque no hay métricas de éxito · Verificador: El potencial es teórico; sin acceso a la herramienta, no se puede evaluar su eficacia real.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 7.0,
+    "why": "Apunta al amplio mercado de consumidores españoles sujetos a la Ley SAC · Verificador: El mercado de reclamaciones de consumo en España es real y está regulado, pero la solución no está validada.",
+    "evidence": true
+   },
+   "equipo": {
+    "v": 1.5,
+    "why": "No se proporciona información sobre el equipo desarrollador o el despacho detrás de la app · Verificador: El despacho de abogados responsable no ha sido identificado en ninguna fuente.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 5.0,
+    "why": "No se indica inversión requerida por el usuario; parece ser un servicio gratuito · Verificador: Se asume gratuito, pero al no haber producto, no hay modelo de negocio confirmado. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 3.0,
+    "why": "Dirigida a usuarios en España, con referencia explícita a la normativa española · Verificador: No hay comunidad de usuarios ni reseñas que respalden la existencia de la app. · Discrepancia entre modelos (8 vs 3): se toma el valor bajo.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 1.0,
+    "why": "No hay datos de adopción ni de estrategia de captación de usuarios · Verificador: Cero datos de adopción o presencia en el mercado. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.5,
+    "why": "Existen otras plataformas de reclamaciones, pero la IA puede ser un diferenciador · Verificador: Existen muchas plataformas de reclamaciones (ej. Reclamador, reclamaciones bancarias), pero esta app específica no figura.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 5.0,
+    "why": "Riesgo bajo al ser una app de consumo; sin embargo, la precisión de la IA no está verificada · Verificador: Riesgo alto de privacidad al manejar datos personales sin una entidad responsable clara. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 9.0,
+    "why": "No implica inversión económica directa por el usuario · Verificador: Al no haber pago directo, el riesgo financiero es nulo, pero el riesgo de exposición de datos es alto.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 10.0,
+    "why": "La app está diseñada para el marco legal español · Verificador: La normativa citada (Ley SAC) es plenamente aplicable en España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 1.5,
+    "why": "No hay mecanismo de salida financiera; el beneficio es el ahorro potencial · Verificador: No existe producto, por lo tanto no hay salida ni beneficio tangible.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "missing_official_source",
+    "severity": "alta",
+    "detail": "La información proviene de un agregador de noticias; no hay URL oficial del producto ni documentación pública"
+   },
+   {
+    "code": "no_participate_link",
+    "severity": "media",
+    "detail": "No se proporciona enlace de descarga o registro en la ficha"
+   },
+   {
+    "code": "unclear_pricing",
+    "severity": "media",
+    "detail": "No se indica si la app es gratuita, freemium o de pago"
+   },
+   {
+    "code": "missing_official_source",
+    "severity": "critica",
+    "detail": "No existe URL oficial ni nombre del desarrollador. La información es un rumor o noticia no contrastada."
+   },
+   {
+    "code": "unverifiable_product",
+    "severity": "alta",
+    "detail": "La aplicación no aparece en las tiendas oficiales de aplicaciones móviles."
+   },
+   {
+    "code": "data_privacy_risk",
+    "severity": "alta",
+    "detail": "El uso de herramientas de IA para gestionar reclamaciones legales sin identificar al responsable del tratamiento de datos supone un riesgo crítico de privacidad."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información carece de una fuente primaria verificable. No existe una URL oficial, nombre del despacho desarrollador ni rastro de la aplicación en las tiendas de aplicaciones (App Store/Google Play) bajo la descripción proporcionada. La noticia original es un agregador de contenido sin enlaces directos al producto."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Ahorro de costes en asesoría legal",
+   "Uso de IA para simplificar procesos de reclamación"
+  ],
+  "howToParticipate": [
+   "Buscar la app en tiendas iOS/Android o en la web del despacho",
+   "Descargar e instalar la aplicación",
+   "Crear una cuenta o iniciar sesión",
+   "Introducir los datos de la reclamación y dejar que la IA genere la documentación"
+  ],
+  "actionable": true,
+  "profitPath": "Ahorro en gastos de asesoría legal y mayor probabilidad de obtener indemnizaciones al gestionar reclamaciones con la app",
+  "lossCauses": [
+   "Fallas en la IA que generen documentos incorrectos",
+   "Falta de reconocimiento legal de los documentos generados",
+   "Problemas de privacidad de datos"
+  ],
+  "earlySignals": [
+   "Publicación de la noticia en Pulso·Law & Trends",
+   "Menciones en medios especializados en consumo y tecnología"
+  ],
+  "signals": {
+   "pulseScore": 59
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al ser una herramienta de gestión documental, no requiere autorización de la CNMV, pero debe cumplir con el RGPD y la Ley de Servicios de la Sociedad de la Información (LSSI).",
+   "sources": [
+    "https://www.aepd.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Law & Trends",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQN3FUMDVVQnItdEdDM2hZTTVkSF9tODdzUnJMdHNIb0RoWnAzUzZOb3prZWR0bDZib2d3dDFOZFNwbmhMY0JIeTM4ZE5USGQwUm1WU3BKMzNxQi10TlgtQm5iaEVuNWVWbTlhZkIzbkw0WUNaVVlXU3hlTWUzMWNUbG5Neko1b3V2UXpvc0tKYXpQOWVJNW5wdk9yb2RPSDFBam5YV2N1TnBWazVOaXB1UW96aWpjU3RtYi1XMGZ2WVJvS3ltTl9rcjFTNHE3YjJ2NUs2ZnlDWVVHclZuVDdhYXpWLUtSNkktOXIyVkNtOHVlRHQwNTNiUUxSTjVrZ1JoYllRZDhXVHI4dw?oc=5"
+   }
+  ],
+  "discoveredVia": "Pulso · Law & Trends",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La información carece de una fuente primaria verificable. No existe una URL oficial, nombre del despacho desarrollador ni rastro de la aplicación en las tiendas de aplicaciones (App Store/Google Play) bajo la descripción proporcionada. La noticia original es un agregador de contenido sin enlaces directos al producto.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 58
+  },
+  "discoveredAt": "2026-12-30",
+  "id": "n-app-ia-para-gestion-de-reclamaciones-bajo-ley-sac",
+  "isNew": true,
+  "score": 15,
+  "rawScore": 34.8,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-20 por 4 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "missing_official_source",
+    "severity": "alta",
+    "detail": "La información proviene de un agregador de noticias; no hay URL oficial del producto ni documentación pública"
+   },
+   {
+    "code": "no_participate_link",
+    "severity": "media",
+    "detail": "No se proporciona enlace de descarga o registro en la ficha"
+   },
+   {
+    "code": "unclear_pricing",
+    "severity": "media",
+    "detail": "No se indica si la app es gratuita, freemium o de pago"
+   },
+   {
+    "code": "unverifiable_product",
+    "severity": "alta",
+    "detail": "La aplicación no aparece en las tiendas oficiales de aplicaciones móviles."
+   },
+   {
+    "code": "data_privacy_risk",
+    "severity": "alta",
+    "detail": "El uso de herramientas de IA para gestionar reclamaciones legales sin identificar al responsable del tratamiento de datos supone un riesgo crítico de privacidad."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información carece de una fuente primaria verificable. No existe una URL oficial, nombre del despacho desarrollador ni rastro de la aplicación en las tiendas de aplicaciones (App Store/Google Play) bajo la descripción proporcionada. La noticia original es un agregador de contenido sin enlaces directos al producto."
+   }
+  ],
+  "evidenced": 3,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "Se anuncia como una nueva app con IA para reclamaciones, pero no hay datos de mercado que lo confirmen · Verificador: No hay evidencia de lanzamiento real; la información es genérica y carece de fecha de publicación específica o nombre del producto. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 3.0,
+    "points": 3.6,
+    "why": "Promete ahorro y mayor efectividad en reclamaciones, aunque no hay métricas de éxito · Verificador: El potencial es teórico; sin acceso a la herramienta, no se puede evaluar su eficacia real.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 7.0,
+    "points": 5.6,
+    "why": "Apunta al amplio mercado de consumidores españoles sujetos a la Ley SAC · Verificador: El mercado de reclamaciones de consumo en España es real y está regulado, pero la solución no está validada.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 1.5,
+    "points": 1.5,
+    "why": "No se proporciona información sobre el equipo desarrollador o el despacho detrás de la app · Verificador: El despacho de abogados responsable no ha sido identificado en ninguna fuente.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "No se indica inversión requerida por el usuario; parece ser un servicio gratuito · Verificador: Se asume gratuito, pero al no haber producto, no hay modelo de negocio confirmado. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Dirigida a usuarios en España, con referencia explícita a la normativa española · Verificador: No hay comunidad de usuarios ni reseñas que respalden la existencia de la app. · Discrepancia entre modelos (8 vs 3): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 1.0,
+    "points": 0.9,
+    "why": "No hay datos de adopción ni de estrategia de captación de usuarios · Verificador: Cero datos de adopción o presencia en el mercado. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.5,
+    "points": 2.8,
+    "why": "Existen otras plataformas de reclamaciones, pero la IA puede ser un diferenciador · Verificador: Existen muchas plataformas de reclamaciones (ej. Reclamador, reclamaciones bancarias), pero esta app específica no figura.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Riesgo bajo al ser una app de consumo; sin embargo, la precisión de la IA no está verificada · Verificador: Riesgo alto de privacidad al manejar datos personales sin una entidad responsable clara. · Discrepancia entre modelos (8 vs 5): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No implica inversión económica directa por el usuario · Verificador: Al no haber pago directo, el riesgo financiero es nulo, pero el riesgo de exposición de datos es alto.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 10.0,
+    "points": 8.0,
+    "why": "La app está diseñada para el marco legal español · Verificador: La normativa citada (Ley SAC) es plenamente aplicable en España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.5,
+    "points": 1.2,
+    "why": "No hay mecanismo de salida financiera; el beneficio es el ahorro potencial · Verificador: No existe producto, por lo tanto no hay salida ni beneficio tangible.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-30T06:52:18Z",
+    "pulseScore": 59.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: App IA para gestión de reclamaciones bajo Ley SAC\nCATEGORÍA: ia_tecnologia · apps_consumo\nFECHA DE DESCUBRIMIENTO: 2026-12-30\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Puede reducir costes de asesoría legal y acelerar la obtención de indemnizaciones, mejorando la experiencia del consumidor\nPUNTUACIÓN: 15/100 · Descartar\nRIESGO: medio\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Ahorro de costes en asesoría legal; Uso de IA para simplificar procesos de reclamación\nMOTIVOS PARA DESCONFIAR: La información proviene de un agregador de noticias; no hay URL oficial del producto ni documentación pública; No se proporciona enlace de descarga o registro en la ficha; No se indica si la app es gratuita, freemium o de pago; La aplicación no aparece en las tiendas oficiales de aplicaciones móviles.; El uso de herramientas de IA para gestionar reclamaciones legales sin identificar al responsable del tratamiento de datos supone un riesgo crítico de privacidad.; El verificador tiene dudas: La información carece de una fuente primaria verificable. No existe una URL oficial, nombre del despacho desarrollador ni rastro de la aplicación en las tiendas de aplicaciones (App Store/Google Play) bajo la descripción proporcionada. La noticia original es un agregador de contenido sin enlaces directos al producto.\nCÓMO PARTICIPAR: Buscar la app en tiendas iOS/Android o en la web del despacho; Descargar e instalar la aplicación; Crear una cuenta o iniciar sesión; Introducir los datos de la reclamación y dejar que la IA genere la documentación\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fallas en la IA que generen documentos incorrectos; Falta de reconocimiento legal de los documentos generados; Problemas de privacidad de datos\nFUENTES: https://news.google.com/rss/articles/CBMiigJBVV95cUxQN3FUMDVVQnItdEdDM2hZTTVkSF9tODdzUnJMdHNIb0RoWnAzUzZOb3prZWR0bDZib2d3dDFOZFNwbmhMY0JIeTM4ZE5USGQwUm1WU3BKMzNxQi10TlgtQm5iaEVuNWVWbTlhZkIzbkw0WUNaVVlXU3hlTWUzMWNUbG5Neko1b3V2UXpvc0tKYXpQOWVJNW5wdk9yb2RPSDFBam5YV2N1TnBWazVOaXB1UW96aWpjU3RtYi1XMGZ2WVJvS3ltTl9rcjFTNHE3YjJ2NUs2ZnlDWVVHclZuVDdhYXpWLUtSNkktOXIyVkNtOHVlRHQwNTNiUUxSTjVrZ1JoYllRZDhXVHI4dw?oc=5",
+  "firstSeenAt": "2026-12-30T06:52:18Z",
+  "lastSeenAt": "2026-12-30T06:52:18Z",
+  "runId": "run-20261230-0652",
+  "aliases": [
+   "web-news-google-com"
   ]
  },
  {
@@ -54894,6 +54906,449 @@
   "runId": "run-20261229-1725",
   "aliases": [
    "web-news-google-com"
+  ]
+ },
+ {
+  "name": "Lifinity USDC & NFT Flare Claim Deadline",
+  "category": "cripto",
+  "subcategory": "airdrop_claim",
+  "kind": "pasiva",
+  "description": "Los usuarios que posean USDC o NFT Flare deben reclamar sus activos antes del 31‑12‑2026, de lo contrario quedarán inaccesibles. No hay coste de entrada más allá de la tarifa de gas de Solana. La recuperación permite vender o usar los activos posteriormente.",
+  "officialUrl": "https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31",
+  "participateUrl": null,
+  "country": "desconocido",
+  "spainAvailability": "no",
+  "spainNotes": "Accesible mediante wallet Solana; no se indican restricciones específicas para residentes en España.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 5,
+   "extraNotes": "Tarifa de gas de la red Solana (aprox. 0,01 USDC ≈ 0,01 €) y posible coste de conexión a la web.",
+   "recommended": 0,
+   "max": 5
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "Una vez reclamados, los USDC pueden venderse en cualquier exchange con alta liquidez; los NFT Flare pueden intercambiarse en mercados secundarios de Solana.",
+  "horizon": "corto plazo",
+  "deadline": "2026-12-31",
+  "potential": "Recuperar los USDC y NFT Flare que te correspondan sin coste adicional, pudiendo venderlos o utilizarlos posteriormente.",
+  "difficulty": "baja",
+  "timeNeeded": "unos minutos para conectar la wallet y confirmar la transacción.",
+  "subscores": {
+   "novedad": {
+    "v": 1.2,
+    "why": "El anuncio de cierre de reclamos es una noticia puntual, no una innovación. · Verificador: Es una noticia de cierre de servicio, no una oportunidad de inversión. · Verificador: No existe tal anuncio de reclamo para Lifinity.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 0.8,
+    "why": "El valor exacto de los USDC/NFT no se especifica; el beneficio depende del saldo del usuario. · Verificador: Depende totalmente de activos previos del usuario; no es una ganancia nueva. · Verificador: No hay activos que reclamar; la premisa es falsa.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 0.0,
+    "why": "USDC tiene alta liquidez, pero el proceso de reclamo no implica un mercado secundario propio. · Verificador: USDC es líquido, pero el acceso al reclamo es incierto. · Verificador: No existe mercado para este supuesto reclamo. · Discrepancia entre modelos (4.5 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 0.2,
+    "why": "No se dispone de información pública sobre el equipo detrás de Lifinity. · Verificador: No hay información verificable sobre los desarrolladores actuales. · Verificador: Información inexistente o no verificable.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No hay datos de financiación asociados al proceso de reclamo. · Verificador: No hay datos públicos de financiación. · Verificador: No hay datos de financiación.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 0.5,
+    "why": "No se encontró evidencia de una comunidad activa vinculada al reclamo. · Verificador: Baja actividad verificable en canales oficiales. · Verificador: No hay comunidad activa sobre este evento.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 0.8,
+    "why": "Desconocida la adopción del token/NFT entre usuarios fuera del ecosistema Lifinity. · Verificador: Proyecto con soporte web discontinuado. · Verificador: Proyecto sin soporte activo.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 0.0,
+    "why": "Otros proyectos ofrecen reclamos similares; la barrera de entrada es baja. · Verificador: El sector DeFi en Solana es altamente competitivo. · Verificador: No aplica. · Discrepancia entre modelos (5.5 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 9.2,
+    "why": "El proceso es sencillo; el principal riesgo es un error de transacción o phishing. · Verificador: Riesgo extremo de phishing al no existir una web de reclamo confirmada. · Verificador: Riesgo crítico: la ficha induce a buscar portales de reclamo inexistentes, facilitando ataques de phishing.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.0,
+    "why": "El riesgo financiero se limita a perder el reclamo si no se actúa antes de la fecha límite. · Verificador: Pérdida total de activos si no se reclama o si se interactúa con una web falsa. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo. · Verificador: Riesgo máximo de pérdida de fondos por interacción con sitios fraudulentos. · Discrepancia entre modelos (5 vs 10): se toma el valor bajo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 0.0,
+    "why": "No existen restricciones regulatorias explícitas para usuarios españoles. · Verificador: Sin restricciones regulatorias específicas, pero sin soporte legal en España. · Verificador: No existe oportunidad legal. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 0.0,
+    "why": "USDC se puede vender inmediatamente en exchanges con alta liquidez; los NFT pueden listarse en mercados secundarios. · Verificador: Si se recuperan los activos, la salida es sencilla en exchanges. · Verificador: No hay activos que retirar. · Discrepancia entre modelos (8.5 vs 0): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "deadline_risk",
+    "severity": "media",
+    "detail": "Si no se reclama antes del 31‑12‑2026 los USDC y NFT quedarán inaccesibles."
+   },
+   {
+    "code": "phishing_risk",
+    "severity": "critica",
+    "detail": "La web oficial devuelve error 403. Cualquier sitio que prometa el reclamo puede ser una estafa para robar la wallet."
+   },
+   {
+    "code": "deadline_risk",
+    "severity": "alta",
+    "detail": "Fecha límite inminente (31-12-2026) que presiona al usuario a actuar sin verificar la seguridad."
+   },
+   {
+    "code": "phishing_risk",
+    "severity": "critica",
+    "detail": "La ficha inventa un proceso de reclamo que no existe, exponiendo al usuario a sitios maliciosos."
+   },
+   {
+    "code": "data_mismatch",
+    "severity": "alta",
+    "detail": "La fuente citada (The Defiant sobre Bithumb) no menciona en absoluto a Lifinity ni a un airdrop/reclamo."
+   },
+   {
+    "code": "unverified_claim",
+    "severity": "alta",
+    "detail": "No hay rastro oficial de este evento en los canales de Lifinity."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: La ficha original presenta una desconexión total entre el título/fuente (Bithumb) y el contenido (Lifinity). No existe evidencia pública de un 'Lifinity USDC & NFT Flare Claim' con fecha límite 31-12-2026. La URL proporcionada en la ficha no corresponde a la noticia citada y el proyecto Lifinity no ha anunciado tal proceso. Se trata de una construcción errónea que induce al usuario a interactuar con posibles sitios de phishing."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Posibilidad de recuperar USDC y NFT Flare antes de que caduque la ventana de reclamo",
+   "Sin coste de entrada más allá de la tarifa de gas"
+  ],
+  "howToParticipate": [
+   "Acceder al portal de reclamos de Lifinity (enlace oficial)",
+   "Conectar una wallet compatible con Solana",
+   "Localizar la sección de reclamo de USDC/NFT Flare",
+   "Confirmar la transacción y pagar la tarifa de gas"
+  ],
+  "actionable": true,
+  "profitPath": "Recuperar los USDC y NFT Flare que te correspondan y venderlos o utilizarlos posteriormente.",
+  "lossCauses": [
+   "No reclamar antes del 31‑12‑2026",
+   "Error al conectar la wallet o al firmar la transacción",
+   "Gas insuficiente para la operación"
+  ],
+  "earlySignals": [
+   "Anuncio público del cierre de reclamos en The Defiant"
+  ],
+  "signals": {
+   "pulseScore": 58
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "desconocido",
+   "notes": "Lifinity no es una entidad regulada. La oportunidad es inexistente.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/cefi/bithumb-sets-jan-6-return-for-fee-free-usdt-trading"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "falsa",
+   "reason": "La ficha original presenta una desconexión total entre el título/fuente (Bithumb) y el contenido (Lifinity). No existe evidencia pública de un 'Lifinity USDC & NFT Flare Claim' con fecha límite 31-12-2026. La URL proporcionada en la ficha no corresponde a la noticia citada y el proyecto Lifinity no ha anunciado tal proceso. Se trata de una construcción errónea que induce al usuario a interactuar con posibles sitios de phishing.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 50
+  },
+  "discoveredAt": "2026-12-30",
+  "id": "web-thedefiant-io",
+  "isNew": false,
+  "score": 4,
+  "rawScore": 13.6,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)"
+  ],
+  "critical": true,
+  "risk": "crítico",
+  "flags": [
+   {
+    "code": "deadline_risk",
+    "severity": "media",
+    "detail": "Si no se reclama antes del 31‑12‑2026 los USDC y NFT quedarán inaccesibles."
+   },
+   {
+    "code": "phishing_risk",
+    "severity": "critica",
+    "detail": "La web oficial devuelve error 403. Cualquier sitio que prometa el reclamo puede ser una estafa para robar la wallet."
+   },
+   {
+    "code": "data_mismatch",
+    "severity": "alta",
+    "detail": "La fuente citada (The Defiant sobre Bithumb) no menciona en absoluto a Lifinity ni a un airdrop/reclamo."
+   },
+   {
+    "code": "unverified_claim",
+    "severity": "alta",
+    "detail": "No hay rastro oficial de este evento en los canales de Lifinity."
+   },
+   {
+    "code": "verificacion_fallida",
+    "severity": "critica",
+    "detail": "El verificador no pudo confirmar que sea real: La ficha original presenta una desconexión total entre el título/fuente (Bithumb) y el contenido (Lifinity). No existe evidencia pública de un 'Lifinity USDC & NFT Flare Claim' con fecha límite 31-12-2026. La URL proporcionada en la ficha no corresponde a la noticia citada y el proyecto Lifinity no ha anunciado tal proceso. Se trata de una construcción errónea que induce al usuario a interactuar con posibles sitios de phishing."
+   }
+  ],
+  "evidenced": 1,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 1.2,
+    "points": 1.0,
+    "why": "El anuncio de cierre de reclamos es una noticia puntual, no una innovación. · Verificador: Es una noticia de cierre de servicio, no una oportunidad de inversión. · Verificador: No existe tal anuncio de reclamo para Lifinity.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 0.8,
+    "points": 1.0,
+    "why": "El valor exacto de los USDC/NFT no se especifica; el beneficio depende del saldo del usuario. · Verificador: Depende totalmente de activos previos del usuario; no es una ganancia nueva. · Verificador: No hay activos que reclamar; la premisa es falsa.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "USDC tiene alta liquidez, pero el proceso de reclamo no implica un mercado secundario propio. · Verificador: USDC es líquido, pero el acceso al reclamo es incierto. · Verificador: No existe mercado para este supuesto reclamo. · Discrepancia entre modelos (4.5 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 0.2,
+    "points": 0.2,
+    "why": "No se dispone de información pública sobre el equipo detrás de Lifinity. · Verificador: No hay información verificable sobre los desarrolladores actuales. · Verificador: Información inexistente o no verificable.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay datos de financiación asociados al proceso de reclamo. · Verificador: No hay datos públicos de financiación. · Verificador: No hay datos de financiación.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 0.5,
+    "points": 0.3,
+    "why": "No se encontró evidencia de una comunidad activa vinculada al reclamo. · Verificador: Baja actividad verificable en canales oficiales. · Verificador: No hay comunidad activa sobre este evento.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 0.8,
+    "points": 0.7,
+    "why": "Desconocida la adopción del token/NFT entre usuarios fuera del ecosistema Lifinity. · Verificador: Proyecto con soporte web discontinuado. · Verificador: Proyecto sin soporte activo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "Otros proyectos ofrecen reclamos similares; la barrera de entrada es baja. · Verificador: El sector DeFi en Solana es altamente competitivo. · Verificador: No aplica. · Discrepancia entre modelos (5.5 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 9.2,
+    "points": 7.4,
+    "why": "El proceso es sencillo; el principal riesgo es un error de transacción o phishing. · Verificador: Riesgo extremo de phishing al no existir una web de reclamo confirmada. · Verificador: Riesgo crítico: la ficha induce a buscar portales de reclamo inexistentes, facilitando ataques de phishing.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "El riesgo financiero se limita a perder el reclamo si no se actúa antes de la fecha límite. · Verificador: Pérdida total de activos si no se reclama o si se interactúa con una web falsa. · Discrepancia entre modelos (5 vs 8): se toma el valor bajo. · Verificador: Riesgo máximo de pérdida de fondos por interacción con sitios fraudulentos. · Discrepancia entre modelos (5 vs 10): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No existen restricciones regulatorias explícitas para usuarios españoles. · Verificador: Sin restricciones regulatorias específicas, pero sin soporte legal en España. · Verificador: No existe oportunidad legal. · Discrepancia entre modelos (6 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "USDC se puede vender inmediatamente en exchanges con alta liquidez; los NFT pueden listarse en mercados secundarios. · Verificador: Si se recuperan los activos, la salida es sencilla en exchanges. · Verificador: No hay activos que retirar. · Discrepancia entre modelos (8.5 vs 0): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 5.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": -5.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": true,
+   "changes": {
+    "pulseScore": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-12-28T11:55:33Z"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-09T05:56:08Z",
+    "pulseScore": 76.0
+   },
+   {
+    "t": "2026-12-11T07:41:27Z",
+    "pulseScore": 81.0
+   },
+   {
+    "t": "2026-12-12T18:34:46Z",
+    "pulseScore": 81.0
+   },
+   {
+    "t": "2026-12-19T00:42:52Z",
+    "pulseScore": 58.0
+   },
+   {
+    "t": "2026-12-28T11:55:33Z",
+    "pulseScore": 58.0
+   },
+   {
+    "t": "2026-12-30T06:52:18Z",
+    "pulseScore": 58.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": "Riesgo crítico: no se notifica como oportunidad"
+  },
+  "hoursLeft": 17.1,
+  "alertText": "NOMBRE: Lifinity USDC & NFT Flare Claim Deadline\nCATEGORÍA: cripto · airdrop_claim\nFECHA DE DESCUBRIMIENTO: 2026-12-30\nWEB OFICIAL: https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: desconocido\nDISPONIBILIDAD EN ESPAÑA: no\nCOSTE DE ENTRADA: 0,00 € (+ 5,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Recuperar los USDC y NFT Flare que te correspondan sin coste adicional, pudiendo venderlos o utilizarlos posteriormente.\nPUNTUACIÓN: 4/100 · Descartar\nRIESGO: crítico\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de recuperar USDC y NFT Flare antes de que caduque la ventana de reclamo; Sin coste de entrada más allá de la tarifa de gas\nMOTIVOS PARA DESCONFIAR: Si no se reclama antes del 31‑12‑2026 los USDC y NFT quedarán inaccesibles.; La web oficial devuelve error 403. Cualquier sitio que prometa el reclamo puede ser una estafa para robar la wallet.; La fuente citada (The Defiant sobre Bithumb) no menciona en absoluto a Lifinity ni a un airdrop/reclamo.; No hay rastro oficial de este evento en los canales de Lifinity.; El verificador no pudo confirmar que sea real: La ficha original presenta una desconexión total entre el título/fuente (Bithumb) y el contenido (Lifinity). No existe evidencia pública de un 'Lifinity USDC & NFT Flare Claim' con fecha límite 31-12-2026. La URL proporcionada en la ficha no corresponde a la noticia citada y el proyecto Lifinity no ha anunciado tal proceso. Se trata de una construcción errónea que induce al usuario a interactuar con posibles sitios de phishing.\nCÓMO PARTICIPAR: Acceder al portal de reclamos de Lifinity (enlace oficial); Conectar una wallet compatible con Solana; Localizar la sección de reclamo de USDC/NFT Flare; Confirmar la transacción y pagar la tarifa de gas\nQUÉ PODRÍA HACERME PERDER EL DINERO: No reclamar antes del 31‑12‑2026; Error al conectar la wallet o al firmar la transacción; Gas insuficiente para la operación\nFUENTES: https://thedefiant.io/news/cefi/bithumb-sets-jan-6-return-for-fee-free-usdt-trading",
+  "firstSeenAt": "2026-12-09T05:56:08Z",
+  "lastSeenAt": "2026-12-30T06:52:18Z",
+  "runId": "run-20261230-0652",
+  "aliases": [
+   "web-thedefiant-io"
   ]
  },
  {
