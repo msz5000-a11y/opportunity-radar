@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-30T07:02:00Z",
- "checkedAt": "2026-12-30T07:02:00Z",
- "attemptedAt": "2026-12-30T07:02:00Z",
+ "checkedAt": "2026-12-30T10:31:42Z",
+ "attemptedAt": "2026-12-30T10:31:42Z",
  "spend": {
   "date": "2026-12-30",
   "usd": 0.0
@@ -315,7 +315,7 @@
    },
    "casa": {
     "generatedAt": "2026-12-30T06:13:35Z",
-    "checkedAt": "2026-12-30T06:13:35Z",
+    "checkedAt": "2026-12-30T10:31:42Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -323,23 +323,18 @@
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado y descartado ideas de alta inversión como franquicias físicas o proyectos que requerían licencias de obra mayor, priorizando negocios desde casa validados con menos de 300 € y encaje directo con niños, cocina e inmobiliaria.",
+    "nota": "He buscado modelos validados de snacks artesanales, textil ilustrado para niños y estilismo visual para el sector inmobiliario, descartando opciones que requerían inversión superior a 300 € o local físico.",
     "oportunidades_locales": [
      {
-      "titulo": "Plataforma Relevo de la Generalitat Valenciana",
-      "que_es": "Plataforma autonómica que conecta a emprendedores con negocios locales listos para operar o traspasar en la Comunitat Valenciana.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9TUjR1ZzhSZUhFZENISG9RNENBdjFIR1RPMlRkMTFVV3BKUmlLR1MxTUlDbTBWRjhsb1M3V1JUeC1pMnh0NU5jbkVzSDJZdGJGRklYY0ZMa2p0Wi1ua1VxQVRPS3dWV1h0VjliRkJjOXFPN0dGdWo1TlVwZDhERlhXeGQ3TzVzV0RLSVRhUUhXVlR0Y2JSV3NncEdmSENUZVpEcTZR0gGrAUFVX3lxTE9JalFCZVpGVmxtY1VpZkh5QlZnRGhrYWZyNW9wQ0JsLVVoZXJBeWIxMEJ1SVNYMUg1RmV0SmlzR3Y3YV9xQWg3UlhQcWxjZk1sQk95Qy1NcHlWaktsTDlZaVZ0OHZUeVZoUHBKYjlXUUM1UmFjSDBoQnYzS1lWRWJuTWhUM1k4bHFKR3gzMnRVcnBpRE15QWRuVUwtYTBybUFacFJsMlIwYkhtaw?oc=5"
-     },
-     {
-      "titulo": "Summit Emprende CV",
-      "que_es": "Encuentro de la red de emprendimiento de la Comunitat Valenciana para conectar con otros creadores, inversores y programas de mentoría locales.",
+      "titulo": "Summit Emprende CV y Ecosistema Emprendedor Valenciano",
+      "que_es": "Encuentro de emprendimiento promovido por la Generalitat Valenciana para establecer contactos, encontrar sinergias y formarse gratuitamente.",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53R0RRaWVWbTJ1dGkxemM0WlByMG9MS2ptOURRQXQ1bVRNcTRLaF81Nng3RjdVTFAwUzBlbkxmYzcwaVhJMndXbjZ0bExpQWgtS1VRUw?oc=5"
      }
     ],
@@ -348,7 +343,7 @@
      {
       "id": "c0bceef26",
       "fecha": "2026-12-30T06:13:35Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Organización Visual y Decoración Funcional de Dormitorios y Zonas de Juego Infantiles",
       "gancho": "Transforma el caos de los juguetes y habitaciones infantiles en espacios bonitos, ordenados y educativos para familias con poco tiempo.",
       "que_es": "Consiste en ofrecer asesoría a domicilio u online para reorganizar dormitorios y zonas de juego infantiles. Creas un sistema visual con cajas clasificadoras, etiquetas ilustradas de autor y rincones de lectura o actividades que fomentan la autonomía de los niños según el método Montessori.",
@@ -2634,64 +2629,6 @@
   }
  },
  "sources": {
-  "startupxplore": {
-   "ok": true,
-   "n": 4,
-   "err": null
-  },
-  "capitalcell": {
-   "ok": true,
-   "n": 4,
-   "err": null
-  },
-  "dozen": {
-   "ok": true,
-   "n": 0,
-   "err": null
-  },
-  "ideas": {
-   "ok": true,
-   "n": 14,
-   "err": null
-  },
-  "trustmrr": {
-   "ok": true,
-   "n": 20,
-   "err": null
-  },
-  "ycombinator": {
-   "ok": true,
-   "n": 25,
-   "err": null
-  },
-  "producthunt": {
-   "ok": true,
-   "n": 10,
-   "err": null
-  },
-  "acciones": {
-   "ok": true,
-   "n": 12,
-   "err": null
-  },
-  "pulso": {
-   "ok": true,
-   "n": 10,
-   "err": null
-  },
-  "ayudas_es": {
-   "ok": true,
-   "n": 0,
-   "err": null,
-   "filtro": {
-    "encontradas": 63,
-    "sin_relacion": 37,
-    "directa": 8,
-    "no_para_ti": 9,
-    "cerradas": 8,
-    "abiertas": 0
-   }
-  },
   "ayudas_ella": {
    "ok": true,
    "n": 0,
@@ -2700,16 +2637,15 @@
     "encontradas": 63,
     "sin_relacion": 37,
     "directa": 8,
-    "no_para_ti": 9,
-    "cerradas": 8,
+    "no_para_ti": 8,
+    "cerradas": 9,
     "abiertas": 0
    }
   },
-  "ayudas_eg": {
+  "casa_historias_ella": {
    "ok": true,
-   "n": 0,
-   "err": null,
-   "filtro": null
+   "n": 24,
+   "err": null
   }
  },
  "model": "claude-opus-5-5"
