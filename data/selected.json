@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:49:52Z",
+ "generatedAt": "2026-12-31T06:55:19Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,36 +40,9 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 165,
+ "studied": 166,
  "selected": [],
  "nearMisses": [
-  {
-   "id": "web-comunidad-madrid",
-   "name": "Asesoramiento gratuito Comunidad de Madrid",
-   "category": "negocio",
-   "score": 76,
-   "adjustedScore": 76,
-   "risk": "medio",
-   "officialUrl": "https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores",
-   "minEntry": 0,
-   "canLoseAll": false,
-   "checks": {
-    "nota": true,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 8,
-   "failed": [
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": true
-  },
   {
    "id": "web-blablacar-es",
    "name": "BlaBlaCar integra venta de billetes OUIGO",
@@ -179,6 +152,34 @@
     "Vía clara y legal para ganar dinero"
    ],
    "hasManual": true
+  },
+  {
+   "id": "web-culturedcode-com",
+   "name": "Things – integración con ChatGPT y Claude",
+   "category": "ia_tecnologia",
+   "score": 54,
+   "adjustedScore": 54,
+   "risk": "medio",
+   "officialUrl": "https://culturedcode.com/things/",
+   "minEntry": 9.99,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
+   ],
+   "hasManual": false
   }
  ],
  "manuals": {
@@ -291,66 +292,6 @@
    "webLeida": false,
    "generadoEn": "2026-12-26T17:46:10Z",
    "fichaScore": 72
-  },
-  "web-comunidad-madrid": {
-   "segundaOpinion": {
-    "veredicto": "confirmada",
-    "motivo": "El programa es gratuito y no requiere inversión, con un coste de 0 € y sin riesgo de pérdida de capital.",
-    "contradicciones": [
-     "No se pudo leer la web oficial, por lo que no se puede confirmar la vigencia exacta del programa"
-    ]
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "El beneficio es la asesoría gratuita; no hay retorno económico directo."
-   },
-   "resumen": "La Comunidad de Madrid ofrece hasta 10 h de mentoría gratuita a emprendedores, autónomos y pymes. El servicio cubre finanzas, fiscalidad, tecnología, legal, RR.HH., marketing y comunicación.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar que la empresa esté registrada en la Comunidad de Madrid y que el proyecto esté en fase de inicio o crecimiento.",
-    "Consultar la disponibilidad de plazas y la fecha de apertura de la convocatoria en el portal de Emprendedores del Gobierno regional.",
-    "Reunir la documentación necesaria (plan de negocio, datos fiscales, etc.) para la solicitud."
-   ],
-   "pasos": [
-    {
-     "titulo": "Acceder al portal",
-     "detalle": "Ir a https://www.comunidad.madrid/servicios/empleo/asesoramiento-emprendedores y crear o iniciar sesión con tu cuenta de Emprendedor.",
-     "tiempo": "5 min"
-    },
-    {
-     "titulo": "Presentar solicitud",
-     "detalle": "Completar el formulario indicando la fase del proyecto y los temas de asesoría requeridos.",
-     "tiempo": "15 min"
-    },
-    {
-     "titulo": "Esperar valoración",
-     "detalle": "El equipo de asesores revisará la solicitud y te contactará para la selección.",
-     "tiempo": "varias semanas"
-    },
-    {
-     "titulo": "Coordinar mentoría",
-     "detalle": "Una vez seleccionado, programar las sesiones presenciales o virtuales y recibir las 10 h de asesoría.",
-     "tiempo": "varias semanas"
-    }
-   ],
-   "planDeSalida": "No aplica, ya que no hay inversión ni retorno financiero. Se puede abandonar el programa en cualquier momento tras la última sesión.",
-   "senalesDeAlarma": [
-    "No ser seleccionado en la convocatoria",
-    "Horas de mentoría insuficientes para cubrir todas las necesidades",
-    "Falta de tiempo para aplicar las recomendaciones"
-   ],
-   "erroresTipicos": [
-    "No seguir las recomendaciones de los mentores",
-    "No registrar las acciones realizadas",
-    "No solicitar seguimiento adicional tras las sesiones"
-   ],
-   "fiscalidad": "No hay implicaciones fiscales directas, ya que el servicio es gratuito. Se recomienda confirmar con un asesor fiscal si se generan ingresos derivados de la aplicación de la asesoría.",
-   "tiempoNecesario": "varias semanas para la solicitud y coordinación, más 10 h de mentoría distribuidas en 1‑2 meses",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": false,
-   "generadoEn": "2026-12-28T22:45:49Z",
-   "fichaScore": 76
   },
   "web-cardano-org": {
    "segundaOpinion": {
@@ -515,14 +456,12 @@
   }
  },
  "ai": {
-  "used": 1,
+  "used": 0,
   "errors": [],
-  "calls": {
-   "groq": 1
-  }
+  "calls": {}
  },
  "geminiDiagnostic": {
-  "at": "2026-12-30T23:49:57Z",
+  "at": "2026-12-31T06:55:19Z",
   "status": 200
  }
 }
