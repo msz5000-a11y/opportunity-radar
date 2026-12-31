@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:12:54Z",
+ "generatedAt": "2026-12-30T23:49:52Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 164,
+ "studied": 165,
  "selected": [],
  "nearMisses": [
   {
@@ -185,116 +185,62 @@
   "web-icex-es": {
    "segundaOpinion": {
     "veredicto": "confirmada",
-    "motivo": "Programa activo con soporte gratuito y sin costes de participación",
+    "motivo": "Programa activo y sin coste de participación",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "El programa no ofrece recompensas monetarias; el beneficio es el acceso a redes y apoyo para crecer"
+    "explicacion": "El beneficio proviene del crecimiento y posible inversión posterior, no hay mecanismo de salida financiera directa"
    },
-   "resumen": "Programa de ICEX que ayuda a startups internacionales a establecerse en España mediante asesoramiento, formación y networking, sin coste de participación.",
+   "resumen": "Programa de apoyo a startups internacionales para establecerse en España, con asesoramiento, formación y networking gratuito.",
    "cuantoPoner": "0 €",
    "antesDeEmpezar": [
-    "Verificar que la startup cumpla con los requisitos de ICEX (startup internacional, con potencial de crecimiento)",
-    "Revisar la convocatoria actual y fechas de aplicación",
-    "Confirmar que la empresa no necesita financiamiento externo para participar"
+    "Confirmar que la startup es extranjera y cumple los criterios de ICEX",
+    "Revisar la convocatoria actual y los requisitos de elegibilidad",
+    "Asegurar la existencia de un partner local en España",
+    "Verificar la fecha límite de la convocatoria",
+    "Confirmar que no existen costes ocultos"
    ],
    "pasos": [
     {
      "titulo": "Visitar la página oficial",
-     "detalle": "Acceder a https://www.icex.es/es/todos-nuestros-servicios/programas-y-servicios-de-apoyo/rising-up-in-spain y leer requisitos",
+     "detalle": "Acceder a https://www.icex.es/es/todos-nuestros-servicios/programas-y-servicios-de-apoyo/rising-up-in-spain y revisar la información",
      "tiempo": "1 hora"
     },
     {
-     "titulo": "Completar formulario de solicitud",
-     "detalle": "Rellenar el formulario disponible en la convocatoria",
-     "tiempo": "2 horas"
+     "titulo": "Rellenar el formulario de solicitud",
+     "detalle": "Completar el formulario online con datos de la empresa y el partner local",
+     "tiempo": "30 minutos"
     },
     {
-     "titulo": "Esperar selección",
-     "detalle": "Esperar la fase de selección y, si se es aceptado, participar en las actividades del programa",
-     "tiempo": "1‑2 meses"
+     "titulo": "Esperar la fase de selección",
+     "detalle": "Revisar correos y portal de ICEX para la notificación de aceptación",
+     "tiempo": "1‑2 semanas"
     },
     {
-     "titulo": "Aprovechar recursos",
-     "detalle": "Participar activamente en las sesiones de networking, formación y asesoramiento",
-     "tiempo": "varios meses de seguimiento"
+     "titulo": "Participar en las actividades del programa",
+     "detalle": "Asistir a sesiones de formación, networking y mentoría",
+     "tiempo": "3‑6 meses (dedicación parcial)"
     }
    ],
-   "planDeSalida": "No hay salida financiera directa; la salida se produce si la startup logra atraer inversión o crecer y vender tras el periodo de internacionalización.",
+   "planDeSalida": "No hay salida financiera directa; el beneficio se materializa cuando la startup crece y atrae inversión o se vende",
    "senalesDeAlarma": [
-    "No ser seleccionado",
-    "Falta de recursos internos para aprovechar el programa",
-    "Cambios en la política de ICEX que reduzcan apoyo"
+    "No ser seleccionado en la convocatoria",
+    "No encontrar partner local",
+    "Cambios en la política de ICEX que afecten el programa"
    ],
    "erroresTipicos": [
-    "No preparar un plan de negocio sólido antes de aplicar",
-    "No aprovechar las sesiones de networking",
-    "No seguir el programa de forma activa"
+    "No preparar la documentación requerida",
+    "No seguir el proceso de selección",
+    "No aprovechar las oportunidades de networking"
    ],
-   "fiscalidad": "Como residente en España, los ingresos generados por la internacionalización no se gravan directamente por el programa; cualquier ingreso futuro se declara en IRPF. Se recomienda consultar con un asesor fiscal.",
-   "tiempoNecesario": "dedicación total estimada de 3‑6 meses de trabajo activo, más seguimiento continuo",
+   "fiscalidad": "Los ingresos generados por la participación en el programa no son ingresos sujetos a IRPF; los beneficios de la empresa se gravan según la normativa de sociedades. Confirmar con asesor fiscal",
+   "tiempoNecesario": "varios meses de proceso de aplicación y seguimiento, con dedicación parcial de 5‑10 horas por semana",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": true,
-   "generadoEn": "2026-12-21T10:56:57Z",
+   "generadoEn": "2026-12-30T23:49:57Z",
    "fichaScore": 57
-  },
-  "web-biomixing-es": {
-   "segundaOpinion": {
-    "veredicto": "dudosa",
-    "motivo": "No hay mecanismo de inversión directa y el éxito depende de validación industrial no completada",
-    "contradicciones": [
-     "ronda de 2 M € pero no hay inversión directa para pequeños inversores"
-    ]
-   },
-   "viaDeBeneficio": {
-    "existe": false,
-    "explicacion": "No existe forma directa de obtener beneficio económico con la información disponible"
-   },
-   "resumen": "Biomixing es un spin‑off de la Universidad de Sevilla que ha patentado una tecnología para mejorar la agitación y transferencia de oxígeno en biorreactores. La startup busca validar industrialmente su solución y expandirse a sectores biotecnológicos.",
-   "cuantoPoner": "0 €",
-   "antesDeEmpezar": [
-    "Verificar en la web oficial que no existe mecanismo de inversión directa",
-    "Consultar fuentes de prensa para próximas rondas de financiación",
-    "Contactar a los actuales inversores o fundadores para preguntar sobre oportunidades de co‑inversión",
-    "Monitorizar programas de aceleración o alianzas estratégicas"
-   ],
-   "pasos": [
-    {
-     "titulo": "Monitorizar la web oficial",
-     "detalle": "Revisar la sección de noticias y comunicados de prensa para detectar nuevas rondas de financiación",
-     "tiempo": "5 min/semana"
-    },
-    {
-     "titulo": "Contactar a los fundadores",
-     "detalle": "Enviar un correo electrónico a la dirección de contacto de la empresa solicitando información sobre oportunidades de inversión",
-     "tiempo": "15 min"
-    },
-    {
-     "titulo": "Seguir eventos de la industria",
-     "detalle": "Inscribirse a eventos y ferias donde Biomixing pueda participar para conocer avances",
-     "tiempo": "30 min/año"
-    }
-   ],
-   "planDeSalida": "No aplica, ya que no existe mecanismo de inversión directa; si se invierte en el futuro, la salida sería mediante venta de la compañía o adquisición, con un horizonte de 3‑5 años.",
-   "senalesDeAlarma": [
-    "No se anuncia nueva ronda de financiación tras 3‑5 años",
-    "No hay avances en la validación industrial",
-    "Falta de comunicación por parte de la empresa"
-   ],
-   "erroresTipicos": [
-    "Invertir sin mecanismo de inversión directa",
-    "Esperar retornos sin capital invertido",
-    "No seguir las noticias y eventos de la empresa"
-   ],
-   "fiscalidad": "Como no se invierte, no hay implicaciones fiscales. Si en el futuro se invierte, las ganancias se gravarían como plusvalías en el IRPF (19‑23 %) y los dividendos como rendimientos del capital mobiliario (19‑23 %). Consulte con un asesor fiscal.",
-   "tiempoNecesario": "Baja, aproximadamente 1‑2 h/mes",
-   "modelo": "groq:openai/gpt-oss-20b",
-   "independiente": true,
-   "webLeida": false,
-   "generadoEn": "2026-12-24T01:36:22Z",
-   "fichaScore": 62
   },
   "web-blablacar-es": {
    "segundaOpinion": {
@@ -569,12 +515,14 @@
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2026-12-30T17:12:54Z",
+  "at": "2026-12-30T23:49:57Z",
   "status": 200
  }
 }

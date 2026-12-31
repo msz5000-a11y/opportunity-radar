@@ -12,10 +12,10 @@
    "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
    "benchEntry": 59794.875617000005,
    "status": "abierta",
-   "returnPct": 53.81,
-   "last": 35.7,
-   "lastAt": "2026-12-29",
-   "benchPct": -19.53
+   "returnPct": 57.26,
+   "last": 36.5,
+   "lastAt": "2026-12-30",
+   "benchPct": -16.45
   },
   {
    "id": "cripto-RUNE-2026-11-26",
@@ -67,10 +67,10 @@
    "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
    "benchEntry": 43881.327161099995,
    "status": "abierta",
-   "returnPct": -10.37,
-   "last": 0.058836,
-   "lastAt": "2026-12-29",
-   "benchPct": 9.65
+   "returnPct": 11.81,
+   "last": 0.073393,
+   "lastAt": "2026-12-30",
+   "benchPct": 13.85
   },
   {
    "id": "accion-LPG-2026-12-18",
@@ -84,10 +84,10 @@
    "trigger": "Rebota en su media de 200 sesiones, que va subiendo",
    "benchEntry": 719.14,
    "status": "abierta",
-   "returnPct": 4.41,
-   "last": 49.52,
-   "lastAt": "2026-12-29",
-   "benchPct": 2.7
+   "returnPct": 8.08,
+   "last": 51.26,
+   "lastAt": "2026-12-30",
+   "benchPct": 2.38
   },
   {
    "id": "cripto-EGLD-2026-12-18",
@@ -101,10 +101,10 @@
    "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
    "benchEntry": 45661.897016183386,
    "status": "abierta",
-   "returnPct": -0.8,
-   "last": 2.47,
-   "lastAt": "2026-12-29",
-   "benchPct": 5.38
+   "returnPct": 2.81,
+   "last": 2.56,
+   "lastAt": "2026-12-30",
+   "benchPct": 9.41
   },
   {
    "id": "accion-APA-2026-12-25",
@@ -118,18 +118,32 @@
    "trigger": "Rebota en su media de 200 sesiones, que va subiendo",
    "benchEntry": 740.23,
    "status": "abierta",
-   "returnPct": 1.17,
-   "last": 42.4,
-   "lastAt": "2026-12-29",
-   "benchPct": -0.22
+   "returnPct": 2.86,
+   "last": 43.11,
+   "lastAt": "2026-12-30",
+   "benchPct": -0.53
+  },
+  {
+   "id": "cripto-RUNE-2026-12-30",
+   "type": "cripto",
+   "symbol": "RUNE",
+   "name": "THORChain",
+   "date": "2026-12-30",
+   "entry": 0.497604,
+   "stop": 0.409573,
+   "score": 77,
+   "trigger": "Recupera su media de 50 sesiones tras semanas por debajo, con RSI por encima de 50",
+   "benchEntry": 49958.1811046871,
+   "status": "abierta",
+   "returnPct": 0.0
   }
  ],
  "summary": {
-  "signals": 7,
-  "open": 5,
+  "signals": 8,
+  "open": 6,
   "closed": 2,
-  "avgReturn": 1.81,
-  "avgBench": -4.65,
+  "avgReturn": 5.91,
+  "avgBench": -3.13,
   "hitRate": 0.0
  }
 }
