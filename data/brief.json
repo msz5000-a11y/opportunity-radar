@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2026-12-31T11:48:04Z",
- "checkedAt": "2026-12-31T11:48:04Z",
- "attemptedAt": "2026-12-31T11:48:04Z",
+ "checkedAt": "2026-12-31T14:52:55Z",
+ "attemptedAt": "2026-12-31T14:52:55Z",
  "spend": {
   "date": "2026-12-31",
   "usd": 0.0
@@ -285,22 +285,22 @@
    },
    "casa": {
     "generatedAt": "2026-12-31T11:48:04Z",
-    "checkedAt": "2026-12-31T11:48:04Z",
+    "checkedAt": "2026-12-31T14:52:55Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado opciones orientadas al diseño 3D infantil, artesanía textil de autor y gestión de comunidades presenciales/online, descartando negocios que exigían local físico o stock voluminoso.",
+    "nota": "He descartado ideas de venta de comida directa por la complejidad del registro sanitario en España, enfocándome en servicios de consultoría o productos artesanales no perecederos.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de comercio local en Riba-roja de Túria",
@@ -318,7 +318,7 @@
      {
       "id": "c38c6ac59",
       "fecha": "2026-12-31T11:48:04Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Creación de un Club de Networking Temático y Experiencias de Conexión para Emprendedoras y Creativas de Valencia",
       "gancho": "Organiza encuentros de networking presenciales y virtuales con experiencias temáticas y cuotas de suscripción mensual.",
       "que_es": "Lanzamiento de una comunidad exclusiva para mujeres emprendedoras y creativas locales. Ofrece desayunos de trabajo temáticos, talleres prácticos mensuales y un directorio digital exclusivo a cambio de una cuota mensual o entrada por evento.",
@@ -2613,7 +2613,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 28,
+   "n": 27,
    "err": null
   }
  },
