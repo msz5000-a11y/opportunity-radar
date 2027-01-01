@@ -50950,6 +50950,400 @@
   ]
  },
  {
+  "name": "Retiro de fondos de RAILGUN y Privacy Pools tras alerta de Justin Drake",
+  "category": "cripto",
+  "subcategory": "seguridad",
+  "kind": "activa",
+  "description": "Justin Drake advierte a los usuarios de RAILGUN y Privacy Pools que retiren sus fondos debido a posibles vulnerabilidades. No se requiere inversión adicional más allá de las tarifas de gas. La medida busca evitar pérdidas potenciales.",
+  "officialUrl": "https://railgun.org/",
+  "participateUrl": "https://app.railgun.org/",
+  "country": "global",
+  "spainAvailability": "disponible",
+  "spainNotes": "Los usuarios residentes en España pueden retirar sus fondos sin restricción legal conocida, pero deben hacerlo por cuenta propia y verificar la autenticidad de cualquier portal usado.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0.05,
+   "extraNotes": "Tarifa de gas de la red correspondiente (aprox. 0,01‑0,05 €).",
+   "recommended": 0,
+   "max": 5
+  },
+  "canLoseAll": false,
+  "liquidity": "alta",
+  "exitNotes": "Los fondos retirados pueden mantenerse en la wallet o enviarse a un exchange con alta liquidez para su venta o uso posterior.",
+  "horizon": "corto plazo",
+  "deadline": null,
+  "potential": "Evitar la pérdida total o parcial de los fondos en caso de que se materialice una vulnerabilidad en los protocolos.",
+  "difficulty": "baja",
+  "timeNeeded": "unos minutos para conectar la wallet y confirmar la transacción.",
+  "subscores": {
+   "novedad": {
+    "v": 1.0,
+    "why": "Alerta de seguridad ya publicada; no es una innovación. · Verificador: La alerta tiene más de 3 años de antigüedad.",
+    "evidence": true
+   },
+   "potencial": {
+    "v": 1.0,
+    "why": "El beneficio consiste en la preservación del capital existente, no en generación de nuevo valor. · Verificador: No hay ganancia, solo preservación de capital ante una alerta obsoleta. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 8.0,
+    "why": "Los activos de RAILGUN y Privacy Pools son tokens con alta liquidez en exchanges. · Verificador: RAILGUN mantiene liquidez en exchanges descentralizados.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 1.0,
+    "why": "No se dispone de información pública sobre el equipo detrás de los protocolos. · Verificador: El equipo de RAILGUN es seudónimo/anónimo, lo cual es estándar en protocolos de privacidad pero opaco.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 0.0,
+    "why": "No hay datos de financiación asociados a la acción de retiro. · Verificador: No hay datos públicos de rondas de financiación tradicionales.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 4.0,
+    "why": "Existe una comunidad limitada en foros y Discord, pero sin datos verificables de actividad reciente. · Verificador: Comunidad activa en gobernanza y desarrollo en GitHub.",
+    "evidence": false
+   },
+   "adopcion": {
+    "v": 4.0,
+    "why": "Los protocolos tienen usuarios, pero la adopción real es incierta y no está cuantificada. · Verificador: Uso moderado en ecosistemas DeFi para transacciones privadas.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 3.0,
+    "why": "Existen otros protocolos de privacidad que ofrecen alternativas, pero la decisión de retiro es independiente de la competencia. · Verificador: Compite con Tornado Cash y otros mixers/protocolos de privacidad. · Discrepancia entre modelos (3 vs 6): se toma el valor bajo.",
+    "evidence": false
+   },
+   "riesgo_tecnico": {
+    "v": 7.5,
+    "why": "El proceso de retiro es sencillo; el principal riesgo es un error de transacción o phishing. · Verificador: El riesgo de smart contracts es inherente a cualquier protocolo de privacidad.",
+    "evidence": true
+   },
+   "riesgo_financiero": {
+    "v": 5.5,
+    "why": "El riesgo financiero radica en no retirar y potencialmente perder fondos si se produce un exploit. · Verificador: El riesgo principal es la volatilidad del token RAIL y la posible censura regulatoria.",
+    "evidence": true
+   },
+   "entrada_espana": {
+    "v": 6.0,
+    "why": "No se conocen restricciones regulatorias específicas para residentes españoles. · Verificador: No hay prohibición, pero los protocolos de privacidad están bajo escrutinio constante por MiCA.",
+    "evidence": false
+   },
+   "salida": {
+    "v": 8.0,
+    "why": "Los tokens pueden venderse inmediatamente en exchanges con alta liquidez. · Verificador: Alta liquidez en exchanges para retirar a fiat o stablecoins.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "OUTDATED_INFO",
+    "severity": "alta",
+    "detail": "La alerta de Justin Drake es de 2023. Presentarla como una oportunidad actual es engañoso."
+   },
+   {
+    "code": "REGULATORY_SCRUTINY",
+    "severity": "media",
+    "detail": "Los protocolos de privacidad (mixers) enfrentan riesgos regulatorios crecientes en la UE bajo el marco MiCA."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La alerta original data de diciembre de 2023. A fecha de 2027, el contexto de seguridad ha cambiado drásticamente y la urgencia de la alerta original ha perdido vigencia. No hay evidencia de una vulnerabilidad activa persistente que justifique una acción de emergencia hoy."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Posibilidad de proteger tus fondos ante una posible vulnerabilidad en RAILGUN o Privacy Pools",
+   "Sin coste de entrada más allá de la tarifa de gas"
+  ],
+  "howToParticipate": [
+   "Acceder a la interfaz oficial de RAILGUN o Privacy Pools",
+   "Conectar tu wallet compatible",
+   "Seleccionar la opción de retiro o transferencia de fondos",
+   "Confirmar la transacción y pagar la tarifa de gas"
+  ],
+  "actionable": true,
+  "profitPath": "Preservar el capital existente retirándolo a una wallet segura o a un exchange, evitando pérdidas potenciales.",
+  "lossCauses": [
+   "No retirar antes de un posible exploit",
+   "Utilizar sitios o contratos fraudulentos (phishing)",
+   "Error al firmar la transacción o gas insuficiente"
+  ],
+  "earlySignals": [
+   "Alerta pública de Justin Drake el 6 de diciembre 2023 sobre riesgos en RAILGUN y Privacy Pools"
+  ],
+  "signals": {
+   "pulseScore": 58
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "RAILGUN es un protocolo descentralizado (DAO). No es una entidad financiera registrada en la CNMV. Los usuarios deben cumplir con sus obligaciones fiscales en España por cuenta propia.",
+   "sources": [
+    "https://www.cnmv.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · The Defiant",
+    "url": "https://thedefiant.io/news/security/justin-drake-urges-railgun-and-privacy-pools-users-to-exit"
+   },
+   {
+    "title": "RAILGUN Official Website",
+    "url": "https://railgun.org/"
+   }
+  ],
+  "discoveredVia": "Pulso · The Defiant",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La alerta original data de diciembre de 2023. A fecha de 2027, el contexto de seguridad ha cambiado drásticamente y la urgencia de la alerta original ha perdido vigencia. No hay evidencia de una vulnerabilidad activa persistente que justifique una acción de emergencia hoy.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 83
+  },
+  "discoveredAt": "2027-01-01",
+  "id": "web-railgun-org",
+  "isNew": true,
+  "score": 18,
+  "rawScore": 28.0,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-10 por 2 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "OUTDATED_INFO",
+    "severity": "alta",
+    "detail": "La alerta de Justin Drake es de 2023. Presentarla como una oportunidad actual es engañoso."
+   },
+   {
+    "code": "REGULATORY_SCRUTINY",
+    "severity": "media",
+    "detail": "Los protocolos de privacidad (mixers) enfrentan riesgos regulatorios crecientes en la UE bajo el marco MiCA."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La alerta original data de diciembre de 2023. A fecha de 2027, el contexto de seguridad ha cambiado drásticamente y la urgencia de la alerta original ha perdido vigencia. No hay evidencia de una vulnerabilidad activa persistente que justifique una acción de emergencia hoy."
+   }
+  ],
+  "evidenced": 3,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "Alerta de seguridad ya publicada; no es una innovación. · Verificador: La alerta tiene más de 3 años de antigüedad.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 1.0,
+    "points": 1.2,
+    "why": "El beneficio consiste en la preservación del capital existente, no en generación de nuevo valor. · Verificador: No hay ganancia, solo preservación de capital ante una alerta obsoleta. · Discrepancia entre modelos (5 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Los activos de RAILGUN y Privacy Pools son tokens con alta liquidez en exchanges. · Verificador: RAILGUN mantiene liquidez en exchanges descentralizados.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 1.0,
+    "points": 1.0,
+    "why": "No se dispone de información pública sobre el equipo detrás de los protocolos. · Verificador: El equipo de RAILGUN es seudónimo/anónimo, lo cual es estándar en protocolos de privacidad pero opaco.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 0.0,
+    "points": 0.0,
+    "why": "No hay datos de financiación asociados a la acción de retiro. · Verificador: No hay datos públicos de rondas de financiación tradicionales.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 3.0,
+    "points": 2.1,
+    "why": "Existe una comunidad limitada en foros y Discord, pero sin datos verificables de actividad reciente. · Verificador: Comunidad activa en gobernanza y desarrollo en GitHub.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Los protocolos tienen usuarios, pero la adopción real es incierta y no está cuantificada. · Verificador: Uso moderado en ecosistemas DeFi para transacciones privadas.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 3.0,
+    "points": 1.5,
+    "why": "Existen otros protocolos de privacidad que ofrecen alternativas, pero la decisión de retiro es independiente de la competencia. · Verificador: Compite con Tornado Cash y otros mixers/protocolos de privacidad. · Discrepancia entre modelos (3 vs 6): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 7.5,
+    "points": 6.0,
+    "why": "El proceso de retiro es sencillo; el principal riesgo es un error de transacción o phishing. · Verificador: El riesgo de smart contracts es inherente a cualquier protocolo de privacidad.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 5.5,
+    "points": 5.5,
+    "why": "El riesgo financiero radica en no retirar y potencialmente perder fondos si se produce un exploit. · Verificador: El riesgo principal es la volatilidad del token RAIL y la posible censura regulatoria.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No se conocen restricciones regulatorias específicas para residentes españoles. · Verificador: No hay prohibición, pero los protocolos de privacidad están bajo escrutinio constante por MiCA.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Los tokens pueden venderse inmediatamente en exchanges con alta liquidez. · Verificador: Alta liquidez en exchanges para retirar a fiat o stablecoins.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.05,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": -0.05,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": -0.05,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": -0.05,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": -0.05,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": -0.05,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": -0.05,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": -0.05,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-31T23:44:30Z",
+    "pulseScore": 58.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Retiro de fondos de RAILGUN y Privacy Pools tras alerta de Justin Drake\nCATEGORÍA: cripto · seguridad\nFECHA DE DESCUBRIMIENTO: 2027-01-01\nWEB OFICIAL: https://railgun.org/\nENLACE DE PARTICIPACIÓN: https://app.railgun.org/\nPAÍS: global\nDISPONIBILIDAD EN ESPAÑA: disponible\nCOSTE DE ENTRADA: 0,00 € (+ 0,05 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Evitar la pérdida total o parcial de los fondos en caso de que se materialice una vulnerabilidad en los protocolos.\nPUNTUACIÓN: 18/100 · Descartar\nRIESGO: medio\nPLAZO: corto plazo\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Posibilidad de proteger tus fondos ante una posible vulnerabilidad en RAILGUN o Privacy Pools; Sin coste de entrada más allá de la tarifa de gas\nMOTIVOS PARA DESCONFIAR: La alerta de Justin Drake es de 2023. Presentarla como una oportunidad actual es engañoso.; Los protocolos de privacidad (mixers) enfrentan riesgos regulatorios crecientes en la UE bajo el marco MiCA.; El verificador tiene dudas: La alerta original data de diciembre de 2023. A fecha de 2027, el contexto de seguridad ha cambiado drásticamente y la urgencia de la alerta original ha perdido vigencia. No hay evidencia de una vulnerabilidad activa persistente que justifique una acción de emergencia hoy.\nCÓMO PARTICIPAR: Acceder a la interfaz oficial de RAILGUN o Privacy Pools; Conectar tu wallet compatible; Seleccionar la opción de retiro o transferencia de fondos; Confirmar la transacción y pagar la tarifa de gas\nQUÉ PODRÍA HACERME PERDER EL DINERO: No retirar antes de un posible exploit; Utilizar sitios o contratos fraudulentos (phishing); Error al firmar la transacción o gas insuficiente\nFUENTES: https://thedefiant.io/news/security/justin-drake-urges-railgun-and-privacy-pools-users-to-exit | https://railgun.org/",
+  "firstSeenAt": "2026-12-31T23:44:30Z",
+  "lastSeenAt": "2026-12-31T23:44:30Z",
+  "runId": "run-20261231-2344",
+  "aliases": [
+   "web-thedefiant-io"
+  ]
+ },
+ {
   "name": "Propuesta de Sam Altman para crear una agencia federal de supervisión de IA",
   "category": "ia_tecnologia",
   "subcategory": "regulación",
@@ -53536,6 +53930,437 @@
   "runId": "run-20261224-1858",
   "aliases": [
    "web-cointelegraph-com"
+  ]
+ },
+ {
+  "name": "Ayudas al emprendimiento en Valencia 2026 (6,8 M€)",
+  "category": "startups",
+  "subcategory": "financiación",
+  "kind": "activa",
+  "description": "En 2026 Valencia destinó 6,8 millones de euros a ayudas para el emprendimiento, según prensa local. La información proviene de una noticia sin enlace a convocatoria oficial ni bases reguladoras. Podría existir una vía de solicitud para proyectos emprendedores residentes en la Comunitat Valenciana.",
+  "officialUrl": null,
+  "participateUrl": null,
+  "country": "España",
+  "spainAvailability": "no disponible",
+  "spainNotes": "Ayudas anunciadas en prensa, sin convocatoria pública visible ni enlace oficial.",
+  "costs": {
+   "minEntry": 0,
+   "extra": 0,
+   "extraNotes": "No se requiere inversión para presentar la solicitud",
+   "recommended": 0,
+   "max": 0
+  },
+  "canLoseAll": false,
+  "liquidity": "no aplica",
+  "exitNotes": "La ayuda se recibe como subvención, sin mecanismo de salida financiera.",
+  "horizon": "corto",
+  "deadline": null,
+  "potential": "Financiación potencial para proyectos emprendedores en Valencia, con un fondo total de 6,8 M€ disponible.",
+  "difficulty": "media",
+  "timeNeeded": "Varias semanas para preparar la solicitud, si existiese convocatoria oficial.",
+  "subscores": {
+   "novedad": {
+    "v": 2.0,
+    "why": "La noticia es la única fuente conocida; no hay evidencia de una convocatoria abierta actual · Verificador: La noticia es retrospectiva y no hay convocatoria abierta.",
+    "evidence": false
+   },
+   "potencial": {
+    "v": 2.0,
+    "why": "Existe un fondo significativo, pero sin detalles de criterios ni montos por proyecto · Verificador: No hay datos sobre montos por proyecto ni criterios de elegibilidad. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "mercado": {
+    "v": 4.5,
+    "why": "Impacto limitado al ecosistema emprendedor de la Comunitat Valenciana · Verificador: Impacto local limitado, sin evidencia de ejecución real.",
+    "evidence": false
+   },
+   "equipo": {
+    "v": 1.5,
+    "why": "No se identifica al organismo gestor ni al equipo responsable de la ayuda · Verificador: No se identifica al organismo gestor.",
+    "evidence": false
+   },
+   "financiacion": {
+    "v": 2.0,
+    "why": "Se trata de una subvención pública, pero sin datos de disponibilidad por proyecto · Verificador: No hay acceso a fondos, es una noticia de prensa sin respaldo administrativo. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false
+   },
+   "comunidad": {
+    "v": 6.0,
+    "why": "Dirigido explícitamente a proyectos residentes en la Comunitat Valenciana · Verificador: El ámbito geográfico es Valencia, pero sin canal de acceso.",
+    "evidence": true
+   },
+   "adopcion": {
+    "v": 3.0,
+    "why": "Podría facilitar la adopción de proyectos emprendedores, pero no hay mecanismo claro de acceso · Verificador: Sin mecanismo de participación, la adopción es nula.",
+    "evidence": false
+   },
+   "competencia": {
+    "v": 5.0,
+    "why": "Existen otras ayudas regionales y nacionales que compiten por los mismos fondos · Verificador: Competición teórica con otras ayudas regionales.",
+    "evidence": true
+   },
+   "riesgo_tecnico": {
+    "v": 9.0,
+    "why": "No implica inversión tecnológica propia; riesgo técnico bajo · Verificador: No hay riesgo técnico al no haber plataforma de inversión.",
+    "evidence": false
+   },
+   "riesgo_financiero": {
+    "v": 9.0,
+    "why": "No requiere inversión económica del solicitante; riesgo financiero casi nulo · Verificador: No requiere inversión, riesgo financiero nulo.",
+    "evidence": false
+   },
+   "entrada_espana": {
+    "v": 10.0,
+    "why": "La ayuda está anunciada para residentes en España (Valencia) · Verificador: La ayuda se sitúa en España.",
+    "evidence": true
+   },
+   "salida": {
+    "v": 1.0,
+    "why": "No hay mecanismo de salida financiera; la ayuda es una subvención única · Verificador: No aplica, no hay inversión. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false
+   }
+  },
+  "redFlags": [
+   {
+    "code": "missing_official_source",
+    "severity": "alta",
+    "detail": "La URL proporcionada es un agregador de noticias (Google News), no la fuente oficial de la administración pública o entidad que gestiona la ayuda."
+   },
+   {
+    "code": "no_actionable_link",
+    "severity": "media",
+    "detail": "No existe un enlace de participación ni plazos definidos, lo que impide la acción del usuario."
+   },
+   {
+    "code": "verification_dudosa",
+    "severity": "alta",
+    "detail": "La información es vaga y carece de convocatoria oficial, bases reguladoras o entidad pública emisora; la noticia podría referirse a una edición pasada."
+   },
+   {
+    "code": "missing_official_source",
+    "severity": "critica",
+    "detail": "Ausencia total de enlaces a boletines oficiales (DOGV) o sedes electrónicas."
+   },
+   {
+    "code": "non_actionable",
+    "severity": "alta",
+    "detail": "La oportunidad no es ejecutable; no hay formulario ni plazos."
+   },
+   {
+    "code": "outdated_or_vague",
+    "severity": "alta",
+    "detail": "La noticia de 2026 no ofrece información útil para un emprendedor en 2027."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información se basa exclusivamente en un titular de prensa sin rastro de una convocatoria oficial, bases reguladoras o entidad gestora identificable en el portal de transparencia de la Generalitat Valenciana o el Ayuntamiento de Valencia. Al ser 2027, una noticia de 'cierre de 2026' indica que el programa ha finalizado o nunca existió como tal."
+   }
+  ],
+  "distrust": [],
+  "whyInteresting": [
+   "Gran fondo de 6,8 M€ para impulsar el emprendimiento en Valencia",
+   "Posible apoyo financiero sin coste para proyectos locales"
+  ],
+  "howToParticipate": [
+   "Buscar la convocatoria oficial en la web del Ayuntamiento de Valencia o la Conselleria de Economía",
+   "Reunir la documentación requerida (plan de proyecto, presupuesto, etc.)",
+   "Presentar la solicitud siguiendo las bases reguladoras publicadas",
+   "Esperar la evaluación y resolución del organismo competente"
+  ],
+  "actionable": false,
+  "profitPath": "",
+  "lossCauses": [
+   "No existir convocatoria abierta o bases publicadas",
+   "Rechazo por no cumplir requisitos específicos",
+   "Falta de fondos disponibles en la edición de la ayuda"
+  ],
+  "earlySignals": [
+   "Publicación de la noticia sobre ayudas en Pulso · Valencia News",
+   "Anuncios de la Conselleria de Economía de la Comunitat Valenciana"
+  ],
+  "signals": {
+   "pulseScore": 56
+  },
+  "regulatory": {
+   "checked": true,
+   "status": "no_aplica",
+   "notes": "Al tratarse de una supuesta subvención pública, no está sujeta a regulación financiera de la CNMV, pero carece de transparencia administrativa.",
+   "sources": [
+    "https://www.gva.es",
+    "https://www.valencia.es"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Pulso · Valencia News",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0ZDTDYyMVg0LXc1RFd3OUJyZlFJZnd5dmFyLWV4TjZUeHNXNnBLMmktNGtpUWtQYWdfdmxicm9SSGNkaS03MlVaa0F3SmQtU1lhQUVleUt3V0pyT0VjUFZMOGZ1Ri04WDhLbGdFX3lUWGpCZE9VclVVUFg1d2tqVzFlaVFSOUFpeE1ncUZNQ3J5NV9sSlU3SHNYdWdnQQ?oc=5"
+   },
+   {
+    "title": "Portal de Transparencia Generalitat Valenciana",
+    "url": "https://gvaoberta.gva.es"
+   }
+  ],
+  "discoveredVia": "Pulso · Valencia News",
+  "aiModels": {
+   "searcher": null,
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
+  },
+  "verification": {
+   "verdict": "dudosa",
+   "reason": "La información se basa exclusivamente en un titular de prensa sin rastro de una convocatoria oficial, bases reguladoras o entidad gestora identificable en el portal de transparencia de la Generalitat Valenciana o el Ayuntamiento de Valencia. Al ser 2027, una noticia de 'cierre de 2026' indica que el programa ha finalizado o nunca existió como tal.",
+   "model": "gemini:gemini-3.1-flash-lite",
+   "agreementPct": 75
+  },
+  "discoveredAt": "2027-01-01",
+  "id": "n-ayudas-al-emprendimiento-en-valencia-2026-6-8-m",
+  "isNew": true,
+  "score": 13,
+  "rawScore": 32.9,
+  "tier": "descartar",
+  "tierLabel": "Descartar",
+  "humanReview": false,
+  "caps": [
+   "-20 por 5 riesgo(s) alto(s)"
+  ],
+  "critical": false,
+  "risk": "medio",
+  "flags": [
+   {
+    "code": "missing_official_source",
+    "severity": "alta",
+    "detail": "La URL proporcionada es un agregador de noticias (Google News), no la fuente oficial de la administración pública o entidad que gestiona la ayuda."
+   },
+   {
+    "code": "no_actionable_link",
+    "severity": "media",
+    "detail": "No existe un enlace de participación ni plazos definidos, lo que impide la acción del usuario."
+   },
+   {
+    "code": "verification_dudosa",
+    "severity": "alta",
+    "detail": "La información es vaga y carece de convocatoria oficial, bases reguladoras o entidad pública emisora; la noticia podría referirse a una edición pasada."
+   },
+   {
+    "code": "non_actionable",
+    "severity": "alta",
+    "detail": "La oportunidad no es ejecutable; no hay formulario ni plazos."
+   },
+   {
+    "code": "outdated_or_vague",
+    "severity": "alta",
+    "detail": "La noticia de 2026 no ofrece información útil para un emprendedor en 2027."
+   },
+   {
+    "code": "verificacion_dudosa",
+    "severity": "alta",
+    "detail": "El verificador tiene dudas: La información se basa exclusivamente en un titular de prensa sin rastro de una convocatoria oficial, bases reguladoras o entidad gestora identificable en el portal de transparencia de la Generalitat Valenciana o el Ayuntamiento de Valencia. Al ser 2027, una noticia de 'cierre de 2026' indica que el programa ha finalizado o nunca existió como tal."
+   }
+  ],
+  "evidenced": 3,
+  "breakdown": [
+   {
+    "key": "novedad",
+    "label": "Novedad",
+    "weight": 8,
+    "value": 2.0,
+    "points": 1.6,
+    "why": "La noticia es la única fuente conocida; no hay evidencia de una convocatoria abierta actual · Verificador: La noticia es retrospectiva y no hay convocatoria abierta.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "potencial",
+    "label": "Potencial de crecimiento",
+    "weight": 12,
+    "value": 2.0,
+    "points": 2.4,
+    "why": "Existe un fondo significativo, pero sin detalles de criterios ni montos por proyecto · Verificador: No hay datos sobre montos por proyecto ni criterios de elegibilidad. · Discrepancia entre modelos (5 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "mercado",
+    "label": "Tamaño del mercado",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "Impacto limitado al ecosistema emprendedor de la Comunitat Valenciana · Verificador: Impacto local limitado, sin evidencia de ejecución real.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "equipo",
+    "label": "Calidad del equipo",
+    "weight": 10,
+    "value": 1.5,
+    "points": 1.5,
+    "why": "No se identifica al organismo gestor ni al equipo responsable de la ayuda · Verificador: No se identifica al organismo gestor.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "financiacion",
+    "label": "Financiación",
+    "weight": 7,
+    "value": 2.0,
+    "points": 1.4,
+    "why": "Se trata de una subvención pública, pero sin datos de disponibilidad por proyecto · Verificador: No hay acceso a fondos, es una noticia de prensa sin respaldo administrativo. · Discrepancia entre modelos (6 vs 2): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "comunidad",
+    "label": "Comunidad",
+    "weight": 7,
+    "value": 6.0,
+    "points": 4.2,
+    "why": "Dirigido explícitamente a proyectos residentes en la Comunitat Valenciana · Verificador: El ámbito geográfico es Valencia, pero sin canal de acceso.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "adopcion",
+    "label": "Adopción",
+    "weight": 9,
+    "value": 3.0,
+    "points": 2.7,
+    "why": "Podría facilitar la adopción de proyectos emprendedores, pero no hay mecanismo claro de acceso · Verificador: Sin mecanismo de participación, la adopción es nula.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "competencia",
+    "label": "Competencia (10 = poca)",
+    "weight": 5,
+    "value": 5.0,
+    "points": 2.5,
+    "why": "Existen otras ayudas regionales y nacionales que compiten por los mismos fondos · Verificador: Competición teórica con otras ayudas regionales.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "riesgo_tecnico",
+    "label": "Riesgo técnico (10 = bajo)",
+    "weight": 8,
+    "value": 3.0,
+    "points": 2.4,
+    "why": "No implica inversión tecnológica propia; riesgo técnico bajo · Verificador: No hay riesgo técnico al no haber plataforma de inversión.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "riesgo_financiero",
+    "label": "Riesgo financiero (10 = bajo)",
+    "weight": 10,
+    "value": 3.0,
+    "points": 3.0,
+    "why": "No requiere inversión económica del solicitante; riesgo financiero casi nulo · Verificador: No requiere inversión, riesgo financiero nulo.",
+    "evidence": false,
+    "cappedForNoEvidence": true
+   },
+   {
+    "key": "entrada_espana",
+    "label": "Facilidad de entrada desde tu región",
+    "weight": 8,
+    "value": 10.0,
+    "points": 8.0,
+    "why": "La ayuda está anunciada para residentes en España (Valencia) · Verificador: La ayuda se sitúa en España.",
+    "evidence": true,
+    "cappedForNoEvidence": false
+   },
+   {
+    "key": "salida",
+    "label": "Posibilidad de salida o monetización",
+    "weight": 8,
+    "value": 1.0,
+    "points": 0.8,
+    "why": "No hay mecanismo de salida financiera; la ayuda es una subvención única · Verificador: No aplica, no hay inversión. · Discrepancia entre modelos (4 vs 1): se toma el valor bajo.",
+    "evidence": false,
+    "cappedForNoEvidence": false
+   }
+  ],
+  "scenarios": {
+   "stakeEur": 0.0,
+   "extraCostsEur": 0.0,
+   "lossScenarioEur": null,
+   "rows": [
+    {
+     "multiple": 2,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 5,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 10,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 20,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 50,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 100,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    },
+    {
+     "multiple": 300,
+     "grossEur": 0.0,
+     "netEur": 0.0,
+     "exitImpactPct": 0.0,
+     "exitNote": null
+    }
+   ],
+   "disclaimer": "Simulación matemática. No es una predicción ni una rentabilidad prometida, y no implica ninguna probabilidad.",
+   "basis": "capital"
+  },
+  "momentum": {
+   "available": false,
+   "changes": {},
+   "label": "Primera observación"
+  },
+  "metrics": [
+   {
+    "t": "2026-12-31T23:44:30Z",
+    "pulseScore": 56.0
+   }
+  ],
+  "alert": {
+   "level": "ninguna",
+   "reason": ""
+  },
+  "hoursLeft": null,
+  "alertText": "NOMBRE: Ayudas al emprendimiento en Valencia 2026 (6,8 M€)\nCATEGORÍA: startups · financiación\nFECHA DE DESCUBRIMIENTO: 2027-01-01\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: no disponible\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Financiación potencial para proyectos emprendedores en Valencia, con un fondo total de 6,8 M€ disponible.\nPUNTUACIÓN: 13/100 · Descartar\nRIESGO: medio\nPLAZO: corto\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Gran fondo de 6,8 M€ para impulsar el emprendimiento en Valencia; Posible apoyo financiero sin coste para proyectos locales\nMOTIVOS PARA DESCONFIAR: La URL proporcionada es un agregador de noticias (Google News), no la fuente oficial de la administración pública o entidad que gestiona la ayuda.; No existe un enlace de participación ni plazos definidos, lo que impide la acción del usuario.; La información es vaga y carece de convocatoria oficial, bases reguladoras o entidad pública emisora; la noticia podría referirse a una edición pasada.; La oportunidad no es ejecutable; no hay formulario ni plazos.; La noticia de 2026 no ofrece información útil para un emprendedor en 2027.; El verificador tiene dudas: La información se basa exclusivamente en un titular de prensa sin rastro de una convocatoria oficial, bases reguladoras o entidad gestora identificable en el portal de transparencia de la Generalitat Valenciana o el Ayuntamiento de Valencia. Al ser 2027, una noticia de 'cierre de 2026' indica que el programa ha finalizado o nunca existió como tal.\nCÓMO PARTICIPAR: Buscar la convocatoria oficial en la web del Ayuntamiento de Valencia o la Conselleria de Economía; Reunir la documentación requerida (plan de proyecto, presupuesto, etc.); Presentar la solicitud siguiendo las bases reguladoras publicadas; Esperar la evaluación y resolución del organismo competente\nQUÉ PODRÍA HACERME PERDER EL DINERO: No existir convocatoria abierta o bases publicadas; Rechazo por no cumplir requisitos específicos; Falta de fondos disponibles en la edición de la ayuda\nFUENTES: https://news.google.com/rss/articles/CBMingFBVV95cUxOa0ZDTDYyMVg0LXc1RFd3OUJyZlFJZnd5dmFyLWV4TjZUeHNXNnBLMmktNGtpUWtQYWdfdmxicm9SSGNkaS03MlVaa0F3SmQtU1lhQUVleUt3V0pyT0VjUFZMOGZ1Ri04WDhLbGdFX3lUWGpCZE9VclVVUFg1d2tqVzFlaVFSOUFpeE1ncUZNQ3J5NV9sSlU3SHNYdWdnQQ?oc=5 | https://gvaoberta.gva.es",
+  "firstSeenAt": "2026-12-31T23:44:30Z",
+  "lastSeenAt": "2026-12-31T23:44:30Z",
+  "runId": "run-20261231-2344",
+  "aliases": [
+   "web-news-google-com"
   ]
  },
  {
