@@ -21383,7 +21383,7 @@
   "kind": "activa",
   "description": "Startup española que desarrolla sistemas de conducción autónoma para vigilancia perimetral y movilidad rural. Ha recibido 325.000 € de ayuda NEOTEC del CDTI para investigar percepción y despliegue de su robot SX‑1.",
   "officialUrl": null,
-  "participateUrl": null,
+  "participateUrl": "no disponible",
   "country": "España",
   "spainAvailability": "si",
   "spainNotes": "Empresa fundada en Teruel, con pruebas en el Aeropuerto de Teruel y acelerada por Lanzadera.",
@@ -21410,7 +21410,7 @@
    },
    "potencial": {
     "v": 6.0,
-    "why": "Mercado de vigilancia autónoma en crecimiento, pero con alta competencia tecnológica.",
+    "why": "Mercado de vigilancia autónoma en crecimiento, aunque con alta competencia tecnológica.",
     "evidence": true
    },
    "mercado": {
@@ -21460,7 +21460,7 @@
    },
    "salida": {
     "v": 3.0,
-    "why": "Escasas opciones de salida inmediata para inversores minoristas.",
+    "why": "Escasas opciones de salida inmediata para inversores minoristas. · Verificador: Escasas opciones de salida inmediata para inversores minoristas al no haber capital abierto.",
     "evidence": false
    }
   },
@@ -21483,7 +21483,7 @@
    {
     "code": "falta_informacion_capital",
     "severity": "media",
-    "detail": "No se dispone de información pública sobre la estructura de capital actual."
+    "detail": "No se dispone de información pública sobre la estructura de capital actual o rondas de inversión privadas."
    }
   ],
   "distrust": [
@@ -21515,7 +21515,7 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "SeaX AI no realiza una oferta pública de valores; por tanto, no requiere autorización de la CNMV ni registro MiCA/ESMA. No se detectan advertencias de la CNMV.",
+   "notes": "SeaX AI es una startup privada que no realiza oferta pública de valores. No requiere registro en la CNMV ni MiCA. No existen advertencias de la CNMV sobre esta entidad.",
    "sources": [
     "https://elreferente.es/inversiones/seax-ai-consigue-325-000-euros-de-neotec-para-investigar-en-conduccion-autonoma/"
    ]
@@ -21534,11 +21534,11 @@
   },
   "verification": {
    "verdict": "confirmada",
-   "reason": "La existencia de la empresa y la concesión de la ayuda NEOTEC 2026 están documentadas en fuentes de prensa especializada. La empresa es una entidad privada sin oferta pública de inversión, por lo que no existen mecanismos de participación para minoristas.",
+   "reason": "La existencia de la startup y la concesión de la ayuda NEOTEC 2026 están verificadas a través de fuentes periodísticas especializadas. La empresa es una entidad privada sin mecanismos de inversión para minoristas, por lo que el riesgo de inversión directa es nulo al no existir posibilidad de entrada.",
    "model": "gemini:gemini-3.1-flash-lite",
    "agreementPct": 100
   },
-  "discoveredAt": "2026-12-31",
+  "discoveredAt": "2027-01-01",
   "id": "n-seax-ai",
   "isNew": false,
   "score": 48,
@@ -21581,7 +21581,7 @@
     "weight": 12,
     "value": 6.0,
     "points": 7.2,
-    "why": "Mercado de vigilancia autónoma en crecimiento, pero con alta competencia tecnológica.",
+    "why": "Mercado de vigilancia autónoma en crecimiento, aunque con alta competencia tecnológica.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -21681,7 +21681,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Escasas opciones de salida inmediata para inversores minoristas.",
+    "why": "Escasas opciones de salida inmediata para inversores minoristas. · Verificador: Escasas opciones de salida inmediata para inversores minoristas al no haber capital abierto.",
     "evidence": false,
     "cappedForNoEvidence": false
    }
@@ -21750,7 +21750,7 @@
     "métrica": 0.0
    },
    "label": "Estable",
-   "since": "2026-12-30T17:10:06Z"
+   "since": "2026-12-31T17:22:31Z"
   },
   "metrics": [
    {
@@ -21760,6 +21760,10 @@
    {
     "t": "2026-12-31T17:22:31Z",
     "métrica": 325000.0
+   },
+   {
+    "t": "2027-01-01T17:36:56Z",
+    "métrica": 325000.0
    }
   ],
   "alert": {
@@ -21767,10 +21771,10 @@
    "reason": ""
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: SeaX AI\nCATEGORÍA: startups · Conducción autónoma y robótica\nFECHA DE DESCUBRIMIENTO: 2026-12-31\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Desarrollo de tecnología propia en un sector de alta demanda (seguridad y automatización) con apoyo público.\nPUNTUACIÓN: 48/100 · Especulativa\nRIESGO: muy alto\nPLAZO: Largo plazo (2027-2028+)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Tecnología validada en entornos reales (Aeropuerto de Teruel); Equipo fundador con experiencia técnica relevante\nMOTIVOS PARA DESCONFIAR: La empresa no ofrece mecanismos de inversión para particulares.; No se dispone de información pública sobre la estructura de capital actual.; Falta de información sobre la estructura de capital actual; Dependencia de fondos públicos\nCÓMO PARTICIPAR: No es posible participar como inversor minorista en este momento; Seguir el progreso de la empresa en LinkedIn o medios especializados para futuras rondas\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso en el desarrollo tecnológico; Falta de tracción comercial; Agotamiento de la financiación\nFUENTES: https://elreferente.es/inversiones/seax-ai-consigue-325-000-euros-de-neotec-para-investigar-en-conduccion-autonoma/",
+  "alertText": "NOMBRE: SeaX AI\nCATEGORÍA: startups · Conducción autónoma y robótica\nFECHA DE DESCUBRIMIENTO: 2027-01-01\nWEB OFICIAL: no verificada\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: 0,00 € (+ 0,00 € adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: Desarrollo de tecnología propia en un sector de alta demanda (seguridad y automatización) con apoyo público.\nPUNTUACIÓN: 48/100 · Especulativa\nRIESGO: muy alto\nPLAZO: Largo plazo (2027-2028+)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Tecnología validada en entornos reales (Aeropuerto de Teruel); Equipo fundador con experiencia técnica relevante\nMOTIVOS PARA DESCONFIAR: La empresa no ofrece mecanismos de inversión para particulares.; No se dispone de información pública sobre la estructura de capital actual.; Falta de información sobre la estructura de capital actual; Dependencia de fondos públicos\nCÓMO PARTICIPAR: No es posible participar como inversor minorista en este momento; Seguir el progreso de la empresa en LinkedIn o medios especializados para futuras rondas\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso en el desarrollo tecnológico; Falta de tracción comercial; Agotamiento de la financiación\nFUENTES: https://elreferente.es/inversiones/seax-ai-consigue-325-000-euros-de-neotec-para-investigar-en-conduccion-autonoma/",
   "firstSeenAt": "2026-12-30T17:10:06Z",
-  "lastSeenAt": "2026-12-31T17:22:31Z",
-  "runId": "run-20261231-1722",
+  "lastSeenAt": "2027-01-01T17:36:56Z",
+  "runId": "run-20270101-1736",
   "aliases": [
    "news-elreferente-es-inversiones-seax-ai-consigue-325-000-euros-de-neotec-para-investigar-e"
   ]
@@ -49731,7 +49735,7 @@
   "category": "startups",
   "subcategory": "ia_tecnologia",
   "kind": "activa",
-  "description": "Startup española que desarrolla un asistente de voz con IA diseñado para técnicos de mantenimiento industrial. Permite consultar historiales y registrar intervenciones mediante conversación telefónica en tiempo real.",
+  "description": "Startup española que desarrolla un asistente de voz con IA para técnicos de mantenimiento, permitiendo consultar historiales y registrar intervenciones mediante conversación telefónica.",
   "officialUrl": "https://vocals.ai",
   "participateUrl": null,
   "country": "España",
@@ -49740,7 +49744,7 @@
   "costs": {
    "minEntry": null,
    "extra": null,
-   "extraNotes": "No existen mecanismos públicos de inversión para particulares; la ronda pre-seed está cerrada con fondos de capital riesgo.",
+   "extraNotes": "No existen mecanismos públicos de inversión para particulares; la ronda pre‑seed está cerrada.",
    "recommended": null,
    "max": null
   },
@@ -49755,62 +49759,62 @@
   "subscores": {
    "novedad": {
     "v": 7.0,
-    "why": "Uso de IA conversacional telefónica para mantenimiento industrial es un nicho específico.",
+    "why": "Uso de IA conversacional telefónica para mantenimiento industrial es un nicho específico. · Verificador: IA conversacional telefónica aplicada a mantenimiento industrial es un nicho operativo claro.",
     "evidence": true
    },
    "potencial": {
     "v": 6.0,
-    "why": "Tracción inicial en varios mercados, pero es una etapa muy temprana (pre-seed). · Verificador: Tracción inicial en varios mercados internacionales, aunque en fase pre‑seed.",
+    "why": "Tracción inicial en varios mercados, pero en fase pre‑seed. · Verificador: Tracción inicial en tres continentes en 8 meses, pero es una fase muy temprana (pre-seed).",
     "evidence": true
    },
    "mercado": {
     "v": 5.0,
-    "why": "Mercado industrial amplio pero con alta competencia en digitalización. · Verificador: Mercado industrial amplio pero no se proporcionan datos de tamaño ni de crecimiento.",
+    "why": "Mercado industrial amplio pero sin datos de tamaño ni crecimiento proporcionados. · Verificador: Mercado industrial de mantenimiento es masivo, pero no hay datos específicos de penetración de Vocals.",
     "evidence": false
    },
    "equipo": {
-    "v": 7.0,
-    "why": "Fundadores con trayectoria previa y respaldo de fondos de VC conocidos. · Verificador: Fundadores Cai Felip y Michael Distel citados en prensa; respaldo de fondos de VC.",
+    "v": 7.5,
+    "why": "Fundadores citados en prensa y respaldo de fondos de VC reconocidos. · Verificador: Fundadores con trayectoria (Cai Felip) y respaldo de fondos institucionales (Abac Nest, 4Founders).",
     "evidence": true
    },
    "financiacion": {
-    "v": 6.0,
-    "why": "Ronda pre-seed de 1,3M€ confirmada por fuentes de prensa. · Verificador: Ronda pre‑seed de 1,3 M € confirmada por El Referente.",
+    "v": 6.5,
+    "why": "Ronda pre‑seed de 1,3 M € confirmada por El Referente. · Verificador: Ronda de 1,3M€ confirmada con inversores institucionales de prestigio.",
     "evidence": true
    },
    "comunidad": {
-    "v": 3.0,
-    "why": "No existe comunidad pública de inversores o usuarios finales visible. · Verificador: No se observa comunidad pública de inversores o usuarios.",
+    "v": 2.5,
+    "why": "No se observa comunidad pública de inversores o usuarios finales. · Verificador: No existe comunidad de inversores minoristas ni ecosistema abierto.",
     "evidence": false
    },
    "adopcion": {
     "v": 5.0,
-    "why": "Clientes de pago mencionados en prensa, pero sin datos auditados. · Verificador: Clientes de pago mencionados en EE. UU., México y Europa.",
+    "why": "Clientes de pago mencionados en EE. UU., México y Europa. · Verificador: Clientes de pago confirmados en EE.UU., México y Europa.",
     "evidence": true
    },
    "competencia": {
     "v": 4.0,
-    "why": "Sector con múltiples soluciones de gestión de mantenimiento (CMMS) y asistentes IA. · Verificador: Sector con múltiples soluciones de gestión de mantenimiento y asistentes IA, sin análisis comparativo concreto.",
+    "why": "Sector con múltiples soluciones de gestión de mantenimiento y asistentes IA, sin análisis comparativo concreto. · Verificador: Sector con alta competencia en software de gestión (CMMS) y asistentes IA.",
     "evidence": false
    },
    "riesgo_tecnico": {
     "v": 5.0,
-    "why": "Dependencia crítica de la integración con sistemas legados de clientes. · Verificador: Alta dependencia de la integración con sistemas legados de los clientes.",
+    "why": "Alta dependencia de la integración con sistemas legados de los clientes. · Verificador: Dependencia crítica de integraciones con sistemas legados (ERP/CMMS) de terceros.",
     "evidence": true
    },
    "riesgo_financiero": {
     "v": 4.0,
-    "why": "Startup pre-seed con alta tasa de mortalidad y sin liquidez para inversores minoristas. · Verificador: Startup pre‑seed con alta tasa de mortalidad y sin liquidez para inversores minoristas.",
+    "why": "Startup pre‑seed con alta tasa de mortalidad y sin liquidez para inversores minoristas. · Verificador: Alta tasa de mortalidad en startups pre-seed; sin liquidez para minoristas.",
     "evidence": false
    },
    "entrada_espana": {
-    "v": 7.0,
-    "why": "Sede en España y equipo fundador local. · Verificador: Startup española con sede y equipo fundador local.",
+    "v": 7.5,
+    "why": "Startup española con sede y equipo fundador local. · Verificador: Sede social y equipo fundador en España.",
     "evidence": true
    },
    "salida": {
-    "v": 4.0,
-    "why": "La liquidez es nula para inversores externos en esta fase. · Verificador: No existe mercado secundario ni horizonte de salida claro para inversores externos.",
+    "v": 3.5,
+    "why": "No existe mercado secundario ni horizonte de salida claro para inversores externos. · Verificador: Sin mercado secundario; salida supeditada a M&A o rondas futuras no garantizadas.",
     "evidence": false
    }
   },
@@ -49823,32 +49827,32 @@
    {
     "code": "falta_acceso_inversion",
     "severity": "alta",
-    "detail": "No existen canales públicos para que inversores minoristas participen en esta ronda."
-   },
-   {
-    "code": "liquidez_nula",
-    "severity": "critica",
-    "detail": "Inversión en startup pre-seed sin mercado secundario ni horizonte de salida claro."
-   },
-   {
-    "code": "competencia_alta",
-    "severity": "media",
-    "detail": "Sector con varios actores consolidados"
-   },
-   {
-    "code": "falta_acceso_inversion",
-    "severity": "alta",
     "detail": "No existen canales públicos para que inversores minoristas participen en esta ronda"
    },
    {
-    "code": "liquidez_nula",
+    "code": "liquidity_nula",
     "severity": "critica",
     "detail": "Inversión en startup pre‑seed sin mercado secundario ni horizonte de salida claro"
    },
    {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La información sobre la ronda de financiación y el equipo está confirmada, pero no existen canales públicos de inversión para particulares y la liquidez es nula, lo que hace que la oportunidad no sea viable para un residente español con presupuesto limitado."
+    "detail": "La información está confirmada, pero la falta de acceso público y liquidez hacen la oportunidad no viable para un residente español con presupuesto limitado"
+   },
+   {
+    "code": "falta_acceso_inversion",
+    "severity": "critica",
+    "detail": "La ronda está cerrada y no existen mecanismos para inversores minoristas."
+   },
+   {
+    "code": "liquidity_nula",
+    "severity": "alta",
+    "detail": "Inversión ilíquida a largo plazo sin mercado secundario."
+   },
+   {
+    "code": "riesgo_startup",
+    "severity": "alta",
+    "detail": "Startup en fase pre-seed con alta probabilidad de fracaso."
    }
   ],
   "distrust": [
@@ -49871,7 +49875,7 @@
    "Falta de financiación adicional"
   ],
   "earlySignals": [
-   "Cierre de ronda pre-seed de 1,3M€",
+   "Cierre de ronda pre‑seed de 1,3 M €",
    "Obtención de clientes de pago en EE.UU., México y Europa"
   ],
   "signals": {
@@ -49880,7 +49884,7 @@
   "regulatory": {
    "checked": true,
    "status": "no_aplica",
-   "notes": "Al no tratarse de una oferta pública de valores, la CNMV no supervisa directamente esta inversión para inversores minoristas.",
+   "notes": "Al ser una inversión privada en capital riesgo (ronda cerrada), no está sujeta a supervisión de la CNMV para minoristas ni requiere registro MiCA.",
    "sources": [
     "https://www.cnmv.es"
    ]
@@ -49889,31 +49893,35 @@
    {
     "title": "El Referente",
     "url": "https://elreferente.es/actualidad/vocals-capta-13-millones-de-euros-para-llevar-su-asistente-de-voz-con-ia-a-los-tecnicos-de-mantenimiento/"
+   },
+   {
+    "title": "El Referente - Vocals capta 1,3 millones de euros",
+    "url": "https://elreferente.es/actualidad/vocals-capta-1-3-millones-de-euros-para-llevar-su-asistente-de-voz-con-ia-a-los-tecnicos-de-mantenimiento/"
    }
   ],
   "discoveredVia": "El Referente",
   "aiModels": {
    "searcher": null,
-   "analyst": "gemini:gemini-3.1-flash-lite",
-   "verifier": "groq:openai/gpt-oss-120b"
+   "analyst": "groq:openai/gpt-oss-120b",
+   "verifier": "gemini:gemini-3.1-flash-lite"
   },
   "verification": {
-   "verdict": "dudosa",
-   "reason": "La información sobre la ronda de financiación y el equipo está confirmada, pero no existen canales públicos de inversión para particulares y la liquidez es nula, lo que hace que la oportunidad no sea viable para un residente español con presupuesto limitado.",
-   "model": "groq:openai/gpt-oss-120b",
+   "verdict": "confirmada",
+   "reason": "La existencia de la startup y su ronda de financiación de 1,3M€ están confirmadas por fuentes fiables (El Referente). Sin embargo, la oportunidad no es accesible para inversores minoristas, ya que se trata de una ronda cerrada de Venture Capital.",
+   "model": "gemini:gemini-3.1-flash-lite",
    "agreementPct": 100
   },
-  "discoveredAt": "2026-12-31",
+  "discoveredAt": "2027-01-01",
   "id": "web-vocals-ai",
   "isNew": false,
   "score": 20,
-  "rawScore": 49.5,
+  "rawScore": 50.4,
   "tier": "descartar",
   "tierLabel": "Descartar",
   "humanReview": false,
   "caps": [
-   "-10 por 2 riesgo(s) alto(s)",
-   "Tope 20: riesgo crítico (liquidez_nula)"
+   "-15 por 3 riesgo(s) alto(s)",
+   "Tope 20: riesgo crítico (liquidity_nula)"
   ],
   "critical": true,
   "risk": "crítico",
@@ -49926,17 +49934,22 @@
    {
     "code": "falta_acceso_inversion",
     "severity": "alta",
-    "detail": "No existen canales públicos para que inversores minoristas participen en esta ronda."
+    "detail": "No existen canales públicos para que inversores minoristas participen en esta ronda"
    },
    {
-    "code": "liquidez_nula",
+    "code": "liquidity_nula",
     "severity": "critica",
-    "detail": "Inversión en startup pre-seed sin mercado secundario ni horizonte de salida claro."
+    "detail": "Inversión en startup pre‑seed sin mercado secundario ni horizonte de salida claro"
    },
    {
     "code": "verificacion_dudosa",
     "severity": "alta",
-    "detail": "El verificador tiene dudas: La información sobre la ronda de financiación y el equipo está confirmada, pero no existen canales públicos de inversión para particulares y la liquidez es nula, lo que hace que la oportunidad no sea viable para un residente español con presupuesto limitado."
+    "detail": "La información está confirmada, pero la falta de acceso público y liquidez hacen la oportunidad no viable para un residente español con presupuesto limitado"
+   },
+   {
+    "code": "riesgo_startup",
+    "severity": "alta",
+    "detail": "Startup en fase pre-seed con alta probabilidad de fracaso."
    }
   ],
   "evidenced": 7,
@@ -49947,7 +49960,7 @@
     "weight": 8,
     "value": 7.0,
     "points": 5.6,
-    "why": "Uso de IA conversacional telefónica para mantenimiento industrial es un nicho específico.",
+    "why": "Uso de IA conversacional telefónica para mantenimiento industrial es un nicho específico. · Verificador: IA conversacional telefónica aplicada a mantenimiento industrial es un nicho operativo claro.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -49957,7 +49970,7 @@
     "weight": 12,
     "value": 6.0,
     "points": 7.2,
-    "why": "Tracción inicial en varios mercados, pero es una etapa muy temprana (pre-seed). · Verificador: Tracción inicial en varios mercados internacionales, aunque en fase pre‑seed.",
+    "why": "Tracción inicial en varios mercados, pero en fase pre‑seed. · Verificador: Tracción inicial en tres continentes en 8 meses, pero es una fase muy temprana (pre-seed).",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -49967,7 +49980,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "Mercado industrial amplio pero con alta competencia en digitalización. · Verificador: Mercado industrial amplio pero no se proporcionan datos de tamaño ni de crecimiento.",
+    "why": "Mercado industrial amplio pero sin datos de tamaño ni crecimiento proporcionados. · Verificador: Mercado industrial de mantenimiento es masivo, pero no hay datos específicos de penetración de Vocals.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -49975,9 +49988,9 @@
     "key": "equipo",
     "label": "Calidad del equipo",
     "weight": 10,
-    "value": 7.0,
-    "points": 7.0,
-    "why": "Fundadores con trayectoria previa y respaldo de fondos de VC conocidos. · Verificador: Fundadores Cai Felip y Michael Distel citados en prensa; respaldo de fondos de VC.",
+    "value": 7.5,
+    "points": 7.5,
+    "why": "Fundadores citados en prensa y respaldo de fondos de VC reconocidos. · Verificador: Fundadores con trayectoria (Cai Felip) y respaldo de fondos institucionales (Abac Nest, 4Founders).",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -49985,9 +49998,9 @@
     "key": "financiacion",
     "label": "Financiación",
     "weight": 7,
-    "value": 6.0,
-    "points": 4.2,
-    "why": "Ronda pre-seed de 1,3M€ confirmada por fuentes de prensa. · Verificador: Ronda pre‑seed de 1,3 M € confirmada por El Referente.",
+    "value": 6.5,
+    "points": 4.5,
+    "why": "Ronda pre‑seed de 1,3 M € confirmada por El Referente. · Verificador: Ronda de 1,3M€ confirmada con inversores institucionales de prestigio.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -49995,9 +50008,9 @@
     "key": "comunidad",
     "label": "Comunidad",
     "weight": 7,
-    "value": 3.0,
-    "points": 2.1,
-    "why": "No existe comunidad pública de inversores o usuarios finales visible. · Verificador: No se observa comunidad pública de inversores o usuarios.",
+    "value": 2.5,
+    "points": 1.8,
+    "why": "No se observa comunidad pública de inversores o usuarios finales. · Verificador: No existe comunidad de inversores minoristas ni ecosistema abierto.",
     "evidence": false,
     "cappedForNoEvidence": false
    },
@@ -50007,7 +50020,7 @@
     "weight": 9,
     "value": 5.0,
     "points": 4.5,
-    "why": "Clientes de pago mencionados en prensa, pero sin datos auditados. · Verificador: Clientes de pago mencionados en EE. UU., México y Europa.",
+    "why": "Clientes de pago mencionados en EE. UU., México y Europa. · Verificador: Clientes de pago confirmados en EE.UU., México y Europa.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -50017,7 +50030,7 @@
     "weight": 5,
     "value": 3.0,
     "points": 1.5,
-    "why": "Sector con múltiples soluciones de gestión de mantenimiento (CMMS) y asistentes IA. · Verificador: Sector con múltiples soluciones de gestión de mantenimiento y asistentes IA, sin análisis comparativo concreto.",
+    "why": "Sector con múltiples soluciones de gestión de mantenimiento y asistentes IA, sin análisis comparativo concreto. · Verificador: Sector con alta competencia en software de gestión (CMMS) y asistentes IA.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -50027,7 +50040,7 @@
     "weight": 8,
     "value": 5.0,
     "points": 4.0,
-    "why": "Dependencia crítica de la integración con sistemas legados de clientes. · Verificador: Alta dependencia de la integración con sistemas legados de los clientes.",
+    "why": "Alta dependencia de la integración con sistemas legados de los clientes. · Verificador: Dependencia crítica de integraciones con sistemas legados (ERP/CMMS) de terceros.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -50037,7 +50050,7 @@
     "weight": 10,
     "value": 3.0,
     "points": 3.0,
-    "why": "Startup pre-seed con alta tasa de mortalidad y sin liquidez para inversores minoristas. · Verificador: Startup pre‑seed con alta tasa de mortalidad y sin liquidez para inversores minoristas.",
+    "why": "Startup pre‑seed con alta tasa de mortalidad y sin liquidez para inversores minoristas. · Verificador: Alta tasa de mortalidad en startups pre-seed; sin liquidez para minoristas.",
     "evidence": false,
     "cappedForNoEvidence": true
    },
@@ -50045,9 +50058,9 @@
     "key": "entrada_espana",
     "label": "Facilidad de entrada desde tu región",
     "weight": 8,
-    "value": 7.0,
-    "points": 5.6,
-    "why": "Sede en España y equipo fundador local. · Verificador: Startup española con sede y equipo fundador local.",
+    "value": 7.5,
+    "points": 6.0,
+    "why": "Startup española con sede y equipo fundador local. · Verificador: Sede social y equipo fundador en España.",
     "evidence": true,
     "cappedForNoEvidence": false
    },
@@ -50057,7 +50070,7 @@
     "weight": 8,
     "value": 3.0,
     "points": 2.4,
-    "why": "La liquidez es nula para inversores externos en esta fase. · Verificador: No existe mercado secundario ni horizonte de salida claro para inversores externos.",
+    "why": "No existe mercado secundario ni horizonte de salida claro para inversores externos. · Verificador: Sin mercado secundario; salida supeditada a M&A o rondas futuras no garantizadas.",
     "evidence": false,
     "cappedForNoEvidence": true
    }
@@ -50121,13 +50134,20 @@
    "basis": "capital"
   },
   "momentum": {
-   "available": false,
-   "changes": {},
-   "label": "Primera observación"
+   "available": true,
+   "changes": {
+    "ronda_financiacion": 0.0
+   },
+   "label": "Estable",
+   "since": "2026-12-31T17:22:31Z"
   },
   "metrics": [
    {
     "t": "2026-12-31T17:22:31Z",
+    "ronda_financiacion": 1300000.0
+   },
+   {
+    "t": "2027-01-01T17:36:56Z",
     "ronda_financiacion": 1300000.0
    }
   ],
@@ -50136,10 +50156,10 @@
    "reason": "Riesgo crítico: no se notifica como oportunidad"
   },
   "hoursLeft": null,
-  "alertText": "NOMBRE: Vocals\nCATEGORÍA: startups · ia_tecnologia\nFECHA DE DESCUBRIMIENTO: 2026-12-31\nWEB OFICIAL: https://vocals.ai\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano plazo (2-5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Nicho poco explotado de IA conversacional para técnicos de campo; Apoyo de fondos de venture capital reconocidos\nMOTIVOS PARA DESCONFIAR: Sector con varios actores consolidados; No existen canales públicos para que inversores minoristas participen en esta ronda.; Inversión en startup pre-seed sin mercado secundario ni horizonte de salida claro.; El verificador tiene dudas: La información sobre la ronda de financiación y el equipo está confirmada, pero no existen canales públicos de inversión para particulares y la liquidez es nula, lo que hace que la oportunidad no sea viable para un residente español con presupuesto limitado.; Falta de datos financieros detallados y de valoración de la empresa\nCÓMO PARTICIPAR: Contactar a Vocals vía email para consultar si aceptan inversores ángeles; Solicitar el deck de inversión; Negociar términos de entrada si la ronda no está cerrada totalmente\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso del producto o baja adopción; Problemas de integración con sistemas de clientes; Falta de financiación adicional\nFUENTES: https://elreferente.es/actualidad/vocals-capta-13-millones-de-euros-para-llevar-su-asistente-de-voz-con-ia-a-los-tecnicos-de-mantenimiento/",
+  "alertText": "NOMBRE: Vocals\nCATEGORÍA: startups · ia_tecnologia\nFECHA DE DESCUBRIMIENTO: 2027-01-01\nWEB OFICIAL: https://vocals.ai\nENLACE DE PARTICIPACIÓN: no disponible\nPAÍS: España\nDISPONIBILIDAD EN ESPAÑA: si\nCOSTE DE ENTRADA: desconocido (+ desconocido adicionales)\nPRESUPUESTO RECOMENDADO: 0,00 €\nPOTENCIAL: alto\nPUNTUACIÓN: 20/100 · Descartar\nRIESGO: crítico\nPLAZO: mediano plazo (2-5 años)\nMOTIVO POR EL QUE PUEDE SER INTERESANTE: Nicho poco explotado de IA conversacional para técnicos de campo; Apoyo de fondos de venture capital reconocidos\nMOTIVOS PARA DESCONFIAR: Sector con varios actores consolidados; No existen canales públicos para que inversores minoristas participen en esta ronda; Inversión en startup pre‑seed sin mercado secundario ni horizonte de salida claro; La información está confirmada, pero la falta de acceso público y liquidez hacen la oportunidad no viable para un residente español con presupuesto limitado; Startup en fase pre-seed con alta probabilidad de fracaso.; Falta de datos financieros detallados y de valoración de la empresa\nCÓMO PARTICIPAR: Contactar a Vocals vía email para consultar si aceptan inversores ángeles; Solicitar el deck de inversión; Negociar términos de entrada si la ronda no está cerrada totalmente\nQUÉ PODRÍA HACERME PERDER EL DINERO: Fracaso del producto o baja adopción; Problemas de integración con sistemas de clientes; Falta de financiación adicional\nFUENTES: https://elreferente.es/actualidad/vocals-capta-13-millones-de-euros-para-llevar-su-asistente-de-voz-con-ia-a-los-tecnicos-de-mantenimiento/ | https://elreferente.es/actualidad/vocals-capta-1-3-millones-de-euros-para-llevar-su-asistente-de-voz-con-ia-a-los-tecnicos-de-mantenimiento/",
   "firstSeenAt": "2026-12-30T17:10:06Z",
-  "lastSeenAt": "2026-12-31T17:22:31Z",
-  "runId": "run-20261231-1722",
+  "lastSeenAt": "2027-01-01T17:36:56Z",
+  "runId": "run-20270101-1736",
   "aliases": [
    "news-elreferente-es-actualidad-vocals-capta-13-millones-de-euros-para-llevar-su-asistente"
   ]

@@ -1,5 +1,59 @@
 [
  {
+  "id": "run-20270101-1736",
+  "startedAt": "2027-01-01T17:36:56Z",
+  "kind": "exploracion",
+  "status": "parcial",
+  "candidates": 3,
+  "newCount": 0,
+  "updatedCount": 2,
+  "alertsSent": 0,
+  "notes": "error de puntuación: Formaciones gratuitas en Inteligencia Artificial en Bollullos de la Mitación: 'detail' · Fuentes con fallos: busqueda_ia",
+  "sources": {
+   "tipo_cambio_BCE": {
+    "ok": true,
+    "items": 1,
+    "error": null,
+    "at": "2027-01-01T17:36:56+00:00"
+   },
+   "pulso": {
+    "ok": true,
+    "items": 1,
+    "error": null,
+    "at": "2027-01-01T17:36:56+00:00"
+   },
+   "El Referente": {
+    "ok": true,
+    "items": 4,
+    "error": null,
+    "at": "2027-01-01T17:36:57+00:00"
+   },
+   "busqueda_ia": {
+    "ok": false,
+    "items": 0,
+    "error": "sin resultados: searcher/gemini: HTTP 429; searcher/gemini: búsqueda de Google sin cupo en Gemini",
+    "at": "2027-01-01T17:37:14+00:00"
+   }
+  },
+  "finishedAt": "2027-01-01T17:38:27Z",
+  "ai": {
+   "calls": {
+    "gemini": 4,
+    "groq": 3
+   },
+   "models": {
+    "gemini": "gemini-3.1-flash-lite",
+    "groq": "openai/gpt-oss-120b"
+   },
+   "errors": [
+    "gemini: búsqueda de Google sin cupo (429); se continúa sin búsqueda",
+    "searcher/gemini: HTTP 429",
+    "searcher/gemini: búsqueda de Google sin cupo en Gemini"
+   ],
+   "googleSearch": false
+  }
+ },
+ {
   "id": "run-20270101-0717",
   "startedAt": "2027-01-01T07:17:42Z",
   "kind": "exploracion",
@@ -7297,108 +7351,6 @@
    }
   },
   "finishedAt": "2026-11-21T02:36:27Z",
-  "ai": {
-   "calls": {
-    "gemini": 12,
-    "groq": 10
-   },
-   "models": {
-    "gemini": "gemini-3.1-flash-lite",
-    "groq": "openai/gpt-oss-120b"
-   },
-   "errors": [
-    "verifier/gemini: HTTP 429",
-    "verifier/gemini: HTTP 429",
-    "verifier/gemini: HTTP 429",
-    "verifier/gemini: HTTP 429",
-    "verifier/gemini: HTTP 429",
-    "verifier/gemini: HTTP 429",
-    "verifier/gemini: HTTP 429",
-    "verifier/gemini: HTTP 429",
-    "verifier/gemini: HTTP 429",
-    "verifier/gemini: HTTP 429"
-   ]
-  }
- },
- {
-  "id": "run-20261120-2033",
-  "startedAt": "2026-11-20T20:33:04Z",
-  "kind": "exploracion",
-  "status": "parcial",
-  "candidates": 10,
-  "newCount": 10,
-  "updatedCount": 0,
-  "alertsSent": 0,
-  "notes": "Fuentes con fallos: geckoterminal_trending, TechCrunch Startups, The Block, busqueda_ia",
-  "sources": {
-   "tipo_cambio_BCE": {
-    "ok": true,
-    "items": 1,
-    "error": null,
-    "at": "2026-11-20T20:33:04+00:00"
-   },
-   "dexscreener_tokens": {
-    "ok": true,
-    "items": 2,
-    "error": null,
-    "at": "2026-11-20T20:33:08+00:00"
-   },
-   "geckoterminal_trending": {
-    "ok": false,
-    "items": 0,
-    "error": "radar.net.request() got multiple values for keyword argument 'headers'",
-    "at": "2026-11-20T20:33:08+00:00"
-   },
-   "coingecko_trending": {
-    "ok": true,
-    "items": 3,
-    "error": null,
-    "at": "2026-11-20T20:33:08+00:00"
-   },
-   "hacker_news": {
-    "ok": true,
-    "items": 3,
-    "error": null,
-    "at": "2026-11-20T20:33:08+00:00"
-   },
-   "github_rising": {
-    "ok": true,
-    "items": 5,
-    "error": null,
-    "at": "2026-11-20T20:33:09+00:00"
-   },
-   "Product Hunt": {
-    "ok": true,
-    "items": 4,
-    "error": null,
-    "at": "2026-11-20T20:33:09+00:00"
-   },
-   "El Referente": {
-    "ok": true,
-    "items": 4,
-    "error": null,
-    "at": "2026-11-20T20:33:10+00:00"
-   },
-   "TechCrunch Startups": {
-    "ok": false,
-    "items": 0,
-    "error": "HTTP 403",
-    "at": "2026-11-20T20:33:10+00:00"
-   },
-   "The Block": {
-    "ok": false,
-    "items": 0,
-    "error": "HTTP 403",
-    "at": "2026-11-20T20:33:10+00:00"
-   },
-   "busqueda_ia": {
-    "ok": false,
-    "items": 0,
-    "error": "sin resultados: searcher/gemini: HTTP 429; searcher/gemini: HTTP 429",
-    "at": "2026-11-20T20:33:42+00:00"
-   }
-  },
-  "finishedAt": "2026-11-20T20:37:00Z",
   "ai": {
    "calls": {
     "gemini": 12,
