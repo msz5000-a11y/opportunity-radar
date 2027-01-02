@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:50:25Z",
+ "generatedAt": "2027-01-02T16:28:51Z",
  "minScore": 70,
  "budget": 2000.0,
  "criteria": [
@@ -40,7 +40,7 @@
    "label": "Vigente: no descartada, plazo abierto y vista hace menos de 14 días"
   }
  ],
- "studied": 168,
+ "studied": 170,
  "selected": [],
  "nearMisses": [
   {
@@ -94,6 +94,34 @@
    "passed": 8,
    "failed": [
     "Nota del radar de 70/100 o más"
+   ],
+   "hasManual": true
+  },
+  {
+   "id": "web-puertos-es",
+   "name": "Puertos 4.0 – Subvenciones a 28 proyectos pre‑comerciales (≈11 M€)",
+   "category": "startups",
+   "score": 67,
+   "adjustedScore": 67,
+   "risk": "medio",
+   "officialUrl": "https://www.puertos.es/es-es/puertos40",
+   "minEntry": 0,
+   "canLoseAll": false,
+   "checks": {
+    "nota": false,
+    "verificada": true,
+    "riesgos": true,
+    "espana": true,
+    "presupuesto": true,
+    "riesgo_global": true,
+    "fuentes": true,
+    "beneficio": false,
+    "vigente": true
+   },
+   "passed": 7,
+   "failed": [
+    "Nota del radar de 70/100 o más",
+    "Vía clara y legal para ganar dinero"
    ],
    "hasManual": true
   },
@@ -152,34 +180,6 @@
     "Vía clara y legal para ganar dinero"
    ],
    "hasManual": true
-  },
-  {
-   "id": "web-culturedcode-com",
-   "name": "Things – integración con ChatGPT y Claude",
-   "category": "ia_tecnologia",
-   "score": 54,
-   "adjustedScore": 54,
-   "risk": "medio",
-   "officialUrl": "https://culturedcode.com/things/",
-   "minEntry": 9.99,
-   "canLoseAll": false,
-   "checks": {
-    "nota": false,
-    "verificada": true,
-    "riesgos": true,
-    "espana": true,
-    "presupuesto": true,
-    "riesgo_global": true,
-    "fuentes": true,
-    "beneficio": false,
-    "vigente": true
-   },
-   "passed": 7,
-   "failed": [
-    "Nota del radar de 70/100 o más",
-    "Vía clara y legal para ganar dinero"
-   ],
-   "hasManual": false
   }
  ],
  "manuals": {
@@ -352,47 +352,60 @@
   },
   "web-puertos-es": {
    "segundaOpinion": {
-    "veredicto": "rechazada",
-    "motivo": "La convocatoria 2024 ya está cerrada, por lo que no se puede solicitar la subvención.",
+    "veredicto": "confirmada",
+    "motivo": "No hay costes ni inversión requerida y la convocatoria es pública",
     "contradicciones": []
    },
    "viaDeBeneficio": {
     "existe": false,
-    "explicacion": "La convocatoria ya no está abierta, por lo que no se puede obtener la subvención."
+    "explicacion": "La subvención cubre costes de desarrollo, no genera ingresos adicionales"
    },
-   "resumen": "Programa Puertos 4.0 ofrece subvenciones públicas para proyectos pre‑comerciales en logística portuaria, pero la convocatoria 2024 ya está cerrada.",
+   "resumen": "El Programa Puertos 4.0 ofrece subvenciones de hasta 10,9 M€ a 28 proyectos pre‑comerciales del sector logístico‑portuario. No requiere inversión ni coste de solicitud.",
    "cuantoPoner": 0,
    "antesDeEmpezar": [
-    "Verificar la fecha de cierre de la convocatoria y confirmar si hay nuevas convocatorias en la web oficial",
-    "Consultar la página oficial del programa para confirmar disponibilidad"
+    "Verificar que el proyecto pertenece al sector logístico‑portuario y a las áreas prioritarias (eficiencia, digitalización, sostenibilidad, energía, seguridad).",
+    "Revisar la convocatoria oficial para confirmar requisitos y plazos (no se dispone de la web oficial, consultar fuentes oficiales).",
+    "Preparar la documentación requerida (plan de negocio, prototipo, impacto)."
    ],
    "pasos": [
     {
-     "titulo": "Revisar disponibilidad",
-     "detalle": "Acceder a https://www.puertos.es/es-es/puertos40 y comprobar si hay nuevas convocatorias",
-     "tiempo": "30 min"
+     "titulo": "Revisar requisitos",
+     "detalle": "Consultar la convocatoria y confirmar que el proyecto encaja en el sector y prioridades.",
+     "tiempo": "1 día"
     },
     {
      "titulo": "Preparar documentación",
-     "detalle": "Reunir plan de negocio, prototipo y documentación requerida si la convocatoria está abierta",
-     "tiempo": "1-2 meses"
+     "detalle": "Elaborar plan de negocio, prototipo y estimación de impacto.",
+     "tiempo": "1‑2 semanas"
+    },
+    {
+     "titulo": "Presentar solicitud",
+     "detalle": "Enviar la propuesta a través de la plataforma oficial antes del plazo.",
+     "tiempo": "1 día"
+    },
+    {
+     "titulo": "Esperar decisión",
+     "detalle": "Monitorizar la resolución del comité de distribución.",
+     "tiempo": "varía (señalado en convocatoria)"
     }
    ],
-   "planDeSalida": "No aplica, ya que no se puede participar.",
+   "planDeSalida": "No aplica, ya que la subvención no genera ingresos; el objetivo es completar el proyecto con los fondos recibidos.",
    "senalesDeAlarma": [
-    "Convocatoria cerrada",
-    "No hay nuevas fechas anunciadas"
+    "No ser seleccionado entre las 28 plazas",
+    "No cumplir requisitos de la convocatoria",
+    "Retrasos que impidan entregar resultados a tiempo"
    ],
    "erroresTipicos": [
-    "Envío de solicitud fuera de plazo",
-    "No cumplir requisitos de la convocatoria"
+    "No alinear la propuesta con las áreas prioritarias",
+    "Envío de documentación incompleta o fuera de plazo",
+    "Ignorar requisitos de seguimiento y reporte"
    ],
-   "fiscalidad": "Las subvenciones públicas se incluyen en la base imponible del IRPF como ingresos no sujetos a retención, pero se deben declarar. Se recomienda consultar con un asesor fiscal.",
-   "tiempoNecesario": "Preparación de la solicitud: 1‑2 meses; ejecución del proyecto: varios meses",
+   "fiscalidad": "La subvención se considera ingreso gravable en el IRPF (parte del rendimiento del trabajo o actividad económica). Se recomienda consultar con un asesor fiscal para confirmar exenciones o deducciones aplicables.",
+   "tiempoNecesario": "Meses de preparación y ejecución del proyecto, sin costes de solicitud",
    "modelo": "groq:openai/gpt-oss-20b",
    "independiente": true,
    "webLeida": false,
-   "generadoEn": "2026-12-26T10:22:47Z",
+   "generadoEn": "2027-01-02T16:28:56Z",
    "fichaScore": 67
   },
   "web-cdti-es": {
@@ -456,12 +469,14 @@
   }
  },
  "ai": {
-  "used": 0,
+  "used": 1,
   "errors": [],
-  "calls": {}
+  "calls": {
+   "groq": 1
+  }
  },
  "geminiDiagnostic": {
-  "at": "2027-01-02T06:50:25Z",
+  "at": "2027-01-02T16:28:56Z",
   "status": 200
  }
 }
