@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2027-01-02T02:44:41Z",
- "checkedAt": "2027-01-02T02:44:41Z",
- "attemptedAt": "2027-01-02T02:44:41Z",
+ "checkedAt": "2027-01-02T06:02:05Z",
+ "attemptedAt": "2027-01-02T06:02:05Z",
  "spend": {
   "date": "2027-01-02",
   "usd": 0.0
@@ -284,22 +284,22 @@
    },
    "casa": {
     "generatedAt": "2027-01-02T02:44:41Z",
-    "checkedAt": "2027-01-02T02:44:41Z",
+    "checkedAt": "2027-01-02T06:02:05Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 2,
-    "descartadas": 1,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 1,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "Se han descartado ideas que exigían una alta inversión inicial en local físico o compra masiva de inventario, priorizando negocios de servicios visuales, eventos y diseño digital validados internacionalmente y ejecutables de inmediato desde casa.",
+    "nota": "He buscado ideas que aprovechen tu perfil inmobiliario y creativo, descartando servicios de comida que requieren licencias sanitarias complejas para empezar esta semana.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
@@ -317,7 +317,7 @@
      {
       "id": "cd21446da",
       "fecha": "2027-01-02T02:44:41Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Montaje y Diseño de Mesas Dulces Temáticas ('Candy Bars') y Mesas de Meriendas para Fiestas Infantiles",
       "gancho": "Diseña e instala estructuras decorativas y mesas dulces de ensueño para cumpleaños y comuniones sin estrés para las familias.",
       "que_es": "Ofrece un servicio integral de alquiler de estructuras decorativas (alzadores, estructuras para globos, menaje de madera y cristal), papelería personalizable y montaje de golosinas o brochetas dulces para celebraciones infantiles. Te encargas del montaje antes de la fiesta y del desmontaje posterior.",
@@ -370,7 +370,7 @@
      {
       "id": "cc1c96a9c",
       "fecha": "2027-01-02T02:44:41Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Agencia Micro-Digital de Diseño y Programación de Contenidos Visuales (Posts y Carruseles) para Marcas Creativas y Nego…",
       "gancho": "Ofrece paquetes mensuales de contenido listo para publicar (imágenes, carruseles y textos) entregados en 72 horas.",
       "que_es": "Creación e implementación de la estrategia de contenido visual para profesionales, interioristas, pequeñas marcas artesanales o comercios. Creas carruseles educativos en Canva, redactas los copywriterings de las publicaciones y dejas el contenido programado para todo el mes.",
@@ -2578,7 +2578,7 @@
   },
   "casa_historias_ella": {
    "ok": true,
-   "n": 25,
+   "n": 8,
    "err": null
   }
  },
