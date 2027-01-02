@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2027-01-02T06:48:57Z",
- "checkedAt": "2027-01-02T06:57:56Z",
- "attemptedAt": "2027-01-02T06:57:56Z",
+ "checkedAt": "2027-01-02T09:40:27Z",
+ "attemptedAt": "2027-01-02T09:40:27Z",
  "spend": {
   "date": "2027-01-02",
   "usd": 0.0
@@ -292,7 +292,7 @@
    },
    "casa": {
     "generatedAt": "2027-01-02T02:44:41Z",
-    "checkedAt": "2027-01-02T06:02:05Z",
+    "checkedAt": "2027-01-02T09:40:27Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
@@ -307,7 +307,7 @@
      "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado ideas que aprovechen tu perfil inmobiliario y creativo, descartando servicios de comida que requieren licencias sanitarias complejas para empezar esta semana.",
+    "nota": "He buscado ideas que aprovechen tus habilidades creativas y tu entorno local, descartando servicios de consultoría genérica que requieren mucha inversión en publicidad.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
@@ -2570,6 +2570,25 @@
    "descartados_por_validacion": 0
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 61,
+    "sin_relacion": 35,
+    "directa": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 24,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
