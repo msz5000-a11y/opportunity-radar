@@ -1,8 +1,8 @@
 {
  "version": 2,
  "generatedAt": "2027-01-01T22:13:28Z",
- "checkedAt": "2027-01-01T23:32:53Z",
- "attemptedAt": "2027-01-01T23:32:53Z",
+ "checkedAt": "2027-01-02T00:28:49Z",
+ "attemptedAt": "2027-01-02T00:28:49Z",
  "spend": {
   "date": "2027-01-02",
   "usd": 0.0
@@ -284,22 +284,22 @@
    },
    "casa": {
     "generatedAt": "2027-01-01T22:13:28Z",
-    "checkedAt": "2027-01-01T22:13:28Z",
+    "checkedAt": "2027-01-02T00:28:49Z",
     "notifiedAt": null,
     "profile_hash": "d39ca72f0eda",
     "provider": "gemini",
-    "model": "gemini-3.6-flash",
+    "model": "gemini-3.1-flash-lite",
     "cost_usd": 0.0,
     "searches": 0,
     "error": null,
-    "nuevas": 1,
-    "descartadas": 2,
+    "nuevas": 0,
+    "descartadas": 3,
     "motivos": {
      "repetida": 0,
-     "sin_caso": 2,
+     "sin_caso": 3,
      "vacia": 0
     },
-    "nota": "He buscado modelos validados en arte decorativo, costura artesanal sensorial y regalos corporativos B2B para inmobiliarias, descartando cursos digitales y esquemas de intermediación sin producto tangible.",
+    "nota": "He buscado ideas que aprovechen tus habilidades creativas y tu red inmobiliaria local, descartando servicios de alta inversión o modelos multinivel.",
     "oportunidades_locales": [
      {
       "titulo": "Bonos de Comercio Local de Riba-roja de Túria",
@@ -317,7 +317,7 @@
      {
       "id": "cf0d3fb79",
       "fecha": "2027-01-01T22:13:28Z",
-      "nueva": true,
+      "nueva": false,
       "titulo": "Servicio de Cajas de Bienvenida Gourmet y Decorativas ('Closing Gifts') para Inmobiliarias y Promotores",
       "gancho": "Diseña y entrega cajas de regalo corporativas personalizadas que las agencias entregan a los compradores el día de la firma de escrituras.",
       "que_es": "Consiste en crear un servicio B2B de cajas de regalo elegantes para agencias inmobiliarias. Las cajas incluyen productos locales gourmet (aceite de oliva premium, vinos valencianos) y detalles de decoración artesanal (tablas de cortar grabadas, llaves de cerámica o velas).",
@@ -2561,6 +2561,25 @@
    "descartados_por_validacion": 0
   }
  },
- "sources": {},
+ "sources": {
+  "ayudas_ella": {
+   "ok": true,
+   "n": 0,
+   "err": null,
+   "filtro": {
+    "encontradas": 61,
+    "sin_relacion": 35,
+    "directa": 8,
+    "no_para_ti": 9,
+    "cerradas": 9,
+    "abiertas": 0
+   }
+  },
+  "casa_historias_ella": {
+   "ok": true,
+   "n": 22,
+   "err": null
+  }
+ },
  "model": "claude-opus-5-5"
 }
